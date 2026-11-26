@@ -1,0 +1,164 @@
+capital = 388
+oob = SCM_2032
+
+set_politics = {
+	ruling_party = liberal_conservatism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 1
+	socialism = 1
+	progressivism = 0
+	social_liberalism = 4
+	liberalism = 8
+	liberal_conservatism = 48
+	conservatism = 10
+	authoritarianism = 4
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 19
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "SCM_leader_wyatt_davies"
+	picture = "gfx/leaders/SCM/portrait_wyatt_davies.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_michael_malice"
+	picture = "gfx/leaders/SCM/portrait_michael_malice.dds"
+	ideology = idg_anarcho_capitalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_john_zerzan"
+	picture = "gfx/leaders/SCM/portrait_john_zerzan.dds"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_ammon_bundy"
+	picture = "gfx/leaders/SCM/portrait_ammon_bundy.png"
+	ideology = idg_ethnonationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_communism"
+	picture = "gfx/leaders/SCM/portrait_daniel_holloway.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_progressivism"
+	picture = "gfx/leaders/SCM/portrait_arthur_whitfield.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_social_liberalism"
+	picture = "gfx/leaders/SCM/portrait_nathan_carrington.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_liberalism"
+	picture = "gfx/leaders/SCM/portrait_marcus_whitmore.png"
+	ideology = idg_classical_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_conservatism"
+	picture = "gfx/leaders/SCM/portrait_samuel_calloway.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_authoritarianism"
+	picture = "gfx/leaders/SCM/portrait_victor_maddox.png"
+	ideology = oligarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_despotism"
+	picture = "gfx/leaders/SCM/portrait_thomas_hale.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_fundamentalism"
+	picture = "gfx/leaders/SCM/portrait_raymond_pearson.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_fascism"
+	picture = "gfx/leaders/SCM/portrait_edward_ashford.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SCM_leader_national_socialism"
+	picture = "gfx/leaders/SCM/portrait_gordon_langley.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+add_ideas = {
+    usa_cw
+}
+
+set_convoys = 50

@@ -1,0 +1,159 @@
+add_namespace = idn_tropical_war
+add_namespace = idn_tropical_news
+add_namespace = idn_tropical_check
+add_namespace = idn_tropical_victory_news
+
+country_event = {
+    id = idn_tropical_war.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        PNG = {
+            declare_war_on = { target = IPF type = annex_everything }
+        }
+
+        AST = { add_to_faction = PNG }
+
+        IPF = {
+            load_oob = "IPF_papua"
+        }
+
+        every_country = {
+            country_event = { id = idn_tropical_news.1 }
+        }
+
+        PNG = {
+            country_event = { id = idn_tropical_check.1 days = 1 }
+	    add_state_claim = 669
+        }
+    }
+
+    option = { name = idn_tropical_war.1.a }
+}
+
+country_event = {
+    id = idn_tropical_news.1
+    title = idn_tropical_news.1.t
+    desc = idn_tropical_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = idn_tropical_news.1.a
+    }
+}
+
+country_event = {
+    id = idn_tropical_check.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = {
+                tag = PNG
+                has_war_with = IPF
+                controls_province = 1546
+                controls_province = 1602
+                controls_province = 1617
+                controls_province = 1629
+                controls_province = 4468
+                controls_province = 4509
+		controls_province = 4524
+		controls_province = 4552
+		controls_province = 4593
+		controls_province = 7269
+		controls_province = 7487
+		controls_province = 7512
+		controls_province = 7529
+		controls_province = 7542
+		controls_province = 7570
+		controls_province = 7585
+		controls_province = 7627
+		controls_province = 8235
+		controls_province = 8250
+		controls_province = 10369
+		controls_province = 10396
+		controls_province = 10436
+		controls_province = 10505
+		controls_province = 10990
+		controls_province = 12315
+		controls_province = 12371
+		controls_province = 12386
+		controls_province = 12457
+            }
+
+            PNG = { white_peace = IPF }
+            NZL = { white_peace = IPF }
+            AST = { white_peace = IPF }
+            GUM = { white_peace = IPF }
+
+            PNG = {
+                add_state_core = 669
+                transfer_state = 669
+            }
+
+            every_country = {
+                country_event = { id = idn_tropical_victory_news.1 }
+            }
+        }
+        else_if = {
+            limit = {
+                tag = PNG
+                has_war_with = IPF
+
+                OR = {
+                    IPF = { controls_province = 4329 }
+                    NOT = { country_exists = PNG }
+                }
+            }
+
+            every_country = {
+                country_event = { id = idn_tropical_victory_news.2 }
+            }
+
+	    IPF = { annex_country = { target = PNG transfer_troops = no } }
+            PNG = { white_peace = IPF }
+            NZL = { white_peace = IPF }
+            AST = { white_peace = IPF }
+            GUM = { white_peace = IPF }
+
+            AST = {
+                country_event = { id = ast_civil_war.1 days = 120 }
+            }
+
+            AST = { leave_faction = AST }
+            NZL = { leave_faction = AST }
+            GUM = { leave_faction = AST }
+        }
+        else_if = {
+            limit = {
+                tag = PNG
+                has_war_with = IPF
+            }
+            country_event = { id = idn_tropical_check.1 days = 1 }
+        }
+    }
+}
+
+country_event = {
+    id = idn_tropical_victory_news.1
+    title = idn_tropical_victory_news.1.t
+    desc = idn_tropical_victory_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = idn_tropical_victory_news.1.a
+    }
+}
+
+country_event = {
+    id = idn_tropical_victory_news.2
+    title = idn_tropical_victory_news.2.t
+    desc = idn_tropical_victory_news.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = idn_tropical_victory_news.2.a
+    }
+}

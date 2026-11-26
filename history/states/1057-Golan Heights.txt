@@ -1,0 +1,23 @@
+state = {
+	id = 1057
+	name = "STATE_1057" 
+	manpower = 56689
+	
+	state_category = wasteland
+	resources={
+		steel = 2
+	}
+
+	history = {
+
+		owner = ISR
+		add_core_of = ISR
+		
+	}
+
+	provinces = {
+		13396
+	}
+
+	local_supplies = 0.0 
+}

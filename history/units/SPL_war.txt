@@ -1,0 +1,87 @@
+division_template = {
+	name = "State Police Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Special Tasks and Rescue Group"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Operations Support Branch"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "SAPOL Special Tasks and Rescue (STAR Group)"
+		location = 12910
+		division_template = "Special Tasks and Rescue Group"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "SAPOL Metropolitan Operations Service 'Adelaide'"
+		location = 12910
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "SAPOL Regional Service 'North & Far North'"
+		location = 12910
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "SAPOL Regional Service 'Hills, Fleurieu & South East'"
+		location = 12910
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "SAPOL Regional Service 'Eyre & Western'"
+		location = 12910
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "SAPOL Public Order Response Section (PORS)"
+		location = 12910
+		division_template = "Operations Support Branch"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+}

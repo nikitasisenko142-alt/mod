@@ -1,0 +1,127 @@
+division_template = {
+    name = "Eurotank Division"
+    regiments = {
+        medium_armor = { x = 0 y = 0 }
+        medium_armor = { x = 0 y = 1 }
+        medium_armor = { x = 0 y = 2 }
+        medium_armor = { x = 0 y = 3 }
+        medium_armor = { x = 0 y = 4 }
+        mechanized = { x = 1 y = 0 }
+        mechanized = { x = 1 y = 1 }
+        mechanized = { x = 1 y = 2 }
+        mechanized = { x = 1 y = 3 }
+    }
+    support = {
+        mot_recon = { x = 0 y = 0 }
+        engineer = { x = 0 y = 1 }
+        anti_air = { x = 0 y = 2 }
+        artillery = { x = 0 y = 3 }
+        anti_tank = { x = 0 y = 4 }
+    }
+}
+division_template = {
+	name = "Mechanised Infantry Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Motorised Infantry Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Private Military Contractor Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+units = {
+	division = {
+		location = 11536
+		division_template = "Private Military Contractor Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 9563
+		division_template = "Private Military Contractor Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 6571
+		division_template = "Private Military Contractor Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 11536
+		division_template = "Motorised Infantry Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 9563
+		division_template = "Motorised Infantry Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 6573
+		division_template = "Motorised Infantry Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 11691
+		division_template = "Mechanised Infantry Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 11691
+		division_template = "Mechanised Infantry Brigade"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+	division = {
+		location = 3548
+		division_template = "Eurotank Division"
+		start_equipment_factor = 1
+		start_experience_factor = 0.9
+	}
+}

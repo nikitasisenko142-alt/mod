@@ -1,0 +1,29 @@
+state = {
+	id = 384
+	name = "STATE_384"
+	manpower = 1960721
+	state_category = large_town
+	history = {
+		owner = USA
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 3
+		}
+		add_core_of = USA
+		victory_points = { 12586 1 }
+	}
+	provinces = {
+		1683
+		3613
+		3708
+		3855
+		4749
+		7840
+		7852
+		10676
+		12516
+		12586
+	}
+	local_supplies = 0.0
+}

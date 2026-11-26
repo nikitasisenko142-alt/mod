@@ -1,0 +1,145 @@
+capital = 670
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2032.02.20"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 100
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 0
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "LAO_leader_thongphanh_phomvihane"
+	picture = "gfx/leaders/LAO/portrait_thongphanh_phomvihane.png"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "LAO_leader_somphone_sisoulith"
+	picture = "gfx/leaders/LAO/portrait_somphone_sisoulith.dds"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "LAO_leader_anousone_vorachith"
+	picture = "gfx/leaders/LAO/portrait_anousone_vorachith.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "LAO_leader_bounlap_keoboualapha"
+	picture = "gfx/leaders/LAO/portrait_bounlap_keoboualapha.dds"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "LAO_leader_anarchism"
+	picture = "gfx/leaders/LAO/portrait_sakda_charoensuk.png"
+	ideology = idg_anarchy
+}
+
+create_country_leader = {
+	name = "LAO_leader_progressivism"
+	picture = "gfx/leaders/LAO/portrait_surasak_suwannarat.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "LAO_leader_social_liberalism"
+	picture = "gfx/leaders/LAO/portrait_anan_thongchai.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "LAO_leader_liberalism"
+	picture = "gfx/leaders/LAO/portrait_kittipong_boonyarit.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "LAO_leader_liberal_conservatism"
+	picture = "gfx/leaders/LAO/portrait_weerasak_pongsapan.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "LAO_leader_conservatism"
+	picture = "gfx/leaders/LAO/portrait_narong_piyasiri.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "LAO_leader_authoritarianism"
+	picture = "gfx/leaders/LAO/portrait_apichart_wongsawat.png"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "LAO_leader_fundamentalism"
+	picture = "gfx/leaders/LAO/portrait_chaiwat_srisuk.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "LAO_leader_fascism"
+	picture = "gfx/leaders/LAO/portrait_chatchai_rattanakul.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "LAO_leader_national_socialism"
+	picture = "gfx/leaders/LAO/portrait_prasert_saetang.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

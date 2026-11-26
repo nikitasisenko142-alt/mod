@@ -1,0 +1,149 @@
+division_template = {
+	name = "Al-Liwa'a al-Mushat" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Al-Liwa'a al-Mukanazah" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		armored_car = { x = 2 y = 0 }
+		armored_car = { x = 2 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Al-Liwa'a al-Mudarra'a" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Al-Liwa'a al-Khassah" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Al-Liwa'a 106 al-Khass"
+		location = 1149
+		division_template = "Al-Liwa'a al-Khassah"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Al-Liwa'a Tariq Bin Ziyad"
+		location = 1149
+		division_template = "Al-Liwa'a al-Khassah"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "Al-Liwa'a 444 al-Qital"
+		location = 1149
+		division_template = "Al-Liwa'a al-Khassah"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Al-Liwa'a Subul al-Salam"
+		location = 1149
+		division_template = "Al-Liwa'a al-Khassah"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Al-Liwa'a al-Samoud"
+		location = 1149
+		division_template = "Al-Liwa'a al-Khassah"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 9"
+		location = 1149
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 210"
+		location = 1149
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 25"
+		location = 1149
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Al-Liwa'a al-Mukanazah 12"
+		location = 1149
+		division_template = "Al-Liwa'a al-Mukanazah"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Al-Liwa'a al-Mukanazah 21"
+		location = 1149
+		division_template = "Al-Liwa'a al-Mukanazah"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Al-Liwa'a al-Mukanazah 51"
+		location = 1149
+		division_template = "Al-Liwa'a al-Mukanazah"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+}

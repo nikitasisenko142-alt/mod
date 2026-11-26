@@ -1,0 +1,113 @@
+division_template = {
+	name = "South Carolina National Guard Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "South Carolina Armored Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "South Carolina State Guard"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "218th Maneuver Enhancement Brigade"
+		location = 7527
+		division_template = "South Carolina National Guard Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "263rd Army Air and Missile Defense Brigade"
+		location = 7527
+		division_template = "South Carolina National Guard Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "118th Infantry Regiment 'Palmetto Brigade'"
+		location = 7527
+		division_template = "South Carolina National Guard Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "263rd Armor Regiment 'Swamp Fox'"
+		location = 7527
+		division_template = "South Carolina Armored Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "151st Expeditionary Signal Brigade"
+		location = 7527
+		division_template = "South Carolina National Guard Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "1st Brigade South Carolina State Guard 'Columbia'"
+		location = 7527
+		division_template = "South Carolina State Guard"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "2nd Brigade South Carolina State Guard 'Charleston'"
+		location = 7527
+		division_template = "South Carolina State Guard"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+}

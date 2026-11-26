@@ -1,0 +1,58 @@
+add_namespace = msk
+
+
+country_event = {
+    id = msk.1
+    title = msk.1.t
+    desc = msk.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = msk.1.a
+    }
+}
+
+
+country_event = {
+    id = msk.2
+    title = msk.2.t
+    desc = msk.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = msk.2.a
+    }
+}
+
+
+country_event = {
+    id = msk.3
+    title = msk.3.t
+    desc = msk.3.d
+    is_triggered_only = yes
+
+    option = {
+        name = msk.3.a
+        add_political_power = -50
+        add_stability = -0.02
+    }
+
+    option = {
+        name = msk.3.b
+        add_stability = -0.05
+    }
+}
+
+
+
+country_event = {
+    id = msk.10
+    title = msk.10.t
+    desc = msk.10.d
+    picture = GFX_report_event_generic_political
+    is_triggered_only = yes
+
+    option = {
+        name = msk.10.a
+    }
+}

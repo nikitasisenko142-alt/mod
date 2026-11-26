@@ -1,0 +1,208 @@
+division_template = {
+	name = "Red Guards Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "People's Liberation Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "RGM Motorized Column"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "People's War Guerrilla Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Red Guards Brigade 'Austin Vanguard'"
+		location = 3878
+		division_template = "Red Guards Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2nd Red Guards Brigade 'Los Angeles Red Cadres'"
+		location = 3878
+		division_template = "Red Guards Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3rd Red Guards Brigade 'Philadelphia Proletariat'"
+		location = 3878
+		division_template = "Red Guards Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "4th Red Guards Brigade 'Pittsburgh Steel Workers'"
+		location = 3878
+		division_template = "Red Guards Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1st People's Liberation Brigade 'Charlotte Red Front'"
+		location = 3878
+		division_template = "People's Liberation Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "2nd People's Liberation Brigade 'Kansas City Cadres'"
+		location = 3878
+		division_template = "People's Liberation Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "3rd People's Liberation Brigade 'St. Louis Red Flag'"
+		location = 3878
+		division_template = "People's Liberation Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "4th People's Liberation Brigade 'Chicago Workers Union'"
+		location = 3878
+		division_template = "People's Liberation Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "5th People's Liberation Brigade 'Detroit Auto Proletariat'"
+		location = 3878
+		division_template = "People's Liberation Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "6th People's Liberation Brigade 'New York Red Star'"
+		location = 3878
+		division_template = "People's Liberation Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "1st Maoist Motorized Column 'May Day Vanguard'"
+		location = 3878
+		division_template = "RGM Motorized Column"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd Maoist Motorized Column 'Long March'"
+		location = 3878
+		division_template = "RGM Motorized Column"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "3rd Maoist Motorized Column 'Chairman Mao Express'"
+		location = 3878
+		division_template = "RGM Motorized Column"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "1st People's War Brigade 'Appalachian Guerillas'"
+		location = 3878
+		division_template = "People's War Guerrilla Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "2nd People's War Brigade 'Cascadia Insurgents'"
+		location = 3878
+		division_template = "People's War Guerrilla Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "3rd People's War Brigade 'Black Belt Liberation Front'"
+		location = 3878
+		division_template = "People's War Guerrilla Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "4th People's War Brigade 'Ozark Red Partisans'"
+		location = 3878
+		division_template = "People's War Guerrilla Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "5th People's War Brigade 'Bay Area Militants'"
+		location = 3878
+		division_template = "People's War Guerrilla Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.30
+	}
+}

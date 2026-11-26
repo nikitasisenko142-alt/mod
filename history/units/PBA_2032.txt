@@ -1,0 +1,135 @@
+division_template = {
+	name = "Permian Security Task Force"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Oilfield Guard Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "PBPA Mechanized Security Unit"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Permian Tactical Response Group 'Midland'"
+		location = 4955
+		division_template = "Permian Security Task Force"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2nd Permian Tactical Response Group 'Odessa'"
+		location = 4955
+		division_template = "Permian Security Task Force"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3rd Energy Corridor Defense Force 'Pecos'"
+		location = 4955
+		division_template = "Permian Security Task Force"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "4th Asset Protection Group 'Monahans'"
+		location = 4955
+		division_template = "Permian Security Task Force"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1st PBPA Armored Escort Unit 'Petro Guard'"
+		location = 4955
+		division_template = "PBPA Mechanized Security Unit"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "2nd PBPA Mechanized Brigade 'Big Spring'"
+		location = 4955
+		division_template = "PBPA Mechanized Security Unit"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "1st Oilfield Militia 'Andrews Sector'"
+		location = 4955
+		division_template = "Oilfield Guard Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "2nd Oilfield Militia 'Ector Defense'"
+		location = 4955
+		division_template = "Oilfield Guard Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "3rd Oilfield Militia 'Reaves Perimeter'"
+		location = 4955
+		division_template = "Oilfield Guard Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "4th Pipeline Security Battalion 'Delaware Basin'"
+		location = 4955
+		division_template = "Oilfield Guard Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+}

@@ -1,0 +1,24 @@
+state={
+	id=175
+	name="STATE_175"
+
+	history={
+		owner = EEC
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 3 #was: 6
+
+		}
+		add_core_of = EEC
+
+	}
+
+	provinces={
+		3953 6896 9778 9828 12081
+	}
+	manpower=658628
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=11.0 
+}

@@ -1,0 +1,2871 @@
+spriteTypes = {
+    spriteType = { 
+        name = "GFX_USA_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/infantry_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_USA_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+
+    spriteType = { 
+        name = "GFX_CAN_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/infantry_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CAN_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+	spriteType = { 
+        name = "GFX_MEX_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/infantry_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_MEX_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+	spriteType = { 
+        name = "GFX_BRA_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/infantry_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BRA_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ARG_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_CHL_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_CHL_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_SAF_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SAF_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_PER_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PER_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_TUR_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_TUR_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_BUL_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_BUL_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_YUG_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_YUG_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_ROM_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_ROM_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_HUN_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_HUN_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_PRC_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PRC_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_JAP_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_JAP_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_PHI_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_PHI_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_INS_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_INS_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_AST_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AST_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_NZL_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_NZL_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_AFG_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_AFG_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_RAJ_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_RAJ_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+	
+    spriteType = {
+        name = "GFX_SIA_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_SIA_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+
+    spriteType = {
+        name = "GFX_IRQ_infantry_weapons1_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_improved_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_advanced_infantry_weapons_medium"
+        texturefile = "gfx/interface/technologies/GER_infantry_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_tech_trucks_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_0.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_motorised_infantry_medium"
+        texturefile = "gfx/interface/technologies/motorized_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_armored_car1_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_armored_car2_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_armored_car3_medium"
+        texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_basic_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_wartime_train_medium"
+        texturefile = "gfx/interface/technologies/train_equipment_2.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_basic_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_improved_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_advanced_medium_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_3.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_main_battle_tank_chassis_medium"
+        texturefile = "gfx/interface/technologies/generic_modern_tank_chassis.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_gw_artillery_medium"
+        texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_artillery1_medium"
+        texturefile = "gfx/interface/technologies/Art_2_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_artillery4_medium"
+        texturefile = "gfx/interface/technologies/Art_3_comintern.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_iw_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_basic_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_improved_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_advanced_small_airframe_medium"
+        texturefile = "gfx/interface/technologies/light_plane_4.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_iw_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_basic_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_2.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_improved_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_advanced_medium_airframe_medium"
+        texturefile = "gfx/interface/technologies/medium_plane_5.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_iw_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/FRA_strategic_bomber1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_basic_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_1.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_improved_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_3.dds"
+    }
+    spriteType = {
+        name = "GFX_IRQ_advanced_large_airframe_medium"
+        texturefile = "gfx/interface/technologies/heavy_plane_4.dds"
+    }
+    spriteType = {
+	name = "GFX_EEC_infantry_weapons_medium"
+	texturefile = "gfx/interface/technologies/weapon_0_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_infantry_weapons1_medium"
+	texturefile = "gfx/interface/technologies/weapon_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_improved_infantry_weapons_medium"
+	texturefile = "gfx/interface/technologies/weapon_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_advanced_infantry_weapons_medium"
+	texturefile = "gfx/interface/technologies/weapon_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_armored_car1_medium"
+	texturefile = "gfx/interface/technologies/armored_car_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_armored_car2_medium"
+	texturefile = "gfx/interface/technologies/armored_car_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_armored_car3_medium"
+	texturefile = "gfx/interface/technologies/armored_car_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_mechanised_infantry_medium"
+	texturefile = "gfx/interface/technologies/mechanized_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_mechanised_infantry2_medium"
+	texturefile = "gfx/interface/technologies/mechanized_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_mechanised_infantry3_medium"
+	texturefile = "gfx/interface/technologies/mechanized_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_tech_trucks_medium"
+	texturefile = "gfx/interface/technologies/truck_0_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_motorized_infantry_medium"
+	texturefile = "gfx/interface/technologies/truck_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_motorized_rocket_unit_medium"
+	texturefile = "gfx/interface/technologies/motorized_rocket_artillery_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_interwar_antiair_medium"
+	texturefile = "gfx/interface/technologies/anti_air_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_antiair2_medium"
+	texturefile = "gfx/interface/technologies/anti_air_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_antiair5_medium"
+	texturefile = "gfx/interface/technologies/anti_tank_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_interwar_antitank_medium"
+	texturefile = "gfx/interface/technologies/anti_tank_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_antitank2_medium"
+	texturefile = "gfx/interface/technologies/anti_tank_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_antitank5_medium"
+	texturefile = "gfx/interface/technologies/anti_tank_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_gw_artillery_medium"
+	texturefile = "gfx/interface/technologies/artillery_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_artillery1_medium"
+	texturefile = "gfx/interface/technologies/artillery_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_artillery4_medium"
+	texturefile = "gfx/interface/technologies/artillery_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_medium_tank_chassis_0_medium"
+	texturefile = "gfx/interface/technologies/medium_tank_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_basic_medium_tank_chassis_medium"
+	texturefile = "gfx/interface/technologies/medium_tank_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_improved_medium_tank_chassis_medium"
+	texturefile = "gfx/interface/technologies/medium_tank_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_advanced_medium_tank_chassis_medium"
+	texturefile = "gfx/interface/technologies/medium_tank_4_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_main_battle_tank_chassis_medium"
+	texturefile = "gfx/interface/technologies/medium_tank_5_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_iw_small_airframe_medium"
+	texturefile = "gfx/interface/technologies/fighter_0_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_basic_small_airframe_medium"
+	texturefile = "gfx/interface/technologies/fighter_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_improved_small_airframe_medium"
+	texturefile = "gfx/interface/technologies/fighter_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_advanced_small_airframe_medium"
+	texturefile = "gfx/interface/technologies/fighter_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_iw_medium_airframe_medium"
+	texturefile = "gfx/interface/technologies/medium_plane_0_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_basic_medium_airframe_medium"
+	texturefile = "gfx/interface/technologies/medium_plane_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_improved_medium_airframe_medium"
+	texturefile = "gfx/interface/technologies/medium_plane_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_advanced_medium_airframe_medium"
+	texturefile = "gfx/interface/technologies/medium_plane_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_iw_large_airframe_medium"
+	texturefile = "gfx/interface/technologies/bombardiro_0_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_basic_large_airframe_medium"
+	texturefile = "gfx/interface/technologies/bombardiro_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_improved_large_airframe_medium"
+	texturefile = "gfx/interface/technologies/bombardiro_2_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_advanced_large_airframe_medium"
+	texturefile = "gfx/interface/technologies/bombardiro_3_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_infantry_at_medium"
+	texturefile = "gfx/interface/technologies/anti_tank_1_1_EU.dds"
+}
+spriteType = {
+	name = "GFX_EEC_infantry_at2_medium"
+	texturefile = "gfx/interface/technologies/anti_tank_1_2_EU.dds"
+}
+}

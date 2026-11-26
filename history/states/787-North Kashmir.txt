@@ -1,0 +1,16 @@
+state = {
+	id = 787
+	name = "STATE_787"
+	manpower = 4638400
+	state_category = rural
+	history = {
+		victory_points = { 1910 1 }
+		owner = PAK
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = PAK
+	}
+	provinces = { 1910 2041 10821 }
+	local_supplies = 0.0
+}

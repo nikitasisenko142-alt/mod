@@ -1,0 +1,17 @@
+﻿l_english:
+ msk_coup.1.t: "Dawn of a New Era"
+ msk_coup.1.d: "The Moscow Republic stands on the threshold of change. Reforms are stalling, debts are mounting, and public trust in the government melts away with each passing day. And yet, a light beckons ahead. A liberal course, a free market, integration with Europe. Many believe that one only needs to endure, and the republic will emerge from this crisis renewed and strong. The government assures that the worst is behind us. Chestnuts are blooming on Tverskaya. Newspapers sport optimistic headlines. Reality, however, tells a different story."
+ msk_coup.1.a: "Stay the course. The reforms will bear fruit."
+ msk_coup.1.b: "Troubling. But there is nowhere to retreat."
+
+ msk_coup.2.t: "The Last Day of the State Duma"
+ msk_coup.2.d: "Outside the windows of the State Duma, protesters are burning tires and erecting barricades. Inside the assembly hall, it is stiflingly hot and filled with bickering. Liberals, nationalists, and centrists all eagerly condemn the government for its indecisiveness in suppressing workers' unrest, for failed reforms, and for its weakness.\n\nOnly Nikolai Fomenko’s delegation remains silent, keeping apart from the general table. Not a word about the riots. Not a word about the barricades. When passions had cooled slightly and the hall turned toward the communists, Fomenko glanced at his watch, cleared his throat quietly, and took the floor.\n\n— Dear comrades, please — be more restrained. We are socialists now.\n\nGunshots rang out on the street. The loud clatter of military boots echoed through the corridors. A moment later, the doors burst open, and men in leather coats with red stars on their collar tabs strode into the hall."
+ msk_coup.2.a: "Resistance is futile."
+
+ msk_coup.3.t: "Red Moscow"
+ msk_coup.3.d: "Soon, it was all over. The government of the liberal Moscow Republic was either arrested or dispersed. Red flags and the Russian tricolor were raised over the Kremlin — for the first time in many years. Fomenko stepped out onto the steps and addressed the multi-thousand crowd that had flooded Red Square.\n\n— Comrades! Look at these Kremlin walls! For years, they have seated not rulers, but lackeys and merchants of the motherland. Cowards, whose 'independence' was nothing but a fiction, and whose power rested on bowing down to Western capital! They tried to convince us that our lot was submission, that we must accept eternal slavery to a foreign will. They fractured us, sowing discord and division, forcing brother to turn against brother, while they themselves sold the country off piece by piece. But the liberal illusion has been dispelled! The Moscow Republic is dead; it has suffocated on its own greed and impotence! From this day forth, the era of humiliation is over. We are no longer slaves of the West, we are a united people, and we are taking back our destiny!\n\nThat very same day, the start of new reforms was announced, along with plans to restore order across all post-Russian territories. The liberal experiment is over. A different history begins."
+ msk_coup.3.a: "To the beautiful afar, I begin my journey..."
+
+ msk_coup.4.t: "Seizure of Prokhanov"
+ 
+ rsfsr_coup_complete: " "

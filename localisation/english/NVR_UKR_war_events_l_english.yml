@@ -1,0 +1,32 @@
+﻿l_english:
+ nvr_ukr_war.1.t:0 "Preparation for War"
+ nvr_ukr_war.1.d:0 ""
+ nvr_ukr_war.1.a:0 "Ok"
+
+ nvr_ukr_war.3.t:0 "Beginning of the War"
+ nvr_ukr_war.3.d:0 ""
+ nvr_ukr_war.3.a:0 "Ok"
+
+ nvr_ukr_war.5.t:0 "Ukrainian Victory"
+ nvr_ukr_war.5.d:0 ""
+ nvr_ukr_war.5.a:0 "Ok"
+
+ nvr_ukr_war.7.t:0 "Novorossiyan Victory"
+ nvr_ukr_war.7.d:0 ""
+ nvr_ukr_war.7.a:0 "Ok"
+
+ nvr_ukr_war.2.t:0 "Operation 'Reconquista'"
+ nvr_ukr_war.2.d:0 "Peace with the separatists in the east was always merely a temporary respite. The existence of the so-called 'Novorossiya' remains a gaping wound on the body of our state. In recent months, we have actively accumulated reserves, rearmed the army, and formed new strike formations. The command reports that the troops are ready to move to their starting positions. Our goal is to deliver a swift, crushing blow, break through enemy defenses, and return these historic lands to Kyiv's control once and for all."
+ nvr_ukr_war.2.a:0 "Issue the order to deploy the troops."
+
+ nvr_ukr_war.4.t:0 "The Ukrainian-Novorossiyan War"
+ nvr_ukr_war.4.d:0 "The Armed Forces of Ukraine have officially announced the start of a full-scale operation against Novorossiya, seeking to reclaim the eastern regions by force. However, the plan for a lightning victory has run into an unforeseen and catastrophic problem in the rear.\n\nThe Security Service of Ukraine underestimated the activities of enemy agents. Synchronized with the start of the Ukrainian offensive to the east, the so-called Malorossiyan Liberation Army—a structure secretly financed and armed by Novorossiyan networks—staged an uprising and seized a significant part of the Poltava Region in a swift raid. Now, Kyiv is forced to wage a grueling war with disrupted logistics, trying to suppress the rebellion while simultaneously breaking through Novorossiya's deeply echeloned defenses."
+ nvr_ukr_war.4.a:0 "The flames of war have engulfed the region once again."
+
+ nvr_ukr_war.6.t:0 "Ukraine Reclaims the East"
+ nvr_ukr_war.6.d:0 "Despite the sudden blow in Poltava and fierce resistance on the front, the Ukrainian army has achieved a historic victory. The armed forces of Novorossiya have been utterly routed, and the rebels of the Malorossiyan Liberation Army liquidated. The national flag flies once more over all the eastern regions. The country's territorial integrity was restored at an immense cost, and now the government in Kyiv is preparing for the long process of reintegrating the liberated territories."
+ nvr_ukr_war.6.a:0 "Will this lead to a long-term peace now?"
+
+ nvr_ukr_war.8.t:0 "The Demise of Ukraine"
+ nvr_ukr_war.8.d:0 "Ukraine's gamble has ended in complete and unconditional collapse. The offensive to the east turned into a horrific and bloody catastrophe, while the MLA uprising in Poltava completely shattered the logistics of the AFU. The combined forces of Novorossiya launched a swift counter-offensive and forced the former leadership to capitulate.\n\nUkraine in its former form has been dismantled. In its place now sits a new state—Malorossiya. In Transcarpathia, meanwhile, Novorossiya has established the state of Subcarpathian Rus."
+ nvr_ukr_war.8.a:0 "Another redivision within what is now the former Ukraine."

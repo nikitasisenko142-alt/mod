@@ -1,0 +1,99 @@
+division_template = {
+	name = "Toponhoyn Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Gvardin Toponhoyn Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1-lgha Solzha-Ghalan Gvardin Brigada" 
+		location = 3672
+		division_template = "Gvardin Toponhoyn Brigada"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.4
+	}
+
+
+	division = {
+		name = "2-lgha Shelan Toponhoyn Brigada" 
+		location = 3672
+		division_template = "Toponhoyn Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3-lgha Ghumshan Toponhoyn Brigada" 
+		location = 3672
+		division_template = "Toponhoyn Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.25
+	}
+
+
+	division = {
+		name = "4-lgha Makhachkalan Toponhoyn Brigada" 
+		location = 3672
+		division_template = "Toponhoyn Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "5-lgha Khasavyurtan Toponhoyn Brigada" 
+		location = 3672
+		division_template = "Toponhoyn Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "6-lgha Derbentan Toponhoyn Brigada"
+		location = 3672
+		division_template = "Toponhoyn Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.15
+	}
+
+
+	division = {
+		name = "7-lgha Dzaudzhikauan Toponhoyn Brigada"
+		location = 3672
+		division_template = "Toponhoyn Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "8-lgha Nalchikan Toponhoyn Brigada" 
+		location = 3672
+		division_template = "Toponhoyn Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.15
+	}
+}

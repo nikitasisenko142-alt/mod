@@ -1,0 +1,146 @@
+capital = 298
+oob = LIB_2032
+
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2035.10.11"
+	election_frequency = 72
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 7
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 2
+	liberal_conservatism = 7
+	conservatism = 35
+	authoritarianism = 10
+	despotism = 16
+	fundamentalism = 3
+	ultra_statism = 0
+	fascism = 18
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "LIB_leader_joseph_taylor"
+	picture = "gfx/leaders/LIB/portrait_joseph_taylor.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "LIB_leader_marcus_cooper"
+	picture = "gfx/leaders/LIB/portrait_marcus_cooper.dds"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "LIB_leader_clarence_weah"
+	picture = "gfx/leaders/LIB/portrait_clarence_weah.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "LIB_leader_emmanuel_johnson"
+	picture = "gfx/leaders/LIB/portrait_emmanuel_johnson.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "LIB_leader_anarchism"
+	picture = "gfx/leaders/LIB/portrait_joseph_mwangi.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "LIB_leader_socialism"
+	picture = "gfx/leaders/LIB/portrait_tendai_osei.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "LIB_leader_progressivism"
+	picture = "gfx/leaders/LIB/portrait_moses_phiri.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "LIB_leader_social_liberalism"
+	picture = "gfx/leaders/LIB/portrait_emmanuel_banda.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "LIB_leader_liberalism"
+	picture = "gfx/leaders/LIB/portrait_peter_ndlovu.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "LIB_leader_liberal_conservatism"
+	picture = "gfx/leaders/LIB/portrait_tunde_mensah.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "LIB_leader_authoritarianism"
+	picture = "gfx/leaders/LIB/portrait_kofi_chukwu.png"
+	ideology = idg_military_democracy
+}
+
+create_country_leader = {
+	name = "LIB_leader_fundamentalism"
+	picture = "gfx/leaders/LIB/portrait_joshua_nkosi.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "LIB_leader_fascism"
+	picture = "gfx/leaders/LIB/portrait_kwame_moyo.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "LIB_leader_national_socialism"
+	picture = "gfx/leaders/LIB/portrait_thabo_abara.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

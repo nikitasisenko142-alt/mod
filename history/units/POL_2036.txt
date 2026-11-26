@@ -1,0 +1,208 @@
+division_template = {
+	name = "Brygada Pancerna"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Brygada Zmechanizowana"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Brygada Powietrznodesantowa"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Brygada Obrony Terytorialnej"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "10 Brygada Kawalerii Pancernej"
+		division_template = "Brygada Pancerna"
+		location = 3544
+	}
+	division = {
+		name = "17 Brygada Zmechanizowana"
+		division_template = "Brygada Zmechanizowana"
+		location = 9508
+	}
+	division = {
+		name = "12 Brygada Zmechanizowana"
+		division_template = "Brygada Zmechanizowana"
+		location = 3230
+	}
+	division = {
+		name = "6 Brygada Powietrznodesantowa"
+		division_template = "Brygada Powietrznodesantowa"
+		location = 6375
+	}
+	division = {
+		name = "25 Brygada Kawalerii Powietrznej"
+		division_template = "Brygada Powietrznodesantowa"
+		location = 402
+	}
+	division = {
+		name = "2 Lubelska Brygada Obrony Terytorialnej"
+		division_template = "Brygada Obrony Terytorialnej"
+		location = 362
+	}
+	division = {
+		name = "1 Brygada Specjalna"
+		division_template = "Brygada Powietrznodesantowa"
+		location = 6558
+	}
+	division = {
+		name = "15 Brygada Zmechanizowana"
+		division_template = "Brygada Zmechanizowana"
+		location = 3295
+	}
+	division = {
+		name = "5 Mazowiecka Brygada Obrony Terytorialnej"
+		division_template = "Brygada Obrony Terytorialnej"
+		location = 9263
+	}
+	division = {
+		name = "16 Pomorska Brygada Obrony Terytorialnej"
+		division_template = "Brygada Obrony Terytorialnej"
+		location = 279
+	}
+}

@@ -1,0 +1,98 @@
+
+division_template = {
+	name = "Militia" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 } 
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "National Guard Brigade" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 } 
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1st Seattle National Guard Brigade" 
+		location = 7315
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "2nd Tacoma Defense Brigade"
+		location = 7315
+		division_template = "Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "3rd Spokane Frontier Brigade" 
+		location = 7315
+		division_template = "Militia"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.25
+	}
+
+
+	division = {
+		name = "4th Portland National Guard Brigade" 
+		location = 7315
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "5th Eugene Volunteer Brigade"
+		location = 7315
+		division_template = "Militia"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.15
+	}
+
+
+	division = {
+		name = "6th Cascade Range Rangers" 
+		location = 7315
+		division_template = "Militia"
+		start_equipment_factor = 0.9 
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "7th Olympic Peninsula Guard" 
+		location = 7315
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.3
+	}
+}

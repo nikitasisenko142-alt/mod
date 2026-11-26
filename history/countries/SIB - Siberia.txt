@@ -1,0 +1,207 @@
+capital = 571
+oob = SIB_2032
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2035.11.07"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 11
+	socialism = 59
+	progressivism = 12
+	social_liberalism = 7
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 0
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 2
+	fascism = 1
+	national_socialism = 5
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+
+create_country_leader = {
+	name = "SIB_leader_mikhail_norin"
+	picture = "gfx/leaders/SIB/portrait_mikhail_norin.png"
+	ideology = idg_utopian_socialism
+}
+
+create_country_leader = {
+	name = "SIB_leader_valery_taigin"
+	picture = "gfx/leaders/SIB/portrait_valery_taigin.dds"
+	ideology = idg_left_populism
+}
+
+create_country_leader = {
+	name = "SIB_leader_leonid_chaldon"
+	picture = "gfx/leaders/SIB/portrait_leonid_chaldon.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "SIB_leader_egor_obshchin"
+	picture = "gfx/leaders/SIB/portrait_egor_obshchin.png"
+	ideology = idg_neonazism
+}
+
+create_country_leader = {
+	name = "SIB_leader_anarchism"
+	picture = "gfx/leaders/SIB/portrait_mikhail_gromov.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "SIB_leader_communism"
+	picture = "gfx/leaders/SIB/portrait_pavel_sokolov.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "SIB_leader_social_liberalism"
+	picture = "gfx/leaders/SIB/portrait_boris_belyaev.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "SIB_leader_liberalism"
+	picture = "gfx/leaders/SIB/portrait_vladimir_kirillov.png"
+	ideology = idg_oligarchic_liberalism
+}
+
+create_country_leader = {
+	name = "SIB_leader_liberal_conservatism"
+	picture = "gfx/leaders/SIB/portrait_yuri_orlov.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "SIB_leader_conservatism"
+	picture = "gfx/leaders/SIB/portrait_sergey_zhukovsky.png"
+	ideology = idg_ultraconservatism
+}
+
+create_country_leader = {
+	name = "SIB_leader_despotism"
+	picture = "gfx/leaders/SIB/portrait_viktor_safonov.png"
+	ideology = idg_mafia_state
+}
+
+create_country_leader = {
+	name = "SIB_leader_fundamentalism"
+	picture = "gfx/leaders/SIB/portrait_igor_larin.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "SIB_leader_ultranationalism"
+	picture = "gfx/leaders/SIB/portrait_konstantin_yermolov.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "SIB_leader_fascism"
+	picture = "gfx/leaders/SIB/portrait_andrey_lukin.png"
+	ideology = fascism_ideology
+}
+create_equipment_variant = {
+    name = "T-72"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_equipment_variant = {
+	name = "MiG-29"
+	type = small_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = empty
+		fixed_auxiliary_weapon_slot_2 = empty
+		engine_slot = engine_1_1x
+		special_slot_1 = non_strategic_materials_small
+	}
+}
+create_equipment_variant = {
+	name = "Su-34"
+	type = medium_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		fixed_auxiliary_weapon_slot_1 = empty
+		turret_weapon_slot_1 = lmg_defense_turret
+		engine_slot = engine_1_2x
+		special_slot_1 = non_strategic_materials_medium
+	}
+}
+create_equipment_variant = {
+	name = "Tu-160"
+	type = large_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = large_bomb_bay
+		turret_weapon_slot_1 = lmg_defense_turret_2x
+		turret_weapon_slot_2 = lmg_defense_turret_2x
+		engine_slot = engine_1_4x
+		special_slot_1 = non_strategic_materials_large
+	}
+}
+
+set_convoys = 50

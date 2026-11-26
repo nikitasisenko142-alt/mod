@@ -1,0 +1,26 @@
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_sgbu
+	names = { SGBU }
+	
+	default = { tag = URA }
+	available = { original_tag = URA }
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_dgse
+	names = { DGSE }
+	
+	default = { tag = EEC }
+	available = { original_tag = EEC }
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_svr
+	names = { SVR }
+	
+	default = { tag = MSK }
+	available = { original_tag = MSK }
+}

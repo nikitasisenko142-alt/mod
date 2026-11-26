@@ -1,0 +1,23 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_URA_combat_initiative"
+		texturefile = "gfx/interface/ideas/URA_war/URA_combat_initiative.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_fratricidal_war"
+		texturefile = "gfx/interface/ideas/URA_war/URA_fratricidal_war.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_red_storm"
+		texturefile = "gfx/interface/ideas/URA_war/URA_red_storm.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_total_paralysis"
+		texturefile = "gfx/interface/ideas/URA_war/URA_total_paralysis.dds"
+	}
+
+}

@@ -1,0 +1,159 @@
+division_template = {
+	name = "Narodnaya Mekhanizirovannaya Brigada" 
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 } 
+		maintenance_company = { x = 0 y = 4 } 
+	}
+}
+
+division_template = {
+	name = "Narodnaya Motostrelkovaya Brigada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 } 
+	}
+}
+
+division_template = {
+	name = "Egerskaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Narodnaya Strelkovaya Brigada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1-ya Vladivostokskaya Mehanizirovannaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "2-ya Khabarovskaya Mehanizirovannaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "3-ya Chitinskaya Motostrelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "4-ya Amurskaya Motostrelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "5-ya Primorskaya Motostrelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+
+
+	division = {
+		name = "6-ya Ussuriyskaya Egerskaya Brigada"
+		location = 4705
+		division_template = "Egerskaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4 # Высокий опыт ведения боя в лесах
+	}
+	division = {
+		name = "7-ya Sakhalinskaya Egerskaya Brigada"
+		location = 4705
+		division_template = "Egerskaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "8-ya Blagoveshchenskaya Strelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "9-ya Birobidzhanskaya Strelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "10-ya Nikolaevskaya Strelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.15
+	}
+	division = {
+		name = "11-ya Kamchatskaya Strelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "12-ya Magadanskaya Strelkovaya Brigada"
+		location = 4705
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.1
+	}
+}

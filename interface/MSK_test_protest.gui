@@ -1,0 +1,54 @@
+#containerWindowType = { #контейнер
+    #name = "test_gui_msk" #имя
+    #position = { x = 0 y = 0 } #позиция
+    #orientation = UPPER_LEFT #задает, с какой точки экрана отсчитывается позиция, есть LOWER_RIGHT LOWER_LEFT UPPER_LEFT UPPER_RIGHT CENTER_RIGHT CENTER_LEFT
+    #origo = upper_left #определяет, какая точка и является началом, как например - orientation = CENTER вместе с origo = lower_left поставит левый нижний угол окна ровно в центр экрана
+    #size = { widht = 400 height = 200 } #размер
+    #fade_time = 300 #скорость появления окна,           !!! только если есть fade_type, без fade_type не упоминается !!!
+    #fade_type = linear 
+    #moveable = no #возможность таскать окно мышкой, в данный момент no/запрещает
+    #show_sound = pop_up #звук
+
+    #background = { #фон для интерфейса, необязателен иногда
+    #    name = "test_gui_msk_background" #имя
+    #    spriteType = "GFX_tiled_window_1b_border" #спрайт/иконка
+    #}
+    #buttonType = { #кнопка
+    #    name = "test_gui_msk_button" #имя
+     #   quadTextureSprite = "GFX_77x31_button" #текстура кнопки
+     #   position = { x = 10 y = 10 } #позиция
+    #    buttonText = "View new map" #текст
+    #    buttonFont = "hoi_16mbs" #шрифт
+    #    shortcut = "shift+c" #горячие клавиши
+    #    pdx_tooltip = "tooltip_key_test_gui_msk" #ключ локализации для тултипа при наведении
+    #    clicksound = click_ok #звук открытия
+    #    oversound = ui_menu_over #звук наведения
+    #    scale = 1.0 #размер кнопки
+    #}
+    #iconType = { #иконка
+    #    name = "test_gui_msk_icon" #имя
+    #    spriteType = "GFX_URA_recruit_greenists_icon" #спрайт/иконка
+    #    position = { x = 0 y = 0 } #позиция
+    #    frame = 1 #если спрайт многокадровый/разные состояния/какой кадр показывать; это значение можно менять динамически в scripted_gui через properties
+    #}
+    #instantTextboxType = { #текст
+    #   name = "test_gui_msk_text" #имя 
+    #    position = { x = 0 y = 0 } #позиция
+    #    font = "hoi_18mbs" #шрифт
+    #    text = "text_gui_msk" #текст, либо статично либо через [my_scripted_localisation], в данном случае статично
+    #    maxWidth = 300 #макс. ширина
+    #    maxHeight = 40 #макс. высота
+    #    format = center #задает точку выравнивания, лучше center ставить чтобы текст не гулял
+    #    alwaystransparent = yes #нужно держать yes, чтобы невидимый фон текста не перекрывал клики/тултипы под ним
+    #}
+   # gridBoxType = { #гридбокс, используется вместе с dynamic_lists в scripted_gui, рисуя по одному контейнеру на каждый элемент массива. Если элементов много, гридбокс нужно класть во вложенный containetWindowType со скроллом (verticalScrollbar/scroll_wheel_factor/smooth_scrolling
+    #    name = "test_gui_msk_gridbox"
+    #    position = { x = 0 y = 0 }
+    #    size = { wight = 100%% height = 100%% } #размер
+    #    orientation = upper_left
+    #    slotsize = { wight = 100 height = 50 } #размер слотов
+    #    format = upper_left 
+    #    max_slot_horizontal = 3 #макс. кол-во слотов по горизонтали
+    #    max_slot_vertical = 1 #макс. кол-во слотов по вертикали
+    #}
+#}

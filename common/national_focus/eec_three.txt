@@ -1,0 +1,2210 @@
+focus_tree = {
+	id = eec_focus_tree_three
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = EEC
+		}
+	 }
+	 continuous_focus_position = {
+		x = 9999
+		y = 9999
+	 }
+	 focus = {
+		 id = EEC_destroyed
+		 icon = GFX_destroyed
+		 cost = 2
+		 x = 35
+		 y = 0
+	 
+		 completion_reward = {
+			add_political_power = 50
+			country_event = eec_t_event.1
+		 }
+	 }
+	 focus = {
+		 id = EEC_rate_situation
+		 icon = GFX_rate_situation
+		 cost = 3
+		 x = 35
+		 y = 1
+	 
+		 prerequisite = { focus = EEC_destroyed }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = rate_situation_tip
+			add_political_power = 5
+			add_command_power = 20
+			country_event = eec_t_event.2
+
+		 }
+	 }
+	 focus = {
+		 id = EEC_army_situation
+		 icon = GFX_army_situation
+		 cost = 3
+		 x = 33
+		 y = 2
+	 
+		 prerequisite = { focus = EEC_rate_situation }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = army_situation_f_tip
+			army_experience = 5
+			country_event = eec_t_event.4
+		 }
+	 }
+	  focus = {
+		 id = EEC_eco_situation
+		 icon = GFX_eco_situation
+		 cost = 3
+		 x = 37
+		 y = 2
+	 
+		 prerequisite = { focus = EEC_rate_situation }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = eco_situation_f_tip
+			add_stability = 0.03
+			country_event = eec_t_event.3
+		 }
+	 }
+	 focus = {
+		 id = EEC_reorg_policy
+		 icon = GFX_reorg_policy
+		 cost = 3
+		 x = 31
+		 y = 3
+	 
+		 prerequisite = { focus = EEC_army_situation }
+	 
+		 completion_reward = {
+			add_command_power = 15
+			army_experience = 5
+			swap_ideas = {
+				remove_idea = euroarmy_10
+				add_idea = euroarmy_11
+			}
+		 }
+	 }
+	  focus = {
+		 id = EEC_see_corporations
+		 icon = GFX_see_corporations
+		 cost = 3
+		 x = 39
+		 y = 3
+	 
+		 prerequisite = { focus = EEC_eco_situation }
+	 
+		 completion_reward = {
+			add_political_power = 30
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.03
+			}
+			country_event = eec_t_event.7
+		 }
+	 }
+	  focus = {
+		 id = EEC_rate_cph
+		 icon = GFX_rate_cph
+		 cost = 3
+		 x = 35
+		 y = 3
+	 
+		 prerequisite = { focus = EEC_eco_situation focus = EEC_army_situation }
+	 
+		 completion_reward = {
+			army_experience = 5
+			add_political_power = 15
+			country_event = eec_t_event.5
+		 }
+	 }
+	 focus = {
+		 id = EEC_millitary_patrule
+		 icon = GFX_millitary_patrule
+		 cost = 3
+		 x = 32
+		 y = 4
+	 
+		 prerequisite = { focus = EEC_reorg_policy }
+	 
+		 completion_reward = {
+			add_command_power = 15
+			add_war_support = 0.03
+			swap_ideas = {
+				remove_idea = euroarmy_11
+				add_idea = euroarmy_12
+			}
+			country_event = eec_t_event.6
+		 }
+	 }
+	 focus = {
+		 id = EEC_seek_factories
+		 icon = GFX_seek_factories
+		 cost = 3
+		 x = 38
+		 y = 4
+	 
+		 prerequisite = { focus = EEC_see_corporations }
+	 
+		 completion_reward = {
+			add_stability = 0.03
+			country_event = eec_t_event.8
+		 }
+	 }
+	 focus = {
+		 id = EEC_prepair_future
+		 icon = GFX_prepair_future
+		 cost = 3
+		 x = 35
+		 y = 5
+	 
+		 prerequisite = { focus = EEC_rate_cph }
+		 prerequisite = { focus = EEC_millitary_patrule }
+		 prerequisite = { focus = EEC_seek_factories }
+	 
+		 completion_reward = {
+			add_stability = 0.02
+			add_political_power = 15
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.03
+			}
+			country_event = eec_t_event.9
+		 }
+	 }
+	 focus = {
+		 id = EEC_change_glava
+		 icon = GFX_change_glava
+		 cost = 5
+		 x = 35
+		 y = 6
+	 
+		 prerequisite = { focus = EEC_prepair_future }
+	 
+		 completion_reward = {
+			add_stability = 0.01
+			country_event = eec_t_event.51
+		 }
+	 }
+	 focus = {
+		 id = EEC_comback_to_europa
+		 icon = GFX_comback_to_europa
+		 cost = 5
+		 x = 22
+		 y = 7
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_change_glava }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_comback_to_europa_tip
+			add_war_support = 0.03
+			country_event = eec_t_event.12
+		 }
+	 }
+	 focus = {
+		 id = EEC_africa_enemy
+		 icon = GFX_africa_enemy
+		 cost = 5
+		 x = 47
+		 y = 7
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_comback_to_east
+		 }
+	 
+		 prerequisite = { focus = EEC_change_glava }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = africa_enemy_f_tip
+			add_war_support = 0.03
+			country_event = eec_t_event.34
+		 }
+	 }
+
+
+
+
+	 focus = {
+		 id = EEC_europolitic
+		 icon = GFX_europolitic
+		 cost = 5
+		 x = 35
+		 y = 7
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_change_glava }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = europolitic_tip
+			add_stability = 0.02
+			add_political_power = 20
+			country_event = eec_t_event.10
+		 }
+	 }
+	 focus = {
+		 id = EEC_immunitet_corporations
+		 icon = GFX_immunitet_corporations
+		 cost = 5
+		 x = 30
+		 y = 8
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_europolitic }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.16
+		 }
+	 }
+	  focus = {
+		 id = EEC_nationalisation_prof_union
+		 icon = GFX_nationalisation_prof_union
+		 cost = 5
+		 x = 35
+		 y = 8
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_europolitic }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.11
+			add_ideas = central_apparat
+		 }
+	 }
+	  focus = {
+		 id = EEC_good_filter
+		 icon = GFX_good_filter
+		 cost = 5
+		 x = 40
+		 y = 8
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_europolitic }
+	 
+		 completion_reward = {
+			add_ideas = direktorat
+			country_event = eec_t_event.27
+		 }
+	 }
+	 focus = {
+		 id = EEC_technocrat_forum
+		 icon = GFX_technocrat_forum
+		 cost = 5
+		 x = 33
+		 y = 9
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+
+		  mutually_exclusive = {
+			focus = EEC_stabilization_yenbank
+		 }
+	 
+		 prerequisite = { focus = EEC_nationalisation_prof_union }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.22
+			swap_ideas = {
+				remove_idea = central_apparat
+				add_idea = central_apparat_2_1
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_stabilization_yenbank
+		 icon = GFX_stabilization_yenbank
+		 cost = 5
+		 x = 37
+		 y = 9
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+
+		  mutually_exclusive = {
+			focus = EEC_technocrat_forum
+		 }
+	 
+		 prerequisite = { focus = EEC_nationalisation_prof_union }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.23
+			swap_ideas = {
+				remove_idea = central_apparat
+				add_idea = central_apparat_2_2
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_autsorsing
+		 icon = GFX_autsorsing
+		 cost = 5
+		 x = 29
+		 y = 9
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+
+		 mutually_exclusive = {
+			focus = EEC_destroy_minister
+		 }
+	 
+		 prerequisite = { focus = EEC_immunitet_corporations }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.17
+		 }
+	 }
+	 focus = {
+		 id = EEC_destroy_minister
+		 icon = GFX_destroy_minister
+		 cost = 5
+		 x = 31
+		 y = 9
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+
+		 mutually_exclusive = {
+			focus = EEC_autsorsing
+		 }
+	 
+		 prerequisite = { focus = EEC_immunitet_corporations }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.18
+		 }
+	 }
+	 focus = {
+		 id = EEC_integration_specnaz
+		 icon = GFX_integration_specnaz
+		 cost = 5
+		 x = 41
+		 y = 9
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+
+		  mutually_exclusive = {
+			focus = EEC_ideologian_defense
+		 }
+	 
+		 prerequisite = { focus = EEC_good_filter }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = direktorat
+				add_idea = direktorat_2_2
+			}
+			country_event = eec_t_event.28
+		 }
+	 }
+	 focus = {
+		 id = EEC_ideologian_defense
+		 icon = GFX_ideologian_defense
+		 cost = 5
+		 x = 39
+		 y = 9
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+
+		  mutually_exclusive = {
+			focus = EEC_integration_specnaz
+		 }
+	 
+		 prerequisite = { focus = EEC_good_filter }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = direktorat
+				add_idea = direktorat_2_1
+			}
+			country_event = eec_t_event.29
+		 }
+	 }
+	  focus = {
+		 id = EEC_biometric_loyal
+		 icon = GFX_biometric_loyal
+		 cost = 5
+		 x = 34
+		 y = 10
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_technocrat_forum }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.24
+			swap_ideas = {
+				remove_idea = central_apparat_2_1
+				add_idea = central_apparat_2_1_2
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_upgrade_cripto
+		 icon = GFX_upgrade_cripto
+		 cost = 5
+		 x = 36
+		 y = 10
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_stabilization_yenbank }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.25
+			swap_ideas = {
+				remove_idea = central_apparat_2_2
+				add_idea = central_apparat_2_2_2
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_central_aparat
+		 icon = GFX_central_aparat
+		 cost = 5
+		 x = 35
+		 y = 11
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_biometric_loyal focus = EEC_upgrade_cripto}
+	 
+		 completion_reward = {
+			country_event = eec_t_event.26
+			hidden_effect = {
+				
+			
+			if = {
+				limit = {
+					has_idea = central_apparat_2_1_2
+				}
+				swap_ideas = {
+					remove_idea = central_apparat_2_1_2
+					add_idea = central_apparat_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = central_apparat_2_2_2
+				}
+				swap_ideas = {
+					remove_idea = central_apparat_2_2_2
+					add_idea = central_apparat_3
+				}
+			}
+		}
+		 }
+	 }
+	 focus = {
+		 id = EEC_black_gold
+		 icon = GFX_black_gold
+		 cost = 5
+		 x = 28
+		 y = 10
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_autsorsing }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.19
+		 }
+	 }
+	 focus = {
+		 id = EEC_trud_kodeks
+		 icon = GFX_trud_kodeks
+		 cost = 5
+		 x = 32
+		 y = 10
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_destroy_minister }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.20
+		 }
+	 }
+	 focus = {
+		 id = EEC_centurion
+		 icon = GFX_centurion
+		 cost = 5
+		 x = 42
+		 y = 10
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_integration_specnaz }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = direktorat_2_2
+				add_idea = direktorat_2_2_2
+			}
+			country_event = eec_t_event.30
+		 }
+	 }
+	 focus = {
+		 id = EEC_total_agency
+		 icon = GFX_total_agency
+		 cost = 5
+		 x = 38
+		 y = 10
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_ideologian_defense }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = direktorat_2_1
+				add_idea = direktorat_2_1_2
+			}
+			country_event = eec_t_event.31
+		 }
+	 }
+	 focus = {
+		 id = EEC_defense_diktorat
+		 icon = GFX_defense_diktorat
+		 cost = 5
+		 x = 40
+		 y = 11
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_total_agency focus = EEC_centurion }
+	 
+		 completion_reward = {
+			hidden_effect = {
+			if = {
+				limit = {
+					has_idea = direktorat_2_1_2
+				}
+				swap_ideas = {
+					remove_idea = direktorat_2_1_2
+					add_idea = direktorat_3
+				}
+			}
+			if = {
+				limit = {
+					has_idea = direktorat_2_2_2
+				}
+				swap_ideas = {
+					remove_idea = direktorat_2_2_2
+					add_idea = direktorat_3
+				}
+			}
+			
+		}
+		country_event = eec_t_event.32
+		 }
+	 }
+	  focus = {
+		 id = EEC_freedom_corporations
+		 icon = GFX_freedom_corporations
+		 cost = 5
+		 x = 30
+		 y = 11
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_trud_kodeks focus = EEC_black_gold }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.21
+		 }
+	 }
+
+
+
+
+
+	 focus = {
+		 id = EEC_logistic_in_north_poland
+		 icon = GFX_logistic_in_north_poland
+		 cost = 5
+		 x = 19
+		 y = 8
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_comback_to_europa }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_logistic_in_north_poland_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_prepair_airbase
+		 icon = GFX_prepair_airbase
+		 cost = 5
+		 x = 25
+		 y = 8
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_comback_to_europa }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_prepair_airbase_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_talk_with_lit
+		 icon = GFX_talk_with_lit
+		 cost = 5
+		 x = 22
+		 y = 9
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_comback_to_europa }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.13
+		 }
+	 }
+	  focus = {
+		 id = EEC_baltic_seek
+		 icon = GFX_baltic_seek
+		 cost = 5
+		 x = 20
+		 y = 9
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_logistic_in_north_poland }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.14
+		 }
+	 }
+	  focus = {
+		 id = EEC_balkan_seek
+		 icon = GFX_balkan_seek
+		 cost = 5
+		 x = 24
+		 y = 9
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_prepair_airbase }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.15
+		 }
+	 }
+	  focus = {
+		 id = EEC_expedition_corpus
+		 icon = GFX_expedition_corpus
+		 cost = 5
+		 x = 21
+		 y = 10
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_talk_with_lit }
+		 prerequisite = { focus = EEC_baltic_seek focus = EEC_balkan_seek }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_expedition_corpus_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_first_mobilization
+		 icon = GFX_first_mobilization
+		 cost = 5
+		 x = 23
+		 y = 10
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_talk_with_lit }
+		 prerequisite = { focus = EEC_baltic_seek focus = EEC_balkan_seek }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_first_mobilization_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_comback_to_east
+		 icon = GFX_comback_to_east
+		 cost = 5
+		 x = 22
+		 y = 11
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_expedition_corpus }
+		 prerequisite = { focus = EEC_first_mobilization }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_comback_to_east_tip
+		 }
+	 }
+	 focus = {
+		 id = EEC_prepair_naval_attack
+		 icon = GFX_prepair_naval_attack
+		 cost = 5
+		 x = 44
+		 y = 8
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_africa_enemy }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = prepair_naval_attack_f_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_prepair_air_attack
+		 icon = GFX_prepair_air_attack
+		 cost = 5
+		 x = 50
+		 y = 8
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_africa_enemy }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = prepair_air_attack_f_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_desert_corpus
+		 icon = GFX_desert_corpus
+		 cost = 5
+		 x = 47
+		 y = 9
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_africa_enemy }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = desert_corpus_f_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_rocket_shock
+		 icon = GFX_rocket_shock
+		 cost = 5
+		 x = 45
+		 y = 9
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_prepair_naval_attack }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = rocket_shock_f_tip
+			country_event = eec_t_event.35
+		 }
+	 }
+	  focus = {
+		 id = EEC_support_separ
+		 icon = GFX_support_separ
+		 cost = 5
+		 x = 49
+		 y = 9
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_prepair_air_attack }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = support_separ_f_tip
+			country_event = eec_t_event.36
+		 }
+	 }
+	  focus = {
+		 id = EEC_seek_port
+		 icon = GFX_seek_port
+		 cost = 5
+		 x = 46
+		 y = 10
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_desert_corpus }
+		 prerequisite = { focus = EEC_rocket_shock focus = EEC_support_separ }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = seek_port_f_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_armored_shock
+		 icon = GFX_armored_shock
+		 cost = 5
+		 x = 48
+		 y = 10
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_desert_corpus }
+		 prerequisite = { focus = EEC_rocket_shock focus = EEC_support_separ }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = armored_shock_f_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_final_attack
+		 icon = GFX_final_attack
+		 cost = 5
+		 x = 47
+		 y = 11
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_seek_port }
+		 prerequisite = { focus = EEC_armored_shock }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = final_attack_f_tip
+			add_war_support = 0.1
+			country_event = eec_t_event.38
+		 }
+	 }
+	focus = {
+		 id = EEC_more_naval_attacks
+		 icon = GFX_more_naval_attacks
+		 cost = 3
+		 x = 46
+		 y = 12
+	 
+		 allow_branch = {
+			has_country_flag = cph_holy_war_eec
+		 }
+	 
+		 prerequisite = { focus = EEC_final_attack }
+
+		 available = {
+			has_war_with = CPH
+		 }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = more_naval_attacks_f_tip
+		 }
+	 }
+	 focus = {
+		 id = EEC_more_air_attacks
+		 icon = GFX_more_air_attacks
+		 cost = 3
+		 x = 48
+		 y = 12
+	 
+		 allow_branch = {
+			has_country_flag = cph_holy_war_eec
+		 }
+	 
+		 prerequisite = { focus = EEC_final_attack }
+
+		 available = {
+			has_war_with = CPH
+		 }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = more_air_attacks_f_tip
+		 }
+	 }
+	 focus = {
+		 id = EEC_total_war_on_islamism
+		 icon = GFX_total_war_on_islamism
+		 cost = 5
+		 x = 47
+		 y = 13
+	 
+		 allow_branch = {
+			has_country_flag = cph_holy_war_eec
+		 }
+	 
+		 prerequisite = { focus = EEC_final_attack }
+		  prerequisite = { focus = EEC_more_air_attacks }
+		   prerequisite = { focus = EEC_more_naval_attacks }
+
+		 available = {
+			has_war_with = CPH
+		 }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = total_war_on_islamism_f_tip
+		 }
+	 }
+	 focus = {
+		 id = EEC_concept_new_euroarmy
+		 icon = GFX_concept_new_euroarmy
+		 cost = 5
+		 x = 15
+		 y = 0
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_change_glava
+		 }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.39
+		 }
+	 }
+	 
+	 focus = {
+		 id = EEC_new_uniform
+		 icon = GFX_new_uniform_eec
+		 cost = 5
+		 x = 12
+		 y = 1
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_concept_new_euroarmy }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_12
+				add_idea = euroarmy_13
+			}
+			country_event = eec_t_event.40
+		 }
+	 }
+	 focus = {
+		 id = EEC_restruct_armybuild
+		 icon = GFX_restruct_armybuild
+		 cost = 5
+		 x = 11
+		 y = 2
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_strong_artillery
+		 }
+	 
+		 prerequisite = { focus = EEC_new_uniform }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_15
+				add_idea = euroarmy_16
+			}
+			country_event = eec_t_event.41
+		 }
+	 }
+	 focus = {
+		 id = EEC_new_helicopters
+		 icon = GFX_new_helicopters
+		 cost = 5
+		 x = 13
+		 y = 2
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_new_uniform }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_13
+				add_idea = euroarmy_14
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_integrate_lit_army
+		 icon = GFX_integrate_lit_army
+		 cost = 5
+		 x = 11
+		 y = 3
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_talk_with_lit
+		 }
+	 
+		 prerequisite = { focus = EEC_restruct_armybuild }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.42
+		 }
+	 }
+	 focus = {
+		 id = EEC_eurosoldaten
+		 icon = GFX_eurosoldaten
+		 cost = 5
+		 x = 12
+		 y = 4
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_new_uniform }
+		 prerequisite = { focus = EEC_strong_artillery }
+		 prerequisite = { focus = EEC_integrate_lit_army }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_16
+				add_idea = euroarmy_17
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_strong_artillery
+		 icon = GFX_strong_artillery
+		 cost = 5
+		 x = 13
+		 y = 3
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_new_helicopters }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_14
+				add_idea = euroarmy_15
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_info_euroarmy_2
+		 icon = GFX_info_euroarmy_2
+		 cost = 5
+		 x = 12
+		 y = 5
+		 prerequisite = { focus = EEC_eurosoldaten }
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_17
+				add_idea = euroarmy_18
+			}
+			country_event = eec_t_event.43
+		 }
+	 }
+	 focus = {
+		 id = EEC_check_kill_zones
+		 icon = GFX_check_kill_zones
+		 cost = 5
+		 x = 15
+		 y = 1
+
+		 available = {
+			has_completed_focus = EEC_info_euroarmy_2
+			has_completed_focus = EEC_more_armor
+		 }
+	 
+		 prerequisite = { focus = EEC_concept_new_euroarmy }
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.52
+			custom_effect_tooltip = check_kill_zones_tip
+			hidden_effect = {
+				165 = {
+					remove_dynamic_modifier = {
+						modifier = communes_one
+					}
+					add_dynamic_modifier = {
+						modifier = communes_two
+					}
+				}
+				132 = {
+					remove_dynamic_modifier = {
+						modifier = communes_one
+					}
+					add_dynamic_modifier = {
+						modifier = communes_two
+					}
+				}
+				158 = {
+					remove_dynamic_modifier = {
+						modifier = communes_one
+					}
+					add_dynamic_modifier = {
+						modifier = communes_two
+					}
+				}
+				112 = {
+					remove_dynamic_modifier = {
+						modifier = communes_one
+					}
+					add_dynamic_modifier = {
+						modifier = communes_two
+					}
+				}
+				2 = {
+					remove_dynamic_modifier = {
+						modifier = communes_one
+					}
+					add_dynamic_modifier = {
+						modifier = communes_two
+					}
+				}
+				21 = {
+					remove_dynamic_modifier = {
+						modifier = communes_one
+					}
+					add_dynamic_modifier = {
+						modifier = communes_two
+					}
+				}
+				34 = {
+					remove_dynamic_modifier = {
+						modifier = communes_one
+					}
+					add_dynamic_modifier = {
+						modifier = communes_two
+					}
+				}
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_mission_kill_zones
+		 icon = GFX_mission_kill_zones
+		 cost = 5
+		 x = 15
+		 y = 2
+	 
+		 prerequisite = { focus = EEC_check_kill_zones }
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = mission_kill_zones_tip
+			country_event = eec_t_event.49
+		 }
+	 }
+	  focus = {
+		 id = EEC_global_support
+		 icon = GFX_EEC_global_support
+		 cost = 5
+		 x = 15
+		 y = 4
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_mission_kill_zones }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = global_support_tip
+			country_event = eec_t_event.50
+		 }
+	 }
+	  focus = {
+		 id = EEC_use_ai
+		 icon = GFX_use_ai
+		 cost = 5
+		 x = 15
+		 y = 5
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_global_support }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = use_ai_unlock_resh
+		 }
+	 }
+	 focus = {
+		 id = EEC_future_armor
+		 icon = GFX_future_armor
+		 cost = 5
+		 x = 18
+		 y = 1
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_info_euroarmy_2
+		 }
+	 
+		 prerequisite = { focus = EEC_concept_new_euroarmy }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_18
+				add_idea = euroarmy_19
+			}
+			country_event = eec_t_event.44
+		 }
+	 }
+	  focus = {
+		 id = EEC_upgrade_eurotank
+		 icon = GFX_upgrade_eurotank
+		 cost = 5
+		 x = 17
+		 y = 2
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_future_armor }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_19
+				add_idea = euroarmy_20
+			}
+		 }
+	 }
+	  focus = {
+		 id = EEC_test_new_gun
+		 icon = GFX_test_new_guns
+		 cost = 5
+		 x = 17
+		 y = 3
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_upgrade_eurotank }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_20
+				add_idea = euroarmy_21
+			}
+			country_event = eec_t_event.45
+		 }
+	 }
+	  focus = {
+		 id = EEC_new_eurodoctrine
+		 icon = GFX_new_eurodoctrine
+		 cost = 5
+		 x = 18
+		 y = 4
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_future_armor }
+		 prerequisite = { focus = EEC_test_new_gun }
+		 prerequisite = { focus = EEC_new_rockets }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_23
+				add_idea = euroarmy_24
+			}
+			country_event = eec_t_event.47
+		 }
+	 }
+	  focus = {
+		 id = EEC_upgrade_eurofighter
+		 icon = GFX_upgrade_eurofighter
+		 cost = 5
+		 x = 19
+		 y = 2
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_test_new_gun
+		 }
+	 
+		 prerequisite = { focus = EEC_future_armor }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_21
+				add_idea = euroarmy_22
+			}
+			country_event = eec_t_event.46
+		 }
+	 }
+	  focus = {
+		 id = EEC_new_rockets
+		 icon = GFX_new_rockets
+		 cost = 5
+		 x = 19
+		 y = 3
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_upgrade_eurofighter }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_22
+				add_idea = euroarmy_23
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_more_armor
+		 icon = GFX_more_armor
+		 cost = 5
+		 x = 18
+		 y = 5
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_new_eurodoctrine }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_24
+				add_idea = euroarmy_25
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_future_army
+		 icon = GFX_future_army
+		 cost = 5
+		 x = 15
+		 y = 6
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_info_euroarmy_2 }
+		 prerequisite = { focus = EEC_use_ai }
+		 prerequisite = { focus = EEC_more_armor }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.48
+		 }
+	 }
+	 focus = {
+		 id = EEC_restructur_eurobank
+		 icon = GFX_restruct_eurobank
+		 cost = 5
+		 x = 55
+		 y = 0
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		available = {
+			has_completed_focus = EEC_change_glava
+		}
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_5
+				add_idea = eurobank_6
+			}
+			country_event = eec_t_event.53
+		 }
+	 }
+	 focus = {
+		 id = EEC_upgrade_corporations
+		 icon = GFX_upgrade_corporations
+		 cost = 5
+		 x = 52
+		 y = 1
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_eco_congress
+		 }
+	 
+		 prerequisite = { focus = EEC_restructur_eurobank }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_9
+				add_idea = eurobank_10
+			}
+			country_event = eec_t_event.57
+		 }
+	 }
+	 focus = {
+		 id = EEC_euroarm_pacification
+		 icon = GFX_euroarm_pacification
+		 cost = 5
+		 x = 51
+		 y = 2
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_upgrade_sp
+		 }
+	 
+		 prerequisite = { focus = EEC_upgrade_corporations }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_12
+				add_idea = eurobank_13
+			}
+			country_event = eec_t_event.59
+		 }
+	 }
+	 focus = {
+		 id = EEC_chemical_zones
+		 icon = GFX_chemical_zones
+		 cost = 5
+		 x = 53
+		 y = 2
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_upgrade_corporations }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_10
+				add_idea = eurobank_11
+			}
+			country_event = eec_t_event.58
+		 }
+	 }
+	 focus = {
+		 id = EEC_war_techonolgies
+		 icon = GFX_war_technologies
+		 cost = 5
+		 x = 51
+		 y = 3
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_euroarm_pacification }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_13
+				add_idea = eurobank_14
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_use_rabs
+		 icon = GFX_use_rabs
+		 cost = 5
+		 x = 52
+		 y = 4
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_upgrade_corporations }
+		 prerequisite = { focus = EEC_upgrade_sp }
+		 prerequisite = { focus = EEC_war_techonolgies }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_14
+				add_idea = eurobank_15
+			}
+			country_event = eec_t_event.60
+		 }
+	 }
+	 focus = {
+		 id = EEC_upgrade_sp
+		 icon = GFX_upgrade_sp
+		 cost = 5
+		 x = 53
+		 y = 3
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_chemical_zones }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_11
+				add_idea = eurobank_12
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_civilization_of_democratic
+		 icon = GFX_civilization_of_democracy
+		 cost = 5
+		 x = 52
+		 y = 5
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_use_rabs }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.61
+		 }
+	 }
+	 focus = {
+		 id = EEC_destroy_prof_union
+		 icon = GFX_destroy_prof_union
+		 cost = 5
+		 x = 55
+		 y = 1
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_eco_congress
+			has_completed_focus = EEC_nationalisation_prof_union
+			has_completed_focus = EEC_civilization_of_democratic
+		 }
+	 
+		 prerequisite = { focus = EEC_restructur_eurobank }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.62
+		 }
+	 }
+	 focus = {
+		 id = EEC_seek_scrap
+		 icon = GFX_seek_scrap
+		 cost = 5
+		 x = 55
+		 y = 2
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_destroy_prof_union }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = seek_scrap_tip
+		 }
+	 }
+	  focus = {
+		 id = EEC_corporate_cities
+		 icon = GFX_corporate_cities
+		 cost = 5
+		 x = 55
+		 y = 4
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_seek_scrap }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = corporate_cities_tip
+			country_event = eec_t_event.63
+		 }
+	 }
+	  focus = {
+		 id = EEC_millitary_tech_triumph
+		 icon = GFX_military_tech_triumph
+		 cost = 5
+		 x = 55
+		 y = 5
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_corporate_cities }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.65
+			add_tech_bonus = {
+				category = armor
+				bonus = 1.5
+			}
+			add_tech_bonus = {
+				category = infantry_tech
+				bonus = 1.5
+			}
+			add_tech_bonus = {
+				category = artillery
+				bonus = 1.5
+			}
+			add_tech_bonus = {
+				category = air_equipment
+				bonus = 1.5
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_restructur_eec
+		 icon = GFX_restruct_eec
+		 cost = 5
+		 x = 58
+		 y = 1
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_restructur_eurobank }
+	 
+		 completion_reward = {
+			country_event = eec_t_event.54
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+		 }
+	 }
+	  focus = {
+		 id = EEC_restructur_iberia
+		 icon = GFX_restruct_iberia
+		 cost = 5
+		 x = 57
+		 y = 2
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_restructur_eec }
+	 
+		 completion_reward = {
+			112 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			112 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			41 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			41 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+		 }
+	 }
+	  focus = {
+		 id = EEC_restructur_italy
+		 icon = GFX_EEC_restruct_paris
+		 cost = 5
+		 x = 57
+		 y = 3
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_restructur_iberia }
+	 
+		 completion_reward = {
+			21 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			21 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			16 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			16 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			30 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+				}
+			}
+			30 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+		 }
+	 }
+	  focus = {
+		 id = EEC_market_defense
+		 icon = GFX_market_defense
+		 cost = 5
+		 x = 58
+		 y = 4
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_restructur_eec }
+		 prerequisite = { focus = EEC_restructur_italy }
+		 prerequisite = { focus = EEC_labor_eff }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_8
+				add_idea = eurobank_9
+			}
+			country_event = eec_t_event.64
+		 }
+	 }
+	  focus = {
+		 id = EEC_drone_net
+		 icon = GFX_drone_net
+		 cost = 5
+		 x = 59
+		 y = 2
+
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 available = {
+			has_completed_focus = EEC_restructur_italy
+		 }
+	 
+		 prerequisite = { focus = EEC_restructur_eec }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_6
+				add_idea = eurobank_7
+			}
+			country_event = eec_t_event.55
+		 }
+	 }
+	  focus = {
+		 id = EEC_labor_eff
+		 icon = GFX_labor_eff
+		 cost = 5
+		 x = 59
+		 y = 3
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_drone_net }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_7
+				add_idea = eurobank_8
+			}
+			country_event = eec_t_event.56
+		 }
+	 }
+	 focus = {
+		 id = EEC_eco_congress
+		 icon = GFX_eco_congress
+		 cost = 5
+		 x = 58
+		 y = 5
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_market_defense }
+	 
+		 completion_reward = {
+			add_stability = 0.1
+			add_political_power = 100
+		 }
+	 }
+	 focus = {
+		 id = EEC_new_eco_order
+		 icon = GFX_new_eco_order
+		 cost = 5
+		 x = 55
+		 y = 6
+	 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_civilization_of_democratic }
+		 prerequisite = { focus = EEC_millitary_tech_triumph }
+		 prerequisite = { focus = EEC_eco_congress }
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = eurobank_15
+				add_idea = eurobank_16
+			}
+			country_event = eec_t_event.66
+		 }
+	 }
+	 focus = {
+		 id = EEC_new_world_order
+		 icon = GFX_new_world_order
+		 cost = 5
+		 x = 35
+		 y = 12
+		 
+		 allow_branch = {
+			has_country_flag = corporations_cf
+		 }
+	 
+		 prerequisite = { focus = EEC_central_aparat }
+		 prerequisite = { focus = EEC_freedom_corporations }
+		prerequisite = { focus = EEC_defense_diktorat }
+		 completion_reward = {
+			add_stability = 0.05
+			add_political_power = 100
+			country_event = eec_t_event.33
+			hidden_effect = {
+			if = {
+				limit = {
+					is_ai = no
+				}
+				country_event = {
+				id = eec_t_event.67
+				days = 30
+			}
+			}
+		}
+		 }
+	 }
+	 focus = {
+		 id = EEC_not_end
+		 icon = GFX_BOBI
+		 cost = 3
+		 x = 35
+		 y = 13
+		 
+		 allow_branch = {
+			has_country_flag = eec_secret_tree
+		 }
+	 
+		 prerequisite = { focus = EEC_new_world_order }
+		 completion_reward = {
+			add_political_power = 500
+			add_stability = 0.3
+			add_war_support = 0.3
+			add_manpower = 50000
+		 }
+	 }
+	 focus = {
+		 id = EEC_build_bunkers
+		 icon = GFX_BOBI
+		 cost = 3
+		 x = 37
+		 y = 14
+		 
+		 allow_branch = {
+			has_country_flag = eec_secret_tree
+		 }
+	 
+		 prerequisite = { focus = EEC_not_end }
+		 completion_reward = {
+			custom_effect_tooltip = bobi_bunkers
+			set_country_flag = bobi_bunkers
+		 }
+	 }
+	 focus = {
+		 id = EEC_anti_russian_and_china
+		 icon = GFX_BOBI
+		 cost = 3
+		 x = 33
+		 y = 14
+		 
+		 allow_branch = {
+			has_country_flag = eec_secret_tree
+		 }
+	 
+		 prerequisite = { focus = EEC_not_end }
+		 completion_reward = {
+			PRC = {
+				add_stability = -0.15
+				add_war_support = -0.15
+			}
+			MSK = {
+				add_stability = -0.15
+				add_war_support = -0.15
+			}
+			if = {
+				limit = {
+					URA = {
+						exists = yes
+					}
+			}
+		}
+		URA = {
+				add_stability = -0.15
+				add_war_support = -0.15
+		}
+		if = {
+				limit = {
+					SIB = {
+						exists = yes
+					}
+			}
+		}
+		SIB = {
+				add_stability = -0.15
+				add_war_support = -0.15
+		}
+		if = {
+				limit = {
+					FER = {
+						exists = yes
+					}
+			}
+		}
+		FER = {
+				add_stability = -0.15
+				add_war_support = -0.15
+		}
+		if = {
+				limit = {
+					BLR = {
+						exists = yes
+					}
+			}
+		}
+		BLR = {
+				add_stability = -0.15
+				add_war_support = -0.15
+		}
+		 }
+	 }
+	 focus = {
+		 id = EEC_new_order
+		 icon = GFX_BOBI
+		 cost = 5
+		 x = 35
+		 y = 15
+		 
+		 allow_branch = {
+			has_country_flag = eec_secret_tree
+		 }
+	 
+		 prerequisite = { focus = EEC_not_end }
+		 prerequisite = { focus = EEC_anti_russian_and_china }
+		 prerequisite = { focus = EEC_build_bunkers }
+		 completion_reward = {
+			set_country_flag = eec_subjects
+					custom_effect_tooltip = eec_subjects_unlock_tip
+		 }
+		 
+	 }
+	 focus = {
+		 id = EEC_win_on_tyranny
+		 icon = GFX_BOBI
+		 cost = 1
+		 x = 36
+		 y = 16
+		 
+		 allow_branch = {
+			has_country_flag = eec_secret_tree
+		 }
+		  mutually_exclusive = {
+			focus = EEC_we_not_loser
+		 }
+	 
+		 prerequisite = { focus = EEC_new_order }
+		 completion_reward = {
+			custom_effect_tooltip = eec_nuke_russia_tip
+			set_country_flag = eec_nuke_russia
+		 }
+	 }
+	 focus = {
+		 id = EEC_we_not_loser
+		 icon = GFX_BOBI
+		 cost = 1
+		 x = 34
+		 y = 16
+		 
+		 allow_branch = {
+			has_country_flag = eec_secret_tree
+		 }
+		 mutually_exclusive = {
+			focus = EEC_win_on_tyranny
+		 }
+	 
+		 prerequisite = { focus = EEC_new_order }
+		 completion_reward = {
+			custom_effect_tooltip = eec_nuke_world_tip
+			country_event = {
+				id = eec_events.100
+				days = 1
+			}
+		 }
+	 }
+}

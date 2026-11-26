@@ -1,0 +1,162 @@
+division_template = {
+	name = "Florida National Guard Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Florida National Guard Armored Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Florida Coastal Security Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Florida State Guard Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "53rd Infantry Brigade Combat Team 'Gator Brigade'"
+		location = 10407
+		division_template = "Florida National Guard Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "124th Infantry Regiment 'Seminole Vanguard'"
+		location = 10407
+		division_template = "Florida National Guard Infantry Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "153rd Cavalry Regiment 'Panther Troop'"
+		location = 10407
+		division_template = "Florida National Guard Armored Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "116th Field Artillery Regiment"
+		location = 10407
+		division_template = "Florida National Guard Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "164th Air Defense Artillery Brigade"
+		location = 10407
+		division_template = "Florida National Guard Infantry Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "211th Infantry Regiment 'Everglades Guard'"
+		location = 10407
+		division_template = "Florida Coastal Security Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "1st Regiment Florida State Guard 'Miami'"
+		location = 10407
+		division_template = "Florida State Guard Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "2nd Regiment Florida State Guard 'Tampa'"
+		location = 10407
+		division_template = "Florida State Guard Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "3rd Regiment Florida State Guard 'Jacksonville'"
+		location = 10407
+		division_template = "Florida State Guard Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "4th Coastal Security Battalion 'Florida Keys'"
+		location = 10407
+		division_template = "Florida Coastal Security Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "5th Aviation & Maritime Response Force 'Pensacola'"
+		location = 10407
+		division_template = "Florida Coastal Security Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+}

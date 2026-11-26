@@ -1,0 +1,173 @@
+capital = 474
+oob = YUC_2032
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 12
+	socialism = 5
+	progressivism = 4
+	social_liberalism = 4
+	liberalism = 34
+	liberal_conservatism = 9
+	conservatism = 0
+	authoritarianism = 21
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 8
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "YUC_leader_mateo_dzib_uc"
+	picture = "gfx/leaders/YUC/portrait_mateo_dzib_uc.png"
+	ideology = idg_market_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_thiago_chan_balam"
+	picture = "gfx/leaders/YUC/portrait_thiago_chan_balam.png"
+	ideology = idg_right_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_santiago_may_pech"
+	picture = "gfx/leaders/YUC/portrait_santiago_may_pech.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_matias_canche_poot"
+	picture = "gfx/leaders/YUC/portrait_matias_canche_poot.png"
+	ideology = idg_ethnonationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_anarchism"
+	picture = "gfx/leaders/YUC/portrait_ricardo_valdez.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_socialism"
+	picture = "gfx/leaders/YUC/portrait_luis_rivas.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_progressivism"
+	picture = "gfx/leaders/YUC/portrait_rafael_montoya.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_social_liberalism"
+	picture = "gfx/leaders/YUC/portrait_joaquin_navarro.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_liberal_conservatism"
+	picture = "gfx/leaders/YUC/portrait_santiago_castillo.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_authoritarianism"
+	picture = "gfx/leaders/YUC/portrait_alejandro_salazar.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_despotism"
+	picture = "gfx/leaders/YUC/portrait_eduardo_ortega.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_fundamentalism"
+	picture = "gfx/leaders/YUC/portrait_emilio_herrera.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_fascism"
+	picture = "gfx/leaders/YUC/portrait_fernando_rojas.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "YUC_leader_national_socialism"
+	picture = "gfx/leaders/YUC/portrait_carlos_villanueva.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+add_ideas = {
+    mexico_drug_war
+}
+
+declare_war_on = { target = ZPS type = annex_everything }
+declare_war_on = { target = MEX type = annex_everything }
+declare_war_on = { target = LFM type = annex_everything }
+declare_war_on = { target = CNG type = annex_everything }
+declare_war_on = { target = CDG type = annex_everything }
+declare_war_on = { target = CDN type = annex_everything }
+declare_war_on = { target = CDJ type = annex_everything }
+declare_war_on = { target = CDS type = annex_everything }
+
+set_convoys = 50

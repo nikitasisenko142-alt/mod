@@ -1,0 +1,233 @@
+division_template = {
+	name = "Panzerbrigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Panzergrenadierbrigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Fallschirmjagerbrigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Heimatschutzbrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "Panzerbrigade 12"
+		division_template = "Panzerbrigade"
+		location = 6521
+	}
+	division = {
+		name = "Panzergrenadierbrigade 37"
+		division_template = "Panzergrenadierbrigade"
+		location = 514
+	}
+	division = {
+		name = "Panzergrenadierbrigade 41"
+		division_template = "Panzergrenadierbrigade"
+		location = 514
+	}
+	division = {
+		name = "Panzergrenadierbrigade 30"
+		division_template = "Panzergrenadierbrigade"
+		location = 3522
+	}
+	division = {
+		name = "Luftlandebrigade 1"
+		division_template = "Fallschirmjagerbrigade"
+		location = 425
+	}
+	division = {
+		name = "Fallschirmjagerbrigade 31"
+		division_template = "Fallschirmjagerbrigade"
+		location = 538
+	}
+	division = {
+		name = "Heimatschutzbrigade 1"
+		division_template = "Heimatschutzbrigade"
+		location = 11305
+	}
+	division = {
+		name = "Heimatschutzbrigade 2"
+		division_template = "Heimatschutzbrigade"
+		location = 3561
+	}
+	division = {
+		name = "Heimatschutzbrigade 3"
+		division_template = "Heimatschutzbrigade"
+		location = 3258
+	}
+	division = {
+		name = "Heimatschutzbrigade 4"
+		division_template = "Heimatschutzbrigade"
+		location = 482
+	}
+	division = {
+		name = "Panzerbrigade 21"
+		division_template = "Panzerbrigade"
+		location = 6521
+	}
+	division = {
+		name = "Panzergrenadierbrigade 37 Freistaat Sachsen"
+		division_template = "Panzergrenadierbrigade"
+		location = 3535
+	}
+	division = {
+		name = "Panzergrenadierbrigade 17"
+		division_template = "Panzergrenadierbrigade"
+		location = 9471
+	}
+	division = {
+		name = "Panzergrenadierbrigade 9"
+		division_template = "Panzergrenadierbrigade"
+		location = 321
+	}
+	division = {
+		name = "Heimatschutzbrigade 5"
+		division_template = "Heimatschutzbrigade"
+		location = 9388
+	}
+}

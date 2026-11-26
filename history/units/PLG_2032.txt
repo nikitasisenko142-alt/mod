@@ -1,0 +1,156 @@
+
+division_template = {
+	name = "Militia" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 } 
+	}
+}
+
+division_template = {
+	name = "Infantry Brigade" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 } 
+		anti_tank = { x = 0 y = 2 } 
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "Dandakaranya Main Force Brigade" 
+		location = 10001
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "Bastar Tribal People's Militia" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Abujhmad Guerrilla Brigade" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	} 
+
+	division = {
+		name = "3 Guerrilla Brigade" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	} 
+
+	division = {
+		name = "7 Guerrilla Brigade" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	} 
+
+	division = {
+		name = "2 Guerrilla Brigade" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	} 
+
+	division = {
+		name = "11 Guerrilla Brigade" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	} 
+
+	division = {
+		name = "10 Guerrilla Brigade" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	} 
+
+	division = {
+		name = "8 Guerrilla Brigade" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	} 
+
+	division = {
+		name = "Jharkhand Liberation Main Force" 
+		location = 10001
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "Palamu Volunteer Militia" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Andhra-Odisha Border Mobile Brigade" 
+		location = 10001
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "Malkangiri Red Guard Militia" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.4
+	} 
+
+	division = {
+		name = "Naxalbari Commemorative Brigade" 
+		location = 10001
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "Telangana Peasant Resistance Militia" 
+		location = 10001
+		division_template = "Militia"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.4
+	}
+}

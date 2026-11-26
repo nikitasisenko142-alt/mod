@@ -1,0 +1,81 @@
+URA_set_greenist_power_defaults = {
+    set_variable = { URA_greenist_power_stability_factor = -0.15 }
+    set_variable = { URA_greenist_power_political_power_factor = -0.05 }
+    set_variable = { URA_greenist_power_drift_defence_factor = 0.15 }
+    set_variable = { URA_greenist_power_fascism_drift = 0.02 }
+    set_variable = { URA_greenist_power_economy_cost_factor = 0.75 }
+    set_variable = { URA_greenist_power_mobilization_laws_cost_factor = 0.75 }
+    set_variable = { URA_greenist_power_trade_laws_cost_factor = 0.75 }
+    set_variable = { URA_greenist_power_production_speed_buildings_factor = -0.25 }
+    set_variable = { URA_greenist_power_consumer_goods_factor = 0.30 }
+    set_variable = { URA_greenist_power_army_org_factor = 0 }
+    set_variable = { URA_greenist_power_conscription_factor = 0.03 }
+    set_variable = { URA_greenist_power_fascism_acceptance = 0 }
+    set_variable = { URA_greenist_power_opinion_gain_monthly_factor = 0 }
+    set_variable = { URA_greenist_power_improve_relations_maintain_cost_factor = 0 }
+    set_variable = { URA_greenist_power_trade_opinion_factor = 0 }
+    set_variable = { URA_greenists_power_neutrality_acceptance = 0 }
+    set_variable = { URA_greenists_power_subjects_autonomy_gain = 0 }
+    set_variable = { URA_greenists_power_non_core_manpower = 0 }
+}
+URA_set_sgbu_greenists_defaults = {
+    set_variable = { URA_sgbu_greenists_max_operatives = 1 }
+    set_variable = { URA_sgbu_greenists_own_operative_detection_chance_factor = -0.1 }
+    set_variable = { URA_sgbu_greenists_own_operative_injury_chance_factor = -0.15 }
+    set_variable = { URA_sgbu_greenists_diplomatic_pressure_mission_factor = 0.12 }
+    set_variable = { URA_sgbu_greenists_agency_upgrade_time = -0.2 }
+    set_variable = { URA_sgbu_greenists_decryption_power = 1.5 }
+    set_variable = { URA_sgbu_greenists_cryptology_defense_level = 1 }
+
+}
+URA_set_greenists_factories_defaults_byk = {
+    set_variable = { URA_greenists_power_factories_production_speed_buildings_factor = 0.05 }
+    set_variable = { URA_greenists_power_factories_production_speed_arms_factory_factor = -0.08 }
+    set_variable = { URA_greenists_power_factories_global_building_slots_factor = 0.1 }
+    set_variable = { URA_greenists_power_factories_local_resources_factor = -0.05 }
+    set_variable = { URA_greenists_power_factories_min_export = 0.15 }
+    set_variable = { URA_greenists_power_factories_industrial_capacity_factory = -0.05 }
+    set_variable = { URA_greenists_power_factories_production_factory_efficiency_gain_factor = 0.05 }
+    set_variable = { URA_greenists_power_factories_production_factory_start_efficiency_factor = -0.1 }
+    set_variable = { URA_greenists_factories_research_time_factor = 0 }
+}
+URA_set_greenists_army_defaults_byk = {
+    set_variable = { URA_greenists_army_army_core_attack_factor = 0.05 }
+    set_variable = { URA_greenists_army_army_core_defence_factor = 0.1 }
+    set_variable = { URA_greenists_army_conscription = 0.05 }
+    set_variable = { URA_greenists_army_training_time_army_factor = -0.05 }
+    set_variable = { URA_greenists_army_out_of_supply_factor = 0.08 }
+    set_variable = { URA_greenists_army_winter_attrition_factor = 0.1 }
+    set_variable = { URA_greenists_army_attrition = 0.05 }
+    set_variable = { URA_greenists_army_army_speed_factor = 0.03 }
+    set_variable = { URA_greenists_army_recon_factor = 0.1 }
+    set_variable = { URA_greenists_army_experience_gain_army_factor = 0 }
+    set_variable = { URA_greenists_army_heat_attrition_factor = 0 }
+}
+URA_set_greenists_factories_defaults_feniks = {
+    set_variable = { URA_greenists_power_factories_production_speed_buildings_factor = 0.08 }
+    set_variable = { URA_greenists_power_factories_production_speed_arms_factory_factor = -0.05 }
+    set_variable = { URA_greenists_power_factories_global_building_slots_factor = 0.12 }
+    set_variable = { URA_greenists_power_factories_local_resources_factor = 0.08 }
+    set_variable = { URA_greenists_power_factories_min_export = -0.15 }
+    set_variable = { URA_greenists_power_factories_industrial_capacity_factory = -0.05 }
+    set_variable = { URA_greenists_power_factories_production_factory_efficiency_gain_factor = 0.05 }
+    set_variable = { URA_greenists_power_factories_production_factory_start_efficiency_factor = -0.14 }
+    set_variable = { URA_greenists_factories_research_time_factor = -0.05 }
+}
+URA_set_greenists_army_defaults_feniks = {
+    set_variable = { URA_greenists_army_army_core_attack_factor = 0.05 }
+    set_variable = { URA_greenists_army_army_core_defence_factor = 0.10 }
+    set_variable = { URA_greenists_army_conscription = 0.05 }
+    set_variable = { URA_greenists_army_training_time_army_factor = 0 }
+    set_variable = { URA_greenists_army_out_of_supply_factor = 0.03 }
+    set_variable = { URA_greenists_army_winter_attrition_factor = 0.1 }
+    set_variable = { URA_greenists_army_attrition = 0.05 }
+    set_variable = { URA_greenists_army_army_speed_factor = -0.05 }
+    set_variable = { URA_greenists_army_recon_factor = 0.1 }
+    set_variable = { URA_greenists_army_experience_gain_army_factor = 0 }
+    set_variable = { URA_greenists_army_heat_attrition_factor = 0 }
+}
+update_bureaucrat_flask = {
+	set_variable = { bureaucrat_consumer_goods_factor = 0.15 }
+}

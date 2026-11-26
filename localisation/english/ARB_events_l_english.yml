@@ -1,0 +1,14 @@
+﻿l_english:
+ arb_transition.1.t:0 "Fate of the Northwest"
+ arb_transition.1.d:0 "Choose the development path for the region."
+ arb_transition.1.a:0 "Maintain the current situation."
+ arb_transition.1.b:0 "The region plunges into radicalism."
+ arb_transition.1.c:0 "The Corps of Engineers seizes power."
+
+ arb_transition.2.t:0 "Radicalization of the Rocky Mountains"
+ arb_transition.2.d:0 "The states of Idaho, Montana, and Wyoming, which had maintained relative stability under conservative governments until now, have plunged into chaos. A political crisis has led to the collapse of legitimate authorities, and the resulting vacuum was immediately filled by ultra-radical movements.\n\nIn Montana, militants from the Sovereign Citizen movement have seized power, completely rejecting state institutions. In Idaho, a totalitarian regime of Christian theocrats has taken root, while Wyoming has transformed into a citadel for far-right extremists from the American Redoubt. The mountainous Northwest has fractured into fanatical enclaves."
+ arb_transition.2.a:0 "What on earth is going on over there?"
+
+ arb_transition.3.t:0 "Consolidation of the Northwest"
+ arb_transition.3.d:0 "Amid the escalating threat of a total collapse of statehood across Idaho, Montana, and Wyoming, regular military structures have seized the initiative. The Northwest Division of the US Army Corps of Engineers has declared a state of emergency and brought the entire region under unified control.\n\nDivision command has formed a military junta, securing key infrastructure sites and disarming local factions. The army engineers' technocratic regime promises to restore order and suppress any manifestations of anarchy in the Rocky Mountains with an iron fist."
+ arb_transition.3.a:0 "The military takes control into its own hands."

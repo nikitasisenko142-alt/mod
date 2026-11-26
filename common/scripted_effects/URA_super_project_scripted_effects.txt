@@ -1,0 +1,95 @@
+# Call this scripted effect ONCE from the focus/event that unlocks the project decisions.
+# It pre-rolls the effects so that the decision tooltips can show the actual values before selection.
+# Do not call this again later, or already unlocked/selected project effects will be rerolled.
+URA_super_project_roll_random_values = {
+    # Decision 1: Выделять «Хорошие» средства для проекта
+    set_variable_to_random = { var = URA_greenists_super_project_1_political_power_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_1_production_speed_buildings_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_1_production_factory_efficiency_gain_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_1_consumer_goods_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_1_industry_repair_factor min = -0.30 max = 0.30 }
+    # Decision 2: Отдельный Штаб для проекта
+    set_variable_to_random = { var = URA_greenists_super_project_2_army_org_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_2_army_attack_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_2_army_defence_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_2_command_power_gain_mult min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_2_planning_speed min = -0.30 max = 0.30 }
+    # Decision 3: Инвентаризация промышленности
+    set_variable_to_random = { var = URA_greenists_super_project_3_research_speed_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_3_industrial_capacity_factory min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_3_production_factory_max_efficiency_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_3_production_lack_of_resource_penalty_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_3_local_resources_factor min = -0.30 max = 0.30 }
+    # Decision 4: Свести ведомства под проект
+    set_variable_to_random = { var = URA_greenists_super_project_4_political_power_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_4_stability_weekly_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_4_war_support_weekly_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_4_drift_defence_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_4_improve_relations_maintain_cost_factor min = -0.30 max = 0.30 }
+    # Decision 5: Резервы стратегических материалов
+    set_variable_to_random = { var = URA_greenists_super_project_5_max_fuel_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_5_fuel_gain_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_5_army_fuel_consumption_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_5_production_lack_of_resource_penalty_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_5_supply_consumption_factor min = -0.30 max = 0.30 }
+    # Decision 6: Расширять добычу сырья
+    set_variable_to_random = { var = URA_greenists_super_project_6_local_resources_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_6_production_oil_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_6_fuel_gain_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_6_production_speed_buildings_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_6_production_factory_efficiency_gain_factor min = -0.30 max = 0.30 }
+    # Decision 7: Строительные площадки
+    set_variable_to_random = { var = URA_greenists_super_project_7_global_building_slots_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_7_production_speed_buildings_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_7_cic_construction_boost_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_7_industry_repair_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_7_conversion_cost_civ_to_mil_factor min = -0.30 max = 0.30 }
+    # Decision 8: Перестройка системы снабжения
+    set_variable_to_random = { var = URA_greenists_super_project_8_supply_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_8_supply_consumption_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_8_out_of_supply_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_8_truck_attrition_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_8_supply_combat_penalties_on_core_factor min = -0.30 max = 0.30 }
+    # Decision 9: Перенять производственные линии
+    set_variable_to_random = { var = URA_greenists_super_project_9_industrial_capacity_factory min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_9_production_factory_start_efficiency_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_9_production_factory_efficiency_gain_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_9_production_factory_max_efficiency_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_9_line_change_production_efficiency_factor min = -0.30 max = 0.30 }
+    # Decision 10: Инженерный резерв
+    set_variable_to_random = { var = URA_greenists_super_project_10_research_speed_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_10_special_project_speed_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_10_military_industrial_organization_research_bonus min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_10_production_factory_efficiency_gain_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_10_production_factory_max_efficiency_factor min = -0.30 max = 0.30 }
+    # Decision 11: Закрытые предприятия
+    set_variable_to_random = { var = URA_greenists_super_project_11_production_factory_start_efficiency_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_11_industrial_capacity_factory min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_11_production_lack_of_resource_penalty_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_11_encryption_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_11_enemy_operative_detection_chance_factor min = -0.30 max = 0.30 }
+    # Decision 12: Отрицать аномалии
+    set_variable_to_random = { var = URA_greenists_super_project_12_stability_weekly_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_12_war_support_weekly_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_12_drift_defence_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_12_encryption_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_12_enemy_operative_detection_chance_factor min = -0.30 max = 0.30 }
+    # Decision 13: Чертеж образцов
+    set_variable_to_random = { var = URA_greenists_super_project_13_research_speed_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_13_special_project_speed_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_13_production_factory_efficiency_gain_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_13_equipment_conversion_speed min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_13_military_industrial_organization_research_bonus min = -0.30 max = 0.30 }
+    # Decision 14: Уничтожать информацию об этом
+    set_variable_to_random = { var = URA_greenists_super_project_14_encryption_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_14_decryption_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_14_enemy_operative_detection_chance_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_14_enemy_operative_capture_chance_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_14_intel_network_gain_factor min = -0.30 max = 0.30 }
+    # Decision 15: Выпустить первые образцы..
+    set_variable_to_random = { var = URA_greenists_super_project_15_industrial_capacity_factory min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_15_production_speed_buildings_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_15_research_speed_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_15_production_factory_efficiency_gain_factor min = -0.30 max = 0.30 }
+    set_variable_to_random = { var = URA_greenists_super_project_15_equipment_conversion_speed min = -0.30 max = 0.30 }
+}

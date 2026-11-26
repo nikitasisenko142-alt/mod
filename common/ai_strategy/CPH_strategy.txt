@@ -1,0 +1,64 @@
+CPH_combat_aggressive = {
+    allowed = { original_tag = CPH }
+    enable = {
+        OR = {
+            has_war_with = TUN
+            has_war_with = LBA
+            has_war_with = MOR
+            has_war_with = WES
+            has_war_with = ALG
+        }
+    }
+    abort_when_not_enabled = yes
+
+    ai_strategy = { type = garrison value = -300 }
+
+    ai_strategy = { type = force_concentration_factor value = 100 }
+
+    ai_strategy = { type = ignore_army_incompetence value = 100 }
+
+    ai_strategy = { type = equipment_stockpile_surplus_ratio value = -50 }
+
+    ai_strategy = { type = force_build_armies value = 50 }
+
+    ai_strategy = { type = spare_unit_factor value = -50 }
+
+    ai_strategy = {
+        type = front_control
+        country_trigger = {
+            OR = {
+                original_tag = TUN
+                original_tag = LBA
+                original_tag = MOR
+                original_tag = WES
+                original_tag = ALG
+            }
+        }
+        ratio = 0.1
+        ordertype = front
+        execution_type = rush
+        manual_attack = yes
+    }
+
+    ai_strategy = { type = front_armor_score id = TUN value = 400 }
+    ai_strategy = { type = front_armor_score id = LBA value = 400 }
+    ai_strategy = { type = front_armor_score id = MOR value = 400 }
+    ai_strategy = { type = front_armor_score id = WES value = 400 }
+    ai_strategy = { type = front_armor_score id = ALG value = 400 }
+
+    ai_strategy = { type = front_unit_request tag = TUN value = 400 }
+    ai_strategy = { type = front_unit_request tag = LBA value = 400 }
+    ai_strategy = { type = front_unit_request tag = MOR value = 400 }
+    ai_strategy = { type = front_unit_request tag = WES value = 400 }
+    ai_strategy = { type = front_unit_request tag = ALG value = 400 }
+
+    ai_strategy = {
+        type = force_concentration_target_weight
+        tag = TUN
+        tag = LBA
+        tag = MOR
+        tag = WES
+        tag = ALG
+        value = 80
+    }
+}

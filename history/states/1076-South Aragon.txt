@@ -1,0 +1,29 @@
+state={
+	id=1076
+	name="STATE_1076"
+	manpower = 788383
+	
+	
+	state_category = town
+	resources={
+		coal = 3
+	}
+
+	history={
+		owner = EEC
+		victory_points = {
+			6966 1
+		}
+		victory_points = {
+			3954 1 
+		}
+		add_core_of = EEC
+	}
+	
+
+	provinces = {
+		798 871 3873 3909 3954 6817 6966 9896 13222 13223
+	}
+
+	local_supplies = 0.0 
+}

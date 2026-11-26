@@ -1,0 +1,317 @@
+add_namespace = sa_main_war
+add_namespace = sa_main_news
+add_namespace = sa_victory_check
+add_namespace = sa_victory
+add_namespace = sa_victory_news
+
+country_event = {
+    id = sa_main_war.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2037.9.1
+        has_global_flag = sa_polarization_done
+        NOT = { has_global_flag = sa_major_war_started }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = sa_major_war_started
+
+    	CUB = { 
+            set_major = yes
+    	}
+    	ECU = { 
+            set_major = yes
+    	}
+
+        ARG = { add_to_faction = PAR }
+        BRA = { add_to_faction = BOL }
+
+        sa_war_add_spirit = yes
+
+        BRA = {
+            declare_war_on = { target = ARG type = annex_everything }
+            declare_war_on = { target = CHL type = annex_everything }
+            declare_war_on = { target = PRU type = annex_everything }
+            declare_war_on = { target = ECU type = annex_everything }
+            declare_war_on = { target = COL type = annex_everything }
+            declare_war_on = { target = PAR type = annex_everything }
+        }
+        URG = {
+            declare_war_on = { target = ARG type = annex_everything }
+            declare_war_on = { target = CHL type = annex_everything }
+            declare_war_on = { target = PRU type = annex_everything }
+            declare_war_on = { target = ECU type = annex_everything }
+            declare_war_on = { target = COL type = annex_everything }
+            declare_war_on = { target = PAR type = annex_everything }
+        }
+        BOL = {
+            declare_war_on = { target = ARG type = annex_everything }
+            declare_war_on = { target = CHL type = annex_everything }
+            declare_war_on = { target = PRU type = annex_everything }
+            declare_war_on = { target = ECU type = annex_everything }
+            declare_war_on = { target = COL type = annex_everything }
+            declare_war_on = { target = PAR type = annex_everything }
+        }
+
+        every_country = {
+            country_event = { id = sa_main_news.1 }
+        }
+
+        BRA = {
+            country_event = { id = sa_victory_check.1 days = 1 }
+        }
+    }
+
+    option = { name = sa_main_war.1.a }
+}
+
+country_event = {
+    id = sa_main_news.1
+    title = sa_main_news.1.t
+    desc = sa_main_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = sa_main_news.1.a
+    }
+}
+
+country_event = {
+    id = sa_victory_check.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = {
+                tag = BRA
+                has_war_with = ARG
+
+                OR = {
+                    controls_province = 650
+                    URG = { controls_province = 650 }
+                    BOL = { controls_province = 650 }
+                    VEN = { controls_province = 650 }
+                }
+                OR = {
+                    controls_province = 2152
+                    URG = { controls_province = 2152 }
+                    BOL = { controls_province = 2152 }
+                    VEN = { controls_province = 2152 }
+                }
+                OR = {
+                    controls_province = 12364
+                    URG = { controls_province = 12364 }
+                    BOL = { controls_province = 12364 }
+                    VEN = { controls_province = 12364 }
+                }
+                OR = {
+                    controls_province = 12997
+                    URG = { controls_province = 12997 }
+                    BOL = { controls_province = 12997 }
+                    VEN = { controls_province = 12997 }
+                }
+                OR = {
+                    controls_province = 10747
+                    URG = { controls_province = 10747 }
+                    BOL = { controls_province = 10747 }
+                    VEN = { controls_province = 10747 }
+                }
+            }
+
+            sa_war_remove_spirit = yes
+
+            BRA = { white_peace = ARG }
+            BRA = { white_peace = CHL }
+            BRA = { white_peace = PRU }
+            BRA = { white_peace = ECU }
+            BRA = { white_peace = COL }
+            BRA = { white_peace = PAR }
+            URG = { white_peace = ARG }
+            URG = { white_peace = CHL }
+            URG = { white_peace = PRU }
+            URG = { white_peace = ECU }
+            URG = { white_peace = COL }
+            URG = { white_peace = PAR }
+            BOL = { white_peace = ARG }
+            BOL = { white_peace = CHL }
+            BOL = { white_peace = PRU }
+            BOL = { white_peace = ECU }
+            BOL = { white_peace = COL }
+            BOL = { white_peace = PAR }
+            CUB = { white_peace = ARG }
+            CUB = { white_peace = CHL }
+            CUB = { white_peace = PRU }
+            CUB = { white_peace = ECU }
+            CUB = { white_peace = COL }
+            CUB = { white_peace = PAR }
+
+            BRA = {
+                annex_country = { target = URG transfer_troops = no }
+                annex_country = { target = PAR transfer_troops = no }
+                annex_country = { target = ARG transfer_troops = no }
+                annex_country = { target = CHL transfer_troops = no }
+                annex_country = { target = BOL transfer_troops = no }
+                annex_country = { target = PRU transfer_troops = no }
+                annex_country = { target = ECU transfer_troops = no }
+                annex_country = { target = COL transfer_troops = no }
+                annex_country = { target = VEN transfer_troops = no }
+                annex_country = { target = GYA transfer_troops = no }
+                annex_country = { target = SUR transfer_troops = no }
+                set_cosmetic_tag = BRA_SOUTH_AMERICA
+            }
+
+            every_country = {
+                country_event = { id = sa_victory_news.1 }
+            }
+        }
+        else_if = {
+            limit = {
+                tag = BRA
+                has_war_with = ARG
+
+                OR = {
+                    ARG = { controls_province = 10513 }
+                    CHL = { controls_province = 10513 }
+                    PRU = { controls_province = 10513 }
+                    ECU = { controls_province = 10513 }
+                    COL = { controls_province = 10513 }
+                    PAR = { controls_province = 10513 }
+                }
+                OR = {
+                    ARG = { controls_province = 10980 }
+                    CHL = { controls_province = 10980 }
+                    PRU = { controls_province = 10980 }
+                    ECU = { controls_province = 10980 }
+                    COL = { controls_province = 10980 }
+                    PAR = { controls_province = 10980 }
+                }
+                OR = {
+                    ARG = { controls_province = 5230 }
+                    CHL = { controls_province = 5230 }
+                    PRU = { controls_province = 5230 }
+                    ECU = { controls_province = 5230 }
+                    COL = { controls_province = 5230 }
+                    PAR = { controls_province = 5230 }
+                }
+                OR = {
+                    ARG = { controls_province = 8113 }
+                    CHL = { controls_province = 8113 }
+                    PRU = { controls_province = 8113 }
+                    ECU = { controls_province = 8113 }
+                    COL = { controls_province = 8113 }
+                    PAR = { controls_province = 8113 }
+                }
+                OR = {
+                    ARG = { controls_province = 10362 }
+                    CHL = { controls_province = 10362 }
+                    PRU = { controls_province = 10362 }
+                    ECU = { controls_province = 10362 }
+                    COL = { controls_province = 10362 }
+                    PAR = { controls_province = 10362 }
+                }
+            }
+
+            sa_war_remove_spirit = yes
+
+            BRA = { white_peace = ARG }
+            BRA = { white_peace = CHL }
+            BRA = { white_peace = PRU }
+            BRA = { white_peace = ECU }
+            BRA = { white_peace = COL }
+            BRA = { white_peace = PAR }
+            URG = { white_peace = ARG }
+            URG = { white_peace = CHL }
+            URG = { white_peace = PRU }
+            URG = { white_peace = ECU }
+            URG = { white_peace = COL }
+            URG = { white_peace = PAR }
+            BOL = { white_peace = ARG }
+            BOL = { white_peace = CHL }
+            BOL = { white_peace = PRU }
+            BOL = { white_peace = ECU }
+            BOL = { white_peace = COL }
+            BOL = { white_peace = PAR }
+            CUB = { white_peace = ARG }
+            CUB = { white_peace = CHL }
+            CUB = { white_peace = PRU }
+            CUB = { white_peace = ECU }
+            CUB = { white_peace = COL }
+            CUB = { white_peace = PAR }
+
+            ARG = {
+                set_autonomy = { target = BRA autonomous_state = autonomy_puppet }
+                annex_country = { target = URG transfer_troops = no }
+		        set_cosmetic_tag = ARG_LA_PLATA
+            	add_state_core = 300
+            	add_state_core = 945
+            	add_state_core = 946
+            }
+            COL = {
+                set_autonomy = { target = VEN autonomous_state = autonomy_puppet }
+            }
+            PAR = {
+                set_autonomy = { target = BOL autonomous_state = autonomy_puppet }
+            }
+
+            BOL = {
+                688 = { transfer_state_to = PAR }
+                set_politics = {
+                    ruling_party = conservatism
+                    elections_allowed = no
+                }
+            }
+            BRA = {
+                set_politics = {
+                    ruling_party = social_liberalism
+                    elections_allowed = no
+                }
+            }
+            VEN = {
+                set_politics = {
+                    ruling_party = liberalism
+                    elections_allowed = no
+                }
+            }
+
+            CUB = { leave_faction = BRA }
+
+            every_country = {
+                country_event = { id = sa_victory.2 }
+            }
+        }
+        else_if = {
+            limit = {
+                tag = BRA
+                has_war_with = ARG
+            }
+            country_event = { id = sa_victory_check.1 days = 1 }
+        }
+    }
+}
+
+country_event = {
+    id = sa_victory.2
+    title = sa_victory.2.t
+    desc = sa_victory.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = sa_victory.2.a
+    }
+}
+
+country_event = {
+    id = sa_victory_news.1
+    title = sa_victory_news.1.t
+    desc = sa_victory_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = sa_victory_news.1.a
+    }
+}

@@ -1,0 +1,164 @@
+capital = 1062
+oob = KDZ_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 1
+	liberalism = 3
+	liberal_conservatism = 12
+	conservatism = 4
+	authoritarianism = 13
+	despotism = 48
+	fundamentalism = 3
+	ultra_statism = 0
+	fascism = 15
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "KDZ_leader_petro_poroshenko"
+	picture = "gfx/leaders/KDZ/portrait_petro_poroshenko.dds"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_oleksandr_syrskyi"
+	picture = "gfx/leaders/KDZ/portrait_oleksandr_syrskyi.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_volodymyr_ishenko"
+	picture = "gfx/leaders/KDZ/portrait_volodymyr_ishenko.dds"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_andriy_biletsky"
+	picture = "gfx/leaders/KDZ/portrait_andriy_biletsky.dds"
+	ideology = idg_ultranationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_anarchism"
+	picture = "gfx/leaders/KDZ/portrait_vasyl_kravets.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_communism"
+	picture = "gfx/leaders/KDZ/portrait_maksym_shevchuk.png"
+	ideology = idg_national_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_progressivism"
+	picture = "gfx/leaders/KDZ/portrait_andriy_rudenko.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_social_liberalism"
+	picture = "gfx/leaders/KDZ/portrait_petro_tkachenko.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_liberalism"
+	picture = "gfx/leaders/KDZ/portrait_oleksandr_kovalenko.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_conservatism"
+	picture = "gfx/leaders/KDZ/portrait_roman_melnyk.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_authoritarianism"
+	picture = "gfx/leaders/KDZ/portrait_stepan_moroz.png"
+	ideology = oligarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_fundamentalism"
+	picture = "gfx/leaders/KDZ/portrait_oleh_marchenko.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_fascism"
+	picture = "gfx/leaders/KDZ/portrait_dmytro_palamarchuk.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KDZ_leader_national_socialism"
+	picture = "gfx/leaders/KDZ/portrait_ihor_zinchenko.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+add_ideas = {
+    ukr_cw
+}
+
+set_convoys = 50

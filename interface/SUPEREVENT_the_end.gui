@@ -1,0 +1,72 @@
+guiTypes = {
+    containerWindowType = {
+        name = "superevent_the_end_window"
+        position = {x = -462 y = -300}
+        orientation = center
+        origo = center
+        fade_time = yes
+        moveable = no
+        fade_type = linear
+        click_to_front = no
+        clipping = no
+
+        background = {
+            name = "Background"
+            quadTextureSprite = "GFX_superevent_bg"
+        }
+
+        iconType ={
+            name ="pol_view_bg"
+            spriteType = "GFX_superevent_the_end"
+            position = { x = 20.5 y = 50 }
+            Orientation = "centre"
+        }  
+
+        instantTextBoxType = {
+            name = "speech_text"
+            position = { x = 615 y = 435}
+            orientation = "LOWER_RIGHT"
+            font = "hoi_36header"
+			maxWidth = 290
+			maxHeight = 36
+			vertical_alignment = center
+            text = "SE_THE_END_QUOTE"
+        }
+        instantTextBoxType = {
+            name = "speech_author"
+            position = { x = 680 y = 490}
+            orientation = "LOWER_RIGHT"
+            font = "hoi_36header"
+			maxWidth = 210
+			maxHeight = 36
+			vertical_alignment = center
+            format = right
+            text = "SE_THE_END_AUTHOR"
+        }
+        buttonType = {
+			name = "button_text_exit"
+			position = { x = 330 y = 530 }
+			quadTextureSprite = "GFX_button_261x34"
+            buttonText = "SE_THE_END_BUTTON"
+			buttonFont = "hoi_16mbs"
+			Orientation = "LOWER_RIGHT"
+		}
+
+        iconType ={
+            name ="title_event"
+            spriteType = "GFX_superevent_title"
+            position = { x = 110 y = -30 }
+            Orientation = "centre"
+        } 
+        instantTextBoxType = {
+            name = "title_event_text"
+            position = { x = 430 y = -5 }
+            orientation = "LOWER_RIGHT"
+            font = "hoi_16mbs"
+			maxWidth = 440
+			maxHeight = 36
+			vertical_alignment = center
+            text = "SE_THE_END_TITLE"
+        }
+    }
+}

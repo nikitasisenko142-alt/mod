@@ -1,0 +1,33 @@
+
+state = {
+	id = 834
+	name = "STATE_834"
+	manpower = 411310
+	
+	state_category = rural
+
+	history = {
+		owner = PMR
+		victory_points = {
+			13384 1 
+		}
+		buildings = {
+		
+			infrastructure = 2
+			
+		}
+		add_core_of = PMR
+		add_claim_by = MOL
+		9999.1.1 = {
+			buildings = {
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces = {
+		13382 13383 13384 13385
+	}
+
+	local_supplies = 6.0 
+}

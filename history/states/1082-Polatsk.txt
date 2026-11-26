@@ -1,0 +1,19 @@
+state = {
+	id = 1082
+	name = "STATE_1082"
+	manpower = 266711
+	state_category = rural
+	history = {
+		owner = BLA
+		add_core_of = BLA
+		victory_points = { 6249 1 }
+		add_claim_by = BLR
+		add_claim_by = BPR
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 2
+		}
+	}
+	provinces = { 323 3219 6249 6326 9323 }
+}

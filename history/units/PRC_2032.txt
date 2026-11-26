@@ -1,0 +1,196 @@
+division_template = {
+	name = "Zhòngxíng Hecheng Lv"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		motorized_artillery = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Zhōngxíng Hecheng Lv"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Qīngxíng Hecheng Lv"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Liǎngqī Hecheng Lv"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Kōngjiàng Lv"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = { name = "1st Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.55 }
+	division = { name = "2nd Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.55 }
+	division = { name = "3rd Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.55 }
+	division = { name = "4th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "5th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "6th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "7th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "8th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "9th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "10th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "11th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "12th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "13th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "14th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "15th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "16th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "17th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "18th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "19th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "20th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "21st Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "22nd Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "23rd Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "24th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "25th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "26th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "27th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "28th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "29th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "30th Zhòngxíng Hecheng Lv" location = 9843 division_template = "Zhòngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+
+	division = { name = "31st Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "32nd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "33rd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "34th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "35th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "36th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "37th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "38th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "39th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "40th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "41st Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "42nd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "43rd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "44th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "45th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "46th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "47th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "48th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "49th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "50th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "51st Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "52nd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "53rd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "54th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "55th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "56th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "57th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "58th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "59th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "60th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "61st Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "62nd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "63rd Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "64th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "65th Zhōngxíng Hecheng Lv" location = 9843 division_template = "Zhōngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+
+	division = { name = "66th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "67th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "68th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "69th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "70th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "71st Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "72nd Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "73rd Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "74th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "75th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "76th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "77th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "78th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "79th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "80th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "81st Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "82nd Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "83rd Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "84th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "85th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "86th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "87th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "88th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "89th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+	division = { name = "90th Qīngxíng Hecheng Lv" location = 9843 division_template = "Qīngxíng Hecheng Lv" start_equipment_factor = 0.85 start_experience_factor = 0.35 }
+
+	division = { name = "91st Liǎngqī Hecheng Lv" location = 9843 division_template = "Liǎngqī Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.60 }
+	division = { name = "92nd Liǎngqī Hecheng Lv" location = 9843 division_template = "Liǎngqī Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.60 }
+	division = { name = "93rd Liǎngqī Hecheng Lv" location = 9843 division_template = "Liǎngqī Hecheng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.55 }
+	division = { name = "94th Liǎngqī Hecheng Lv" location = 9843 division_template = "Liǎngqī Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.55 }
+	division = { name = "95th Liǎngqī Hecheng Lv" location = 9843 division_template = "Liǎngqī Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.50 }
+	division = { name = "96th Liǎngqī Hecheng Lv" location = 9843 division_template = "Liǎngqī Hecheng Lv" start_equipment_factor = 0.95 start_experience_factor = 0.50 }
+
+	division = { name = "97th Kōngjiàng Lv" location = 9843 division_template = "Kōngjiàng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.60 }
+	division = { name = "98th Kōngjiàng Lv" location = 9843 division_template = "Kōngjiàng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.60 }
+	division = { name = "99th Kōngjiàng Lv" location = 9843 division_template = "Kōngjiàng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.55 }
+	division = { name = "100th Kōngjiàng Lv" location = 9843 division_template = "Kōngjiàng Lv" start_equipment_factor = 1.0 start_experience_factor = 0.55 }
+}

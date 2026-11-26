@@ -1,0 +1,204 @@
+division_template = {
+	name = "Armoured Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Mechanized Infantry Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Motorized Infantry Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Special Operations Command"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Reserve Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Brigade 'Darwin'"
+		location = 7859
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2nd Amphibious Task Force 'Townsville'"
+		location = 7859
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "3rd Brigade 'Townsville'"
+		location = 7859
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "6th CS&ISTAR Brigade 'Sydney'"
+		location = 7859
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "7th Brigade 'Brisbane'"
+		location = 7859
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "16th Aviation Support Brigade"
+		location = 7859
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "17th Sustainment Brigade 'Sydney'"
+		location = 7859
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Special Operations Command 'SASR'"
+		location = 7859
+		division_template = "Special Operations Command"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.7
+	}
+
+	division = {
+		name = "Regional Force Surveillance Group 'NORFORCE'"
+		location = 7859
+		division_template = "Special Operations Command"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "4th Brigade 'Victoria'"
+		location = 7859
+		division_template = "Reserve Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "5th Brigade 'New South Wales'"
+		location = 7859
+		division_template = "Reserve Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "8th Brigade 'Training Support'"
+		location = 7859
+		division_template = "Reserve Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "9th Brigade 'South Australia'"
+		location = 7859
+		division_template = "Reserve Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "11th Brigade 'Queensland'"
+		location = 7859
+		division_template = "Reserve Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "13th Brigade 'Western Australia'"
+		location = 7859
+		division_template = "Reserve Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.3
+	}
+}

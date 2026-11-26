@@ -1,0 +1,42 @@
+spriteTypes = {
+	spriteType = {
+		name = "URA_greenist_power_in_our_hands"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_power_in_our_hands.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_oust_the_police"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_oust_the_police.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_conspire_with_elites"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_conspire_with_elites.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_recruit_the_guards"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_recruit_the_guards.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_expand_territorial_defence"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_expand_territorial_defence.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_work_with_society"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_work_with_society.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_negotiate_with_feduleev"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_negotiate_with_feduleev.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_bribe_the_officials"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_bribe_the_officials.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_hands_untied"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_hands_untied.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_turn_in_the_right_direction"
+		texturefile = "gfx/interface/goals/URA_greenist_transition/URA_greenist_turn_in_the_right_direction.dds"
+	}
+}

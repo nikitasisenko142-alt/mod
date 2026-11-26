@@ -1,0 +1,29 @@
+focus_tree = {
+	id = chn_secret_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = CHN
+		}
+	 }
+	 continuous_focus_position = {
+		x = 999999
+		y = 999999
+	 }
+	 focus = {
+		id = CHN_paleosoi
+		icon = CHN_paleosoi
+		cost = 6
+		x = 2028
+		y = 2028
+
+		available = {
+			always = no
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = paleosoi_start_involution
+		 }
+	 }
+}

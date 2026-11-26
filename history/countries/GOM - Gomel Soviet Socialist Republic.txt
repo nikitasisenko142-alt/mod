@@ -1,0 +1,166 @@
+capital = 241
+oob = GOM_2032
+
+set_politics = {
+	ruling_party = communism
+	last_election = "2030.1.26"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 4
+	communism = 63
+	socialism = 17
+	progressivism = 3
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 5
+	despotism = 6
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 2
+	national_socialism = 0
+}
+
+add_manpower = 60000
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "GOM_leader_vadzim_kavaliou"
+	picture = "gfx/leaders/GOM/portrait_vadzim_kavaliou.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_yakub_kovalevich"
+	picture = "gfx/leaders/GOM/portrait_yakub_kovalevich.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_yakub_kovalevich"
+	picture = "gfx/leaders/GOM/portrait_yakub_kovalevich.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_vadzim_kavaliou"
+	picture = "gfx/leaders/GOM/portrait_vadzim_kavaliou.png"
+	ideology = idg_national_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_anarchism"
+	picture = "gfx/leaders/GOM/portrait_viktor_kirillov.png"
+	ideology = anarchism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_progressivism"
+	picture = "gfx/leaders/GOM/portrait_boris_zhukovsky.png"
+	ideology = populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_social_liberalism"
+	picture = "gfx/leaders/GOM/portrait_sergey_sokolov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_liberalism"
+	picture = "gfx/leaders/GOM/portrait_oleg_maslov.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_liberal_conservatism"
+	picture = "gfx/leaders/GOM/portrait_mikhail_gromov.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_conservatism"
+	picture = "gfx/leaders/GOM/portrait_dmitry_voronov.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_authoritarianism"
+	picture = "gfx/leaders/GOM/portrait_igor_safonov.png"
+	ideology = idg_putinism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_fundamentalism"
+	picture = "gfx/leaders/GOM/portrait_aleksandr_rybakov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_fascism"
+	picture = "gfx/leaders/GOM/portrait_konstantin_tikhonov.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "GOM_leader_national_socialism"
+	picture = "gfx/leaders/GOM/portrait_pavel_orlov.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+add_ideas = {
+    blr_cw
+}
+
+set_convoys = 50

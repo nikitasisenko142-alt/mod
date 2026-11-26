@@ -1,0 +1,42 @@
+﻿l_english:
+
+ URA_industry_recovery: "Industrial Recovery"
+ URA_industry_recovery_desc: "The first steps toward the revival of Ural industry have been taken. Workers are returning to the factories, and production lines are spinning up once more. There is still a long road ahead, but the momentum has begun."
+
+ URA_industry_recovery_2: "Industrial Recovery"
+ URA_industry_recovery_2_desc: "The Uralmash plant is back in service. The old workshops are filled once more with the hum of machinery and the scent of metal. The region's production capacities are beginning to reach pre-war levels."
+
+ URA_industry_recovery_3: "Restored Industry"
+ URA_industry_recovery_3_desc: "Uralmash and the Uralvagon plant are operating at full capacity. The Urals are once again becoming the nation's industrial heart—armor, machinery, and steel flow to meet the needs of the state."
+
+ URA_law_enforcement: "Strengthening Law and Order"
+ URA_law_enforcement_desc: "The state is tightening its grip on the streets and institutions. Law enforcement agencies receive additional powers. Order is being restored, but bureaucracy grinds every decision to a halt."
+
+ URA_clean_state: "Apparatus of Suppression"
+ URA_clean_state_desc: "Purges within the state apparatus are yielding results. Corrupt officials have been removed, and procedures have become more transparent. Citizens are beginning to trust the authorities—for the first time in long years."
+
+ URA_shadow_network: "Shadow Network"
+ URA_shadow_network_desc: "Criminal structures are embedded into the state mechanism. Information flows through the necessary channels, and the right people end up in the right places. Efficient—as long as no one finds out."
+
+ URA_mass_poverty: "Widespread Poverty"
+ URA_mass_poverty_desc: "Social stratification in our state is visible to the naked eye. The majority of the population is drowning in credits and loans, resorting to robbery and crime. A common person has almost no chance of achieving a decent life through lawful means."
+
+ URA_guardians_of_independence: "Guardians of Ural Independence"
+ URA_guardians_of_independence_desc: "Our youth are actively striving to join the ranks of the 'Guardians of Ural Independence,' refusing to tolerate the decay of their homeland. The organization is gaining momentum—we sponsor it and channel the energy of these people in the right direction."
+
+ URA_active_authoritarianism: "Active Authoritarianism"
+ URA_active_authoritarianism_desc: "Political struggle and the right to choose exist in name alone. Opposition of any stripe risks ending up behind bars, or worse. The population has no right to assembly, strike, or protest—but the state enjoys absolute control."
+
+ URA_crumbling_industry: "Crumbling Industry"
+ URA_crumbling_industry_desc: "Our industry is being aggressively sold off to third parties, and the funds allocated for its development vanish without a trace. The Urals were once renowned as an industrial region—but it seems it will soon lose this status."
+
+ URA_battle_ready: "Reformed Army"
+ URA_battle_ready_desc: "Long months of reforms and exercises have yielded results. The army of the Urals has journeyed from a scattering of disconnected units to a combat-ready force. The commanders know their business, and the soldiers know their leaders. The time has come."
+ 
+ URA_army_reform:0 "Problems in Army"
+ 
+ URA_army_reform_army_attack_factor:0 "Army Attack"
+ URA_army_reform_army_defence_factor:0 "Army Defense"
+ URA_army_reform_army_org_factor:0 "Army Organization"
+ URA_army_reform_breakthrough_factor:0 "Breakthrough"
+ URA_army_reform_army_morale_factor:0 "Army Morale"

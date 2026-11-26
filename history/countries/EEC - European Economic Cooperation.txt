@@ -1,0 +1,250 @@
+capital = 1061
+oob = EEC_2032
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2034.1.1"
+	election_frequency = 12
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 6
+	communism = 1
+	socialism = 2
+	progressivism = 5
+	social_liberalism = 7
+	liberalism = 59
+	liberal_conservatism = 9
+	conservatism = 4
+	authoritarianism = 3
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 1
+	fascism = 3
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+
+create_country_leader = {
+	name = "EEC_leader_oskar_helsegen"
+	picture = "gfx/leaders/EEC/portrait_oskar_helsegen.png"
+	ideology = idg_corporatocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_supreme_council"
+	picture = "gfx/leaders/EEC/portrait_supreme_council.png"
+	ideology = idg_anarcho_capitalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_sahra_wagenknecht"
+	picture = "gfx/leaders/EEC/portrait_sahra_wagenknecht.dds"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_giorgia_meloni"
+	picture = "gfx/leaders/EEC/portrait_giorgia_meloni.dds"
+	ideology = idg_corporativism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_communism"
+	picture = "gfx/leaders/EEC/portrait_walther_wagner.png"
+	ideology = marxism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_progressivism"
+	picture = "gfx/leaders/EEC/portrait_lukas_lindner.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_social_liberalism"
+	picture = "gfx/leaders/EEC/portrait_emil_albrecht.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_liberal_conservatism"
+	picture = "gfx/leaders/EEC/portrait_gerhard_kessler.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_conservatism"
+	picture = "gfx/leaders/EEC/portrait_konrad_brandt.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_authoritarianism"
+	picture = "gfx/leaders/EEC/portrait_dieter_schreiber.png"
+	ideology = idg_technocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_despotism"
+	picture = "gfx/leaders/EEC/portrait_otto_falk.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_fundamentalism"
+	picture = "gfx/leaders/EEC/portrait_matthias_zimmer.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_ultranationalism"
+	picture = "gfx/leaders/EEC/portrait_stefan_hartmann.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "EEC_leader_national_socialism"
+	picture = "gfx/leaders/EEC/portrait_hans_kruger.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+2032.1.1 = {
+    create_faction = "EEC_faction"
+}
+
+add_ideas = {
+    eurobank
+    euroarmy
+    free_trade
+}
+
+recruit_character = EEC_jean_dupont
+recruit_character = EEC_pierre_martin
+recruit_character = EEC_luc_bernard
+recruit_character = EEC_marcel_thomas
+recruit_character = EEC_francois_richard
+recruit_character = EEC_louis_petit
+recruit_character = EEC_alain_robert
+recruit_character = EEC_michel_dubois
+recruit_character = EEC_rene_moreau
+recruit_character = EEC_claude_laurent
+recruit_character = EEC_henri_simon
+recruit_character = EEC_jacques_michel
+recruit_character = EEC_thierry_lefevre
+recruit_character = EEC_paul_leroy
+recruit_character = EEC_charles_roux
+recruit_character = EEC_guy_david
+
+create_equipment_variant = {
+    name = "Leopard 2"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_equipment_variant = {
+	name = "Eurofighter Typhoon"
+	type = small_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = empty
+		fixed_auxiliary_weapon_slot_2 = empty
+		engine_slot = engine_1_1x
+		special_slot_1 = non_strategic_materials_small
+	}
+}
+create_equipment_variant = {
+	name = "Panavia Tornado"
+	type = medium_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		fixed_auxiliary_weapon_slot_1 = empty
+		turret_weapon_slot_1 = lmg_defense_turret
+		engine_slot = engine_1_2x
+		special_slot_1 = non_strategic_materials_medium
+	}
+}
+create_equipment_variant = {
+	name = "Airbus A330 MRTT Phenix"
+	type = large_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = large_bomb_bay
+		turret_weapon_slot_1 = lmg_defense_turret_2x
+		turret_weapon_slot_2 = lmg_defense_turret_2x
+		engine_slot = engine_1_4x
+		special_slot_1 = non_strategic_materials_large
+	}
+}
+
+set_convoys = 500
+
+set_research_slots = 4

@@ -1,0 +1,16 @@
+﻿l_english:
+
+ URA_protest_category:0 "Resolving the Protests"
+ URA_protest_category_desc:0 "The streets are gripped by unrest. We must take decisive measures to restore law and order before the situation spirals completely out of control."
+
+ URA_protest_timer:0 "An Impending Catastrophe..."
+ URA_protest_timer_desc:0 "The protest movement is gaining momentum. If we do not find a way to resolve this crisis soon, state institutions will be completely paralyzed."
+
+ URA_protest_suppress_rallies:0 "Suppress Illegal Rallies"
+ URA_protest_suppress_rallies_desc:0 "Utilizing administrative resources to ban unauthorized assemblies will help break the wave of protest and restore stability."
+
+ URA_protest_deploy_police:0 "Deploy Additional Police Forces"
+ URA_protest_deploy_police_desc:0 "Reinforcing patrols and mobilizing law enforcement reserves will help regain control of the streets, though it will require drawing upon valuable human resources."
+
+ URA_protest_media_control:0 "Impose Media Control"
+ URA_protest_media_control_desc:0 "Restricting coverage of the unrest and disrupting the coordination of protesters through the press will dampen the overall fervor in society."

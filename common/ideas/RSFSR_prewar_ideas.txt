@@ -1,0 +1,49 @@
+ideas = {
+
+	country = {
+
+		RSFSR_planned_economy = {
+			picture = RSFSR_planned_economy
+
+			allowed = { always = no }
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+
+		RSFSR_soviet_army = {
+			picture = RSFSR_soviet_army
+
+			allowed = { always = no }
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.10
+				army_org_factor = 0.05
+			}
+
+			on_add = {
+				army_experience = 10
+			}
+		}
+
+		RSFSR_international_brigades = {
+			picture = RSFSR_international_brigades
+
+			allowed = { always = no }
+			removal_cost = -1
+
+			modifier = {
+				land_reinforce_rate = 0.15
+				army_attack_factor = 0.05
+				send_volunteer_size = 5
+			}
+		}
+
+	}
+
+}

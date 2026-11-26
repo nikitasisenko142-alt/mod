@@ -1,0 +1,23 @@
+state = {
+	id = 1056
+	name = "STATE_1056" 
+	manpower = 233002
+	
+	state_category = rural
+	resources={
+		steel = 2
+	}
+
+	history = {
+
+		owner = TAJ
+		add_core_of = TAJ
+		
+	}
+
+	provinces = {
+		8027 10417 12805
+	}
+
+	local_supplies = 0.0 
+}

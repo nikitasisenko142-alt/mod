@@ -1,0 +1,44 @@
+state = {
+	id = 1118
+	name = "STATE_1118"
+	manpower = 11345261
+	state_category = town
+	history = {
+		owner = STX
+		add_core_of = STX
+		buildings = {
+			industrial_complex = 5
+			arms_factory = 2
+			infrastructure = 3
+		}
+		victory_points = { 10337 10 }
+		add_claim_by = LGS
+		add_claim_by = USA
+	}
+	provinces = {
+		805
+		1500
+		4577
+		5001
+		5022
+		6968
+		7628
+		9829
+		10337
+		10504
+		10778
+		10861
+		12341
+		12410
+		12486
+		13633
+		13634
+		13639
+		13640
+	}
+	resources = {
+		oil = 98
+		aluminium = 15
+		coal = 3
+	}
+}

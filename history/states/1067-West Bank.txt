@@ -1,0 +1,35 @@
+state = {
+	id = 1067
+	name = "STATE_1067" 
+	manpower = 3310554
+
+	resources = {
+		aluminium = 1
+	}
+	
+	state_category = rural
+
+	history = {
+
+		owner = ISR
+		add_core_of = PAL
+
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13406 3 # Ramallah
+		}
+		victory_points = {
+			13404 2 # Hebron
+		}
+
+	
+	}
+
+	provinces = {
+		13404 13405 13406 13407 7107 13403
+	}
+
+	local_supplies = 0.0 
+}

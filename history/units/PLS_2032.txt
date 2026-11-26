@@ -1,0 +1,46 @@
+division_template = {
+	name = "Zapadnopoles'kaya Yeger'skaya Brigada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Druzina Samooborony Yotvingii"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Zapadnopoles'kaya Brigada 'Pinsk'"
+		location = 3392
+		division_template = "Zapadnopoles'kaya Yeger'skaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2-ya Zapadnopoles'kaya Brigada 'Yatvingiya'"
+		location = 3392
+		division_template = "Zapadnopoles'kaya Yeger'skaya Brigada"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.45
+	}
+}

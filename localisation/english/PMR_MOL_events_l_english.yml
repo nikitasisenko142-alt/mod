@@ -1,0 +1,36 @@
+﻿l_english:
+
+ pmr_chain.1.t:0 "The Fate of Transnistria"
+ pmr_chain.1.d:0 "The political situation in the unrecognized republic is heating up. Amid global instability, old governance mechanisms are failing, and the economic crisis threatens an internal explosion. Under these conditions, the civilian government in Tiraspol is attempting to maintain the status quo by maneuvering between external threats. However, another plan is brewing in the shadows. The command of the Operational Group of Russian Forces (OGRF), led by Dmitry Zelenkov and weary of political indecisiveness, is ready to take matters into its own hands. The peacekeepers declare that only a harsh military dictatorship can guarantee the republic's survival."
+ pmr_chain.1.a:0 "We will maintain civilian rule and our current course."
+ pmr_chain.1.b:0 "Zelenkov takes control."
+
+ pmr_chain.2.t:0 "Tension on the Dniester"
+ pmr_chain.2.d:0 "The situation along the Dniester demarcation line is rapidly deteriorating. Both sides are massing forces, and diplomatic channels are practically frozen. Intelligence reports suggest potential provocations. At this critical juncture, the republic's leadership must determine its next strategy: attempt to defuse the situation, prepare for an inevitable strike from Chișinău, or launch a preemptive strike themselves, provided those at the helm are ready for radical measures."
+ pmr_chain.2.a:0 "We must do everything to preserve the peace."
+ pmr_chain.2.b:0 "It seems Chișinău is preparing for an offensive..."
+ pmr_chain.2.c:0 "Zelenkov's forces are ready. We will strike first!"
+
+ pmr_chain.3.t:0 "Resolution of the Transnistrian Question"
+ pmr_chain.3.d:0 "Years of diplomatic deadlocks and a frozen conflict have come to an end. The government of Moldova has made a historic decision: the country's territorial integrity must be restored by any means necessary. The armed forces have received orders to launch a large-scale operation to cross the Dniester and neutralize separatist formations. The time for talk has passed; now the guns speak."
+ pmr_chain.3.a:0 "Launch the operation to restore constitutional order!"
+
+ pmr_chain.4.t:0 "The New Moldavian Republic"
+ pmr_chain.4.d:0 "The unthinkable has happened. The armed forces of Moldova have been routed, and Chișinău has been brought under the control of Dmitry Zelenkov's units. What began as an unrecognized enclave is now dictating its will to the entire country. The old Moldovan state has been dismantled. On its ruins, the military administration in Tiraspol proclaims the creation of a renewed Moldavian Republic—a rigidly centralized state entirely controlled by former Russian peacekeepers."
+ pmr_chain.4.a:0 "Long live the new state!"
+
+ pmr_chain.10.t:0 "Military Coup in Tiraspol"
+ pmr_chain.10.d:0 "Global news agencies report a bloodless yet swift military coup in the unrecognized Pridnestrovian Moldavian Republic. The former Operational Group of Russian Forces, under the command of Dmitry Zelenkov, has ousted the civilian government and established direct military rule in Tiraspol. The new junta claims this step was driven by the 'need to ensure national security.' Neighboring states express extreme concern over the militarization of the region."
+ pmr_chain.10.a:0 "Russian peacekeepers have taken power into their own hands."
+
+ pmr_chain.11.t:0 "New Armed Conflict in Transnistria"
+ pmr_chain.11.d:0 "The frozen conflict in Eastern Europe has entered a hot phase once again. The armed forces of Moldova have launched a full-scale military offensive into the territory of unrecognized Transnistria. Chișinău has officially announced the start of a 'counter-terrorist operation to restore territorial integrity.' Heavy fighting is underway across the entire line of contact, while the international community calls on both sides for an immediate ceasefire."
+ pmr_chain.11.a:0 "The old conflict has flared up with renewed vigor."
+
+ pmr_chain.12.t:0 "Transnistrian Invasion of Moldova"
+ pmr_chain.12.d:0 "Europe is shaken by a sudden escalation: Transnistrian paramilitary formations, led by Dmitry Zelenkov's military junta, have crossed the demarcation line and launched a massive invasion of Moldova. Utilizing accumulated arsenals, the former Russian peacekeepers are rapidly advancing deep into sovereign territory, threatening the very existence of the Moldovan state. The Moldovan army attempts to organize a defense, while panic mounts in Chișinău."
+ pmr_chain.12.a:0 "Tiraspol has crossed the Rubicon."
+
+ pmr_chain.13.t:0 "Proclamation of the Moldavian Republic"
+ pmr_chain.13.d:0 "The Republic of Moldova has effectively ceased to exist. Troops of the Transnistrian military junta, commanded by Dmitry Zelenkov, have fought their way into Chișinău, breaking the final pockets of resistance from the Moldovan army. The government has been deposed, and new flags have been raised over the capital. Tiraspol has announced the full integration of the conquered territories and the proclamation of a new, united Moldavian Republic."
+ pmr_chain.13.a:0 "Moldova has fallen."

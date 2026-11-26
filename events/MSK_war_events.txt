@@ -1,0 +1,18 @@
+add_namespace = msk_war
+
+country_event = {
+	id = msk_war.1
+	title = msk_war.1.t
+	desc = msk_war.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = msk_war.1.a
+                add_ideas = RSFSR_treacherous_attack
+                add_ideas = decommunization
+		add_war_support = 0.10
+		add_stability = -0.05
+		add_political_power = 50
+	}
+}

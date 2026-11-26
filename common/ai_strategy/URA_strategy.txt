@@ -1,0 +1,104 @@
+URA_combat_aggressive = {
+    allowed = { original_tag = URA }
+    enable = { always = yes }
+
+    ai_strategy = {
+        type = front_unit_request
+        tag = MSK
+        value = 100
+    }
+
+    ai_strategy = {
+        type = front_unit_request
+        tag = SIB
+        value = 100
+    }
+
+    ai_strategy = {
+        type = front_unit_request
+        tag = FER
+        value = 100
+    }
+
+    ai_strategy = {
+        type = front_unit_request
+        tag = KAZ
+        value = 100
+    }
+
+    ai_strategy = {
+        type = front_unit_request
+        state = 219
+        value = 300
+    }
+
+    ai_strategy = {
+        type = garrison
+        value = -100
+    }
+
+    ai_strategy = {
+        type = front_control
+        country_trigger = { original_tag = MSK }
+        ratio = 0.1
+        ordertype = front
+        execution_type = rush
+    }
+
+    ai_strategy = {
+        type = front_control
+        country_trigger = { original_tag = SIB }
+        ratio = 0.1
+        ordertype = front
+        execution_type = rush
+    }
+
+    ai_strategy = {
+        type = front_control
+        country_trigger = { original_tag = FER }
+        ratio = 0.1
+        ordertype = front
+        execution_type = rush
+    }
+
+    ai_strategy = {
+        type = front_control
+        country_trigger = { original_tag = KAZ }
+        ratio = 0.1
+        ordertype = front
+        execution_type = rush
+    }
+
+    ai_strategy = {
+        type = front_control
+        state = 219
+        priority = 10
+        ratio = 0.05
+        ordertype = front
+        execution_type = rush
+        manual_attack = yes
+    }
+
+    ai_strategy = {
+        type = front_armor_score
+        id = MSK
+        value = 200
+    }
+
+    ai_strategy = {
+        type = force_concentration_factor
+        value = 40
+    }
+
+    ai_strategy = {
+        type = force_concentration_target_weight
+        state = 219
+        value = 150
+    }
+
+    ai_strategy = {
+        type = force_concentration_front_factor
+        state = 219
+        value = 100
+    }
+}

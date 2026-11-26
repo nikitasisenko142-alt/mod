@@ -1,0 +1,158 @@
+capital = 520
+
+set_politics = {
+	ruling_party = ultra_statism
+	last_election = "2030.1.26"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 4
+	authoritarianism = 10
+	despotism = 22
+	fundamentalism = 2
+	ultra_statism = 47
+	fascism = 11
+	national_socialism = 4
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "ADF_leader_malcolm_kennedy"
+	picture = "gfx/leaders/ADF/portrait_malcolm_kennedy.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_malcolm_kennedy"
+	picture = "gfx/leaders/ADF/portrait_malcolm_kennedy.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_malcolm_kennedy"
+	picture = "gfx/leaders/ADF/portrait_malcolm_kennedy.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_malcolm_kennedy"
+	picture = "gfx/leaders/ADF/portrait_malcolm_kennedy.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_anarchism"
+	picture = "gfx/leaders/ADF/portrait_thomas_hale.png"
+	ideology = idg_anarcho_capitalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_socialism"
+	picture = "gfx/leaders/ADF/portrait_nathan_pearson.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_progressivism"
+	picture = "gfx/leaders/ADF/portrait_walter_calloway.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_social_liberalism"
+	picture = "gfx/leaders/ADF/portrait_henry_radcliffe.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_liberalism"
+	picture = "gfx/leaders/ADF/portrait_arthur_holloway.png"
+	ideology = idg_libertarianism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_conservatism"
+	picture = "gfx/leaders/ADF/portrait_raymond_ashford.png"
+	ideology = idg_neoconservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_authoritarianism"
+	picture = "gfx/leaders/ADF/portrait_gordon_whitfield.png"
+	ideology = idg_technocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_fundamentalism"
+	picture = "gfx/leaders/ADF/portrait_marcus_maddox.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_fascism"
+	picture = "gfx/leaders/ADF/portrait_james_sterling.png"
+	ideology = idg_corporativism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ADF_leader_national_socialism"
+	picture = "gfx/leaders/ADF/portrait_samuel_carrington.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+set_convoys = 50

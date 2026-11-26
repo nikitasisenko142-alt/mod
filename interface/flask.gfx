@@ -1,0 +1,39 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_flask_outline"
+		texturefile = "gfx/interface/flask/flask_outline.dds"
+	}
+	spriteType = {
+		name = "GFX_flask_cell_power"
+		texturefile = "gfx/interface/flask/cell_power.dds"
+	}
+	spriteType = {
+		name = "GFX_flask_cell_bureau"
+		texturefile = "gfx/interface/flask/cell_bureau.dds"
+	}
+	spriteType = {
+		name = "GFX_flask_cell_oligarch"
+		texturefile = "gfx/interface/flask/cell_oligarch.dds"
+	}
+	spriteType = {
+		name = "GFX_flask_level_off"
+		texturefile = "gfx/interface/flask/level_off.dds"
+	}
+	spriteType = {
+		name = "GFX_flask_level_on"
+		texturefile = "gfx/interface/flask/level_on.dds"
+	}
+	spriteType = {
+		name = "GFX_flask_btn"
+		texturefile = "gfx/interface/flask/btn_debug.dds"
+	}
+
+
+
+
+	spriteType = { name = "GFX_ural_map" texturefile = "gfx/interface/ural/ural_map.dds" }
+    spriteType = { name = "GFX_ural_status_strip" texturefile = "gfx/interface/ural/ural_status_strip.dds" noOfFrames = 5 }
+    spriteType = { name = "GFX_ural_btn_good" texturefile = "gfx/interface/ural/btn_good.dds" }
+    spriteType = { name = "GFX_ural_btn_neutral" texturefile = "gfx/interface/ural/btn_neutral.dds" }
+    spriteType = { name = "GFX_ural_btn_bad" texturefile = "gfx/interface/ural/btn_bad.dds" }
+}

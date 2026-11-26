@@ -1,0 +1,34 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_RSFSR_collectivize_agriculture_icon"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_collectivize_agriculture_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_RSFSR_comintern_propaganda_icon"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_comintern_propaganda_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_RSFSR_five_year_plan_icon"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_five_year_plan_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_RSFSR_mobilize_heavy_industry"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_mobilize_heavy_industry.dds"
+    }
+     spriteType = {
+        name = "GFX_RSFSR_political_commissars_icon"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_political_commissars_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_RSFSR_purge_reactionaries_icon"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_purge_reactionaries_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_RSFSR_workers_militia_icon"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_workers_militia_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_RSFSR_static_category_icon"
+        texturefile = "gfx/interface/decisions/RSFSR/RSFSR_static_category_icon.dds"
+    }
+}

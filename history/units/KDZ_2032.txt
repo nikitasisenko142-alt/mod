@@ -1,0 +1,141 @@
+division_template = {
+	name = "Mekhanizovana Brigada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Shturmova Brigada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada TrO" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "72-ya Okrema Mekhanizovana Brigada"
+		location = 504
+		division_template = "Mekhanizovana Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Okrema Presidential Brigada"
+		location = 504
+		division_template = "Mekhanizovana Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "101-ya Okrema Brigada Okhorony GSh"
+		location = 504
+		division_template = "Mekhanizovana Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "12-ya Brigada Specialnogo Priznacheniya 'Azov'"
+		location = 504
+		division_template = "Shturmova Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "3-ya Okrema Shturmova Brigada"
+		location = 504
+		division_template = "Shturmova Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "112-ya Okrema Brigada TrO"
+		location = 504
+		division_template = "Brigada TrO"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "114-ya Okrema Brigada TrO"
+		location = 504
+		division_template = "Brigada TrO"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "117-ya Okrema Brigada TrO"
+		location = 504
+		division_template = "Brigada TrO"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "119-ya Okrema Brigada TrO"
+		location = 504
+		division_template = "Brigada TrO"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "120-ya Okrema Brigada TrO"
+		location = 504
+		division_template = "Brigada TrO"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "122-ya Okrema Brigada TrO"
+		location = 504
+		division_template = "Brigada TrO"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "124-ya Okrema Brigada TrO"
+		location = 504
+		division_template = "Brigada TrO"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+}

@@ -1,0 +1,29 @@
+state = {
+	id = 1095
+	name = "STATE_1095"
+	manpower = 1453893
+	state_category = town
+	history = {
+		owner = NVR
+		add_core_of = NVR
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			9461 = {
+				bunker = 3
+
+			}
+			13447 = {
+				bunker = 4
+
+			}
+			6505 = {
+				bunker = 4
+
+			}
+		}
+		victory_points = { 9461 15 }
+	}
+	provinces = { 6505 9446 9461 13447 }
+}

@@ -1,0 +1,21 @@
+DIPLOMACY_GENERATE_WARGOAL_ENABLE_TRIGGER = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = allow_diplomacy_flag }
+			has_game_rule = {
+				rule = allow_wargoals
+				option = FOCUSES_ONLY
+			}
+		}
+		custom_trigger_tooltip = {
+			tooltip = RULE_WARGOALS_BLOCKED_TT
+			always = no
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = allow_diplomacy_flag
+		}
+		always = yes
+	}
+}

@@ -1,0 +1,22 @@
+state={
+	id=704
+	name="STATE_704"
+	manpower=3106	
+	state_category = tiny_island
+	
+	history= {
+		owner = EEC
+		buildings = {
+			infrastructure = 1
+			13016 = {
+				naval_base = 1
+			}
+		}
+	}
+	
+	provinces={
+		13016 
+	}
+
+	local_supplies=0.0 
+}

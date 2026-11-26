@@ -1,0 +1,159 @@
+capital = 327
+
+set_politics = {
+	ruling_party = social_liberalism
+	last_election = "2031.5.12"
+	election_frequency = 72
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 12
+	socialism = 0
+	progressivism = 11
+	social_liberalism = 38
+	liberalism = 7
+	liberal_conservatism = 3
+	conservatism = 0
+	authoritarianism = 22
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 3
+	fascism = 1
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "PHI_leader_ethan_ramos"
+	picture = "gfx/leaders/PHI/portrait_ethan_ramos.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_sara_duterte"
+	picture = "gfx/leaders/PHI/portrait_sara_duterte.dds"
+	ideology = idg_left_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_danilo_ramos"
+	picture = "gfx/leaders/PHI/portrait_danilo_ramos.dds"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_gilbert_teodoro"
+	picture = "gfx/leaders/PHI/portrait_gilbert_teodoro.dds"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_anarchism"
+	picture = "gfx/leaders/PHI/portrait_gerardo_santos.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_authoritarianism"
+	picture = "gfx/leaders/PHI/portrait_renato_villanueva.png"
+	ideology = idg_revolutionary_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_progressivism"
+	picture = "gfx/leaders/PHI/portrait_juan_garcia.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_liberalism"
+	picture = "gfx/leaders/PHI/portrait_danilo_soriano.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_liberal_conservatism"
+	picture = "gfx/leaders/PHI/portrait_noel_reyes.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_conservatism"
+	picture = "gfx/leaders/PHI/portrait_bayani_manalo.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_despotism"
+	picture = "gfx/leaders/PHI/portrait_alfredo_mendoza.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_fundamentalism"
+	picture = "gfx/leaders/PHI/portrait_emmanuel_ocampo.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_fascism"
+	picture = "gfx/leaders/PHI/portrait_ramon_navarro.png"
+	ideology = idg_reformist_fascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PHI_leader_national_socialism"
+	picture = "gfx/leaders/PHI/portrait_ernesto_pascual.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+set_convoys = 50

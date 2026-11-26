@@ -1,0 +1,183 @@
+focus_tree = {
+	id = eec_focus_tree_two
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = EEC
+		}
+	 }
+	 continuous_focus_position = {
+		x = 9999
+		y = 9999
+	 }
+	 focus = {
+		 id = EEC_take_army
+		 icon = GFX_take_army
+		 cost = 5
+		 x = 19
+		 y = 1
+
+		 mutually_exclusive = {
+			focus = EEC_evacuation
+		 }
+	 
+		 prerequisite = {
+			focus = EEC_dark_in_eec
+		 }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_take_army_tip
+			swap_ideas = {
+				remove_idea = euroarmy_7
+				add_idea = euroarmy_8_1
+			}
+			hidden_effect = {
+			    EEC = {
+				country_event = EEC_flavor.1
+			    }
+			}
+
+		 }
+	 }
+	 focus = {
+		 id = EEC_evacuation
+		 icon = GFX_evacuation
+		 cost = 5
+		 x = 21
+		 y = 1
+	 
+mutually_exclusive = {
+	focus = EEC_take_army
+}
+
+		prerequisite = {
+			focus = EEC_dark_in_eec
+		 }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_evacuation_tip
+			swap_ideas = {
+				remove_idea = euroarmy_7
+				add_idea = euroarmy_8_2
+			}
+			add_stability = 0.05
+			add_manpower = 30000
+		 }
+	 }
+	 focus = {
+		 id = EEC_kancler_rech
+		 icon = GFX_kancler_rech
+		 cost = 8
+		 x = 20
+		 y = 2
+	 
+		prerequisite = {
+			focus = EEC_evacuation focus = EEC_take_army
+		 }
+	 
+		 completion_reward = {
+			custom_effect_tooltip = EEC_kancler_rech_tip
+			hidden_effect = {
+				country_event = eec_events.12
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_otziv_army
+		 icon = GFX_otziv_army
+		 cost = 5
+		 x = 18
+		 y = 3
+	 
+		prerequisite = {
+			focus = EEC_kancler_rech
+		}
+	 
+		 completion_reward = {
+			custom_effect_tooltip = otziv_army
+			add_ideas = euroarmy_9
+			hidden_effect = {
+				if = {
+					limit = { has_idea = euroarmy_8_2 }
+					remove_ideas = euroarmy_8_2
+				}
+				if = {
+					limit = { has_idea = euroarmy_8_1 }
+					remove_ideas = euroarmy_8_1
+				}
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_m_congress
+		 icon = GFX_m_congress
+		 cost = 8
+		 x = 20
+		 y = 3
+	 
+		prerequisite = {
+			focus = EEC_kancler_rech
+		}
+	 
+		 completion_reward = {
+			custom_effect_tooltip = m_congress
+			swap_ideas = {
+				remove_idea = euro_bank_3
+				add_idea = eurobank_4
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_colonna_paris
+		 icon = GFX_colonna_paris
+		 cost = 5
+		 x = 22
+		 y = 3
+	 
+	prerequisite = {
+			focus = EEC_kancler_rech
+		}
+	 
+		 completion_reward = {
+			custom_effect_tooltip = colonna_paris
+			add_ideas = colonna
+		 }
+	 }
+	 focus = {
+		 id = EEC_all_defense
+		 icon = GFX_all_defense
+		 cost = 8
+		 x = 20
+		 y = 4
+	 
+		 prerequisite = {
+			focus = EEC_otziv_army
+		}
+		prerequisite = {
+			focus = EEC_colonna_paris
+		}
+		prerequisite = {
+			focus = EEC_m_congress
+		}
+	 
+		 completion_reward = {
+			swap_ideas = {
+				remove_idea = dark_in_europe
+				add_idea = dark_in_europe_2
+			}
+		 }
+	 }
+	 focus = {
+		 id = EEC_dark_in_eec
+		 cancelable = no
+		 icon = GFX_dark_in_eec
+		 cost = 0
+		 x = 20
+		 y = 0
+	 
+		
+	 
+		 completion_reward = {}
+	 }
+}

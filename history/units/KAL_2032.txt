@@ -1,0 +1,74 @@
+division_template = {
+	name = "Buuchin Brigad" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Gvardin Brigad" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1-gch Elstin Gvardin Brigad" 
+		location = 11724
+		division_template = "Gvardin Brigad"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.35
+	}
+
+	# ЛИНЕЙНАЯ ПЕХОТА
+	division = {
+		name = "2-gch Laganin Buuchin Brigad" # 
+		location = 11724
+		division_template = "Buuchin Brigad"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "3-gch Bashntin Buuchin Brigad"
+		location = 11724
+		division_template = "Buuchin Brigad"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "4-gch Yashklin Buuchin Brigad" 
+		location = 11724
+		division_template = "Buuchin Brigad"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.15
+	}
+	division = {
+		name = "5-gch Baga Dörvdin Buuchin Brigad" 
+		location = 11724
+		division_template = "Buuchin Brigad"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.15
+	}
+}

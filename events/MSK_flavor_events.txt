@@ -1,0 +1,292 @@
+add_namespace = MSK_flavor
+
+country_event = {
+	id = MSK_flavor.1
+	title = MSK_flavor.1.t
+	desc = MSK_flavor.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.1.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.2
+	title = MSK_flavor.2.t
+	desc = MSK_flavor.2.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.2.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.3
+	title = MSK_flavor.3.t
+	desc = MSK_flavor.3.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.3.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.4
+	title = MSK_flavor.4.t
+	desc = MSK_flavor.4.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.4.a
+		hidden_effect = {
+			every_country = {
+       			limit = {
+            		    is_ai = no
+        		}
+				country_event = { id = superevent_rsfsr_reunification.1 }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = MSK_flavor.5
+	title = MSK_flavor.5.t
+	desc = MSK_flavor.5.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.5.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.6
+	title = MSK_flavor.6.t
+	desc = MSK_flavor.6.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.6.a
+		country_event = { id = MSK_flavor.7 days = 3 }
+	}
+}
+
+country_event = {
+	id = MSK_flavor.7
+	title = MSK_flavor.7.t
+	desc = MSK_flavor.7.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.7.a
+		country_event = { id = MSK_flavor.8 days = 3 }
+	}
+}
+
+country_event = {
+	id = MSK_flavor.8
+	title = MSK_flavor.8.t
+	desc = MSK_flavor.8.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.8.a
+		ai_chance = { factor = 50 }
+
+		MSK = {
+        add_popularity = {
+            ideology = socialism
+            popularity = 0.45
+        }
+			set_cosmetic_tag = RSFSR_cosmetic
+        set_politics = {
+            ruling_party = socialism
+            elections_allowed = no
+            ideology = idg_authoritarian_socialism
+        }
+		}
+
+		create_country_leader = {
+			name = "PCU_leader_timofey_komissarov"
+			picture = "gfx/leaders/MSK/portrait_timofey_komissarov.png"
+			ideology = idg_authoritarian_socialism
+			traits = { }
+		}
+	}
+
+	option = {
+		name = MSK_flavor.8.b
+		ai_chance = { factor = 50 }
+
+		MSK = {
+        add_popularity = {
+            ideology = communism
+            popularity = 0.30
+        }
+			set_cosmetic_tag = RSFSR_cosmetic
+        set_politics = {
+            ruling_party = communism
+            elections_allowed = no
+            ideology = idg_soviet_revanchism
+        }
+		}
+
+		create_country_leader = {
+			name = "MSK_leader_nikolay_fomenko"
+			picture = "gfx/leaders/MSK/portrait_nikolay_fomenko.png"
+			ideology = idg_soviet_revanchism
+			traits = { }
+		}
+	}
+}
+
+country_event = {
+	id = MSK_flavor.9
+	title = MSK_flavor.9.t
+	desc = MSK_flavor.9.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.9.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.10
+	title = MSK_flavor.10.t
+	desc = MSK_flavor.10.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.10.a
+		country_event = { id = MSK_flavor.11 days = 6 }
+	}
+}
+
+country_event = {
+	id = MSK_flavor.11
+	title = MSK_flavor.11.t
+	desc = MSK_flavor.11.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.11.a
+		country_event = { id = MSK_flavor.12 days = 6 }
+	}
+}
+
+
+country_event = {
+	id = MSK_flavor.12
+	title = MSK_flavor.12.t
+	desc = MSK_flavor.12.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.12.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.13
+	title = MSK_flavor.13.t
+	desc = MSK_flavor.13.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.13.a
+		country_event = { id = MSK_flavor.14 days = 6 }
+	}
+}
+
+country_event = {
+	id = MSK_flavor.14
+	title = MSK_flavor.14.t
+	desc = MSK_flavor.14.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.14.a
+		country_event = { id = MSK_flavor.15 days = 6 }
+	}
+}
+
+
+country_event = {
+	id = MSK_flavor.15
+	title = MSK_flavor.15.t
+	desc = MSK_flavor.15.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.15.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.16
+	title = MSK_flavor.16.t
+	desc = MSK_flavor.16.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.16.a
+		country_event = { id = MSK_flavor.17 days = 3 }
+	}
+}
+
+country_event = {
+	id = MSK_flavor.17
+	title = MSK_flavor.17.t
+	desc = MSK_flavor.17.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.17.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.18
+	title = MSK_flavor.18.t
+	desc = MSK_flavor.18.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.18.a
+	}
+}
+
+country_event = {
+	id = MSK_flavor.19
+	title = MSK_flavor.19.t
+	desc = MSK_flavor.19.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = MSK_flavor.19.a
+	}
+}

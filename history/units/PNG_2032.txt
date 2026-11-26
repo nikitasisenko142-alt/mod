@@ -1,0 +1,88 @@
+division_template = {
+	name = "Pacific Islands Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Jungle Recon & Border Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Special Forces Unit (LRRU)"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Battalion, Royal Pacific Islands Regiment 'Port Moresby'"
+		location = 4329
+		division_template = "Pacific Islands Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd Battalion, Royal Pacific Islands Regiment 'Wewak'"
+		location = 4329
+		division_template = "Pacific Islands Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "3th Battalion, Regiment 'Rabaul'"
+		location = 4329
+		division_template = "Pacific Islands Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "PNGDF Engineer & Support Battalion 'Lae'"
+		location = 4329
+		division_template = "Jungle Recon & Border Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "PNGDF Long Range Reconnaissance Unit (LRRU)"
+		location = 4329
+		division_template = "Special Forces Unit (LRRU)"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+}

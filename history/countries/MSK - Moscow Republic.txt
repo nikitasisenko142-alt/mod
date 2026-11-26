@@ -1,0 +1,254 @@
+ capital = 219
+oob = MSK_2032
+set_national_focus_tree = MSK_focus
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2031.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 15
+	socialism = 7
+	progressivism = 10
+	social_liberalism = 5
+	liberalism = 40
+	liberal_conservatism = 7
+	conservatism = 4
+	authoritarianism = 9
+	despotism = 1
+	fundamentalism = 0
+	ultra_statism = 1
+	fascism = 1
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+
+add_ideas = {
+    MSK_new_90s
+    MSK_chaotic_army
+    MSK_incompetent_government
+    disarmed_nation
+}
+
+
+create_country_leader = {
+	name = "MSK_leader_gennadiy_prokhanov"
+	picture = "gfx/leaders/MSK/portrait_gennadiy_prokhanov.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_sergey_sobyanin"
+	picture = "gfx/leaders/MSK/portrait_sergey_sobyanin.png"
+	ideology = idg_technocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_nikolay_fomenko"
+	picture = "gfx/leaders/MSK/portrait_nikolay_fomenko.png"
+	ideology = idg_soviet_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_aleksandr_dugin"
+	picture = "gfx/leaders/MSK/portrait_aleksandr_dugin.dds"
+	ideology = idg_eurasianism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_anarchism"
+	picture = "gfx/leaders/MSK/portrait_nikolay_maslov.png"
+	ideology = anarchism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_socialism"
+	picture = "gfx/leaders/MSK/portrait_dmitry_gromov.png"
+	ideology = socialism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_progressivism"
+	picture = "gfx/leaders/MSK/portrait_boris_belyaev.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_social_liberalism"
+	picture = "gfx/leaders/MSK/portrait_viktor_rybakov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_liberal_conservatism"
+	picture = "gfx/leaders/MSK/portrait_yuri_voronov.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_conservatism"
+	picture = "gfx/leaders/MSK/portrait_mikhail_larin.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_despotism"
+	picture = "gfx/leaders/MSK/portrait_andrey_kirillov.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_fundamentalism"
+	picture = "gfx/leaders/MSK/portrait_konstantin_sokolov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_fascism"
+	picture = "gfx/leaders/MSK/portrait_pavel_orlov.png"
+	ideology = idg_fascism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "MSK_leader_national_socialism"
+	picture = "gfx/leaders/MSK/portrait_aleksandr_yermolov.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+set_convoys = 200
+
+recruit_character = MSK_alexandr_kovalev
+recruit_character = MSK_dmitry_voronov
+recruit_character = MSK_vladimir_savitsky
+recruit_character = MSK_ilya_temit
+recruit_character = MSK_mikhail_enotov
+recruit_character = MSK_fedor_bredyuk
+recruit_character = MSK_sergey_baranov
+recruit_character = MSK_artem_rumyantsev
+recruit_character = MSK_nikolay_borisov
+recruit_character = MSK_konstantin_zubov
+recruit_character = MSK_aleksey_tarasov
+recruit_character = MSK_pavel_melnikov
+
+set_technology = {
+    infantry_weapons1 = 1
+    tech_support = 1
+    armored_car1 = 1
+    mechanized_infantry1 = 1
+    interwar_medium_tank = 1
+    basic_tank_gun = 1
+}
+
+create_equipment_variant = {
+    name = "T-72"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_equipment_variant = {
+	name = "MiG-29"
+	type = small_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = empty
+		fixed_auxiliary_weapon_slot_2 = empty
+		engine_slot = engine_1_1x
+		special_slot_1 = non_strategic_materials_small
+	}
+}
+create_equipment_variant = {
+	name = "Su-34"
+	type = medium_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		fixed_auxiliary_weapon_slot_1 = empty
+		turret_weapon_slot_1 = lmg_defense_turret
+		engine_slot = engine_1_2x
+		special_slot_1 = non_strategic_materials_medium
+	}
+}
+create_equipment_variant = {
+	name = "Tu-160"
+	type = large_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = large_bomb_bay
+		turret_weapon_slot_1 = lmg_defense_turret_2x
+		turret_weapon_slot_2 = lmg_defense_turret_2x
+		engine_slot = engine_1_4x
+		special_slot_1 = non_strategic_materials_large
+	}
+}
+
+set_research_slots = 3

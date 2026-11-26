@@ -1,0 +1,161 @@
+capital = 778
+oob = VOL_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2020.11.22"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 12
+	socialism = 5
+	progressivism = 2
+	social_liberalism = 1
+	liberalism = 6
+	liberal_conservatism = 1
+	conservatism = 1
+	authoritarianism = 11
+	despotism = 44
+	fundamentalism = 3
+	ultra_statism = 0
+	fascism = 12
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+recruit_character = VOL_ibrahim_traore
+
+create_country_leader = {
+	name = "VOL_leader_me_nestor_tokoko"
+	picture = "gfx/leaders/VOL/portrait_me_nestor_tokoko.png"
+	ideology = idg_leftwing_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_eddie_komboigo"
+	picture = "gfx/leaders/VOL/portrait_eddie_komboigo.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_me_nestor_tokoko"
+	picture = "gfx/leaders/VOL/portrait_nestor_tokoko.dds"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_adama_amadou_siguire"
+	picture = "gfx/leaders/VOL/portrait_adama_amadou_siguire.dds"
+	ideology = idg_ultranationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_anarchism"
+	picture = "gfx/leaders/VOL/portrait_pascal_toure.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_socialism"
+	picture = "gfx/leaders/VOL/portrait_boubacar_ouedraogo.png"
+	ideology = idg_revolutionary_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_progressivism"
+	picture = "gfx/leaders/VOL/portrait_issouf_keita.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_social_liberalism"
+	picture = "gfx/leaders/VOL/portrait_didier_traore.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_liberal_conservatism"
+	picture = "gfx/leaders/VOL/portrait_seydou_zongo.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_conservatism"
+	picture = "gfx/leaders/VOL/portrait_oumar_kouassi.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_authoritarianism"
+	picture = "gfx/leaders/VOL/portrait_ousmane_sow.png"
+	ideology = idg_guided_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_fundamentalism"
+	picture = "gfx/leaders/VOL/portrait_jean_camara.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_fascism"
+	picture = "gfx/leaders/VOL/portrait_emmanuel_ndiaye.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VOL_leader_national_socialism"
+	picture = "gfx/leaders/VOL/portrait_moussa_sanogo.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+set_convoys = 50

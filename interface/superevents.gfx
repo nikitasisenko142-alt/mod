@@ -1,0 +1,33 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_superevent_bg"
+		texturefile = "gfx/interface/superevent_bg.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_superevent_rsfsr_unification"
+		texturefile = "gfx/interface/SUPEREVENT_rsfsr_reunification.dds"
+	}
+
+
+	SpriteType = {
+		name = "GFX_superevent_from_lisbon_to_vladivostok"
+		texturefile = "gfx/interface/SUPEREVENT_from_lisbon_to_vladivostok.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_superevent_eec_caliphate"
+		texturefile = "gfx/interface/SUPEREVENT_eec_caliphate.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_superevent_the_end"
+		texturefile = "gfx/interface/SUPEREVENT_the_end.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_superevent_title"
+		texturefile = "gfx/interface/superevent_title.dds"
+	}
+}

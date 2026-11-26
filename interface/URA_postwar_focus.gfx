@@ -1,0 +1,99 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "URA_pw_our_freedom"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_our_freedom.dds"
+	}
+
+	spriteType = {
+		name = "URA_pw_liberal_solidarity"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_liberal_solidarity.dds"
+	}
+	spriteType = {
+		name = "URA_pw_indostan_corps"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_indostan_corps.dds"
+	}
+	spriteType = {
+		name = "URA_pw_help_uncle_sam"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_help_uncle_sam.dds"
+	}
+	spriteType = {
+		name = "URA_pw_side_by_side_europe"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_side_by_side_europe.dds"
+	}
+	spriteType = {
+		name = "URA_pw_contracts_china"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_contracts_china.dds"
+	}
+	spriteType = {
+		name = "URA_pw_boycott_china"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_boycott_china.dds"
+	}
+	spriteType = {
+		name = "URA_pw_bastion_of_democracy"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_bastion_of_democracy.dds"
+	}
+
+	spriteType = {
+		name = "URA_pw_keep_momentum"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_keep_momentum.dds"
+	}
+	spriteType = {
+		name = "URA_pw_eastern_gaze"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_eastern_gaze.dds"
+	}
+	spriteType = {
+		name = "URA_pw_pacific_gaze"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_pacific_gaze.dds"
+	}
+	spriteType = {
+		name = "URA_pw_secure_moscow"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_secure_moscow.dds"
+	}
+	spriteType = {
+		name = "URA_pw_southern_ambitions"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_southern_ambitions.dds"
+	}
+	spriteType = {
+		name = "URA_pw_second_caucasus"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_second_caucasus.dds"
+	}
+
+	spriteType = {
+		name = "URA_pw_different_situation"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_different_situation.dds"
+	}
+	spriteType = {
+		name = "URA_pw_develop_great_ural"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_develop_great_ural.dds"
+	}
+	spriteType = {
+		name = "URA_pw_use_moscow_resources"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_use_moscow_resources.dds"
+	}
+	spriteType = {
+		name = "URA_pw_ural_oil_gas"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_ural_oil_gas.dds"
+	}
+	spriteType = {
+		name = "URA_pw_praise_european_values"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_praise_european_values.dds"
+	}
+	spriteType = {
+		name = "URA_pw_ensure_conservatism"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_ensure_conservatism.dds"
+	}
+	spriteType = {
+		name = "URA_pw_ural_secure"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_ural_secure.dds"
+	}
+
+	spriteType = {
+		name = "URA_pw_lisbon_to_vladivostok"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_lisbon_to_vladivostok.dds"
+	}
+	spriteType = {
+		name = "URA_pw_join_civilization"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_join_civilization.dds"
+	}
+}

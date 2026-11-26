@@ -1,0 +1,261 @@
+division_template = {
+	name = "Militia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 } 
+		artillery = { x = 0 y = 1 } 
+	}
+}
+
+division_template = {
+	name = "National Guard Brigade" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 } 
+		anti_tank = { x = 0 y = 3 } 
+	}
+}
+
+division_template = {
+	name = "Stryker Brigade" 
+	regiments = {
+		armored_car = { x = 0 y = 0 }
+		armored_car = { x = 0 y = 1 }
+		armored_car = { x = 0 y = 2 }
+		armored_car = { x = 1 y = 0 }
+		armored_car = { x = 1 y = 1 }
+		armored_car = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 } 
+		anti_tank = { x = 0 y = 3 } 
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Sacramento National Guard Brigade"
+		location = 9814
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "2nd San Francisco Defense Brigade"
+		location = 9814
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "3rd Silicon Valley Security Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "4th Oakland Volunteer Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "5th Los Angeles National Guard Brigade"
+		location = 9814
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "6th San Diego Border Brigade"
+		location = 9814
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "7th Hollywood Volunteers"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.15
+	}
+	division = {
+		name = "8th Anaheim Militia Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "9th Fresno Agricultural Militia"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "10th Mojave Desert Rangers"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "11th San Jose Defense Brigade"
+		location = 9814
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "12th Bakersfield Militia Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.20
+	}
+	division = {
+		name = "13th Riverside Security Brigade"
+		location = 9814
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "14th Stockton Volunteer Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.20
+	}
+	division = {
+		name = "15th Santa Barbara Coastal Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "16th Redding Northern Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.30
+	}
+	division = {
+		name = "17th Imperial Valley Border Brigade"
+		location = 9814
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "18th Redwood Volunteer Brigade"
+		location = 9814
+		division_template = "Militia"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "1/4 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "2/4 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3/4 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "4/4 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "1/5 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "2/5 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3/5 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "4/5 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "5/5 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "7/5 SBCT"
+		location = 9814
+		division_template = "Stryker Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.85
+	}
+}

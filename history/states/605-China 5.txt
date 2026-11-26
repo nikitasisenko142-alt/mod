@@ -1,0 +1,64 @@
+state = {
+	id = 605
+	name = "STATE_605"
+	resources = {
+		steel = 10
+	}
+
+	history = {
+
+		owner = PRC
+		add_core_of = PRC
+
+		victory_points = {
+			11865 1 # Wanxian
+		}
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+		}
+
+		1936.1.1 = {
+			IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+				transfer_state_to = PRC
+				add_core_of = PRC
+			}
+		}
+
+		9999.1.1 = {
+		IF = {
+				limit = {
+					has_dlc = "No Compromise, No Surrender" 
+				}
+				remove_core_of = SIC
+			}		
+			owner = PRC
+			controller = PRC
+		}
+		
+		9999.1.1 = {
+			buildings = {
+				industrial_complex = 1
+				infrastructure = 3
+				arms_factory = 1
+			}
+
+		}
+
+	}
+
+	provinces = {
+		1893 2030 2091 4041 4141 5048 7256 7948 10144 10304 10822 11865 12274  
+	}
+	manpower = 7628423
+	buildings_max_level_factor = 1.000
+	state_category = rural
+
+	local_supplies = 0.0 
+}
+
+

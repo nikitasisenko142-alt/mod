@@ -1,0 +1,21 @@
+MSK_protest_decisions = {
+    icon = GFX_MSK_protest_decisions_icon
+
+    allowed = {
+        tag = MSK
+    }
+    visible = {
+       has_government = liberalism
+    }
+}
+MSK_sfera_chvk = {
+   icon = GFX_MSK_sfera_chvk_icon
+
+    allowed = {
+        tag = MSK
+    }
+    visible = {
+       has_government = liberalism
+       has_completed_focus = MSK_create_pmc
+    } 
+}

@@ -1,0 +1,43 @@
+state = {
+	id = 200
+	name = "STATE_200"
+	manpower = 1488194
+	state_category = town
+	history = {
+		owner = RIP
+		add_core_of = RIP
+		victory_points = { 11405 15 }
+		victory_points = { 6596 1 }
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+			arms_factory = 2
+			industrial_complex = 5
+			11405 = {
+				dam = 1
+			}
+		}
+		9999.1.1 = {
+			buildings = {
+				industrial_complex = 1
+			}
+		}
+	}
+	provinces = {
+		429
+		588
+		3399
+		3767
+		6596
+		9571
+		9729
+		11405
+		11700
+		13428
+		13429
+		13435
+		13437
+		13438
+	}
+	local_supplies = 0.0
+}

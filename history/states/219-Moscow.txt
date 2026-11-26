@@ -1,0 +1,61 @@
+state = {
+	id = 219
+	name = "STATE_219"
+	manpower = 13274285
+	state_category = megalopolis
+	resources = {
+		steel = 2
+		coal = 2
+	}
+	history = {
+		owner = MSK
+		victory_points = { 6380 50 }
+		victory_points = { 13424 5 }
+		victory_points = { 13422 1 }
+		victory_points = { 13420 1 }
+		victory_points = { 13419 1 }
+		victory_points = { 13427 1 }
+		victory_points = { 13421 1 }
+		victory_points = { 13418 1 }
+		buildings = {
+			infrastructure = 4
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 10
+			6380 = {
+				landmark_kremlin = {
+					level = 1
+					allowed = {
+						has_dlc = "Gotterdammerung"
+					}
+				}
+			}
+		}
+		add_core_of = MSK
+		9999.1.1 = {
+			buildings = {
+				industrial_complex = 4
+				arms_factory = 10
+				3391 = {
+					land_facility = 1
+				}
+			}
+		}
+	}
+	provinces = {
+		6348
+		6380
+		6414
+		13418
+		13419
+		13420
+		13421
+		13422
+		13423
+		13424
+		13425
+		13426
+		13427
+	}
+	local_supplies = 6.0
+}

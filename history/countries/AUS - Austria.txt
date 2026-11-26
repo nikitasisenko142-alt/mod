@@ -1,0 +1,145 @@
+capital = 55
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2036.06.20"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 8
+	socialism = 0
+	progressivism = 14
+	social_liberalism = 1
+	liberalism = 2
+	liberal_conservatism = 0
+	conservatism = 6
+	authoritarianism = 41
+	despotism = 7
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 18
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "AUS_leader_friedrich_von_habsburg_leitner"
+	picture = "gfx/leaders/AUS/portrait_friedrich_von_habsburg_leitner.png"
+	ideology = idg_military_democracy
+}
+
+create_country_leader = {
+	name = "AUS_leader_friedrich_von_habsburg_leitner"
+	picture = "gfx/leaders/AUS/portrait_friedrich_von_habsburg_leitner.png"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "AUS_leader_friedrich_von_habsburg_leitner"
+	picture = "gfx/leaders/AUS/portrait_friedrich_von_habsburg_leitner.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "AUS_leader_friedrich_von_habsburg_leitner"
+	picture = "gfx/leaders/AUS/portrait_friedrich_von_habsburg_leitner.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "AUS_leader_anarchism"
+	picture = "gfx/leaders/AUS/portrait_matthias_schreiber.png"
+	ideology = idg_anarchy
+}
+
+create_country_leader = {
+	name = "AUS_leader_progressivism"
+	picture = "gfx/leaders/AUS/portrait_otto_reinhardt.png"
+	ideology = idg_revolutionary_socialism
+}
+
+create_country_leader = {
+	name = "AUS_leader_social_liberalism"
+	picture = "gfx/leaders/AUS/portrait_gerhard_vogel.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "AUS_leader_liberalism"
+	picture = "gfx/leaders/AUS/portrait_stefan_falk.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "AUS_leader_liberal_conservatism"
+	picture = "gfx/leaders/AUS/portrait_klaus_hartmann.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "AUS_leader_conservatism"
+	picture = "gfx/leaders/AUS/portrait_dieter_zimmer.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "AUS_leader_despotism"
+	picture = "gfx/leaders/AUS/portrait_jurgen_wagner.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "AUS_leader_fundamentalism"
+	picture = "gfx/leaders/AUS/portrait_hans_brandt.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "AUS_leader_fascism"
+	picture = "gfx/leaders/AUS/portrait_friedrich_hoffmann.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "AUS_leader_national_socialism"
+	picture = "gfx/leaders/AUS/portrait_konrad_kessler.png"
+	ideology = nazism
+}
+set_convoys = 50

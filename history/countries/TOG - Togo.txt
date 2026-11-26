@@ -1,0 +1,152 @@
+capital = 777
+oob = TOG_2032
+
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2035.04.29"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 9
+	progressivism = 1
+	social_liberalism = 2
+	liberalism = 0
+	liberal_conservatism = 11
+	conservatism = 40
+	authoritarianism = 18
+	despotism = 0
+	fundamentalism = 2
+	ultra_statism = 7
+	fascism = 8
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "TOG_leader_faure_asiongbor"
+	picture = "gfx/leaders/TOG/portrait_faure_gnassingbe.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "TOG_leader_kofi_mensah"
+	picture = "gfx/leaders/TOG/portrait_kofi_mensah.dds"
+	ideology = idg_pragmatism
+}
+
+create_country_leader = {
+	name = "TOG_leader_yao_agboyibo"
+	picture = "gfx/leaders/TOG/portrait_yao_agboyibo.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "TOG_leader_amevi_asiongbor"
+	picture = "gfx/leaders/TOG/portrait_amevi_asiongbor.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "TOG_leader_anarchism"
+	picture = "gfx/leaders/TOG/portrait_seydou_ndiaye.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "TOG_leader_socialism"
+	picture = "gfx/leaders/TOG/portrait_amadou_ouedraogo.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "TOG_leader_progressivism"
+	picture = "gfx/leaders/TOG/portrait_ibrahim_kouassi.png"
+	ideology = idg_progressivism_sub
+}
+
+create_country_leader = {
+	name = "TOG_leader_social_liberalism"
+	picture = "gfx/leaders/TOG/portrait_ousmane_sanogo.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "TOG_leader_authoritarianism"
+	picture = "gfx/leaders/TOG/portrait_jean_coulibaly.png"
+	ideology = idg_classical_liberalism
+}
+
+create_country_leader = {
+	name = "TOG_leader_liberal_conservatism"
+	picture = "gfx/leaders/TOG/portrait_alassane_zongo.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "TOG_leader_despotism"
+	picture = "gfx/leaders/TOG/portrait_didier_traore.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "TOG_leader_fundamentalism"
+	picture = "gfx/leaders/TOG/portrait_issouf_diallo.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "TOG_leader_ultranationalism"
+	picture = "gfx/leaders/TOG/portrait_moussa_toure.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "TOG_leader_fascism"
+	picture = "gfx/leaders/TOG/portrait_oumar_bamba.png"
+	ideology = fascism_ideology
+}
+
+create_country_leader = {
+	name = "TOG_leader_national_socialism"
+	picture = "gfx/leaders/TOG/portrait_boubacar_camara.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

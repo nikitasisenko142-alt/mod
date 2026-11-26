@@ -1,0 +1,68 @@
+MSK_send_volunteers_to_BLR = {
+    allowed = {
+        original_tag = MSK
+    }
+    enable = {
+        has_government = communism
+        country_exists = GOM
+        NOT = { has_war_with = GOM }
+    }
+    abort = {
+        OR = {
+            NOT = { has_government = communism }
+            has_war_with = GOM
+        }
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = GOM
+        value = 200
+    }
+}
+
+MSK_send_volunteers_to_USR = {
+    allowed = {
+        original_tag = MSK
+    }
+    enable = {
+        has_government = communism
+        country_exists = USR
+        NOT = { has_war_with = USR }
+    }
+    abort = {
+        OR = {
+            NOT = { has_government = communism }
+            has_war_with = USR
+        }
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = USR
+        value = 200
+    }
+}
+
+MSK_send_volunteers_to_PMR = {
+    allowed = {
+        original_tag = MSK
+    }
+    enable = {
+        has_government = communism
+        country_exists = PMR
+        NOT = { has_war_with = PMR }
+    }
+    abort = {
+        OR = {
+            NOT = { has_government = communism }
+            has_war_with = PMR
+        }
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = PMR
+        value = 200
+    }
+}

@@ -1,0 +1,86 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_idea_EEC_eurobank"
+        texturefile = "gfx/interface/ideas/EEC/EEC_eurobank.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_euroarmy"
+        texturefile = "gfx/interface/ideas/EEC/EEC_euroarmy.dds"
+    }
+    spriteType = {
+	name = "GFX_idea_EEC_euroindustry"
+	texturefile = "gfx/interface/ideas/EEC/EEC_euroindustry.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_resistance_khalifat"
+        texturefile = "gfx/interface/ideas/EEC/EEC_resistance_khalifat.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_specnaz"
+        texturefile = "gfx/interface/ideas/EEC/EEC_specnaz.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_patrule"
+        texturefile = "gfx/interface/ideas/EEC/EEC_patrule.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_united_factories"
+        texturefile = "gfx/interface/ideas/EEC/EEC_united_factories.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_ros_actives"
+        texturefile = "gfx/interface/ideas/EEC/EEC_ros_actives.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_dark_in_europe"
+        texturefile = "gfx/interface/ideas/EEC/EEC_dark_in_europe.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_colonna"
+        texturefile = "gfx/interface/ideas/EEC/EEC_colonna.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_vs_islam"
+        texturefile = "gfx/interface/ideas/EEC/EEC_vs_islam.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_central_apparat"
+        texturefile = "gfx/interface/ideas/EEC/EEC_central_apparat.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_corporations"
+        texturefile = "gfx/interface/ideas/EEC/EEC_corporations.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_create_euronation"
+        texturefile = "gfx/interface/ideas/EEC/EEC_create_euronation.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_direktorat"
+        texturefile = "gfx/interface/ideas/EEC/EEC_direktorat.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_investes"
+        texturefile = "gfx/interface/ideas/EEC/EEC_investes.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_mig_pol"
+        texturefile = "gfx/interface/ideas/EEC/EEC_mig_pol.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_send_volonts"
+        texturefile = "gfx/interface/ideas/EEC/EEC_send_volonts.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_supply_eec_army"
+        texturefile = "gfx/interface/ideas/EEC/EEC_supply_eec_army.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_supply_eec_eco"
+        texturefile = "gfx/interface/ideas/EEC/EEC_supply_eec_eco.dds"
+    }
+    spriteType = {
+        name = "GFX_idea_EEC_supply_eec_popul"
+        texturefile = "gfx/interface/ideas/EEC/EEC_supply_eec_popul.dds"
+    }
+}

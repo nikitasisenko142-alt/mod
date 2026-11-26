@@ -1,0 +1,144 @@
+division_template = {
+	name = "Idaho National Guard Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Mountain Home Garrison Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Sawtooth Mountain Rangers"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Gem State Militia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "116th Cavalry Brigade Combat Team 'Snake River'"
+		location = 9616
+		division_template = "Idaho National Guard Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "366th Security Forces Brigade 'Mountain Home AFB'"
+		location = 9616
+		division_template = "Mountain Home Garrison Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1st Idaho Infantry Brigade 'Boise'"
+		location = 9616
+		division_template = "Idaho National Guard Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd Idaho Defense Brigade 'Pocatello'"
+		location = 9616
+		division_template = "Idaho National Guard Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "116th Engineer Battalion 'Idaho Falls'"
+		location = 9616
+		division_template = "Idaho National Guard Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "1st Sawtooth Mountain Rangers"
+		location = 9616
+		division_template = "Sawtooth Mountain Rangers"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2nd Salmon River Wilderness Guard"
+		location = 9616
+		division_template = "Sawtooth Mountain Rangers"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "3rd Coeur d'Alene Panhandle Militia"
+		location = 9616
+		division_template = "Gem State Militia"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "4th Twin Falls Volunteer Brigade"
+		location = 9616
+		division_template = "Gem State Militia"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "5th Lewiston Valley Defense Force"
+		location = 9616
+		division_template = "Gem State Militia"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+}

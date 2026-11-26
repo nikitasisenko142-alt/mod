@@ -1,0 +1,31 @@
+state = {
+	id = 831
+	name = "STATE_831" 
+
+	history = {
+	
+		victory_points = {
+			11984 5
+		}
+		owner = TUR
+		buildings = {
+			infrastructure = 2
+
+		}
+		
+		add_core_of = TUR
+		add_claim_by = CYP
+		
+		
+	}
+
+	provinces = {
+		11984
+	}
+	
+	manpower = 476000
+	buildings_max_level_factor = 1.000
+	state_category = rural
+
+	local_supplies = 0.0 
+}

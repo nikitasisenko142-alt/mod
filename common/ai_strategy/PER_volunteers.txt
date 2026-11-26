@@ -1,0 +1,95 @@
+PER_send_volunteers_to_LEB = {
+    allowed = {
+        original_tag = PER
+    }
+    enable = {
+        country_exists = LEB
+        NOT = { has_war_with = LEB }
+    }
+    abort = {
+        has_war_with = LEB
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = LEB
+        value = 200
+    }
+}
+
+PER_send_volunteers_to_SYR = {
+    allowed = {
+        original_tag = PER
+    }
+    enable = {
+        country_exists = SYR
+        NOT = { has_war_with = SYR }
+    }
+    abort = {
+        has_war_with = SYR
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = SYR
+        value = 200
+    }
+}
+
+PER_send_volunteers_to_JOR = {
+    allowed = {
+        original_tag = PER
+    }
+    enable = {
+        country_exists = JOR
+        NOT = { has_war_with = JOR }
+    }
+    abort = {
+        has_war_with = JOR
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = JOR
+        value = 200
+    }
+}
+
+PER_send_volunteers_to_EGY = {
+    allowed = {
+        original_tag = PER
+    }
+    enable = {
+        country_exists = EGY
+        NOT = { has_war_with = EGY }
+    }
+    abort = {
+        has_war_with = EGY
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = EGY
+        value = 200
+    }
+}
+
+
+PER_send_volunteers_to_PAL = {
+    allowed = {
+        original_tag = PER
+    }
+    enable = {
+        country_exists = PAL
+        NOT = { has_war_with = PAL }
+    }
+    abort = {
+        has_war_with = PAL
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = PAL
+        value = 200
+    }
+}

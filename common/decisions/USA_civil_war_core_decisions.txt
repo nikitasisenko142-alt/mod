@@ -1,0 +1,995 @@
+CORE_STATES_CATEGORY = {
+
+	CORE_STATE_378 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 378
+			NOT = { 378 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 378
+		}
+		cost = 150
+		complete_effect = {
+			378 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1114 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1114
+			NOT = { 1114 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1114
+		}
+		cost = 150
+		complete_effect = {
+			1114 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1115 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1115
+			NOT = { 1115 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1115
+		}
+		cost = 150
+		complete_effect = {
+			1115 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1101 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1101
+			NOT = { 1101 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1101
+		}
+		cost = 150
+		complete_effect = {
+			1101 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_385 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 385
+			NOT = { 385 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 385
+		}
+		cost = 150
+		complete_effect = {
+			385 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_386 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 386
+			NOT = { 386 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 386
+		}
+		cost = 150
+		complete_effect = {
+			386 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1104 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1104
+			NOT = { 1104 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1104
+		}
+		cost = 150
+		complete_effect = {
+			1104 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_379 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 379
+			NOT = { 379 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 379
+		}
+		cost = 150
+		complete_effect = {
+			379 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1105 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1105
+			NOT = { 1105 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1105
+		}
+		cost = 150
+		complete_effect = {
+			1105 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_387 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 387
+			NOT = { 387 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 387
+		}
+		cost = 150
+		complete_effect = {
+			387 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_388 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 388
+			NOT = { 388 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 388
+		}
+		cost = 150
+		complete_effect = {
+			388 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_381 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 381
+			NOT = { 381 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 381
+		}
+		cost = 150
+		complete_effect = {
+			381 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1102 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1102
+			NOT = { 1102 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1102
+		}
+		cost = 150
+		complete_effect = {
+			1102 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1103 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1103
+			NOT = { 1103 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1103
+		}
+		cost = 150
+		complete_effect = {
+			1103 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_376 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 376
+			NOT = { 376 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 376
+		}
+		cost = 150
+		complete_effect = {
+			376 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_377 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 377
+			NOT = { 377 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 377
+		}
+		cost = 150
+		complete_effect = {
+			377 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1109 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1109
+			NOT = { 1109 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1109
+		}
+		cost = 150
+		complete_effect = {
+			1109 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_382 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 382
+			NOT = { 382 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 382
+		}
+		cost = 150
+		complete_effect = {
+			382 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1107 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1107
+			NOT = { 1107 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1107
+		}
+		cost = 150
+		complete_effect = {
+			1107 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_380 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 380
+			NOT = { 380 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 380
+		}
+		cost = 150
+		complete_effect = {
+			380 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1108 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1108
+			NOT = { 1108 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1108
+		}
+		cost = 150
+		complete_effect = {
+			1108 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1117 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1117
+			NOT = { 1117 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1117
+		}
+		cost = 150
+		complete_effect = {
+			1117 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_375 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 375
+			NOT = { 375 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 375
+		}
+		cost = 150
+		complete_effect = {
+			375 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1118 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1118
+			NOT = { 1118 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1118
+		}
+		cost = 150
+		complete_effect = {
+			1118 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1106 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1106
+			NOT = { 1106 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1106
+		}
+		cost = 150
+		complete_effect = {
+			1106 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_374 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 374
+			NOT = { 374 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 374
+		}
+		cost = 150
+		complete_effect = {
+			374 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_383 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 383
+			NOT = { 383 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 383
+		}
+		cost = 150
+		complete_effect = {
+			383 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1120 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1120
+			NOT = { 1120 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1120
+		}
+		cost = 150
+		complete_effect = {
+			1120 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1119 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1119
+			NOT = { 1119 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1119
+		}
+		cost = 150
+		complete_effect = {
+			1119 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_384 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 384
+			NOT = { 384 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 384
+		}
+		cost = 150
+		complete_effect = {
+			384 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_390 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 390
+			NOT = { 390 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 390
+		}
+		cost = 150
+		complete_effect = {
+			390 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_389 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 389
+			NOT = { 389 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 389
+		}
+		cost = 150
+		complete_effect = {
+			389 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_373 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 373
+			NOT = { 373 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 373
+		}
+		cost = 150
+		complete_effect = {
+			373 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_392 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 392
+			NOT = { 392 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 392
+		}
+		cost = 150
+		complete_effect = {
+			392 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_391 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 391
+			NOT = { 391 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 391
+		}
+		cost = 150
+		complete_effect = {
+			391 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_394 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 394
+			NOT = { 394 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 394
+		}
+		cost = 150
+		complete_effect = {
+			394 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_395 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 395
+			NOT = { 395 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 395
+		}
+		cost = 150
+		complete_effect = {
+			395 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_368 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 368
+			NOT = { 368 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 368
+		}
+		cost = 150
+		complete_effect = {
+			368 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_369 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 369
+			NOT = { 369 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 369
+		}
+		cost = 150
+		complete_effect = {
+			369 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_396 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 396
+			NOT = { 396 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 396
+		}
+		cost = 150
+		complete_effect = {
+			396 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_393 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 393
+			NOT = { 393 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 393
+		}
+		cost = 150
+		complete_effect = {
+			393 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_261 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 261
+			NOT = { 261 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 261
+		}
+		cost = 150
+		complete_effect = {
+			261 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_816 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 816
+			NOT = { 816 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 816
+		}
+		cost = 150
+		complete_effect = {
+			816 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_362 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 362
+			NOT = { 362 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 362
+		}
+		cost = 150
+		complete_effect = {
+			362 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_361 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 361
+			NOT = { 361 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 361
+		}
+		cost = 150
+		complete_effect = {
+			361 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_360 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 360
+			NOT = { 360 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 360
+		}
+		cost = 150
+		complete_effect = {
+			360 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_359 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 359
+			NOT = { 359 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 359
+		}
+		cost = 150
+		complete_effect = {
+			359 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_358 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 358
+			NOT = { 358 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 358
+		}
+		cost = 150
+		complete_effect = {
+			358 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1116 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1116
+			NOT = { 1116 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1116
+		}
+		cost = 150
+		complete_effect = {
+			1116 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_357 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 357
+			NOT = { 357 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 357
+		}
+		cost = 150
+		complete_effect = {
+			357 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1113 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1113
+			NOT = { 1113 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1113
+		}
+		cost = 150
+		complete_effect = {
+			1113 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1112 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1112
+			NOT = { 1112 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1112
+		}
+		cost = 150
+		complete_effect = {
+			1112 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_372 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 372
+			NOT = { 372 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 372
+		}
+		cost = 150
+		complete_effect = {
+			372 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_371 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 371
+			NOT = { 371 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 371
+		}
+		cost = 150
+		complete_effect = {
+			371 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_370 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 370
+			NOT = { 370 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 370
+		}
+		cost = 150
+		complete_effect = {
+			370 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_367 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 367
+			NOT = { 367 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 367
+		}
+		cost = 150
+		complete_effect = {
+			367 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1111 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1111
+			NOT = { 1111 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1111
+		}
+		cost = 150
+		complete_effect = {
+			1111 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_365 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 365
+			NOT = { 365 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 365
+		}
+		cost = 150
+		complete_effect = {
+			365 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_366 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 366
+			NOT = { 366 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 366
+		}
+		cost = 150
+		complete_effect = {
+			366 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_364 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 364
+			NOT = { 364 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 364
+		}
+		cost = 150
+		complete_effect = {
+			364 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_363 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 363
+			NOT = { 363 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 363
+		}
+		cost = 150
+		complete_effect = {
+			363 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	CORE_STATE_1110 = {
+		icon = generic_political_actions
+		visible = {
+			controls_state = 1110
+			NOT = { 1110 = { is_core_of = ROOT } }
+		}
+		available = {
+			controls_state = 1110
+		}
+		cost = 150
+		complete_effect = {
+			1110 = { add_core_of = ROOT }
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+}

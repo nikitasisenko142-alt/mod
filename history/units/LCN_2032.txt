@@ -1,0 +1,85 @@
+division_template = {
+	name = "Cosa Nostra Mobile Family Cadre"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Cosa Nostra Territory Militia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Cosa Nostra Heavy Escort Unit"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st New Jersey Family 'DeCavalcante Syndicate'"
+		location = 11782
+		division_template = "Cosa Nostra Mobile Family Cadre"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "4th Newark Port & Docks Guard 'Port Newark Syndicate'"
+		location = 11782
+		division_template = "Cosa Nostra Territory Militia"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "5th Industrial Zone Patrol 'Elizabeth Crew'"
+		location = 11782
+		division_template = "Cosa Nostra Territory Militia"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "6th South Jersey Network 'Atlantic City Outfit'"
+		location = 11782
+		division_template = "Cosa Nostra Territory Militia"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+}

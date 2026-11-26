@@ -1,0 +1,20 @@
+state = {
+	id = 225
+	name = "STATE_225"
+	manpower = 1259199
+	state_category = town
+	history = {
+		victory_points = { 3520 15 }
+		owner = AFU
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 3
+		}
+		add_core_of = AFU
+	}
+	provinces={
+		463 501 522 3455 3520 6565 9477 11462
+	}
+	local_supplies = 0.0
+}

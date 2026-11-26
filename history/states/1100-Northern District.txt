@@ -1,0 +1,21 @@
+state = {
+	id = 1100
+	name = "STATE_1100"
+	manpower = 1584300
+	state_category = town
+	history = {
+		owner = ISR
+		add_core_of = ISR
+		buildings = {
+			industrial_complex = 1
+			arms_factory = 1
+			infrastructure = 4
+		}
+		victory_points = { 1065 1 }
+	}
+	provinces = { 1065 }
+	resources = {
+		chromium = 1
+		oil = 3
+	}
+}

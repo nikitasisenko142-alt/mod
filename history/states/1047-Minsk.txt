@@ -1,0 +1,34 @@
+state={
+	id=1047
+	name="STATE_1047"
+	resources={
+		steel  = 6
+	}
+
+	history={
+		owner = BLR
+		add_core_of = BLR
+		add_claim_by = BPR
+		buildings = {
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 8
+		}
+		victory_points = {
+			11370 20
+		}
+		add_dynamic_modifier = {
+			modifier = nuke_attack
+		}
+	}
+
+	provinces={
+		 11370 3267 11216 360 3759
+	}
+
+	manpower = 2402400
+	buildings_max_level_factor = 1.000
+	state_category = city
+
+	local_supplies=0.0 
+}

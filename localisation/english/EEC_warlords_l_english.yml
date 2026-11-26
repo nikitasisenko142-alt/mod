@@ -1,0 +1,25 @@
+﻿l_english:
+ EEC_warlords_war_GER:0 "Struggle for Germany"
+ german_state_declare_war:0 "Declare War: [FROM.GetName]"
+ EEC_unification_ger_states:0 "Unification of Germany"
+ german_infighting_cooldown:0 "An attack is already underway"
+
+ EEC_warlords_war_POL:0 "Struggle for Poland"
+ polish_state_declare_war:0 "Declare War: [FROM.GetName]"
+ EEC_unification_pol_states:0 "Unification of Poland"
+ poland_infighting_cooldown:0 "An attack is already underway"
+
+ EEC_warlords_war_AUS:0 "Struggle for the Danube"
+ dunai_state_declare_war:0 "Declare War: [FROM.GetName]"
+ EEC_unification_aus_states:0 "Unification of the Danube"
+ dunai_infighting_cooldown:0 "An attack is already underway"
+
+ EEC_warlords_war_FRA:0 "Struggle for Benelux"
+ french_state_declare_war:0 "Declare War: [FROM.GetName]"
+ EEC_unification_fra_states:0 "Unification of Benelux and France"
+ blx_infighting_cooldown:0 "An attack is already underway"
+
+ EEC_warlords_war_ENG:0 "Struggle for England"
+ english_state_declare_war:0 "Declare War: [FROM.GetName]"
+ EEC_unification_eng_states:0 "Unification of England"
+ eng_infighting_cooldown:0 "An attack is already underway"

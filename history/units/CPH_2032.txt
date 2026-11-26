@@ -1,0 +1,414 @@
+division_template = {
+	name = "Liwa'a al-Tandhim" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Liwa'a al-Taqni" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		armored_car = { x = 1 y = 0 }
+		armored_car = { x = 1 y = 1 }
+		armored_car = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Quwat al-Inghimasi" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		anti_tank = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Jaysh al-Khilafah" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Liwa'a al-Khilafah 1"
+		location = 1095
+		division_template = "Jaysh al-Khilafah"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "Liwa'a al-Khilafah 2"
+		location = 1095
+		division_template = "Jaysh al-Khilafah"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Liwa'a Dabiq"
+		location = 1095
+		division_template = "Jaysh al-Khilafah"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "Jaysh al-Adnan"
+		location = 1095
+		division_template = "Jaysh al-Khilafah"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Jaysh al-Badiya"
+		location = 1095
+		division_template = "Jaysh al-Khilafah"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Quwat al-Inghimasi 1"
+		location = 1095
+		division_template = "Quwat al-Inghimasi"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "Quwat al-Inghimasi 2"
+		location = 12022
+		division_template = "Quwat al-Inghimasi"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "Quwat al-Inghimasi 3"
+		location = 12022
+		division_template = "Quwat al-Inghimasi"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "Katibat al-Battar"
+		location = 12022
+		division_template = "Quwat al-Inghimasi"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "Jaysh al-Usrah 1"
+		location = 12022
+		division_template = "Quwat al-Inghimasi"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "Jaysh al-Usrah 2"
+		location = 12022
+		division_template = "Quwat al-Inghimasi"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "Katibat Tariq bin Ziyad"
+		location = 12022
+		division_template = "Quwat al-Inghimasi"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Liwa'a al-Amaq"
+		location = 1140
+		division_template = "Liwa'a al-Taqni"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Katibat al-Fursan"
+		location = 1140
+		division_template = "Liwa'a al-Taqni"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Katibat al-Zubayr"
+		location = 1140
+		division_template = "Liwa'a al-Taqni"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Katibat Abu Bakr"
+		location = 1140
+		division_template = "Liwa'a al-Taqni"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Katibat Abu Umar"
+		location = 12842
+		division_template = "Liwa'a al-Taqni"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Katibat al-Zarqawi"
+		location = 12711
+		division_template = "Liwa'a al-Taqni"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Liwa'a Wilayah Ninawa"
+		location = 7041
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Liwa'a Wilayah al-Anbar"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah Salahuddin"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah Kirkuk"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Liwa'a Wilayah Diyala"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Liwa'a Wilayah al-Furat"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah al-Jazirah"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Liwa'a Wilayah al-Raqqah"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Liwa'a Wilayah al-Barakah"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah al-Khayr"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah Halab"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Liwa'a Wilayah Dimashq"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Liwa'a Wilayah Homs"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah Hama"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah Idlib"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Liwa'a Wilayah Dijlah"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a Wilayah al-Janub"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Liwa'a Shuhada al-Yarmouk"
+		location = 1095
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "1. Local Militia"
+		location = 7166
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "2. Local Militia"
+		location = 4046
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3. Local Militia"
+		location = 10078
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "4. Local Militia"
+		location = 9994
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "5. Local Militia"
+		location = 11921
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "6. Local Militia"
+		location = 11954
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "7. Local Militia"
+		location = 1130
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "8. Local Militia"
+		location = 1189
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "9. Local Militia"
+		location = 4163
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "10. Local Militia"
+		location = 7162
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "11. Local Militia"
+		location = 7132
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "12. Local Militia"
+		location = 11923
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "13. Local Militia"
+		location = 4116
+		division_template = "Liwa'a al-Tandhim"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.3
+	}
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 454
+	name = "STATE_454"
+	manpower = 1179800
+	state_category = rural
+	resources = {
+		chromium = 1
+		oil = 4
+	}
+	history = {
+		owner = ISR
+		add_core_of = ISR
+		victory_points = {
+			1201 15 # Haifa
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			4206 = {
+				naval_base = 3
+			}
+		}
+	}
+	provinces = { 1201 }
+	local_supplies = 0.0
+}

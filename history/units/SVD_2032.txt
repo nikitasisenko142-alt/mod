@@ -1,0 +1,167 @@
+division_template = {
+	name = "Corporate Vanguard Contingent"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Tech-Sec Response Force"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Campus Protection Detail"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Heavy Security Battalion 'Palo Alto'"
+		location = 766
+		division_template = "Corporate Vanguard Contingent"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2nd Armored Contractor Group 'Mountain View'"
+		location = 766
+		division_template = "Corporate Vanguard Contingent"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "3rd Autonomous Defense Force 'Cupertino'"
+		location = 766
+		division_template = "Corporate Vanguard Contingent"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "4th Heavy Reconnaissance Wing 'Sunnyvale'"
+		location = 766
+		division_template = "Corporate Vanguard Contingent"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "1st Rapid Intervention Force 'San Jose'"
+		location = 766
+		division_template = "Tech-Sec Response Force"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2nd Tactical Patrol Unit 'Santa Clara'"
+		location = 766
+		division_template = "Tech-Sec Response Force"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3rd Critical Infrastructure Task Force 'Milpitas'"
+		location = 766
+		division_template = "Tech-Sec Response Force"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "4th Data Highway Security Group 'Redwood'"
+		location = 766
+		division_template = "Tech-Sec Response Force"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "5th Logistics Defense Brigade 'Fremont'"
+		location = 766
+		division_template = "Tech-Sec Response Force"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1st Campus Defense Militia 'Menlo Park'"
+		location = 766
+		division_template = "Campus Protection Detail"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "2nd Facility Protection Cadre 'Alviso'"
+		location = 766
+		division_template = "Campus Protection Detail"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "3rd Server Farm Guard 'Campbell'"
+		location = 766
+		division_template = "Campus Protection Detail"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "4th Corporate Auxiliary Guard 'Saratoga'"
+		location = 766
+		division_template = "Campus Protection Detail"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "5th Harbor & Bay Perimeter Guard 'San Mateo'"
+		location = 766
+		division_template = "Campus Protection Detail"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+}

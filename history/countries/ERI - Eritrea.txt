@@ -1,0 +1,145 @@
+capital = 550
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2034.05.24"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 62
+	progressivism = 4
+	social_liberalism = 1
+	liberalism = 5
+	liberal_conservatism = 2
+	conservatism = 0
+	authoritarianism = 9
+	despotism = 8
+	fundamentalism = 1
+	ultra_statism = 2
+	fascism = 3
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "ERI_leader_isaias_afwerki_jr"
+	picture = "gfx/leaders/ERI/portrait_isaias_afwerki_jr.png"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "ERI_leader_yemane_ghebreab"
+	picture = "gfx/leaders/ERI/portrait_yemane_ghebreab.dds"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "ERI_leader_dawit_woldeab"
+	picture = "gfx/leaders/ERI/portrait_dawit_woldeab.dds"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "ERI_leader_aman_andom"
+	picture = "gfx/leaders/ERI/portrait_aman_andom.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "ERI_leader_anarchism"
+	picture = "gfx/leaders/ERI/portrait_yonas_worku.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "ERI_leader_socialism"
+	picture = "gfx/leaders/ERI/portrait_tadesse_gebre.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "ERI_leader_progressivism"
+	picture = "gfx/leaders/ERI/portrait_berhane_assefa.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "ERI_leader_social_liberalism"
+	picture = "gfx/leaders/ERI/portrait_fikru_wolde.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "ERI_leader_liberal_conservatism"
+	picture = "gfx/leaders/ERI/portrait_samuel_bekele.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "ERI_leader_authoritarianism"
+	picture = "gfx/leaders/ERI/portrait_kidane_yohannes.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "ERI_leader_fundamentalism"
+	picture = "gfx/leaders/ERI/portrait_solomon_tessema.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "ERI_leader_ultranationalism"
+	picture = "gfx/leaders/ERI/portrait_mulugeta_desta.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "ERI_leader_fascism"
+	picture = "gfx/leaders/ERI/portrait_henok_mekonnen.png"
+	ideology = fascism_ideology
+}
+
+create_country_leader = {
+	name = "ERI_leader_national_socialism"
+	picture = "gfx/leaders/ERI/portrait_abebe_negash.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

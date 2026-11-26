@@ -1,0 +1,146 @@
+capital = 784
+oob = LIT_2032
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2032.10.10"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 12
+	progressivism = 39
+	social_liberalism = 3
+	liberalism = 1
+	liberal_conservatism = 4
+	conservatism = 0
+	authoritarianism = 19
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 16
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "LIT_leader_gintaras_petrauskas"
+	picture = "gfx/leaders/LIT/portrait_gintaras_petrauskas.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "LIT_leader_vytautas_jankauskas"
+	picture = "gfx/leaders/LIT/portrait_vytautas_jankauskas.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "LIT_leader_mantas_kazlauskas"
+	picture = "gfx/leaders/LIT/portrait_mantas_kazlauskas.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "LIT_leader_arunas_paulauskas"
+	picture = "gfx/leaders/LIT/portrait_arunas_paulauskas.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "LIT_leader_anarchism"
+	picture = "gfx/leaders/LIT/portrait_rein_jankauskas.png"
+	ideology = idg_anarchy
+}
+
+create_country_leader = {
+	name = "LIT_leader_progressivism"
+	picture = "gfx/leaders/LIT/portrait_rimas_grigas.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "LIT_leader_social_liberalism"
+	picture = "gfx/leaders/LIT/portrait_andris_kazlauskas.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "LIT_leader_liberalism"
+	picture = "gfx/leaders/LIT/portrait_darius_butkus.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "LIT_leader_liberal_conservatism"
+	picture = "gfx/leaders/LIT/portrait_janis_liepa.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "LIT_leader_authoritarianism"
+	picture = "gfx/leaders/LIT/portrait_mareks_kalnins.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "LIT_leader_despotism"
+	picture = "gfx/leaders/LIT/portrait_kaspars_sepp.png"
+	ideology = idg_mafia_state
+}
+
+create_country_leader = {
+	name = "LIT_leader_fundamentalism"
+	picture = "gfx/leaders/LIT/portrait_mihkel_saar.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "LIT_leader_fascism"
+	picture = "gfx/leaders/LIT/portrait_raivo_kask.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "LIT_leader_national_socialism"
+	picture = "gfx/leaders/LIT/portrait_jonas_berzins.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

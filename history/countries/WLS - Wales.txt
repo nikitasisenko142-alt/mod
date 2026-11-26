@@ -1,0 +1,145 @@
+capital = 122
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2036.06.20"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 13
+	progressivism = 60
+	social_liberalism = 4
+	liberalism = 1
+	liberal_conservatism = 0
+	conservatism = 2
+	authoritarianism = 12
+	despotism = 2
+	fundamentalism = 0
+	ultra_statism = 2
+	fascism = 1
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "WLS_leader_gwynn_ap_caru"
+	picture = "gfx/leaders/WLS/portrait_gwynn_ap_caru.png"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "WLS_leader_gwynn_ap_caru"
+	picture = "gfx/leaders/WLS/portrait_gwynn_ap_caru.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "WLS_leader_gwynn_ap_caru"
+	picture = "gfx/leaders/WLS/portrait_gwynn_ap_caru.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "WLS_leader_gwynn_ap_caru"
+	picture = "gfx/leaders/WLS/portrait_gwynn_ap_caru.png"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "WLS_leader_anarchism"
+	picture = "gfx/leaders/WLS/portrait_nathan_holloway.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "WLS_leader_progressivism"
+	picture = "gfx/leaders/WLS/portrait_samuel_carrington.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "WLS_leader_social_liberalism"
+	picture = "gfx/leaders/WLS/portrait_thomas_sterling.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "WLS_leader_liberalism"
+	picture = "gfx/leaders/WLS/portrait_james_ashford.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "WLS_leader_liberal_conservatism"
+	picture = "gfx/leaders/WLS/portrait_marcus_calloway.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "WLS_leader_conservatism"
+	picture = "gfx/leaders/WLS/portrait_henry_brooks.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "WLS_leader_despotism"
+	picture = "gfx/leaders/WLS/portrait_walter_garrison.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "WLS_leader_fundamentalism"
+	picture = "gfx/leaders/WLS/portrait_gordon_radcliffe.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "WLS_leader_fascism"
+	picture = "gfx/leaders/WLS/portrait_robert_whitfield.png"
+	ideology = idg_ecofascism
+}
+
+create_country_leader = {
+	name = "WLS_leader_national_socialism"
+	picture = "gfx/leaders/WLS/portrait_victor_whitmore.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

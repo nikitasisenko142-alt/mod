@@ -1,0 +1,23 @@
+division_template = {
+	name = "Dobrovolcheskiy Batalyon" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "Dobrovocheskiy Batalyon 'Uralmash'"
+		location = 13410
+		division_template = "Dobrovolcheskiy Batalyon"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Batalyon 'Zheleznodorozhniki'"
+		location = 13415
+		division_template = "Dobrovolcheskiy Batalyon"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+}

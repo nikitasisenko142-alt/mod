@@ -1,0 +1,18 @@
+VOL_send_volunteers_to_MLI = {
+    allowed = {
+        original_tag = VOL
+    }
+    enable = {
+        country_exists = MLI
+        NOT = { has_war_with = MLI }
+    }
+    abort = {
+        has_war_with = MLI
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = MLI
+        value = 200
+    }
+}

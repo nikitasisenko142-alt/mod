@@ -1,0 +1,43 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_RSFSR_emergency_measures"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_emergency_measures.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RSFSR_influx_volunteers"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_influx_volunteers.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RSFSR1_emergency_measures"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_emergency_measures.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RSFSR2_emergency_measures"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_emergency_measures.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RSFSR3_emergency_measures"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_emergency_measures.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RSFSR_treacherous_attack"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_treacherous_attack.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RSFSR1_treacherous_attack"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_treacherous_attack.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_RSFSR_long_awaited_counterattack"
+		texturefile = "gfx/interface/ideas/RSFSR_war/RSFSR_long_awaited_counterattack.dds"
+	}
+
+}

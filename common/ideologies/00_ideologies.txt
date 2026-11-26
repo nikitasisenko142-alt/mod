@@ -1,0 +1,470 @@
+ideologies = {
+
+	# ANARCHISM
+	anarchism = {
+		types = {
+			anarchism_ideology = { color = { 20 0 0 } }
+			anarchist_communism = { color = { 20 0 0 } }
+			idg_anarchy = { color = { 0 0 0 } }
+			idg_anarcho_communism = { color = { 30 0 0 } }
+			idg_anarcho_syndicalism = { color = { 30 0 0 } }
+			idg_anarcho_capitalism = { color = { 30 30 0 } }
+			idg_anarcho_primitivism = { color = { 0 30 0 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_NONALIGNED_1"
+			"FACTION_NAME_NONALIGNED_2"
+			"FACTION_NAME_NONALIGNED_3"
+			"FACTION_NAME_NONALIGNED_4"
+			"FACTION_NAME_NONALIGNED_5"
+		}
+
+		color = { 0 0 0 }
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		rules = {
+			can_send_volunteers = yes
+		}
+		ai_neutral = yes
+	}
+
+	# COMMUNISM
+	communism = {
+		types = {
+			marxism = { color = { 117 7 7 } }
+			leninism = { color = { 117 7 7 } }
+			stalinism = { color = { 79 13 13 } }
+			anti_revisionism = { color = { 82 14 14 } }
+			idg_war_communism = { color = { 82 14 14 } }
+			idg_national_communism = { color = { 74 23 18 } }
+			idg_soviet_revanchism = { color = { 87 12 12 } }
+			idg_marxism_leninism = { color = { 117 7 7 } }
+			idg_maoism = { color = { 117 7 7 } }
+			idg_anti_revisionism = { color = { 82 14 14 } }
+			idg_juche = { color = { 87 10 25 } }
+			idg_stalinism = { color = { 79 13 13 } }
+			idg_oligarchical_collectivism = { color = { 133 57 57 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_COMMUNIST_1"
+			"FACTION_NAME_COMMUNIST_2"
+			"FACTION_NAME_COMMUNIST_3"
+			"FACTION_NAME_COMMUNIST_4"
+			"FACTION_NAME_COMMUNIST_5"
+		}
+
+		color = { 117 7 7 }
+		war_impact_on_world_tension = 0.75
+		faction_impact_on_world_tension = 0.5
+		rules = {
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = yes
+		}
+		can_collaborate = yes
+		ai_communist = yes
+	}
+
+	# SOCIALISM
+	socialism = {
+		types = {
+			socialism_ideology = { color = { 186 19 19 } }
+			buddhist_socialism = { can_be_randomly_selected = no }
+			idg_democratic_socialism = { color = { 186 19 19 } }
+			idg_utopian_socialism = { color = { 179 23 46 } }
+			idg_revolutionary_socialism = { color = { 150 35 37 } }
+			idg_syndicalism = { color = { 219 50 50 } }
+			idg_neosocialism = { color = { 153 26 26 } }
+			idg_market_socialism = { color = { 222 41 16 } }
+			idg_authoritarian_socialism = { color = { 140 8 8 } }
+			idg_eurocommunism = { color = { 219 50 50 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_DEMOCRATIC_1"
+			"FACTION_NAME_DEMOCRATIC_2"
+			"FACTION_NAME_DEMOCRATIC_3"
+			"FACTION_NAME_DEMOCRATIC_4"
+			"FACTION_NAME_DEMOCRATIC_5"
+			"FACTION_NAME_DEMOCRATIC_6"
+		}
+
+		color = { 186 45 45 }
+		rules = {
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = yes
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = no
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+	}
+
+	# PROGRESSIVISM
+	progressivism = {
+		types = {
+			populism = { color = { 207 54 110 } }
+			idg_progressivism_sub = { color = { 207 54 110 } }
+			idg_reformism = { color = { 212 61 144 } }
+			idg_green_politics = { color = { 0 128 0 } }
+			idg_social_democracy = { color = { 194 48 94 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_DEMOCRATIC_1"
+			"FACTION_NAME_DEMOCRATIC_2"
+			"FACTION_NAME_DEMOCRATIC_3"
+			"FACTION_NAME_DEMOCRATIC_4"
+			"FACTION_NAME_DEMOCRATIC_5"
+			"FACTION_NAME_DEMOCRATIC_6"
+		}
+
+		color = { 194 48 94 }
+		rules = {
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = yes
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = no
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+	}
+
+	# SOCIAL LIBERALISM
+	social_liberalism = {
+		types = {
+			idg_social_liberalism = { color = { 237 165 21 } }
+			idg_modern_american_liberalism = { color = { 27 66 143 } }
+			idg_reform_zionism = { color = { 35 75 125 } }
+			idg_cosmopolitanism = { color = { 50 105 194 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_DEMOCRATIC_1"
+			"FACTION_NAME_DEMOCRATIC_2"
+			"FACTION_NAME_DEMOCRATIC_3"
+			"FACTION_NAME_DEMOCRATIC_4"
+			"FACTION_NAME_DEMOCRATIC_5"
+			"FACTION_NAME_DEMOCRATIC_6"
+		}
+
+		color = { 237 165 21 }
+		rules = {
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = yes
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = no
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+	}
+
+	# LIBERALISM
+	liberalism = {
+		types = {
+			liberalism_ideology = { color = { 217 197 24 } }
+			idg_classical_liberalism = { color = { 217 197 24 } }
+			idg_neoliberalism = { color = { 237 216 21 } }
+			idg_oligarchic_liberalism = { color = { 237 216 21 } }
+			idg_market_liberalism = { color = { 227 235 2 } }
+			idg_libertarianism = { color = { 254 209 5 } }
+			idg_corporatocracy = { color = { 224 224 159 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_DEMOCRATIC_1"
+			"FACTION_NAME_DEMOCRATIC_2"
+			"FACTION_NAME_DEMOCRATIC_3"
+			"FACTION_NAME_DEMOCRATIC_4"
+			"FACTION_NAME_DEMOCRATIC_5"
+			"FACTION_NAME_DEMOCRATIC_6"
+		}
+
+		color = { 237 216 21 }
+		rules = {
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = yes
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = no
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		ai_democratic = yes
+	}
+
+	# LIBERAL CONSERVATISM
+	liberal_conservatism = {
+		types = {
+			idg_liberal_conservatism = { color = { 24 89 158 } }
+			idg_christian_democracy = { color = { 24 89 158 } }
+			idg_constitutionalism = { color = { 48 131 199 } }
+			idg_american_conservatism_l = { color = { 176 35 40 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_DEMOCRATIC_1"
+			"FACTION_NAME_DEMOCRATIC_2"
+			"FACTION_NAME_DEMOCRATIC_3"
+			"FACTION_NAME_DEMOCRATIC_4"
+			"FACTION_NAME_DEMOCRATIC_5"
+			"FACTION_NAME_DEMOCRATIC_6"
+		}
+
+		color = { 39 122 186 }
+		rules = {
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = yes
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = no
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+	}
+
+	# CONSERVATISM
+	conservatism = {
+		types = {
+			conservatism_ideology = { color = { 94 98 140 } }
+			idg_social_conservatism = { color = { 94 98 140 } }
+			idg_neoconservatism = { color = { 20 24 224 } }
+			idg_american_conservatism_t = { color = { 176 35 40 } }
+			idg_right_zionism = { color = { 25 28 115 } }
+			idg_traditionalism = { color = { 12 19 99 } }
+			idg_ultraconservatism = { color = { 21 13 184 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_DEMOCRATIC_1"
+			"FACTION_NAME_DEMOCRATIC_2"
+			"FACTION_NAME_DEMOCRATIC_3"
+			"FACTION_NAME_DEMOCRATIC_4"
+			"FACTION_NAME_DEMOCRATIC_5"
+			"FACTION_NAME_DEMOCRATIC_6"
+		}
+
+		color = { 12 15 153 }
+		rules = {
+			can_create_collaboration_government = no
+			can_declare_war_on_same_ideology = yes
+			can_force_government = yes
+			can_send_volunteers = yes
+			can_puppet = no
+			can_lower_tension = yes
+			can_only_justify_war_on_threat_country = no
+			can_guarantee_other_ideologies = yes
+		}
+		can_host_government_in_exile = yes
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+	}
+
+	# AUTHORITARIANISM
+	authoritarianism = {
+		types = {
+			centrism = { color = { 153 153 153 } }
+			moderatism = { color = { 153 153 153 } }
+			oligarchism = { color = { 153 153 153 } }
+			idg_technocracy = { color = { 172 178 181 } }
+			idg_anocracy = { color = { 145 145 145 } }
+			idg_guided_democracy = { color = { 153 153 153 } }
+			idg_putinism = { color = { 135 139 148 } }
+			idg_military_democracy = { color = { 51 51 51 } }
+			idg_right_populism = { color = { 163 162 184 } }
+			idg_left_populism = { color = { 184 162 162 } }
+			idg_nationalism = { color = { 92 84 76 } }
+			idg_islamic_democracy = { color = { 89 110 88 } }
+			idg_pragmatism = { color = { 153 153 153 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_NONALIGNED_1"
+			"FACTION_NAME_NONALIGNED_2"
+			"FACTION_NAME_NONALIGNED_3"
+			"FACTION_NAME_NONALIGNED_4"
+			"FACTION_NAME_NONALIGNED_5"
+		}
+
+		color = { 153 153 153 }
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		rules = {
+			can_send_volunteers = yes
+		}
+	}
+
+	# DESPOTISM
+	despotism = {
+		types = {
+			despotism_ideology = { color = { 51 51 51 } }
+			idg_absolute_monarchy = { color = { 47 6 56 } }
+			idg_military_junta = { color = { 51 51 51 } }
+			idg_leftwing_military_junta = { color = { 110 51 51 } }
+			idg_red_banditism = { color = { 70 0 0 } }
+			idg_narco_state = { color = { 30 30 30 } }
+			idg_mafia_state = { color = { 25 25 25 } }
+			idg_black_nationalism = { color = { 40 40 40 } }
+			idg_meritocratic_scientism = { color = { 168 191 168 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_NONALIGNED_1"
+			"FACTION_NAME_NONALIGNED_2"
+			"FACTION_NAME_NONALIGNED_3"
+			"FACTION_NAME_NONALIGNED_4"
+			"FACTION_NAME_NONALIGNED_5"
+		}
+
+		color = { 60 60 60 }
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		rules = {
+			can_send_volunteers = yes
+		}
+	}
+
+	# FUNDAMENTALISM
+	fundamentalism = {
+		types = {
+			idg_theocracy = { color = { 30 30 46 } }
+			idg_salafism = { color = { 245 245 245 } }
+			idg_wahhabism = { color = { 16 33 4 } }
+			idg_jihadism = { color = { 30 30 30 } }
+			idg_radical_satanism = { color = { 20 20 20 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_NONALIGNED_1"
+			"FACTION_NAME_NONALIGNED_2"
+			"FACTION_NAME_NONALIGNED_3"
+			"FACTION_NAME_NONALIGNED_4"
+			"FACTION_NAME_NONALIGNED_5"
+		}
+
+		color = { 40 40 40 }
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		rules = {
+			can_send_volunteers = yes
+		}
+	}
+
+	# ULTRA-STATISM
+	ultra_statism = {
+		types = {
+			idg_revanchism = { color = { 194 134 79 } }
+			idg_ultramilitarism = { color = { 20 20 20 } }
+			idg_expansionism = { color = { 194 134 79 } }
+			idg_eurasianism = { color = { 48 2 19 } }
+			idg_baathism = { color = { 8 69 9 } }
+			japan_militarism_ideology = { can_be_randomly_selected = no }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_FASCIST_1"
+			"FACTION_NAME_FASCIST_2"
+			"FACTION_NAME_FASCIST_3"
+			"FACTION_NAME_FASCIST_4"
+			"FACTION_NAME_FASCIST_5"
+		}
+
+		color = { 20 20 20 }
+		war_impact_on_world_tension = 1.0
+		faction_impact_on_world_tension = 1.0
+		rules = {
+			can_send_volunteers = yes
+		}
+	}
+
+	# FASCISM
+	fascism = {
+		types = {
+			fascism_ideology = { color = { 64 33 2 } }
+			falangism = { color = { 66 24 7 } }
+			rexism = { color = { 64 15 2 } }
+			emperor_fascism = { can_be_randomly_selected = no }
+			idg_fascism_sub = { color = { 64 33 2 } }
+			idg_corporativism = { color = { 66 24 7 } }
+			idg_national_bolshevism = { color = { 64 15 2 } }
+			idg_clerical_fascism = { color = { 51 28 4 } }
+			idg_national_populism = { color = { 140 98 60 } }
+			idg_reformist_fascism = { color = { 66 46 23 } }
+			idg_ecofascism = { color = { 0 50 0 } }
+			idg_ural_fascism = { color = { 2 48 10 } }
+			idg_ruscism = { color = { 110 60 0 } }
+			idg_ethnonationalism = { color = { 102 70 41 } }
+			idg_ultranationalism = { color = { 48 25 2 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_FASCIST_1"
+			"FACTION_NAME_FASCIST_2"
+			"FACTION_NAME_FASCIST_3"
+			"FACTION_NAME_FASCIST_4"
+			"FACTION_NAME_FASCIST_5"
+		}
+
+		color = { 77 46 14 }
+		war_impact_on_world_tension = 1.0
+		faction_impact_on_world_tension = 1.0
+		rules = {
+			can_send_volunteers = yes
+		}
+		ai_fascist = yes
+	}
+
+
+	# NATIONAL SOCIALISM
+	national_socialism = {
+		types = {
+			nazism = { color = { 48 2 19 } }
+			gen_nazism = { color = { 48 2 19 } }
+			idg_national_socialism = { color = { 48 2 19 } }
+			idg_neonazism = { color = { 48 2 19 } }
+			idg_misanthropic_nihilism = { color = { 20 20 20 } }
+			idg_neovalkism = { color = { 105 20 27 } }
+			idg_hindu_accelerationism = { color = { 61 10 25 } }
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_FASCIST_1"
+			"FACTION_NAME_FASCIST_2"
+			"FACTION_NAME_FASCIST_3"
+			"FACTION_NAME_FASCIST_4"
+			"FACTION_NAME_FASCIST_5"
+		}
+
+		color = { 64 17 63 }
+		war_impact_on_world_tension = 1.0
+		faction_impact_on_world_tension = 1.0
+		rules = {
+			can_send_volunteers = yes
+		}
+	}
+}

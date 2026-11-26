@@ -1,0 +1,164 @@
+capital = 1109
+oob = "DPG_2032"
+
+set_politics = {
+	ruling_party = despotism
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 0
+	despotism = 100
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "DPG_leader_dugway_proving_ground_command_group"
+	picture = "gfx/leaders/DPG/portrait_dugway_proving_ground_command_group.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_harold_pierce"
+	picture = "gfx/leaders/DPG/portrait_harold_pierce.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_nadia_petrova"
+	picture = "gfx/leaders/DPG/portrait_nadia_petrova.png"
+	ideology = idg_stalinism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_curtis_lang"
+	picture = "gfx/leaders/DPG/portrait_curtis_lang.png"
+	ideology = idg_ultranationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_anarchism"
+	picture = "gfx/leaders/DPG/portrait_henry_ashford.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_socialism"
+	picture = "gfx/leaders/DPG/portrait_raymond_carrington.png"
+	ideology = socialism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_progressivism"
+	picture = "gfx/leaders/DPG/portrait_gordon_radcliffe.png"
+	ideology = idg_green_politics
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_social_liberalism"
+	picture = "gfx/leaders/DPG/portrait_walter_maddox.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_liberalism"
+	picture = "gfx/leaders/DPG/portrait_marcus_whitfield.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_conservatism"
+	picture = "gfx/leaders/DPG/portrait_edward_holloway.png"
+	ideology = idg_american_conservatism_t
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_authoritarianism"
+	picture = "gfx/leaders/DPG/portrait_nathan_pearson.png"
+	ideology = idg_technocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_fundamentalism"
+	picture = "gfx/leaders/DPG/portrait_robert_hale.png"
+	ideology = idg_radical_satanism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_fascism"
+	picture = "gfx/leaders/DPG/portrait_daniel_langley.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPG_leader_national_socialism"
+	picture = "gfx/leaders/DPG/portrait_victor_brooks.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+add_manpower = 5000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+}
+
+set_convoys = 50

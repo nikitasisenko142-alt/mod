@@ -1,0 +1,218 @@
+division_template = {
+	name = "Rapid Response Armoured Brigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 1
+			y = 2
+		}
+		motorized_artillery = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		mot_recon = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		artillery = {
+			x = 0
+			y = 3
+		}
+		anti_tank = {
+			x = 0
+			y = 4
+		}
+	}
+}
+division_template = {
+	name = "Rapid Response Mechanised Brigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 1
+			y = 2
+		}
+		artillery = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		mot_recon = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		artillery = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Rapid Response Motorised Brigade"
+	regiments = {
+		motorized = {
+			x = 0
+			y = 0
+		}
+		motorized = {
+			x = 0
+			y = 1
+		}
+		motorized = {
+			x = 0
+			y = 2
+		}
+		motorized = {
+			x = 1
+			y = 0
+		}
+		motorized = {
+			x = 1
+			y = 1
+		}
+		motorized = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		mot_recon = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_tank = {
+			x = 0
+			y = 2
+		}
+	}
+}
+division_template = {
+	name = "Security Contractor Brigade"
+	is_locked = yes
+	force_allow_recruiting = no
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+	}
+	support = {
+		mot_recon = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_tank = {
+			x = 0
+			y = 2
+		}
+		artillery = {
+			x = 0
+			y = 3
+		}
+	}
+}
+units = {
+	division = {
+		name = "1st Rapid Response Armoured Brigade"
+		division_template = "Rapid Response Armoured Brigade"
+		location = 516
+	}
+	division = {
+		name = "1st Rapid Response Mechanised Brigade"
+		division_template = "Rapid Response Mechanised Brigade"
+		location = 516
+	}
+	division = {
+		name = "2nd Rapid Response Mechanised Brigade"
+		division_template = "Rapid Response Mechanised Brigade"
+		location = 516
+	}
+	division = {
+		name = "1st Rapid Response Motorised Brigade"
+		division_template = "Rapid Response Motorised Brigade"
+		location = 516
+	}
+	division = {
+		name = "1st Security Contractor Brigade"
+		division_template = "Security Contractor Brigade"
+		location = 516
+	}
+	division = {
+		name = "2nd Security Contractor Brigade"
+		division_template = "Security Contractor Brigade"
+		location = 516
+	}
+}

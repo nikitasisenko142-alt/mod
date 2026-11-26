@@ -1,0 +1,22 @@
+state = {
+	id = 1113
+	name = "STATE_1113"
+	manpower = 1379843
+	state_category = rural
+	history = {
+		owner = BLB
+		buildings = {
+			industrial_complex = 2
+			arms_factory = 2
+			infrastructure = 3
+		}
+		victory_points = { 12401 10 }
+		add_core_of = BLB
+		add_claim_by = LGS
+		add_claim_by = USA
+	}
+	provinces = { 1528 1643 4507 12313 12401 }
+	resources = {
+		oil = 16
+	}
+}

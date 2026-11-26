@@ -1,0 +1,145 @@
+capital = 540
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2032.08.24"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 55
+	progressivism = 8
+	social_liberalism = 4
+	liberalism = 1
+	liberal_conservatism = 0
+	conservatism = 2
+	authoritarianism = 15
+	despotism = 4
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 7
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "ANG_leader_manuel_joao_neto"
+	picture = "gfx/leaders/ANG/portrait_manuel_joao_neto.png"
+	ideology = idg_democratic_socialism
+}
+
+create_country_leader = {
+	name = "ANG_leader_antonio_sakala"
+	picture = "gfx/leaders/ANG/portrait_antonio_sakala.dds"
+	ideology = idg_guided_democracy
+}
+
+create_country_leader = {
+	name = "ANG_leader_amilcar_kassoma"
+	picture = "gfx/leaders/ANG/portrait_amilcar_kassoma.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "ANG_leader_anarchism"
+	picture = "gfx/leaders/ANG/portrait_joao_cardoso.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "ANG_leader_fascism"
+	picture = "gfx/leaders/ANG/portrait_henrique_teixeira.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "ANG_leader_progressivism"
+	picture = "gfx/leaders/ANG/portrait_rafael_pacheco.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "ANG_leader_social_liberalism"
+	picture = "gfx/leaders/ANG/portrait_rui_barbosa.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "ANG_leader_liberalism"
+	picture = "gfx/leaders/ANG/portrait_afonso_almeida.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "ANG_leader_liberal_conservatism"
+	picture = "gfx/leaders/ANG/portrait_paulo_lacerda.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "ANG_leader_conservatism"
+	picture = "gfx/leaders/ANG/portrait_pedro_sequeira.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "ANG_leader_despotism"
+	picture = "gfx/leaders/ANG/portrait_fernando_monteiro.png"
+	ideology = idg_leftwing_military_junta
+}
+
+create_country_leader = {
+	name = "ANG_leader_fundamentalism"
+	picture = "gfx/leaders/ANG/portrait_manuel_valente.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "ANG_leader_manuel_joao_neto"
+	picture = "gfx/leaders/ANG/portrait_manuel_joao_neto.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "ANG_leader_national_socialism"
+	picture = "gfx/leaders/ANG/portrait_nuno_tavares.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

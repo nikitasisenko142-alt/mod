@@ -1,0 +1,41 @@
+#Динамический модификатор: стартовые значения
+URA_set_army_reform_defaults = {
+    set_variable = { URA_army_reform_army_attack_factor = -0.15 }
+    set_variable = { URA_army_reform_army_defence_factor = -0.15 }
+    set_variable = { URA_army_reform_army_org_factor = -0.1 }
+    set_variable = { URA_army_reform_breakthrough_factor = -0.1 }
+    set_variable = { URA_army_reform_army_morale_factor = -0.1 }
+    set_variable = { URA_army_reform_armor_attack_factor = 0 }
+    set_variable = { URA_army_reform_armor_defence_factor = 0 }
+}
+ 
+#Вызывается в награде фокуса URA_army_reform_start
+URA_start_army_reform = {
+    URA_set_army_reform_defaults = yes
+    if = {
+        limit = { NOT = { has_dynamic_modifier = { modifier = URA_army_reform } } }
+        add_dynamic_modifier = { modifier = URA_army_reform }
+    }
+    force_update_dynamic_modifier = yes
+}
+ 
+#Вызывается в итоговом решении: "Реформа армии Урала" -> "Реформированная армия"
+URA_finish_army_reform = {
+    if = {
+        limit = { has_dynamic_modifier = { modifier = URA_army_reform } }
+        remove_dynamic_modifier = { modifier = URA_army_reform }
+    }
+    if = {
+        limit = { NOT = { has_dynamic_modifier = { modifier = URA_army_reformed } } }
+        add_dynamic_modifier = { modifier = URA_army_reformed }
+    }
+    clear_variable = URA_army_reform_army_attack_factor
+    clear_variable = URA_army_reform_army_defence_factor
+    clear_variable = URA_army_reform_army_org_factor
+    clear_variable = URA_army_reform_breakthrough_factor
+    clear_variable = URA_army_reform_army_morale_factor
+    clear_variable = URA_army_reform_armor_attack_factor
+    clear_variable = URA_army_reform_armor_defence_factor
+}
+ 
+ 

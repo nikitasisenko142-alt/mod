@@ -1,0 +1,865 @@
+add_namespace = usa_civil_war
+
+country_event = {
+    id = usa_civil_war.40
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        NOT = { has_global_flag = usa_cw_south_s2 }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_south_core_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_south_s2
+        usa_cw_attack_south_core_south_rest = yes
+    }
+
+    option = { name = usa_civil_war.40.a }
+}
+
+country_event = {
+    id = usa_civil_war.41
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        NOT = { has_global_flag = usa_cw_south_s3 }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_south_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_south_s3
+        usa_cw_attack_south_florida = yes
+    }
+
+    option = { name = usa_civil_war.41.a }
+}
+
+country_event = {
+    id = usa_civil_war.42
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        NOT = { has_global_flag = usa_cw_desert_s2 }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_desert_core_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_desert_s2
+        usa_cw_attack_desert_core_desert_rest = yes
+    }
+
+    option = { name = usa_civil_war.42.a }
+}
+
+country_event = {
+    id = usa_civil_war.2
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2033.4.1
+        NOT = { has_global_flag = usa_cw_ne_event_done }
+        OR = {
+            NOT = { country_exists = ARB }
+            ARB = {
+                OR = {
+                    has_country_flag = arb_transition_outcome_1
+                    has_country_flag = arb_transition_outcome_2
+                    has_country_flag = arb_transition_outcome_3
+                }
+            }
+        }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_ne_event_done
+
+        if = {
+            limit = {
+                country_exists = ARB
+                ARB = { has_country_flag = arb_transition_outcome_2 }
+            }
+
+            if = { limit = { country_exists = SCM } ARB = { declare_war_on = { target = SCM type = annex_everything } } }
+            if = { limit = { country_exists = AOG } ARB = { declare_war_on = { target = AOG type = annex_everything } } }
+            if = {
+                limit = {
+                    country_exists = SCM
+                    country_exists = AOG
+                }
+                SCM = { declare_war_on = { target = AOG type = annex_everything } }
+            }
+        }
+        else_if = {
+            limit = {
+                country_exists = ARB
+                ARB = { has_country_flag = arb_transition_outcome_3 }
+            }
+
+            if = { limit = { country_exists = CSC } ARB = { declare_war_on = { target = CSC type = annex_everything } } }
+        }
+    }
+
+    option = { name = usa_civil_war.2.a }
+}
+
+country_event = {
+    id = usa_civil_war.43
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2032.10.1
+        NOT = { has_global_flag = usa_cw_p_nevada }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_cal_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_p_nevada
+        usa_cw_attack_cal_nevada = yes
+    }
+
+    option = { name = usa_civil_war.43.a }
+}
+
+country_event = {
+    id = usa_civil_war.44
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2033.1.1
+        NOT = { has_global_flag = usa_cw_p_desert }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_calnev_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_p_desert
+        usa_cw_attack_calnev_desert = yes
+    }
+
+    option = { name = usa_civil_war.44.a }
+}
+
+country_event = {
+    id = usa_civil_war.45
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2033.10.1
+        NOT = { has_global_flag = usa_cw_p_nw }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_cnd_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_p_nw
+        usa_cw_attack_cnd_nw = yes
+    }
+
+    option = { name = usa_civil_war.45.a }
+}
+
+country_event = {
+    id = usa_civil_war.46
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2034.4.1
+        NOT = { has_global_flag = usa_cw_p_texas }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_cndn_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_p_texas
+        usa_cw_attack_cndn_texas = yes
+    }
+
+    option = { name = usa_civil_war.46.a }
+}
+
+country_event = {
+    id = usa_civil_war.47
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2034.9.1
+        NOT = { has_global_flag = usa_cw_p_rest }
+        NOT = { has_global_flag = usa_cw_total_war }
+        usa_cw_west_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_p_rest
+        usa_cw_attack_west_rest = yes
+    }
+
+    option = { name = usa_civil_war.47.a }
+}
+
+country_event = {
+    id = usa_civil_war.48
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        NOT = { has_global_flag = usa_cw_center_wait }
+        NOT = { has_global_flag = usa_cw_total_war }
+        country_exists = USA
+        NOT = { country_exists = OKP }
+        usa_cw_south_united = yes
+        usa_cw_ne_united = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_center_wait
+        USA = {
+            country_event = { id = usa_civil_war.49 days = 180 }
+        }
+    }
+
+    option = { name = usa_civil_war.48.a }
+}
+
+country_event = {
+    id = usa_civil_war.49
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = { NOT = { has_global_flag = usa_cw_total_war } }
+            usa_cw_attack_usa_south_florida_ne = yes
+        }
+    }
+}
+
+country_event = {
+    id = usa_civil_war.50
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        NOT = { has_global_flag = usa_cw_total_war }
+        NOT = { has_global_flag = usa_cw_ended }
+        usa_cw_total_war_ready = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        usa_cw_total_war_effect = yes
+    }
+
+    option = { name = usa_civil_war.50.a }
+}
+
+country_event = {
+    id = usa_civil_war.51
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2040.1.1
+        NOT = { has_global_flag = usa_cw_total_war }
+        NOT = { has_global_flag = usa_cw_ended }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        usa_cw_total_war_effect = yes
+    }
+
+    option = { name = usa_civil_war.51.a }
+}
+
+country_event = {
+    id = usa_civil_war.9
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = USA
+        NOT = { has_global_flag = usa_cw_ended }
+        usa_cw_sole_survivor_USA = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_ended
+
+        USA = {
+            annex_country = { target = ASK }
+            remove_ideas = usa_cw
+        }
+
+        every_country = {
+            country_event = { id = usa_civil_war.10 }
+        }
+    }
+
+    option = { name = usa_civil_war.9.a }
+}
+country_event = {
+    id = usa_civil_war.11
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = CAL
+        NOT = { has_global_flag = usa_cw_ended }
+        usa_cw_sole_survivor_CAL = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_ended
+
+        CAL = {
+            set_cosmetic_tag = CAL_USA
+            remove_ideas = usa_cw
+            remove_ideas = california_dreamin
+            set_capital = { state = 361 }
+        }
+
+        every_country = {
+            country_event = { id = usa_civil_war.12 }
+        }
+    }
+
+    option = { name = usa_civil_war.11.a }
+}
+country_event = {
+    id = usa_civil_war.18
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = LGS
+        NOT = { has_global_flag = usa_cw_ended }
+        usa_cw_sole_survivor_LGS = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_ended
+
+        LGS = {
+            set_cosmetic_tag = LGS_USA
+            annex_country = { target = ASK }
+            remove_ideas = usa_cw
+            remove_ideas = confederate_spirit
+            set_capital = { state = 361 }
+            set_politics = {
+                ruling_party = fascism
+                elections_allowed = no
+            }
+            add_popularity = {
+                ideology = fascism
+                popularity = 0.40
+            }
+        }
+
+        every_country = {
+            country_event = { id = usa_civil_war.19 }
+        }
+    }
+
+    option = { name = usa_civil_war.18.a }
+}
+country_event = {
+    id = usa_civil_war.20
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = RGS
+        NOT = { has_global_flag = usa_cw_ended }
+        usa_cw_sole_survivor_RGS = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_ended
+
+        RGS = {
+            set_cosmetic_tag = RGS_USA
+            annex_country = { target = ASK }
+            remove_ideas = usa_cw
+            set_capital = { state = 361 }
+        }
+
+        every_country = {
+            country_event = { id = usa_civil_war.21 }
+        }
+    }
+
+    option = { name = usa_civil_war.20.a }
+}
+country_event = {
+    id = usa_civil_war.26
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = NLM
+        NOT = { has_global_flag = usa_cw_ended }
+        usa_cw_sole_survivor_NLM = yes
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = usa_cw_ended
+
+        NLM = {
+            set_cosmetic_tag = NLM_USA
+            remove_ideas = usa_cw
+            set_capital = { state = 361 }
+        }
+
+        every_country = {
+            country_event = { id = usa_civil_war.27 }
+        }
+
+        country_event = { id = usa_civil_war.28 days = 100 }
+    }
+
+    option = { name = usa_civil_war.26.a }
+}
+
+country_event = {
+    id = usa_civil_war.10
+    title = usa_civil_war.10.t
+    desc = usa_civil_war.10.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.10.a }
+}
+country_event = {
+    id = usa_civil_war.12
+    title = usa_civil_war.12.t
+    desc = usa_civil_war.12.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.12.a }
+}
+country_event = {
+    id = usa_civil_war.19
+    title = usa_civil_war.19.t
+    desc = usa_civil_war.19.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.19.a }
+}
+country_event = {
+    id = usa_civil_war.21
+    title = usa_civil_war.21.t
+    desc = usa_civil_war.21.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.21.a }
+}
+country_event = {
+    id = usa_civil_war.22
+    title = usa_civil_war.22.t
+    desc = usa_civil_war.22.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.22.a }
+}
+country_event = {
+    id = usa_civil_war.23
+    title = usa_civil_war.23.t
+    desc = usa_civil_war.23.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.23.a }
+}
+country_event = {
+    id = usa_civil_war.24
+    title = usa_civil_war.24.t
+    desc = usa_civil_war.24.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.24.a }
+}
+country_event = {
+    id = usa_civil_war.27
+    title = usa_civil_war.27.t
+    desc = usa_civil_war.27.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.27.a }
+}
+country_event = {
+    id = usa_civil_war.28
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        every_country = {
+            country_event = { id = usa_civil_war.29 }
+        }
+
+        country_event = { id = usa_civil_war.30 days = 7 }
+    }
+}
+country_event = {
+    id = usa_civil_war.29
+    title = usa_civil_war.29.t
+    desc = usa_civil_war.29.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.29.a }
+}
+country_event = {
+    id = usa_civil_war.30
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        378 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        386 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        375 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        391 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        395 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        366 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        363 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        393 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        361 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        358 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        357 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+
+        every_country = {
+            country_event = { id = usa_civil_war.31 }
+        }
+
+        country_event = { id = usa_civil_war.32 days = 3 }
+    }
+}
+country_event = {
+    id = usa_civil_war.31
+    title = usa_civil_war.31.t
+    desc = usa_civil_war.31.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.31.a }
+}
+country_event = {
+    id = usa_civil_war.32
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        ZZZ = {
+            annex_country = { target = NEV transfer_troops = no }
+            country_event = { id = usa_civil_war.33 days = 2 }
+        }
+    }
+}
+country_event = {
+    id = usa_civil_war.33
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        every_country = {
+            country_event = { id = usa_civil_war.34 }
+        }
+
+        country_event = { id = usa_civil_war.35 days = 3 }
+    }
+}
+country_event = {
+    id = usa_civil_war.34
+    title = usa_civil_war.34.t
+    desc = usa_civil_war.34.d
+    is_triggered_only = yes
+
+	option = {
+		name = usa_civil_war.34.a
+		hidden_effect = {
+       			limit = {
+            		    is_ai = no
+        		}
+				country_event = { id = superevent_the_end.1 }
+			}
+	}
+}
+country_event = {
+    id = usa_civil_war.35
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        608 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        282 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        439 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        285 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        292 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        277 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        276 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        112 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        41 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        1061 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        126 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        113 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        2 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        4 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        9 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        64 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        37 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        110 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        141 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        111 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        808 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        784 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        10 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        46 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        43 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        107 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        48 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        47 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        49 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        1062 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        1047 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        195 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        1080 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        219 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        1078 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        590 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        440 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        681 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        284 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        301 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        278 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        300 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        500 = {
+            set_demilitarized_zone = yes
+            transfer_state_to = ZZZ
+        }
+        country_event = { id = usa_civil_war.37 days = 7 }
+    }
+}
+country_event = {
+    id = usa_civil_war.36
+    title = usa_civil_war.36.t
+    desc = usa_civil_war.36.d
+    is_triggered_only = yes
+
+    option = { name = usa_civil_war.36.a }
+}
+country_event = {
+    id = usa_civil_war.37
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        set_global_flag = the_end
+        every_country = {
+            limit = {
+                NOT = { tag = ZZZ }
+            }
+            ZZZ = {
+                annex_country = { target = PREV transfer_troops = no }
+            }
+        }
+    }
+}

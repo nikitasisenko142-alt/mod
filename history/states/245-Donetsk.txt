@@ -1,0 +1,34 @@
+state = {
+	id = 245
+	name = "STATE_245"
+	manpower = 1066476
+	state_category = rural
+	history = {
+		owner = DON
+		add_core_of = DON
+		buildings = {
+			infrastructure = 3
+			arms_factory = 4
+			industrial_complex = 6
+		}
+		victory_points = { 11476 1 }
+	}
+	provinces = {
+		449
+		484
+		500
+		509
+		3478
+		3519
+		3540
+		6544
+		6566
+		9488
+		9516
+		9565
+		11459
+		11476
+		3431
+	}
+	local_supplies = 8.0
+}

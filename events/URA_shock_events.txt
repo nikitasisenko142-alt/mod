@@ -1,0 +1,64 @@
+add_namespace = ura_shock
+
+country_event = {
+	id = ura_shock.1
+	title = ura_shock.1.t
+	desc = ura_shock.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_shock.1.a
+
+		add_political_power = -20
+		add_stability = -0.05
+		add_war_support = 0.05
+		country_event = { id = ura_shock.2 days = 7 }
+	}
+
+	option = {
+		name = ura_shock.1.b
+
+		add_stability = -0.03
+		country_event = { id = ura_shock.2 days = 7 }
+	}
+}
+
+country_event = {
+	id = ura_shock.2
+	title = ura_shock.2.t
+	desc = ura_shock.2.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_shock.2.a
+		add_political_power = 30
+		add_stability = -0.05
+		country_event = { id = ura_shock.3 days = 10 }
+	}
+}
+
+
+country_event = {
+	id = ura_shock.3
+	title = ura_shock.3.t
+	desc = ura_shock.3.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_shock.3.a
+
+		add_stability = 0.05
+		add_war_support = 0.10
+		add_political_power = 50
+
+		hidden_effect = {
+			load_focus_tree = {
+				tree = URA_war_focus
+				keep_completed = no
+			}
+		}
+	}
+}

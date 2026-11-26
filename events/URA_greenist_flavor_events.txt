@@ -1,0 +1,465 @@
+add_namespace = URA_greenist_flavor
+
+country_event = {
+	id = URA_greenist_flavor.1
+	title = URA_greenist_flavor.1.t
+	desc = URA_greenist_flavor.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.1.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.2
+	title = URA_greenist_flavor.2.t
+	desc = URA_greenist_flavor.2.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.2.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.3
+	title = URA_greenist_flavor.3.t
+	desc = URA_greenist_flavor.3.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.3.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.4
+	title = URA_greenist_flavor.4.t
+	desc = URA_greenist_flavor.4.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.4.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.5
+	title = URA_greenist_flavor.5.t
+	desc = URA_greenist_flavor.5.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.5.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.27 days = 12 }
+		}
+	}
+	option = {
+		name = URA_greenist_flavor.5.b
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.28 days = 12 }
+		}
+	}
+	option = {
+		name = URA_greenist_flavor.5.c
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.29 days = 12 }
+		}
+	}
+}
+country_event = {
+	id = URA_greenist_flavor.6
+	title = URA_greenist_flavor.6.t
+	desc = URA_greenist_flavor.6.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.6.a
+	}
+}		
+country_event = {
+	id = URA_greenist_flavor.7
+	title = URA_greenist_flavor.7.t
+	desc = URA_greenist_flavor.7.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.7.a
+		country_event = { id = URA_greenist_flavor.10 }
+	}
+}
+country_event = {
+	id = URA_greenist_flavor.8
+	title = URA_greenist_flavor.8.t
+	desc = URA_greenist_flavor.8.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.8.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.9 days = 3 }
+		}
+	}
+}
+country_event = {
+	id = URA_greenist_flavor.9
+	title = URA_greenist_flavor.9.t
+	desc = URA_greenist_flavor.9.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.9.a
+		add_manpower = -1
+		hidden_effect = {
+			country_event = { id = ura_greenists_uprising.1 days = 3 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.10
+	title = URA_greenist_flavor.10.t
+	desc = URA_greenist_flavor.10.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.10.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.3 days = 28 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.11
+	title = URA_greenist_flavor.11.t
+	desc = URA_greenist_flavor.11.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.11.a
+	}
+	option = {
+		name = URA_greenist_flavor.11.b
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.12
+	title = URA_greenist_flavor.12.t
+	desc = URA_greenist_flavor.12.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.12.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.13
+	title = URA_greenist_flavor.13.t
+	desc = URA_greenist_flavor.13.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.13.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.14
+	title = URA_greenist_flavor.14.t
+	desc = URA_greenist_flavor.14.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.14.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.19 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.15
+	title = URA_greenist_flavor.15.t
+	desc = URA_greenist_flavor.15.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.15.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.20 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.16
+	title = URA_greenist_flavor.16.t
+	desc = URA_greenist_flavor.16.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.16.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.21 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.17
+	title = URA_greenist_flavor.17.t
+	desc = URA_greenist_flavor.17.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.17.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.22 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.18
+	title = URA_greenist_flavor.18.t
+	desc = URA_greenist_flavor.18.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.18.a
+		hidden_effect = {
+		set_party_name = {
+			ideology = anarchism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = communism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = socialism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = progressivism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = social_liberalism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = liberalism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = liberal_conservatism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = conservatism
+			long_name = banned_party
+			name = banned_party
+	        }
+		set_party_name = {
+			ideology = anarchism
+			long_name = banned_party
+			name = banned_party
+	        }
+	       }
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.19
+	title = URA_greenist_flavor.19.t
+	desc = URA_greenist_flavor.19.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.19.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.20
+	title = URA_greenist_flavor.20.t
+	desc = URA_greenist_flavor.20.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.20.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.21
+	title = URA_greenist_flavor.21.t
+	desc = URA_greenist_flavor.21.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.21.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.22
+	title = URA_greenist_flavor.22.t
+	desc = URA_greenist_flavor.22.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.22.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.23
+	title = URA_greenist_flavor.23.t
+	desc = URA_greenist_flavor.23.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.23.a
+		hidden_effect = {
+			load_focus_tree = {
+				tree = URA_greenists_3
+				keep_completed = no
+			}
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.24
+	title = URA_greenist_flavor.24.t
+	desc = URA_greenist_flavor.24.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.24.a
+		hidden_effect = {
+			country_event = { id = URA_greenist_flavor.25 days = 28 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.25
+	title = URA_greenist_flavor.25.t
+	desc = URA_greenist_flavor.25.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.25.a
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.26
+	title = URA_greenist_flavor.26.t
+	desc = URA_greenist_flavor.26.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.26.a
+	}
+}
+
+
+country_event = {
+	id = URA_greenist_flavor.27
+	title = URA_greenist_flavor.27.t
+	desc = URA_greenist_flavor.27.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.27.a
+		add_manpower = -2
+		hidden_effect = {
+		create_country_leader = {
+			name = "URA_leader_koordinatsionny_sovet"
+			picture = "gfx/leaders/URA/portrait_koordinatsionny_sovet.png"
+			ideology = idg_neoliberalism
+			traits = { }
+		}
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.28
+	title = URA_greenist_flavor.28.t
+	desc = URA_greenist_flavor.28.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.28.a
+		hidden_effect = {
+		create_country_leader = {
+			name = "URA_leader_koordinatsionny_sovet"
+			picture = "gfx/leaders/URA/portrait_portrait_koordinatsionny_sovet.png"
+			ideology = idg_neoliberalism
+			traits = { }
+		}
+	}
+}
+
+country_event = {
+	id = URA_greenist_flavor.29
+	title = URA_greenist_flavor.29.t
+	desc = URA_greenist_flavor.29.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_greenist_flavor.29.a
+		create_country_leader = {
+			name = "URA_leader_koordinatsionny_sovet"
+			picture = "gfx/leaders/URA/portrait_portrait_koordinatsionny_sovet.png"
+			ideology = idg_neoliberalism
+			traits = { }
+		}
+	}
+}

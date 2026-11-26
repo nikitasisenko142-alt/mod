@@ -1,0 +1,136 @@
+division_template = {
+	name = "Fuerzas Especiales La Línea"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Grupo Blindado del Desierto"
+	regiments = {
+		armored_car = { x = 0 y = 0 }
+		armored_car = { x = 0 y = 1 }
+		armored_car = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Columna Motorizada de Trokas"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		armored_car = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Guardia de Plaza y Barrio"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1a Columna Élite 'La Línea'"
+		location = 8097
+		division_template = "Fuerzas Especiales La Línea"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2a Columna Élite 'Brazo Armado Juárez'"
+		location = 8097
+		division_template = "Fuerzas Especiales La Línea"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1er Batallón Blindado 'Monstruos del Desierto'"
+		location = 8097
+		division_template = "Grupo Blindado del Desierto"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "1a Columna Motorizada 'Ciudad Juárez'"
+		location = 8097
+		division_template = "Columna Motorizada de Trokas"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2a Columna Motorizada 'Chihuahua'"
+		location = 8097
+		division_template = "Columna Motorizada de Trokas"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "3a Columna Motorizada 'Nuevo Casas Grandes'"
+		location = 8097
+		division_template = "Columna Motorizada de Trokas"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Fuerza Urbana 'Barrio Azteca'"
+		location = 8097
+		division_template = "Guardia de Plaza y Barrio"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "Guardia de Plaza 'Valle de Juárez'"
+		location = 8097
+		division_template = "Guardia de Plaza y Barrio"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "Milicia Territorial 'Ojinaga'"
+		location = 8097
+		division_template = "Guardia de Plaza y Barrio"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.25
+	}
+}

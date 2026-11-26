@@ -1,0 +1,447 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_URA_static_category_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_static_category_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_strengthen_the_party_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_strengthen_the_party_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_eradicate_poverty_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_eradicate_poverty_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_fully_equip_army_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_fully_equip_army_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_purchase_equipment_from_EEC_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_purchase_equipment_from_EEC_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_recruit_greenists_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_recruit_greenists_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_reform_enterprises_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_reform_enterprises_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_election_decisions_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_election_decisions_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_election_manifesto_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_election_manifesto_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_rally_in_ekaterinburg_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_rally_in_ekaterinburg_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_candidate_selection_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_candidate_selection_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_press_campaign_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_press_campaign_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_protest_category_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_protest_category_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_protest_deploy_police_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_protest_deploy_police_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_protest_media_control_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_protest_media_control_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_protest_suppress_rallies_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_protest_suppress_rallies_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_protest_timer_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_protest_timer_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_increase_teroborona_squad_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_increase_teroborona_squad_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_increase_police_budget_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_increase_police_budget_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_galtsev_media_speech_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_galtsev_media_speech_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_marginalize_greenists_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_marginalize_greenists_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_popularize_right_views_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_popularize_right_views_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_strazhi_oligarch_contracts_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_strazhi_oligarch_contracts_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_use_sskp_against_rallies_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_use_sskp_against_rallies_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_bop_use_strazhi_against_rallies_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_bop_use_strazhi_against_rallies_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_army_reform_category_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_army_reform_category_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_reform_decision_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_reform_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_reform1_decision_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_reform1_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_reform2_decision_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_reform2_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_army_training_decision_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_army_training_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_officer_corps_decision_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_officer_corps_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_army_discipline_decision_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_army_discipline_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_equipment_standardization_decision_icon"
+        texturefile = "gfx/interface/decisions/URA/URA_equipment_standardization_decision_icon.dds"
+    }
+
+
+
+
+    #ura_greenists
+
+
+
+
+
+    spriteType = {
+        name = "GFX_URA_greenist_bureacracy_reform_decisions_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_bureacracy_reform_decisions_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_create_a_super_project_for_000"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_create_a_super_project_for_000.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_decisions_againts_rus_countries_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_decisions_againts_rus_countries_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_decisions_question_on_narod_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_decisions_question_on_narod_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_decisions_upgrade_g_factories_dm_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_decisions_upgrade_g_factories_dm_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_decisions_upgrade_g_power_dm_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_decisions_upgrade_g_power_dm_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_final_isolation_decisions_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_final_isolation_decisions_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_integrate_kazakh_final_decision_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_integrate_kazakh_final_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_integrate_new_kaz_narod_to_ural_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_integrate_new_kaz_narod_to_ural_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_integrate_new_kaz_regions_to_ural_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_integrate_new_kaz_regions_to_ural_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_mer_in_ura_states_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_mer_in_ura_states_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_kazakh_407_integrate_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/kazakh_407_integrate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_kazakh_1086_integrate_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/kazakh_1086_integrate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_kazakh_1087_integrate_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/kazakh_1087_integrate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_kazakh_1088_integrate_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/kazakh_1088_integrate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_ura_g_plus_tt_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/ura_g_plus_tt_icon.dds"
+    }
+
+
+
+
+    spriteType = {
+        name = "GFX_open_ura_isol_cate_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/open_ura_isol_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_repair_dockyards_rusia"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_repair_dockyards_rusia_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_URA_greenist_attack_crisis"
+        texturefile = "gfx/interface/decisions/URA_greenists/URA_greenist_attack_crisis_icon.dds"
+    }
+
+
+
+    spriteType = {
+        name = "GFX_china_isol_decisions_1_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/china_isol_decisions_1_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_china_isol_decisions_2_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/china_isol_decisions_2_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_china_isol_decisions_3_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/china_isol_decisions_3_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_china_isol_decisions_4_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/china_isol_decisions_4_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_china_isol_decisions_5_icon"
+        texturefile = "gfx/interface/decisions/URA_greenists/china_isol_decisions_5_icon.dds"
+    }
+        # === USA ===
+	spriteType = {
+		name = "GFX_usa_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/usa_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_usa_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/usa_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_usa_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/usa_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_usa_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/usa_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_usa_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/usa_isol_decisions_5_icon.dds"
+	}
+
+# === EEC ===
+	spriteType = {
+		name = "GFX_eec_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/eec_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_eec_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/eec_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_eec_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/eec_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_eec_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/eec_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_eec_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/eec_isol_decisions_5_icon.dds"
+	}
+
+# === AFRICA ===
+	spriteType = {
+		name = "GFX_africa_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/africa_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_africa_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/africa_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_africa_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/africa_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_africa_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/africa_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_africa_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/africa_isol_decisions_5_icon.dds"
+	}
+
+# === JAP ===
+	spriteType = {
+		name = "GFX_jap_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/jap_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_jap_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/jap_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_jap_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/jap_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_jap_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/jap_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_jap_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/jap_isol_decisions_5_icon.dds"
+	}
+
+# === ISR ===
+	spriteType = {
+		name = "GFX_isr_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/isr_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_isr_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/isr_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_isr_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/isr_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_isr_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/isr_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_isr_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/isr_isol_decisions_5_icon.dds"
+	}
+
+# === CAUCAS ===
+	spriteType = {
+		name = "GFX_caucas_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/caucas_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_caucas_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/caucas_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_caucas_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/caucas_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_caucas_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/caucas_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_caucas_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/caucas_isol_decisions_5_icon.dds"
+	}
+
+# === SCAND ===
+	spriteType = {
+		name = "GFX_scand_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/scand_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_scand_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/scand_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_scand_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/scand_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_scand_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/scand_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_scand_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/scand_isol_decisions_5_icon.dds"
+	}
+
+# === CENTER_ASIA ===
+	spriteType = {
+		name = "GFX_center_asia_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/center_asia_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_center_asia_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/center_asia_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_center_asia_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/center_asia_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_center_asia_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/center_asia_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_center_asia_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/center_asia_isol_decisions_5_icon.dds"
+	}
+
+# === EAST_EU ===
+	spriteType = {
+		name = "GFX_east_eu_isol_decisions_1_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/east_eu_isol_decisions_1_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_east_eu_isol_decisions_2_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/east_eu_isol_decisions_2_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_east_eu_isol_decisions_3_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/east_eu_isol_decisions_3_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_east_eu_isol_decisions_4_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/east_eu_isol_decisions_4_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_east_eu_isol_decisions_5_icon"
+		texturefile = "gfx/interface/decisions/URA_greenists/east_eu_isol_decisions_5_icon.dds"
+	}
+
+    
+    
+}

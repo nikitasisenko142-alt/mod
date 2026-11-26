@@ -1,0 +1,139 @@
+division_template = {
+	name = "Bryhada Chornoi Hvardii" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Povstanska Bryhada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Motoryzovana Povstanska Bryhada"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+
+units = {
+	division = {
+		name = "1-a Bryhada Chornoi Hvardii imeni Nestora Makhna" 
+		location = 11437
+		division_template = "Bryhada Chornoi Hvardii"
+		start_equipment_factor = 0.9 
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "2-a Dniprovska Bryhada Chornoi Hvardii"
+		location = 11437
+		division_template = "Bryhada Chornoi Hvardii"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+
+
+	division = {
+		name = "1-a Poltavska Motoryzovana Povstanska Bryhada" 
+		location = 11437
+		division_template = "Motoryzovana Povstanska Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "4-a Cherkaska Motoryzovana Povstanska Bryhada"
+		location = 11437
+		division_template = "Motoryzovana Povstanska Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+
+
+	division = {
+		name = "11-a Poltavska Povstanska Bryhada"
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "14-a Cherkaska Povstanska Bryhada"
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "22-a Dniprovska Povstanska Bryhada"
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "33-ia Kholodnoyarska Povstanska Bryhada" 
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "9-ia Kholodnoyarska Povstanska Bryhada" 
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "7-ia Kholodnoyarska Povstanska Bryhada" 
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "3-ia Povstanska Bryhada" 
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "9-ia Kholodnoyarska Povstanska Bryhada" 
+		location = 11437
+		division_template = "Povstanska Bryhada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+}

@@ -1,0 +1,25 @@
+
+state={
+	id=1
+	name="STATE_1" # Corsica
+	manpower = 403625
+	
+	state_category = town
+
+	history={
+		owner = EEC
+		victory_points = { 3838 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+		add_core_of = EEC
+	}
+
+	provinces={
+		3838 9851 11804 
+	}
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,145 @@
+capital = 547
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2036.03.21"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 5
+	communism = 0
+	socialism = 27
+	progressivism = 10
+	social_liberalism = 5
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 53
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "RCG_leader_jean_denis_ndolo"
+	picture = "gfx/leaders/RCG/portrait_jean_denis_ndolo.png"
+	ideology = idg_left_populism
+}
+
+create_country_leader = {
+	name = "RCG_leader_pierre_makosso"
+	picture = "gfx/leaders/RCG/portrait_pierre_makosso.dds"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "RCG_leader_denis_sassou_nguesso_jr"
+	picture = "gfx/leaders/RCG/portrait_denis_sassou_nguesso_jr.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "RCG_leader_alphonse_massamba"
+	picture = "gfx/leaders/RCG/portrait_alphonse_massamba.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "RCG_leader_anarchism"
+	picture = "gfx/leaders/RCG/portrait_ousmane_toure.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "RCG_leader_progressivism"
+	picture = "gfx/leaders/RCG/portrait_mamadou_sanogo.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "RCG_leader_social_liberalism"
+	picture = "gfx/leaders/RCG/portrait_issouf_kouassi.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "RCG_leader_liberalism"
+	picture = "gfx/leaders/RCG/portrait_oumar_keita.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "RCG_leader_liberal_conservatism"
+	picture = "gfx/leaders/RCG/portrait_moussa_bamba.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "RCG_leader_conservatism"
+	picture = "gfx/leaders/RCG/portrait_boubacar_coulibaly.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "RCG_leader_despotism"
+	picture = "gfx/leaders/RCG/portrait_alassane_diallo.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "RCG_leader_fundamentalism"
+	picture = "gfx/leaders/RCG/portrait_amadou_camara.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "RCG_leader_fascism"
+	picture = "gfx/leaders/RCG/portrait_ibrahim_zongo.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "RCG_leader_national_socialism"
+	picture = "gfx/leaders/RCG/portrait_jean_ndiaye.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

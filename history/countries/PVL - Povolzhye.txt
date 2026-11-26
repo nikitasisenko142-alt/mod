@@ -1,0 +1,158 @@
+capital = 217
+
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 9
+	socialism = 4
+	progressivism = 1
+	social_liberalism = 0
+	liberalism = 2
+	liberal_conservatism = 11
+	conservatism = 46
+	authoritarianism = 6
+	despotism = 0
+	fundamentalism = 2
+	ultra_statism = 8
+	fascism = 9
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "PVL_leader_alexey_volkov"
+	picture = "gfx/leaders/PVL/portrait_alexey_volkov.png"
+	ideology = idg_neoconservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_dmitry_sokolov"
+	picture = "gfx/leaders/PVL/portrait_dmitry_sokolov.png"
+	ideology = idg_right_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_pavel_vorobyov"
+	picture = "gfx/leaders/PVL/portrait_pavel_vorobyov.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_roman_kozlov"
+	picture = "gfx/leaders/PVL/portrait_roman_kozlov.png"
+	ideology = idg_national_bolshevism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_anarchism"
+	picture = "gfx/leaders/PVL/portrait_oleg_zhukovsky.png"
+	ideology = idg_anarcho_primitivism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_socialism"
+	picture = "gfx/leaders/PVL/portrait_nikolay_gromov.png"
+	ideology = idg_utopian_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_progressivism"
+	picture = "gfx/leaders/PVL/portrait_viktor_larin.png"
+	ideology = populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_social_liberalism"
+	picture = "gfx/leaders/PVL/portrait_aleksandr_tikhonov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_liberalism"
+	picture = "gfx/leaders/PVL/portrait_sergey_rybakov.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_liberal_conservatism"
+	picture = "gfx/leaders/PVL/portrait_yuri_lukin.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_despotism"
+	picture = "gfx/leaders/PVL/portrait_konstantin_belyaev.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_fundamentalism"
+	picture = "gfx/leaders/PVL/portrait_pavel_voronov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_ultranationalism"
+	picture = "gfx/leaders/PVL/portrait_boris_yermolov.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PVL_leader_national_socialism"
+	picture = "gfx/leaders/PVL/portrait_igor_safonov.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+set_convoys = 50

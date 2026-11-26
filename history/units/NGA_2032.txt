@@ -1,0 +1,235 @@
+division_template = {
+	name = "Mechanized Infantry Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Armoured Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Motorized Infantry Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Guards & Special Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Guards Brigade 'Abuja'"
+		location = 2025
+		division_template = "Guards & Special Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "707th Special Forces Brigade 'Makurdi'"
+		location = 2025
+		division_template = "Guards & Special Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "3rd Armoured Brigade 'Jos'"
+		location = 2025
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "21st Special Armoured Brigade 'Bama'"
+		location = 2025
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "22nd Armoured Brigade 'Ilorin'"
+		location = 2025
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "24th Armoured Brigade 'Yola'"
+		location = 2025
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "1st Mechanised Brigade 'Kaduna'"
+		location = 2025
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd Mechanised Brigade 'Ibadan'"
+		location = 2025
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "4th Mechanised Brigade 'Benin'"
+		location = 2025
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "6th Amphibious Brigade 'Port Harcourt'"
+		location = 2025
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "7th Motorised Brigade 'Maiduguri'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "8th Task Force Brigade 'Monguno'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "13th Motorised Brigade 'Calabar'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "14th Motorised Brigade 'Owerri'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "15th Motorised Brigade 'Yobe'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "23rd Motorised Brigade 'Yola'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "28th Task Force Brigade 'Chibok'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "32nd Artillery Brigade 'Akure'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "33rd Artillery Brigade 'Bauchi'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "34th Artillery Brigade 'Owerri'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "35th Artillery Brigade 'Alamala'"
+		location = 2025
+		division_template = "Motorized Infantry Brigade"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.3
+	}
+}

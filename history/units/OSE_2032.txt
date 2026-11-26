@@ -1,0 +1,19 @@
+division_template = {
+	name = "Otdelnaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+	support = {
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Otdelnaya Brigada"
+		location = 1530
+		division_template = "Otdelnaya Brigada"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0
+	}
+}

@@ -1,0 +1,21 @@
+state = {
+	id = 762
+	name = "STATE_762"
+	manpower = 1250000
+	resources = {
+		steel = 19
+		aluminium = 7
+		coal = 32
+	}
+	state_category = city
+	history = {
+		owner = EEC
+		add_core_of = EEC
+		victory_points = { 6464 5 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = { 506 6464 }
+	local_supplies = 0.0
+}

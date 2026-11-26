@@ -1,0 +1,48 @@
+division_template = {
+	name = "Brigada de Infanteria Paraguaya" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Brigada Motorizada Paraguaya" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1a Division de Infanteria"
+		location = 2152
+		division_template = "Brigada de Infanteria Paraguaya"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.2
+	}
+
+
+	division = {
+		name = "1a Division de Caballeria (Motorizada)"
+		location = 2152
+		division_template = "Brigada Motorizada Paraguaya"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+
+}

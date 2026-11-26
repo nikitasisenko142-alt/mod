@@ -1,0 +1,212 @@
+capital = 1097
+oob = ISR_2032
+
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2034.11.01"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 7
+	progressivism = 2
+	social_liberalism = 2
+	liberalism = 0
+	liberal_conservatism = 9
+	conservatism = 33
+	authoritarianism = 23
+	despotism = 0
+	fundamentalism = 2
+	ultra_statism = 0
+	fascism = 19
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+
+create_country_leader = {
+	name = "ISR_leader_benjamin_netanyahu"
+	picture = "gfx/leaders/ISR/portrait_benjamin_netanyahu.png"
+	ideology = idg_right_zionism
+}
+
+create_country_leader = {
+	name = "ISR_leader_yair_cohen"
+	picture = "gfx/leaders/ISR/portrait_yair_cohen.dds"
+	ideology = idg_pragmatism
+}
+
+create_country_leader = {
+	name = "ISR_leader_amos_lev"
+	picture = "gfx/leaders/ISR/portrait_amos_lev.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "ISR_leader_ilan_stern"
+	picture = "gfx/leaders/ISR/portrait_ilan_stern.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "ISR_leader_anarchism"
+	picture = "gfx/leaders/ISR/portrait_gideon_sasson.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "ISR_leader_socialism"
+	picture = "gfx/leaders/ISR/portrait_david_biton.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "ISR_leader_progressivism"
+	picture = "gfx/leaders/ISR/portrait_dov_oren.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "ISR_leader_social_liberalism"
+	picture = "gfx/leaders/ISR/portrait_yosef_navon.png"
+	ideology = idg_reform_zionism
+}
+
+create_country_leader = {
+	name = "ISR_leader_authoritarianism"
+	picture = "gfx/leaders/ISR/portrait_uri_golan.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "ISR_leader_liberal_conservatism"
+	picture = "gfx/leaders/ISR/portrait_eitan_mizrahi.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "ISR_leader_despotism"
+	picture = "gfx/leaders/ISR/portrait_ofer_peretz.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "ISR_leader_fundamentalism"
+	picture = "gfx/leaders/ISR/portrait_noam_harel.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "ISR_leader_fascism"
+	picture = "gfx/leaders/ISR/portrait_avi_tal.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "ISR_leader_national_socialism"
+	picture = "gfx/leaders/ISR/portrait_itai_shapira.png"
+	ideology = gen_nazism
+}
+add_ideas = {
+    cahal
+    limited_conscription
+}
+
+create_equipment_variant = {
+    name = "Merkava Mark V"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_equipment_variant = {
+	name = "IAI Kfir"
+	type = small_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = empty
+		fixed_auxiliary_weapon_slot_2 = empty
+		engine_slot = engine_1_1x
+		special_slot_1 = non_strategic_materials_small
+	}
+}
+create_equipment_variant = {
+	name = "F-15I Ra'am"
+	type = medium_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		fixed_auxiliary_weapon_slot_1 = empty
+		turret_weapon_slot_1 = lmg_defense_turret
+		engine_slot = engine_1_2x
+		special_slot_1 = non_strategic_materials_medium
+	}
+}
+create_equipment_variant = {
+	name = "Boeing 707 Re'em"
+	type = large_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = large_bomb_bay
+		turret_weapon_slot_1 = lmg_defense_turret_2x
+		turret_weapon_slot_2 = lmg_defense_turret_2x
+		engine_slot = engine_1_4x
+		special_slot_1 = non_strategic_materials_large
+	}
+}
+
+set_convoys = 200

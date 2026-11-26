@@ -1,0 +1,70 @@
+EEC_warlords_war_GER = {
+    
+    icon = decision_category_generic
+	
+
+	allowed = {
+		OR = {
+			original_tag = GER
+			original_tag = DDW
+			original_tag = DDR
+			original_tag = HMR
+			original_tag = BAY
+			original_tag = IRG
+			original_tag = VLK
+		}
+	}
+}
+EEC_warlords_war_POL = {
+    
+    icon = decision_category_generic
+	
+
+	allowed = {
+		OR = {
+			original_tag = POL
+			original_tag = CHN
+			original_tag = PPR
+			original_tag = SIL
+		}
+	}
+}
+EEC_warlords_war_AUS = {
+    
+    icon = decision_category_generic
+	
+
+	allowed = {
+		OR = {
+			original_tag = DKK
+			original_tag = AUS
+		}
+	}
+}
+EEC_warlords_war_FRA = {
+    
+    icon = decision_category_generic
+	
+
+	allowed = {
+		OR = {
+			original_tag = BRG
+			original_tag = HOLf
+			original_tag = BEL
+			original_tag = EUC
+		}
+	}
+}
+EEC_warlords_war_ENG = {
+    
+    icon = decision_category_generic
+	
+
+	allowed = {
+		OR = {
+			original_tag = ENG
+			original_tag = ONA
+			original_tag = ING
+		}
+	}
+}

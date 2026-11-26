@@ -1,0 +1,90 @@
+ural_update_frame = {
+    clamp_variable = { var = ural_reg$N$_unrest min = 0 max = 100 }
+    if = { limit = { check_variable = { ural_reg$N$_unrest < 25 } } set_variable = { ural_reg$N$_frame = 1 } }
+    else_if = { limit = { check_variable = { ural_reg$N$_unrest < 50 } } set_variable = { ural_reg$N$_frame = 2 } }
+    else_if = { limit = { check_variable = { ural_reg$N$_unrest < 70 } } set_variable = { ural_reg$N$_frame = 3 } }
+    else_if = { limit = { check_variable = { ural_reg$N$_unrest < 80 } } set_variable = { ural_reg$N$_frame = 4 } }
+    else = { set_variable = { ural_reg$N$_frame = 5 } }
+}
+
+ural_choice_good = {
+    add_to_variable = { ural_reg$N$_unrest = 2 }
+    add_stability = 0.1
+    ural_update_frame = { N = $N$ }
+}
+ural_choice_neutral = {
+    add_to_variable = { ural_reg$N$_unrest = 3 }
+    add_command_power = 15
+    ural_update_frame = { N = $N$ }
+}
+ural_choice_bad = {
+    add_to_variable = { ural_reg$N$_unrest = 5 }
+    add_stability = -0.2
+    ural_update_frame = { N = $N$ }
+}
+
+ural_map_init = {
+    set_variable = { ural_reg1_unrest = 10 }
+    set_variable = { ural_reg2_unrest = 10 }
+    set_variable = { ural_reg3_unrest = 10 }
+    set_variable = { ural_reg4_unrest = 30 }
+    set_variable = { ural_reg5_unrest = 30 }
+    set_variable = { ural_reg6_unrest = 30 }
+    ural_update_frame = { N = 1 }
+    ural_update_frame = { N = 2 }
+    ural_update_frame = { N = 3 }
+    ural_update_frame = { N = 4 }
+    ural_update_frame = { N = 5 }
+    ural_update_frame = { N = 6 }
+}
+ural_isolation_se = {
+    set_variable = { URA_isolation_dm_political_power_factor = 0 }
+    set_variable = { URA_isolation_dm_stability_factor = 0 }
+    set_variable = { URA_isolation_dm_war_support_factor = 0 }
+    set_variable = { URA_isolation_dm_drift_defence_factor = 0 }
+    set_variable = { URA_isolation_dm_enemy_justify_war_goal_time = 0 }
+    set_variable = { URA_isolation_dm_trade_opinion_factor = 0 }
+    set_variable = { URA_isolation_dm_opinion_gain_monthly_factor = 0 }
+    set_variable = { URA_isolation_dm_consumer_goods_factor = 0 }
+    set_variable = { URA_isolation_dm_local_resources_factor = 0 }
+    set_variable = { URA_isolation_dm_global_building_slots_factor = 0 }
+    set_variable = { URA_isolation_dm_industrial_capacity_factory = 0 }
+    set_variable = { URA_isolation_dm_industrial_capacity_dockyard = 0 }
+    set_variable = { URA_isolation_dm_production_factory_efficiency_gain_factor = 0 }
+    set_variable = { URA_isolation_dm_research_speed_factor = 0 }
+    set_variable = { URA_isolation_dm_production_speed_arms_factory_factor = 0 }
+    set_variable = { URA_isolation_dm_production_speed_industrial_complex_factor = 0 }
+    set_variable = { URA_isolation_dm_army_attack_factor = 0 }
+    set_variable = { URA_isolation_dm_army_core_defence_factor = 0 }
+    
+    set_variable = { ura_china_isolation_var = 0 }
+    set_variable = { ura_eec_isolation_var = 0 }
+    set_variable = { ura_usa_isolation_var = 0 }
+    set_variable = { ura_isr_isolation_var = 0 }
+    set_variable = { ura_jap_isolation_var = 0 }
+    set_variable = { ura_n_a_isolation_var = 0 }
+    set_variable = { ura_east_eu_isolation_var = 0 }
+    set_variable = { ura_caucas_isolation_var = 0 }
+    set_variable = { ura_scand_isolation_var = 0 }
+    set_variable = { ura_center_asia_isolation_var = 0 }
+}
+
+
+
+
+ura_isolation_add_progress = {
+    add_to_variable = { $VAR$ = $VALUE$ }
+    clamp_variable = { var = $VAR$ min = 0 max = 100 }
+    if = {
+        limit = { check_variable = { var = $VAR$ value = 100 compare = greater_than_or_equals } }
+        set_country_flag = $FLAG$
+    }
+}
+
+
+
+ura_isolation_timeout_penalty = {
+    add_to_variable = { URA_isolation_dm_consumer_goods_factor = 0.10 }
+    force_update_dynamic_modifier = yes
+    custom_effect_tooltip = ura_give_for_isolation_csf
+}

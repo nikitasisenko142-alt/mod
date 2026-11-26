@@ -1,0 +1,14 @@
+﻿l_english:
+
+ geo_invasion.1.t:0 "Restoration of Territorial Integrity"
+ geo_invasion.1.d:0 "The collapse and subsequent final disintegration of the Russian Federation have radically altered the geopolitical reality in the Caucasus. The primary foreign policy arbiter and military guarantor of Sokhumi and Tskhinvali's security has ceased to exist. In the resulting vacuum, authorities in Tbilisi realize that no one can stop Georgia from restoring control over its lost regions anymore. A unique historical window of opportunity has opened before the government. We can resolve this issue once and for all by force of arms, or accept the current status quo for the sake of peace in the region."
+ geo_invasion.1.a:0 "The hour has struck. Deploy the troops!"
+ geo_invasion.1.b:0 "No blood must be shed. We will choose the path of peace."
+
+ geo_invasion.2.t:0 "War in the Caucasus"
+ geo_invasion.2.d:0 "Reports from the Caucasus region indicate the start of a full-scale military operation. Taking advantage of the total collapse of the Russian state and the absence of any external security guarantees for Sokhumi and Tskhinvali, Tbilisi has ordered regular troops into Abkhazia and South Ossetia. Georgian armed forces are advancing deep into the territories, aiming for a swift liquidation of the unrecognized republics. Independent experts claim that in the absence of the former balance of power in the Caucasus, these small nations find themselves face-to-face with a determined adversary."
+ geo_invasion.2.a:0 "The old wounds of the Caucasus have been reopened."
+
+ geo_invasion.3.t:0 "Abkhazia and South Ossetia Maintain Independence"
+ geo_invasion.3.d:0 "Despite the profound crisis and complete collapse of Russia, which effectively left Abkhazia and South Ossetia without external military support and protection, a large-scale escalation in the Caucasus has been avoided. The authorities in Tbilisi made a decision, unexpected by many, to abandon a military scenario and revanchist plans. Officials stated that stability and preventing a new humanitarian catastrophe take precedence over territorial claims. Thus, Sokhumi and Tskhinvali maintain their sovereignty, though they will have to adapt to a new, highly unstable political map of the region."
+ geo_invasion.3.a:0 "Peace proved stronger than old grievances."

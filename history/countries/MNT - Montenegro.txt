@@ -1,0 +1,113 @@
+capital = 105
+oob = MNT_2032
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2034.03.12"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 7
+	progressivism = 1
+	social_liberalism = 1
+	liberalism = 9
+	liberal_conservatism = 2
+	conservatism = 7
+	authoritarianism = 38
+	despotism = 7
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 25
+	national_socialism = 2
+}
+
+create_country_leader = {
+	name = "MNT_leader_danilo_vukovic"
+	picture = "gfx/leaders/MNT/portrait_danilo_vukovic.png"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "MNT_leader_marko_radulovic"
+	picture = "gfx/leaders/MNT/portrait_marko_radulovic.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "MNT_leader_luka_durovic"
+	picture = "gfx/leaders/MNT/portrait_luka_djurovic.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "MNT_leader_nikola_boskovic"
+	picture = "gfx/leaders/MNT/portrait_nikola_boskovic.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "MNT_leader_anarchism"
+	picture = "gfx/leaders/MNT/portrait_vladimir_petrovic.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "MNT_leader_socialism"
+	picture = "gfx/leaders/MNT/portrait_milan_nikolic.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "MNT_leader_progressivism"
+	picture = "gfx/leaders/MNT/portrait_darko_bozic.png"
+	ideology = populism
+}
+
+create_country_leader = {
+	name = "MNT_leader_social_liberalism"
+	picture = "gfx/leaders/MNT/portrait_petar_kovacevic.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "MNT_leader_liberal_conservatism"
+	picture = "gfx/leaders/MNT/portrait_goran_babic.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "MNT_leader_conservatism"
+	picture = "gfx/leaders/MNT/portrait_stefan_radic.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "MNT_leader_despotism"
+	picture = "gfx/leaders/MNT/portrait_luka_vukovic.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "MNT_leader_fundamentalism"
+	picture = "gfx/leaders/MNT/portrait_ivan_pavlovic.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "MNT_leader_fascism"
+	picture = "gfx/leaders/MNT/portrait_dragan_ilic.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "MNT_leader_national_socialism"
+	picture = "gfx/leaders/MNT/portrait_marko_simic.png"
+	ideology = idg_national_socialism
+}
+add_ideas = {
+    prion
+}

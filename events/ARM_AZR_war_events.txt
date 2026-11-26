@@ -1,0 +1,173 @@
+add_namespace = arm_azr_war
+
+country_event = {
+    id = arm_azr_war.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ARM
+        date > 2038.8.18
+        NOT = { has_global_flag = arm_azr_war_started }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = arm_azr_war_started
+
+        ARM = {
+            declare_war_on = { target = AZR type = annex_everything }
+        }
+
+        every_country = {
+            country_event = { id = arm_azr_war.2 }
+        }
+
+        ARM = {
+            country_event = { id = arm_azr_war.7 days = 182 }
+        }
+    }
+
+    option = { name = arm_azr_war.1.a }
+}
+
+country_event = {
+    id = arm_azr_war.2
+    title = arm_azr_war.2.t
+    desc = arm_azr_war.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = arm_azr_war.2.a
+    }
+}
+
+country_event = {
+    id = arm_azr_war.3
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = AZR
+        has_global_flag = arm_azr_war_started
+        NOT = { has_global_flag = arm_azr_war_ended }
+        NOT = { country_exists = ARM }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = arm_azr_war_ended
+
+        ARM = {
+            transfer_state = 230
+        }
+
+        AZR = {
+            set_autonomy = { target = ARM autonomy_state = autonomy_puppet }
+        }
+
+        every_country = {
+            country_event = { id = arm_azr_war.4 }
+        }
+    }
+
+    option = { name = arm_azr_war.3.a }
+}
+
+country_event = {
+    id = arm_azr_war.4
+    title = arm_azr_war.4.t
+    desc = arm_azr_war.4.d
+    is_triggered_only = yes
+
+    option = {
+        name = arm_azr_war.4.a
+    }
+}
+
+country_event = {
+    id = arm_azr_war.5
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ARM
+        has_global_flag = arm_azr_war_started
+        NOT = { has_global_flag = arm_azr_war_ended }
+        NOT = { country_exists = AZR }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = arm_azr_war_ended
+
+        ARM = {
+            add_state_core = 970
+            transfer_state = 970
+        }
+
+        AZR = {
+            transfer_state = 229
+            transfer_state = 803
+        }
+
+        803 = {
+            set_demilitarized_zone = yes
+        }
+
+        every_country = {
+            country_event = { id = arm_azr_war.6 }
+        }
+    }
+
+    option = { name = arm_azr_war.5.a }
+}
+
+country_event = {
+    id = arm_azr_war.6
+    title = arm_azr_war.6.t
+    desc = arm_azr_war.6.d
+    is_triggered_only = yes
+
+    option = {
+        name = arm_azr_war.6.a
+    }
+}
+
+country_event = {
+    id = arm_azr_war.7
+    hidden = yes
+    is_triggered_only = yes
+
+    trigger = {
+        NOT = { has_global_flag = arm_azr_war_ended }
+    }
+
+    immediate = {
+        set_global_flag = arm_azr_war_ended
+
+        ARM = {
+            white_peace = AZR
+        }
+
+        every_country = {
+            country_event = { id = arm_azr_war.8 }
+        }
+    }
+
+    option = { name = arm_azr_war.7.a }
+}
+
+country_event = {
+    id = arm_azr_war.8
+    title = arm_azr_war.8.t
+    desc = arm_azr_war.8.d
+    is_triggered_only = yes
+
+    option = {
+        name = arm_azr_war.8.a
+    }
+}

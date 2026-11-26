@@ -1,0 +1,20 @@
+state = {
+	id = 1108
+	name = "STATE_1108"
+	manpower = 6303
+	state_category = rural
+	history = {
+		owner = DPG
+		add_core_of = WMC
+		add_core_of = DPG
+		buildings = {
+			infrastructure = 2
+		}
+		add_claim_by = USA
+		victory_points = { 13537 1 }
+	}
+	provinces = { 10651 13536 13537 }
+	resources = {
+		tungsten = 5
+	}
+}

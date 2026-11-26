@@ -1,0 +1,27 @@
+add_namespace = ural_uprising_events
+
+country_event = {
+	id = ural_uprising_events.1
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		country_event = { id = chelyabinsk_uprising.1 }
+
+		URA = {
+			country_event = { id = URA_flavor.8 }
+		}
+		MSK = {
+			country_event = { id = MSK_flavor.5 }
+		}
+		MSK = {
+			country_event = { id = MSK_flavor.2 days = 16 }
+		}
+
+		country_event = { id = shadrinsk_uprising.1 days = 1 }
+		country_event = { id = uralgrad_uprising.1 days = 2 }
+	}
+
+	option = { name = ural_uprising_events.1.a }
+}

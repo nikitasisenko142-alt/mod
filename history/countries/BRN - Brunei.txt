@@ -1,0 +1,145 @@
+capital = 1023
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2032.08.15"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 1
+	progressivism = 3
+	social_liberalism = 1
+	liberalism = 0
+	liberal_conservatism = 1
+	conservatism = 4
+	authoritarianism = 10
+	despotism = 59
+	fundamentalism = 9
+	ultra_statism = 0
+	fascism = 11
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "BRN_leader_abdul_malik_bolkiah"
+	picture = "gfx/leaders/BRN/portrait_abdul_malik_bolkiah.png"
+	ideology = idg_absolute_monarchy
+}
+
+create_country_leader = {
+	name = "BRN_leader_haji_mohd_salleh"
+	picture = "gfx/leaders/BRN/portrait_haji_mohd_salleh.dds"
+	ideology = idg_traditionalism
+}
+
+create_country_leader = {
+	name = "BRN_leader_ahmad_yasmin"
+	picture = "gfx/leaders/BRN/portrait_ahmad_yasmin.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "BRN_leader_zainal_abidin"
+	picture = "gfx/leaders/BRN/portrait_zainal_abidin.dds"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "BRN_leader_anarchism"
+	picture = "gfx/leaders/BRN/portrait_dedi_abdullah.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "BRN_leader_communism"
+	picture = "gfx/leaders/BRN/portrait_budi_wijaya.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "BRN_leader_socialism"
+	picture = "gfx/leaders/BRN/portrait_hafiz_saputra.png"
+	ideology = socialism_ideology
+}
+
+create_country_leader = {
+	name = "BRN_leader_social_liberalism"
+	picture = "gfx/leaders/BRN/portrait_syafiq_rahman.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "BRN_leader_liberalism"
+	picture = "gfx/leaders/BRN/portrait_fajar_yusof.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "BRN_leader_liberal_conservatism"
+	picture = "gfx/leaders/BRN/portrait_ahmad_ismail.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "BRN_leader_authoritarianism"
+	picture = "gfx/leaders/BRN/portrait_bambang_hakim.png"
+	ideology = idg_guided_democracy
+}
+
+create_country_leader = {
+	name = "BRN_leader_fundamentalism"
+	picture = "gfx/leaders/BRN/portrait_eko_lestari.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "BRN_leader_fascism"
+	picture = "gfx/leaders/BRN/portrait_iskandar_hamid.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "BRN_leader_national_socialism"
+	picture = "gfx/leaders/BRN/portrait_wahyu_santoso.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

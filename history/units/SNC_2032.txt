@@ -1,0 +1,161 @@
+division_template = {
+	name = "North Carolina Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "North Carolina Armored Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "North Carolina Airborne Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "North Carolina State Defense Force"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "30th Armored Brigade Combat Team 'Old Hickory'"
+		location = 10081
+		division_template = "North Carolina Armored Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "252nd Armor Regiment 'Tar Heels'"
+		location = 10081
+		division_template = "North Carolina Armored Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "120th Infantry Regiment 'Carolina Guard'"
+		location = 10081
+		division_template = "North Carolina Infantry Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "113th Sustainment Brigade 'Iron Soldiers'"
+		location = 10081
+		division_template = "North Carolina Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "130th Maneuver Enhancement Brigade"
+		location = 10081
+		division_template = "North Carolina Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "60th Troop Command 'All-American Guard'"
+		location = 10081
+		division_template = "North Carolina Airborne Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "1st Brigade North Carolina State Guard 'Raleigh'"
+		location = 10081
+		division_template = "North Carolina State Defense Force"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "2nd Brigade North Carolina State Guard 'Charlotte'"
+		location = 10081
+		division_template = "North Carolina State Defense Force"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "3rd Brigade North Carolina State Guard 'Greensboro'"
+		location = 10081
+		division_template = "North Carolina State Defense Force"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "4th Coastal Defense Militia 'Wilmington'"
+		location = 10081
+		division_template = "North Carolina State Defense Force"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "5th Highland Defense Militia 'Asheville'"
+		location = 10081
+		division_template = "North Carolina State Defense Force"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.20
+	}
+}

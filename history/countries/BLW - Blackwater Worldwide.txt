@@ -1,0 +1,175 @@
+capital = 1110
+oob = "BLW_2032"
+
+set_politics = {
+	ruling_party = despotism
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 2
+	social_liberalism = 2
+	liberalism = 15
+	liberal_conservatism = 3
+	conservatism = 4
+	authoritarianism = 12
+	despotism = 34
+	fundamentalism = 2
+	ultra_statism = 19
+	fascism = 5
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "BLW_leader_richard_danforth"
+	picture = "gfx/leaders/BLW/portrait_richard_danforth.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_preston_hale"
+	picture = "gfx/leaders/BLW/portrait_preston_hale.png"
+	ideology = idg_corporatocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_anton_reyes"
+	picture = "gfx/leaders/BLW/portrait_anton_reyes.png"
+	ideology = idg_war_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_jack_brannigan"
+	picture = "gfx/leaders/BLW/portrait_jack_brannigan.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_anarchism"
+	picture = "gfx/leaders/BLW/portrait_walter_maddox.png"
+	ideology = idg_anarcho_syndicalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_socialism"
+	picture = "gfx/leaders/BLW/portrait_arthur_calloway.png"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_progressivism"
+	picture = "gfx/leaders/BLW/portrait_marcus_brooks.png"
+	ideology = populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_social_liberalism"
+	picture = "gfx/leaders/BLW/portrait_nathan_langley.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_liberal_conservatism"
+	picture = "gfx/leaders/BLW/portrait_samuel_pearson.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_conservatism"
+	picture = "gfx/leaders/BLW/portrait_daniel_radcliffe.png"
+	ideology = idg_traditionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_authoritarianism"
+	picture = "gfx/leaders/BLW/portrait_victor_ashford.png"
+	ideology = idg_guided_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_fundamentalism"
+	picture = "gfx/leaders/BLW/portrait_thomas_garrison.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_fascism"
+	picture = "gfx/leaders/BLW/portrait_gordon_whitfield.png"
+	ideology = idg_ecofascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLW_leader_national_socialism"
+	picture = "gfx/leaders/BLW/portrait_henry_whitmore.png"
+	ideology = gen_nazism
+	traits = { }
+}
+add_manpower = 90000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+    warfare_inc
+}
+
+declare_war_on = {
+    target = SNC
+    type = annex_everything 
+}
+
+declare_war_on = {
+    target = SSC
+    type = annex_everything 
+}
+
+set_convoys = 50

@@ -1,0 +1,122 @@
+division_template = {
+	name = "Robitnycha Bryhada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 } 
+	}
+}
+
+division_template = {
+	name = "Mekhanizovana Bryhada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Tankova Bryhada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "92-a Okrema Mekhanizovana Bryhada" 
+		location = 418
+		division_template = "Mekhanizovana Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "96-a Okrema Mekhanizovana Bryhada" 
+		location = 418
+		division_template = "Mekhanizovana Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "98-a Okrema Mekhanizovana Bryhada" 
+		location = 418
+		division_template = "Mekhanizovana Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "3-ia Okrema Mekhanizovana Bryhada" 
+		location = 418
+		division_template = "Mekhanizovana Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.5
+	}
+
+
+	division = {
+		name = "1-a Tankova Bryhada Zavodu KhTZ" 
+		location = 418
+		division_template = "Tankova Bryhada"
+		start_equipment_factor = 0.95 
+		start_experience_factor = 0.35 
+	}
+
+
+	division = {
+		name = "1-a Kharkivska Robitnycha Bryhada" 
+		location = 418
+		division_template = "Robitnycha Bryhada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "2-a Saltivska Chervonohvardiiska Bryhada" 
+		location = 418
+		division_template = "Robitnycha Bryhada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "3-ia Chuhuyivska Robitnycha Bryhada" 
+		location = 418
+		division_template = "Robitnycha Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "4-a Kupianska Narodna Bryhada" 
+		location = 418
+		division_template = "Robitnycha Bryhada"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.3
+	}
+}

@@ -1,0 +1,115 @@
+EEC_static_decisions = {
+    icon = GFX_eec_static_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+       has_completed_focus = EEC_new_year
+       has_government = liberalism
+    }
+}
+EEC_eec_supply = {
+    icon = generic_political_discourse
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+       has_completed_focus = EEC_rate_situation
+       NOT = { has_idea = destroyed_5
+    }
+}
+}
+EEC_eec_sfera = {
+    icon = GFX_eec_static_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+       has_completed_focus = EEC_europolitic
+    }
+}
+EEC_comback_to_europa_resh = {
+    icon = GFX_eec_comback_to_europa_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+       has_completed_focus = EEC_comback_to_europa
+    }
+}
+EEC_africa_enemy_resh = {
+    icon = GFX_eec_africa_enemy_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+       has_completed_focus = EEC_africa_enemy
+    }
+}
+EEC_exped_corpus_resh = {
+    icon = GFX_eec_exped_corpus_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+       has_completed_focus = EEC_expedition_corpus
+    }
+}
+EEC_global_support_cate = {
+    icon = GFX_eec_global_support_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+        has_completed_focus = EEC_global_support
+    }
+}
+EEC_seek_scrap_cate = {
+    icon = GFX_eec_seek_scrap_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+        has_completed_focus = EEC_seek_scrap
+    }
+}
+EEC_eco_zones = {
+    icon = GFX_eec_exped_corpus_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+        has_completed_focus = EEC_comback_to_europa
+    }
+}
+EEC_cities_cropor = {
+    
+    icon = GFX_eec_cities_cropor_cate_icon
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+        has_completed_focus = EEC_corporate_cities
+    }
+}
+EEC_great_missions_cate = {
+    
+    icon = generic_research
+
+    allowed = {
+        tag = EEC
+    }
+    visible = {
+        has_completed_focus = EEC_mission_kill_zones
+    }
+}

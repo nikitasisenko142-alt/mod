@@ -1,0 +1,25 @@
+state={
+	id=803
+	name="STATE_803"
+
+	history={
+		owner = AZR
+		add_core_of = AZR
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			6997 1 
+		}
+	}
+
+	provinces={
+		6997
+	}
+	manpower = 472575
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+
+	local_supplies=0.0 
+}

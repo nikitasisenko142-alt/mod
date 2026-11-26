@@ -1,0 +1,18 @@
+ELS_send_volunteers_to_YUC = {
+    allowed = {
+        original_tag = ELS
+    }
+    enable = {
+        country_exists = YUC
+        NOT = { has_war_with = YUC }
+    }
+    abort = {
+        has_war_with = YUC
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = YUC
+        value = 200
+    }
+}

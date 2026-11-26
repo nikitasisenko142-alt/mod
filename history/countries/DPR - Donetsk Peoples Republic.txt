@@ -1,0 +1,159 @@
+capital = 1094
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 6
+	progressivism = 1
+	social_liberalism = 6
+	liberalism = 4
+	liberal_conservatism = 1
+	conservatism = 5
+	authoritarianism = 56
+	despotism = 8
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 12
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "DPR_leader_rinat_akhmetov"
+	picture = "gfx/leaders/NVR/portrait_rinat_akhmetov.dds"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_denis_pushilin"
+	picture = "gfx/leaders/NVR/portrait_denis_pushilin.png"
+	ideology = oligarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_boris_litvinov"
+	picture = "gfx/leaders/NVR/portrait_boris_litvinov.dds"
+	ideology = idg_authoritarian_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_pavel_gubarev"
+	picture = "gfx/leaders/NVR/portrait_pavel_gubarev.dds"
+	ideology = idg_ruscism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_anarchism"
+	picture = "gfx/leaders/DPR/portrait_sergey_maslov.png"
+	ideology = idg_anarcho_primitivism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_socialism"
+	picture = "gfx/leaders/DPR/portrait_konstantin_belyaev.png"
+	ideology = idg_stalinism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_progressivism"
+	picture = "gfx/leaders/DPR/portrait_oleg_voronov.png"
+	ideology = populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_liberalism"
+	picture = "gfx/leaders/DPR/portrait_aleksandr_orlov.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_liberal_conservatism"
+	picture = "gfx/leaders/DPR/portrait_boris_zhukovsky.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_conservatism"
+	picture = "gfx/leaders/DPR/portrait_pavel_rybakov.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_despotism"
+	picture = "gfx/leaders/DPR/portrait_dmitry_larin.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_fundamentalism"
+	picture = "gfx/leaders/DPR/portrait_mikhail_sokolov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_fascism"
+	picture = "gfx/leaders/DPR/portrait_viktor_tikhonov.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "DPR_leader_national_socialism"
+	picture = "gfx/leaders/DPR/portrait_yuri_yermolov.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+set_convoys = 50

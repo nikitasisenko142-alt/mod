@@ -1,0 +1,20 @@
+state = {
+	id = 16
+	name = "STATE_16"
+	manpower = 8798125
+	state_category = metropolis
+	history = {
+		owner = EEC
+		add_core_of = EEC
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 2
+		}
+		add_dynamic_modifier = {
+			modifier = communes_one
+		}
+	}
+	provinces = { 6547 9507 9725 }
+	local_supplies = 0.0
+}

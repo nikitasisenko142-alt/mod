@@ -1,0 +1,158 @@
+capital = 1079
+
+set_politics = {
+	ruling_party = national_socialism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 6
+	socialism = 3
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 1
+	liberal_conservatism = 3
+	conservatism = 12
+	authoritarianism = 2
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 14
+	fascism = 9
+	national_socialism = 48
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "RNS_leader_konstantin_vlasov"
+	picture = "gfx/leaders/RNS/portrait_konstantin_vlasov.png"
+	ideology = idg_neoconservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_roman_uvarov"
+	picture = "gfx/leaders/RNS/portrait_roman_uvarov.png"
+	ideology = idg_national_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_grigory_suvorov"
+	picture = "gfx/leaders/RNS/portrait_grigory_suvorov.png"
+	ideology = idg_nationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_dmitry_markov"
+	picture = "gfx/leaders/RNS/portrait_dmitry_markov.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_anarchism"
+	picture = "gfx/leaders/RNS/portrait_mikhail_sokolov.png"
+	ideology = idg_anarcho_syndicalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_socialism"
+	picture = "gfx/leaders/RNS/portrait_yuri_zhukovsky.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_progressivism"
+	picture = "gfx/leaders/RNS/portrait_konstantin_safonov.png"
+	ideology = populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_social_liberalism"
+	picture = "gfx/leaders/RNS/portrait_andrey_voronov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_liberalism"
+	picture = "gfx/leaders/RNS/portrait_pavel_yermolov.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_liberal_conservatism"
+	picture = "gfx/leaders/RNS/portrait_aleksandr_gromov.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_despotism"
+	picture = "gfx/leaders/RNS/portrait_oleg_tikhonov.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_fundamentalism"
+	picture = "gfx/leaders/RNS/portrait_viktor_maslov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_ultranationalism"
+	picture = "gfx/leaders/RNS/portrait_nikolay_orlov.png"
+	ideology = idg_eurasianism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RNS_leader_fascism"
+	picture = "gfx/leaders/RNS/portrait_vladimir_rybakov.png"
+	ideology = idg_national_bolshevism
+	traits = { }
+}
+set_convoys = 50

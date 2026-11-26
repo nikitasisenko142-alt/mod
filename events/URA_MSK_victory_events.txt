@@ -1,0 +1,453 @@
+add_namespace = ura_victory_check
+add_namespace = ura_victory
+add_namespace = msk_victory
+
+country_event = {
+	id = ura_victory_check.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+
+		if = {
+			limit = {
+				tag = URA
+				has_war_with = MSK
+				controls_province = 3289
+				NOT = { has_country_flag = URA_BSK_oob_loaded }
+			}
+			set_country_flag = URA_BSK_oob_loaded
+			every_country = {
+            			country_event = { id = ctw_news.8 }
+        		}
+			load_oob = URA_BSK
+		}
+
+		if = {
+			limit = {
+				tag = URA
+				has_war_with = MSK
+				controls_province = 6338
+				NOT = { has_country_flag = URA_TAT_oob_loaded }
+			}
+			set_country_flag = URA_TAT_oob_loaded
+			load_oob = URA_TAT
+			every_country = {
+            			country_event = { id = ctw_news.7 }
+        		}
+		}
+
+		if = {
+			limit = {
+				tag = URA
+				controls_province = 6380
+				has_war_with = MSK
+			}
+			
+
+			white_peace = MSK
+			
+
+			MSK = {
+				581 = { transfer_state_to = URA }
+				1054 = { transfer_state_to = URA }
+				1053 = { transfer_state_to = URA }
+				398 = { transfer_state_to = URA }
+				399 = { transfer_state_to = URA }
+				651 = { transfer_state_to = URA }
+				652 = { transfer_state_to = URA }
+				582 = { transfer_state_to = URA }
+        			delete_unit_template_and_units = {
+           	 			division_template = "Motostrelkovaya Brigada"
+        			}
+        			delete_unit_template_and_units = {
+           	 			division_template = "Tankovaya Brigada"
+        			}
+        			delete_unit_template_and_units = {
+           	 			division_template = "Strelkovaya Brigada"
+        			}
+			}
+			
+			URA = {
+            			create_country_leader = {
+                			name = "URA_leader_koordinatsionny_sovet"
+                			picture = "gfx/leaders/URA/portrait_koordinatsionny_sovet.png"
+                			ideology = idg_soviet_revanchism
+                			traits = {}
+            			}
+            			create_country_leader = {
+                			name = "URA_leader_koordinatsionny_sovet"
+                			picture = "gfx/leaders/URA/portrait_koordinatsionny_sovet.png"
+                			ideology = idg_authoritarian_socialism
+                			traits = {}
+            			}
+			}
+
+			set_autonomy = {
+				target = MSK
+				autonomous_state = autonomy_puppet
+			}
+		        1077 = { remove_core_of = PCU }
+			1078 = { remove_core_of = PCU }
+			1079 = { remove_core_of = PCU }
+			572 = { remove_core_of = PCU }
+			1048 = { remove_core_of = PCU }
+			403 = { remove_core_of = PCU }
+			653 = { remove_core_of = PCU }
+			573 = { remove_core_of = PCU }
+			1049 = { remove_core_of = PCU }
+			577 = { remove_core_of = PCU }
+			580 = { remove_core_of = PCU }
+			579 = { remove_core_of = PCU }
+			824 = { remove_core_of = PCU }
+			MSK = {
+				hidden_effect = {
+					load_focus_tree = {
+						tree = generic
+						keep_completed = no
+					}
+				}
+			}
+			
+
+			MSK = {
+    				clr_country_flag = rsfsr_coup_complete
+
+    				remove_ideas = RSFSR3_emergency_measures
+				remove_ideas = RSFSR2_emergency_measures
+				remove_ideas = RSFSR1_emergency_measures
+				remove_ideas = RSFSR_emergency_measures
+    				remove_ideas = RSFSR_long_awaited_counterattack
+				remove_ideas = RSFSR_treacherous_attack
+    				remove_ideas = RSFSR1_treacherous_attack
+    				remove_ideas = RSFSR_planned_economy
+    				remove_ideas = RSFSR_soviet_army
+    				remove_ideas = RSFSR_international_brigades
+    				remove_ideas = MSK_new_90s
+    				remove_ideas = MSK_chaotic_army
+    				remove_ideas = MSK_incompetent_government
+    				remove_ideas = MSK_market_economy
+    				remove_ideas = MSK_russian_pmc
+    				remove_ideas = MSK_strong_army
+    				remove_ideas = MSK_transparent_government
+    				remove_ideas = MSK_old_kremlin_band
+				remove_ideas = decommunization
+				drop_cosmetic_tag = yes
+			}
+			if = {
+				limit = { country_exists = PCU }
+				PCU = {
+					remove_state_core = 1077
+					remove_state_core = 1078
+					remove_state_core = 1079
+					remove_state_core = 572
+					remove_state_core = 1048
+					remove_state_core = 403
+					remove_state_core = 653
+					remove_state_core = 573
+					remove_state_core = 1049
+					remove_state_core = 577
+					remove_state_core = 580
+					remove_state_core = 579
+					remove_state_core = 824
+				}
+			}
+
+
+			remove_ideas = URA_combat_initiative
+			remove_ideas = URA_fratricidal_war
+			remove_ideas = URA_red_storm
+			remove_ideas = URA_total_paralysis
+			remove_ideas = extensive_conscription
+			remove_ideas = war_economy
+			add_ideas = civilian_economy
+			add_ideas = volunteer_only
+
+			country_event = { id = ura_victory.2 }
+		}
+
+
+		else_if = {
+			limit = {
+				tag = URA
+				has_war_with = MSK
+				OR = {
+					MSK = { controls_province = 1821 }
+					PCU = { controls_province = 1821 }
+				}
+				OR = {
+					MSK = { controls_province = 9292 }
+					PCU = { controls_province = 9292 }
+				}
+				OR = {
+					MSK = { controls_province = 4824 }
+					PCU = { controls_province = 4824 }
+				}
+			}
+			remove_power_balance_modifier = {
+				id = URA_greenists_bop
+				modifier = URA_bop_greenists_growth
+			}
+			remove_power_balance = {
+				id = URA_greenists_bop
+			}
+			clr_country_flag = URA_bop_active
+
+			MSK = {
+
+				URA = {
+					transfer_units_fraction = {
+						target = MSK
+						size = 0
+						stockpile_ratio = 1
+						army_ratio = 0
+						navy_ratio = 0
+						air_ratio = 0
+					}
+				}
+				white_peace = URA
+				annex_country = {
+					target = URA
+					transfer_troops = no
+				}
+				if = {
+					limit = { country_exists = PCU }
+					annex_country = {
+						target = PCU
+						transfer_troops = no
+					}
+				}
+
+
+				remove_ideas = RSFSR3_emergency_measures
+				remove_ideas = RSFSR2_emergency_measures
+				remove_ideas = RSFSR1_emergency_measures
+				remove_ideas = RSFSR_emergency_measures
+				remove_ideas = RSFSR_long_awaited_counterattack
+				remove_ideas = RSFSR1_treacherous_attack
+				remove_ideas = RSFSR_treacherous_attack
+		        	remove_ideas = decommunization
+				remove_ideas = extensive_conscription
+				remove_ideas = war_economy
+				add_ideas = civilian_economy
+				add_ideas = limited_conscription
+					
+				swap_ideas = {
+					remove_idea = RSFSR_planned_economy
+					add_idea = RSFSR1_planned_economy
+				}
+
+				country_event = { id = msk_victory.1 }
+			}
+			if = {
+				limit = { country_exists = PCU }
+				PCU = {
+					remove_state_core = 1077
+					remove_state_core = 1078
+					remove_state_core = 1079
+					remove_state_core = 572
+					remove_state_core = 1048
+					remove_state_core = 403
+					remove_state_core = 653
+					remove_state_core = 573
+					remove_state_core = 1049
+					remove_state_core = 577
+					remove_state_core = 580
+					remove_state_core = 579
+					remove_state_core = 824
+				}
+			}
+		}
+
+
+		else_if = {
+			limit = {
+				tag = URA
+				has_war_with = MSK
+			}
+			country_event = { id = ura_victory_check.1 days = 1 }
+		}
+	}
+}
+
+
+
+country_event = {
+	id = ura_victory.1
+	title = ura_victory.1.t
+	desc = ura_victory.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_victory.1.a
+
+		remove_ideas = URA_combat_initiative
+		remove_ideas = URA_fratricidal_war
+		remove_ideas = URA_red_storm
+		remove_ideas = URA_total_paralysis
+		remove_ideas = decommunization
+		add_political_power = -300
+		set_country_flag = URA_protest_resolved
+		clr_country_flag = URA_protest_active
+		hidden_effect = {
+			1077 = { remove_core_of = PCU }
+			1078 = { remove_core_of = PCU }
+			1079 = { remove_core_of = PCU }
+			572 = { remove_core_of = PCU }
+			1048 = { remove_core_of = PCU }
+			403 = { remove_core_of = PCU }
+			653 = { remove_core_of = PCU }
+			573 = { remove_core_of = PCU }
+			1049 = { remove_core_of = PCU }
+			577 = { remove_core_of = PCU }
+			580 = { remove_core_of = PCU }
+			579 = { remove_core_of = PCU }
+			824 = { remove_core_of = PCU }
+			if = {
+				limit = {
+					is_power_balance_in_range = {
+						id = URA_greenists_bop
+						range = URA_bop_greenists_win_range
+					}
+				}
+				load_focus_tree = {
+					tree = URA_greenists_transition
+					keep_completed = no
+				}
+				
+            			create_country_leader = {
+                			name = "URA_leader_valentin_galtsev"
+                			picture = "gfx/leaders/URA/portrait_valentin_galtsev_krah.png"
+                			ideology = idg_oligarchic_liberalism
+                			traits = {}
+            			}
+            			create_country_leader = {
+                			name = "Koordinatsionny sovet"
+                			picture = "gfx/leaders/URA/portrait_koordinatsionny_sovet.png"
+                			ideology = idg_soviet_revanchism
+                			traits = {}
+            			}
+            			create_country_leader = {
+                			name = "Koordinatsionny sovet"
+                			picture = "gfx/leaders/URA/portrait_koordinatsionny_sovet.png"
+                			ideology = idg_authoritarian_socialism
+                			traits = {}
+            			}
+			}
+			else = {
+				load_focus_tree = {
+					tree = URA_postwar
+					keep_completed = no
+				}
+			}
+			remove_power_balance_modifier = {
+				id = URA_greenists_bop
+				modifier = URA_bop_greenists_growth
+			}
+			remove_power_balance = {
+				id = URA_greenists_bop
+			}
+			clr_country_flag = URA_bop_active
+		}
+	}
+}
+
+
+country_event = {
+	id = ura_victory.2
+	title = ura_victory.2.t
+	desc = ura_victory.2.d
+
+	is_triggered_only = yes
+
+	option = {
+		remove_ideas = URA_combat_initiative
+		remove_ideas = URA_fratricidal_war
+		remove_ideas = URA_red_storm
+		remove_ideas = URA_total_paralysis
+		remove_ideas = decommunization
+		set_country_flag = URA_protest_resolved
+		clr_country_flag = URA_protest_active
+		name = ura_victory.2.a
+		hidden_effect = {
+			1077 = { remove_core_of = PCU }
+			1078 = { remove_core_of = PCU }
+			1079 = { remove_core_of = PCU }
+			572 = { remove_core_of = PCU }
+			1048 = { remove_core_of = PCU }
+			403 = { remove_core_of = PCU }
+			653 = { remove_core_of = PCU }
+			573 = { remove_core_of = PCU }
+			1049 = { remove_core_of = PCU }
+			577 = { remove_core_of = PCU }
+			580 = { remove_core_of = PCU }
+			579 = { remove_core_of = PCU }
+			824 = { remove_core_of = PCU }
+			if = {
+				limit = {
+					is_power_balance_in_range = {
+						id = URA_greenists_bop
+						range = URA_bop_greenists_win_range
+					}
+				}
+				load_focus_tree = {
+					tree = URA_greenists_transition
+					keep_completed = no
+				}
+            			create_country_leader = {
+                			name = "URA_leader_valentin_galtsev"
+                			picture = "gfx/leaders/URA/portrait_valentin_galtsev_krah.png"
+                			ideology = idg_oligarchic_liberalism
+                			traits = {}
+            			}
+            			create_country_leader = {
+                			name = "URA_leader_koordinatsionny_sovet"
+                			picture = "gfx/leaders/URA/portrait_koordinatsionny_sovet.png"
+                			ideology = idg_soviet_revanchism
+                			traits = {}
+            			}
+            			create_country_leader = {
+                			name = "URA_leader_koordinatsionny_sovet"
+                			picture = "gfx/leaders/URA/portrait_koordinatsionny_sovet.png"
+                			ideology = idg_authoritarian_socialism
+                			traits = {}
+            			}
+			}
+			else = {
+				load_focus_tree = {
+					tree = URA_postwar
+					keep_completed = no
+				}
+			}
+			remove_power_balance_modifier = {
+				id = URA_greenists_bop
+				modifier = URA_bop_greenists_growth
+			}
+			remove_power_balance = {
+				id = URA_greenists_bop
+			}
+			clr_country_flag = URA_bop_active
+		}
+	}
+}
+
+
+country_event = {
+	id = msk_victory.1
+	title = msk_victory.1.t
+	desc = msk_victory.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = msk_victory.1.a
+		hidden_effect = {
+			add_political_power = -300
+			load_focus_tree = {
+				tree = RSFSR_postwar
+				keep_completed = no
+			}
+		}
+	}
+}

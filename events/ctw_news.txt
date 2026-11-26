@@ -1,0 +1,109 @@
+add_namespace = ctw_news
+
+country_event = {
+	id = ctw_news.1
+	title = ctw_news.1.t
+	desc = ctw_news.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.1.a
+	}
+}
+
+country_event = {
+	id = ctw_news.2
+	title = ctw_news.2.t
+	desc = ctw_news.2.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.2.a
+	}
+}
+
+country_event = {
+	id = ctw_news.3
+	title = ctw_news.3.t
+	desc = ctw_news.3.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.3.a
+	}
+}
+
+country_event = {
+	id = ctw_news.4
+	title = ctw_news.4.t
+	desc = ctw_news.4.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.4.a
+	}
+}
+
+country_event = {
+	id = ctw_news.5
+	title = ctw_news.5.t
+	desc = ctw_news.5.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.5.a
+	}
+}
+
+country_event = {
+	id = ctw_news.6
+	title = ctw_news.6.t
+	desc = ctw_news.6.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.6.a
+	}
+}
+
+country_event = {
+	id = ctw_news.7
+	title = ctw_news.7.t
+	desc = ctw_news.7.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.7.a
+	}
+}
+
+country_event = {
+	id = ctw_news.8
+	title = ctw_news.8.t
+	desc = ctw_news.8.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.8.a
+	}
+}
+
+country_event = {
+	id = ctw_news.9
+	title = ctw_news.9.t
+	desc = ctw_news.9.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ctw_news.9.a
+	}
+}

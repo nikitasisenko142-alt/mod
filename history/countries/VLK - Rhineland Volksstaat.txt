@@ -1,0 +1,145 @@
+capital = 51
+
+set_politics = {
+	ruling_party = national_socialism
+	last_election = "2036.06.20"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 2
+	socialism = 0
+	progressivism = 15
+	social_liberalism = 2
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 5
+	authoritarianism = 5
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 9
+	national_socialism = 61
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "VLK_leader_gerhard_ruhr"
+	picture = "gfx/leaders/VLK/portrait_gerhard_ruhr.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "VLK_leader_gerhard_ruhr"
+	picture = "gfx/leaders/VLK/portrait_gerhard_ruhr.png"
+	ideology = idg_neovalkism
+}
+
+create_country_leader = {
+	name = "VLK_leader_gerhard_ruhr"
+	picture = "gfx/leaders/VLK/portrait_gerhard_ruhr.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "VLK_leader_gerhard_ruhr"
+	picture = "gfx/leaders/VLK/portrait_gerhard_ruhr.png"
+	ideology = idg_neosocialism
+}
+
+create_country_leader = {
+	name = "VLK_leader_anarchism"
+	picture = "gfx/leaders/VLK/portrait_hans_wagner.png"
+	ideology = idg_anarcho_capitalism
+}
+
+create_country_leader = {
+	name = "VLK_leader_communism"
+	picture = "gfx/leaders/VLK/portrait_klaus_kessler.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "VLK_leader_social_liberalism"
+	picture = "gfx/leaders/VLK/portrait_konrad_hoffmann.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "VLK_leader_liberalism"
+	picture = "gfx/leaders/VLK/portrait_jurgen_zimmer.png"
+	ideology = idg_classical_liberalism
+}
+
+create_country_leader = {
+	name = "VLK_leader_liberal_conservatism"
+	picture = "gfx/leaders/VLK/portrait_stefan_hartmann.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "VLK_leader_conservatism"
+	picture = "gfx/leaders/VLK/portrait_otto_brandt.png"
+	ideology = idg_traditionalism
+}
+
+create_country_leader = {
+	name = "VLK_leader_authoritarianism"
+	picture = "gfx/leaders/VLK/portrait_emil_vogel.png"
+	ideology = oligarchism
+}
+
+create_country_leader = {
+	name = "VLK_leader_fundamentalism"
+	picture = "gfx/leaders/VLK/portrait_rainer_lindner.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "VLK_leader_national_socialism"
+	picture = "gfx/leaders/VLK/portrait_matthias_albrecht.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "VLK_leader_fascism"
+	picture = "gfx/leaders/VLK/portrait_friedrich_falk.png"
+	ideology = idg_ecofascism
+}
+set_convoys = 50

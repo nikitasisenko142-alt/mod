@@ -1,0 +1,30 @@
+state = {
+	id = 1065
+	name = "STATE_1065" 
+	manpower = 12000 
+
+	resources = {
+		chromium = 6
+	}
+	
+	state_category = rural
+
+	history = {
+
+		owner = MOR
+		add_core_of = MOR
+
+		buildings = {
+			infrastructure = 1
+		}
+
+	
+	}
+
+	provinces = {
+		1152 1207 4154 4933 7908 7958 8046 10107
+	}
+
+	local_supplies = 0.0 
+}
+

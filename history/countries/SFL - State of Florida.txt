@@ -1,0 +1,166 @@
+capital = 366
+oob = "SFL_2032"
+
+set_politics = {
+	ruling_party = liberal_conservatism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 1
+	socialism = 4
+	progressivism = 1
+	social_liberalism = 6
+	liberalism = 10
+	liberal_conservatism = 65
+	conservatism = 10
+	authoritarianism = 3
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "SFL_leader_ron_castellanos"
+	picture = "gfx/leaders/SFL/portrait_ron_castellanos.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_lucia_barrios"
+	picture = "gfx/leaders/SFL/portrait_lucia_barrios.png"
+	ideology = idg_eurocommunism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_dwayne_kimbrell"
+	picture = "gfx/leaders/SFL/portrait_dwayne_kimbrell.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_tony_valdes"
+	picture = "gfx/leaders/SFL/portrait_tony_valdes.png"
+	ideology = idg_narco_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_anarchism"
+	picture = "gfx/leaders/SFL/portrait_henry_calloway.png"
+	ideology = idg_anarcho_syndicalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_communism"
+	picture = "gfx/leaders/SFL/portrait_thomas_ashford.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_progressivism"
+	picture = "gfx/leaders/SFL/portrait_marcus_garrison.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_social_liberalism"
+	picture = "gfx/leaders/SFL/portrait_robert_holloway.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_liberalism"
+	picture = "gfx/leaders/SFL/portrait_edward_whitfield.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_conservatism"
+	picture = "gfx/leaders/SFL/portrait_raymond_sterling.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_authoritarianism"
+	picture = "gfx/leaders/SFL/portrait_samuel_radcliffe.png"
+	ideology = idg_guided_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_fundamentalism"
+	picture = "gfx/leaders/SFL/portrait_james_hale.png"
+	ideology = idg_radical_satanism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_fascism"
+	picture = "gfx/leaders/SFL/portrait_daniel_whitmore.png"
+	ideology = idg_ecofascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "SFL_leader_national_socialism"
+	picture = "gfx/leaders/SFL/portrait_arthur_carrington.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+add_manpower = 50000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+}
+
+set_convoys = 50

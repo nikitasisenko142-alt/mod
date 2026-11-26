@@ -1,0 +1,205 @@
+add_namespace = ura_g
+
+   	country_event = {
+
+		id = ura_g.1
+		title = ura_g.1.t
+		desc = ura_g.1.d
+
+	is_triggered_only = yes
+
+	option = {
+
+		name = ura_g.1.a
+		
+		add_to_variable = { URA_byk_points = 1 }
+		custom_effect_tooltip = URA_byk_have_points
+
+    	}
+
+		option = {
+
+		name = ura_g.1.b
+
+		add_to_variable = { URA_feniks_points = 1 }
+		custom_effect_tooltip = URA_feniks_have_points
+
+    	}
+	}
+	country_event = {
+
+		id = ura_g.2
+		title = ura_g.2.t
+		desc = ura_g.2.d
+
+	is_triggered_only = yes
+
+	option = {
+
+		name = ura_g.2.a
+
+		add_to_variable = { URA_feniks_points = 1 }
+		custom_effect_tooltip = URA_feniks_have_points
+
+    	}
+
+		option = {
+
+		name = ura_g.2.b
+
+		add_to_variable = { URA_byk_points = 1 }
+		custom_effect_tooltip = URA_byk_have_points
+
+    	}
+	}
+	country_event = {
+
+		id = ura_g.3
+		title = ura_g.3.t
+		desc = ura_g.3.d
+
+	is_triggered_only = yes
+
+	option = {
+
+		name = ura_g.3.a
+		
+		add_to_variable = { URA_byk_points = 1 }
+		custom_effect_tooltip = URA_byk_have_points
+
+    	}
+
+		option = {
+
+		name = ura_g.3.b
+
+		add_to_variable = { URA_feniks_points = 1 }
+		custom_effect_tooltip = URA_feniks_have_points
+
+    	}
+	}
+	country_event = {
+
+		id = ura_g.4
+		title = ura_g.4.t
+		desc = ura_g.4.d
+
+	is_triggered_only = yes
+
+	option = {
+
+		name = ura_g.4.a
+
+		add_to_variable = { URA_feniks_points = 1 }
+		custom_effect_tooltip = URA_feniks_have_points
+
+    	}
+
+		option = {
+
+		name = ura_g.4.b
+
+		add_to_variable = { URA_byk_points = 1 }
+		custom_effect_tooltip = URA_byk_have_points
+
+    	}
+	}
+	country_event = {
+
+		id = ura_g.5
+		title = ura_g.5.t
+		desc = ura_g.5.d
+
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+
+		name = ura.5.a
+
+		trigger = {
+			check_variable = {
+				URA_byk_points > URA_feniks_points
+			}
+		}
+		load_focus_tree = URA_greenists_2_byk
+
+    	}
+
+		option = {
+
+		name = ura_g.5.b
+
+		trigger = {
+			check_variable = {
+				URA_feniks_points > URA_byk_points
+			}
+		}
+		load_focus_tree = URA_greenists_2_feniks
+
+    	}
+		option = {
+
+		name = ura_g.5.c
+
+		trigger = {
+			check_variable = {
+				URA_byk_points = URA_feniks_points
+			}
+		}
+		country_event = { id = ura_g.6 days = 1 }
+
+    	}
+	}
+	country_event = {
+
+		id = ura_g.6
+		title = ura_g.6.t
+		desc = ura_g.6.d
+
+	is_triggered_only = yes
+
+	option = {
+
+		name = ura_g.6.a
+		custom_effect_tooltip = URA_feniks_dead
+		hidden_effect = {
+			load_focus_tree = URA_greenists_2_byk
+				create_country_leader = {
+                			name = "URA_leader_oleg_byk_streltsov"
+                			picture = "gfx/leaders/URA/portrait_byk.png"
+                			ideology = idg_ural_fascism
+                			traits = {}
+            			}
+		}
+    	}
+
+		option = {
+
+		name = ura_g.6.b
+		custom_effect_tooltip = URA_byk_dead
+		hidden_effect = {
+			load_focus_tree = URA_greenists_2_feniks
+				create_country_leader = {
+                			name = "URA_leader_alexei_feniks_sinitsyn"
+                			picture = "gfx/leaders/URA/portrait_feniks.png"
+                			ideology = idg_reformist_fascism
+                			traits = {}
+            			}
+		}
+
+    	}
+	}
+
+country_event = {
+	id = ura_g.7
+	title = ura_g.7.t
+	desc = ura_g.7.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_g.7.a
+		country_event = ura_g.1
+	}
+}

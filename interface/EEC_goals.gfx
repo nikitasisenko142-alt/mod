@@ -1,0 +1,520 @@
+spriteTypes = {
+    ############################################
+	###             PRE_eclispe              ###
+	############################################
+
+	SpriteType = {
+		name = "GFX_new_2032"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/new_2032.dds"
+	}
+	SpriteType = {
+		name = "GFX_diktat"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/diktat.dds"
+	}
+	SpriteType = {
+		name = "GFX_control"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/control.dds"
+	}
+	SpriteType = {
+		name = "GFX_kill_zones"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/kill_zones.dds"
+	}
+	SpriteType = {
+		name = "GFX_info_euroarmy"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/info_euroarmy.dds"
+	}
+	SpriteType = {
+		name = "GFX_standart_euroarmy"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/standart_euroarmy.dds"
+	}
+	SpriteType = {
+		name = "GFX_reorg_euroarm"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/reorg_euroarm.dds"
+	}
+	SpriteType = {
+		name = "GFX_euro_shield"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/euro_shield.dds" 
+	}
+	SpriteType = {
+		name = "GFX_defense_order"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/defense_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_final_reform"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/final_reform.dds"
+	}
+	SpriteType = {
+		name = "GFX_miracle_of_eurobank"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/miracle_of_eurobank.dds"
+	}
+	SpriteType = {
+		name = "GFX_global_congress"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/global_congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_digital_front"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/digital_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_guard_resources"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/guard_resources.dds"
+	}
+	SpriteType = {
+		name = "GFX_specnaz"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/specnaz.dds"
+	}
+	SpriteType = {
+		name = "GFX_info_euroindustry"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/info_euroindustry.dds"
+	}
+	SpriteType = {
+		name = "GFX_control_infrastructure"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/control_infrastructure.dds"
+	}
+	SpriteType = {
+		name = "GFX_support_from_yenbank"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/support_from_yenbank.dds"
+	}
+	SpriteType = {
+		name = "GFX_restructuring_factories"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/restructuring_factories.dds"
+	}
+	SpriteType = {
+		name = "GFX_automation_of_factory_lines"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/automation_of_factory_lines.dds"
+	}
+	SpriteType = {
+		name = "GFX_consolidation_factories"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/consolidation_factories.dds"
+	}
+	SpriteType = {
+		name = "GFX_patrule"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/patrule.dds"
+	}
+	SpriteType = {
+		name = "GFX_ros_actives"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/ros_actives.dds"
+	}
+	SpriteType = {
+		name = "GFX_eco_forum_2"
+		texturefile = "gfx/interface/goals/EEC_pre_eclispe/eco_forum_2.dds"
+	}
+
+	############################################
+	###              IN_eclispe              ###
+	############################################
+
+	SpriteType = {
+		name = "GFX_dark_in_eec"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/dark_in_eec.dds"
+	}
+	SpriteType = {
+		name = "GFX_take_army"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/take_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_evacuation"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/evacuation.dds"
+	}
+	SpriteType = {
+		name = "GFX_kancler_rech"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/kancler_rech.dds"
+	}
+	SpriteType = {
+		name = "GFX_colonna_paris"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/colonna_paris.dds"
+	}
+	SpriteType = {
+		name = "GFX_m_congress"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/m_congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_otziv_army"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/otziv_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_all_defense"
+		texturefile = "gfx/interface/goals/EEC_in_eclispe/all_defense.dds"
+	}
+
+	############################################
+	###            AFTER_eclispe             ###
+	############################################
+
+	SpriteType = {
+		name = "GFX_destroyed"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/destroyed.dds"
+	}
+	SpriteType = {
+		name = "GFX_rate_situation"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/rate_situation.dds"
+	}
+	SpriteType = {
+		name = "GFX_army_situation"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/army_situation.dds"
+	}
+	SpriteType = {
+		name = "GFX_eco_situation"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/eco_situation.dds"
+	}
+	SpriteType = {
+		name = "GFX_rate_cph"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/rate_cph.dds"
+	}
+	SpriteType = {
+		name = "GFX_reorg_policy"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/reorg_policy.dds"
+	}
+	SpriteType = {
+		name = "GFX_millitary_patrule"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/millitary_patrule.dds"
+	}
+	SpriteType = {
+		name = "GFX_comback_to_europa"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/comback_to_europa.dds"
+	}
+	SpriteType = {
+		name = "GFX_logistic_in_north_poland"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/logistic_in_north_poland.dds"
+	}
+	SpriteType = {
+		name = "GFX_prepair_airbase"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/prepair_airbase.dds"
+	}
+	SpriteType = {
+		name = "GFX_baltic_seek"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/baltic_seek.dds"
+	}
+	SpriteType = {
+		name = "GFX_balkan_seek"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/balkan_seek.dds"
+	}
+	SpriteType = {
+		name = "GFX_talk_with_lit"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/talk_with_lit.dds"
+	}
+	SpriteType = {
+		name = "GFX_expedition_corpus"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/expedition_corpus.dds"
+	}
+	SpriteType = {
+		name = "GFX_first_mobilization"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/first_mobilization.dds"
+	}
+	SpriteType = {
+		name = "GFX_comback_to_east"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/comback_to_east.dds"
+	}
+	SpriteType = {
+		name = "GFX_integrate_lit_army"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/integrate_lit_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_upgrade_eurofighter"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/upgrade_eurofighter.dds"
+	}
+	SpriteType = {
+		name = "GFX_concept_new_euroarmy"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/concept_new_euroarmy.dds"
+	}
+	SpriteType = {
+		name = "GFX_check_kill_zones"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/check_kill_zones.dds"
+	}
+	SpriteType = {
+		name = "GFX_use_ai"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/use_ai.dds"
+	}
+	SpriteType = {
+		name = "GFX_eurosoldaten"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/eurosoldaten.dds"
+	}
+	SpriteType = {
+		name = "GFX_see_corporations"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/see_corporations.dds"
+	}
+	SpriteType = {
+		name = "GFX_seek_factories"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/seek_factories.dds"
+	}
+	SpriteType = {
+		name = "GFX_prepair_future"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/prepair_future.dds"
+	}
+	SpriteType = {
+		name = "GFX_change_glava"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/change_glava.dds"
+	}
+	SpriteType = {
+		name = "GFX_africa_enemy"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/africa_enemy.dds"
+	}
+	SpriteType = {
+		name = "GFX_prepair_naval_attack"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/prepair_naval_attack.dds"
+	}
+	SpriteType = {
+		name = "GFX_prepair_air_attack"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/prepair_air_attack.dds"
+	}
+	SpriteType = {
+		name = "GFX_rocket_shock"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/rocket_shock.dds"
+	}
+	SpriteType = {
+		name = "GFX_support_separ"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/support_separ.dds"
+	}
+	SpriteType = {
+		name = "GFX_desert_corpus"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/desert_corpus.dds"
+	}
+	SpriteType = {
+		name = "GFX_seek_port"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/seek_port.dds"
+	}
+	SpriteType = {
+		name = "GFX_armored_shock"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/armored_shock.dds"
+	}
+	SpriteType = {
+		name = "GFX_final_attack"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/final_attack.dds"
+	}
+	SpriteType = {
+		name = "GFX_future_armor"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/future_armor.dds"
+	}
+	SpriteType = {
+		name = "GFX_upgrade_eurotank"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/upgrade_eurotank.dds"
+	}
+	SpriteType = {
+		name = "GFX_new_rockets"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/new_rockets.dds"
+	}
+	SpriteType = {
+		name = "GFX_strong_artillery"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/strong_artillery.dds"
+	}
+	SpriteType = {
+		name = "GFX_mission_kill_zones"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/mission_kill_zones.dds"
+	}
+	SpriteType = {
+		name = "GFX_info_euroarmy_2"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/info_euroarmy_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_new_helicopters"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/new_helicopters.dds"
+	}
+	SpriteType = {
+		name = "GFX_new_uniform_eec"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/new_uniform_eec.dds"
+	}
+	SpriteType = {
+		name = "GFX_EEC_global_support"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/EEC_global_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_EEC_restruct_paris"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/restruct_paris.dds"
+	}
+	SpriteType = {
+		name = "GFX_restruct_eurobank"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/restruct_eurobank.dds"
+	}
+    SpriteType = {
+		name = "GFX_EEC_global_support"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/EEC_global_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_restruct_armybuild"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/restruct_armybuild.dds"
+	}
+	SpriteType = {
+		name = "GFX_drone_net"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/drone_net.dds"
+	}
+	SpriteType = {
+		name = "GFX_labor_eff"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/labor_eff.dds"
+	}
+	SpriteType = {
+		name = "GFX_eco_congress"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/eco_congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_euroarm_pacification"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/euroarm_pacification.dds"
+	}
+	SpriteType = {
+		name = "GFX_future_army"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/future_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_new_eurodoctrine"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/new_eurodoctrine.dds"
+	}
+	SpriteType = {
+		name = "GFX_more_armor"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/more_armor.dds"
+	}
+	SpriteType = {
+		name = "GFX_test_new_guns"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/test_new_guns.dds"
+	}
+	SpriteType = {
+		name = "GFX_upgrade_corporations"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/upgrade_corporations.dds"
+	}
+	SpriteType = {
+		name = "GFX_restruct_eec"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/restruct_eec.dds"
+	}
+	SpriteType = {
+		name = "GFX_restruct_iberia"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/restruct_iberia.dds"
+	}
+	SpriteType = {
+		name = "GFX_europolitic"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/europolitic.dds"
+	}
+	SpriteType = {
+		name = "GFX_good_filter"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/good_filter.dds"
+	}
+	SpriteType = {
+		name = "GFX_immunitet_corporations"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/immunitet_corporations.dds"
+	}
+	SpriteType = {
+		name = "GFX_nationalisation_prof_union"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/nationalisation_prof_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_autsorsing"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/autsorsing.dds"
+	}
+	SpriteType = {
+		name = "GFX_destroy_minister"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/destroy_minister.dds"
+	}
+	SpriteType = {
+		name = "GFX_black_gold"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/black_gold.dds"
+	}
+	SpriteType = {
+		name = "GFX_trud_kodeks"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/trud_kodeks.dds"
+	}
+	SpriteType = {
+		name = "GFX_technocrat_forum"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/technocrat_forum.dds"
+	}
+	SpriteType = {
+		name = "GFX_biometric_loyal"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/biometric_loyal.dds"
+	}
+	SpriteType = {
+		name = "GFX_freedom_corporations"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/freedom_corporations.dds"
+	}
+	SpriteType = {
+		name = "GFX_integration_specnaz"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/integration_specnaz.dds"
+	}
+	SpriteType = {
+		name = "GFX_ideologian_defense"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/ideologian_defense.dds"
+	}
+	SpriteType = {
+		name = "GFX_central_aparat"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/central_aparat.dds"
+	}
+	SpriteType = {
+		name = "GFX_upgrade_cripto"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/upgrade_cripto.dds"
+	}
+	SpriteType = {
+		name = "GFX_stabilization_yenbank"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/stabilization_yenbank.dds"
+	}
+	SpriteType = {
+		name = "GFX_centurion"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/centurion.dds"
+	}
+	SpriteType = {
+		name = "GFX_total_agency"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/total_agency.dds"
+	}
+	SpriteType = {
+		name = "GFX_defense_diktorat"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/defense_diktorat.dds"
+	}
+	SpriteType = {
+		name = "GFX_new_world_order"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/new_world_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_BOBI"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/BOBI.dds"
+	}
+	SpriteType = {
+		name = "GFX_total_war_on_islamism"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/total_war_on_islamism.dds"
+	}
+	SpriteType = {
+		name = "GFX_more_air_attacks"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/more_air_attacks.dds"
+	}
+	SpriteType = {
+		name = "GFX_more_naval_attacks"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/more_naval_attacks.dds"
+	}
+	SpriteType = {
+		name = "GFX_corporate_cities"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/corporate_cities.dds"
+	}
+	SpriteType = {
+		name = "GFX_military_tech_triumph"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/military_tech_triumph.dds"
+	}
+	SpriteType = {
+		name = "GFX_war_technologies"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/war_technologies.dds"
+	}
+	SpriteType = {
+		name = "GFX_market_defense"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/market_defense.dds"
+	}
+	SpriteType = {
+		name = "GFX_destroy_prof_union"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/destroy_prof_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_civilization_of_democracy"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/civilization_of_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_use_rabs"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/use_rabs.dds"
+	}
+	SpriteType = {
+		name = "GFX_new_eco_order"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/new_eco_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_upgrade_sp"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/upgrade_sp.dds"
+	}
+	SpriteType = {
+		name = "GFX_chemical_zones"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/chemical_zones.dds"
+	}
+	SpriteType = {
+		name = "GFX_seek_scrap"
+		texturefile = "gfx/interface/goals/EEC_after_eclispe/seek_scrap.dds"
+	}
+}

@@ -1,0 +1,152 @@
+capital = 455
+oob = JOR_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.11.10"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 0
+	socialism = 18
+	progressivism = 2
+	social_liberalism = 1
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 9
+	despotism = 44
+	fundamentalism = 6
+	ultra_statism = 7
+	fascism = 4
+	national_socialism = 7
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "JOR_leader_talal_al_hashemi"
+	picture = "gfx/leaders/JOR/portrait_talal_al_hashemi.png"
+	ideology = idg_absolute_monarchy
+}
+
+create_country_leader = {
+	name = "JOR_leader_faisal_al_majali"
+	picture = "gfx/leaders/JOR/portrait_faisal_al_majali.dds"
+	ideology = idg_democratic_socialism
+}
+
+create_country_leader = {
+	name = "JOR_leader_tariq_al_fayez"
+	picture = "gfx/leaders/JOR/portrait_tariq_al_fayez.dds"
+	ideology = idg_national_socialism
+}
+
+create_country_leader = {
+	name = "JOR_leader_youssef_al_tarawneh"
+	picture = "gfx/leaders/JOR/portrait_youssef_al_tarawneh.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "JOR_leader_anarchism"
+	picture = "gfx/leaders/JOR/portrait_tariq_qasim.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "JOR_leader_faisal_al_majali"
+	picture = "gfx/leaders/JOR/portrait_faisal_al_majali.dds"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "JOR_leader_progressivism"
+	picture = "gfx/leaders/JOR/portrait_karim_al_hashimi.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "JOR_leader_social_liberalism"
+	picture = "gfx/leaders/JOR/portrait_khalid_barakat.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "JOR_leader_liberalism"
+	picture = "gfx/leaders/JOR/portrait_hassan_al_najjar.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "JOR_leader_liberal_conservatism"
+	picture = "gfx/leaders/JOR/portrait_jamal_suleiman.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "JOR_leader_conservatism"
+	picture = "gfx/leaders/JOR/portrait_rashid_darwish.png"
+	ideology = idg_ultraconservatism
+}
+
+create_country_leader = {
+	name = "JOR_leader_authoritarianism"
+	picture = "gfx/leaders/JOR/portrait_samir_al_rahman.png"
+	ideology = oligarchism
+}
+
+create_country_leader = {
+	name = "JOR_leader_fundamentalism"
+	picture = "gfx/leaders/JOR/portrait_idris_al_zahrani.png"
+	ideology = idg_jihadism
+}
+
+create_country_leader = {
+	name = "JOR_leader_ultranationalism"
+	picture = "gfx/leaders/JOR/portrait_mansour_nasser.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "JOR_leader_fascism"
+	picture = "gfx/leaders/JOR/portrait_nabil_al_farouq.png"
+	ideology = fascism_ideology
+}
+set_convoys = 50

@@ -1,0 +1,184 @@
+
+division_template = {
+	name = "Motostrelkovaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Gvardeyskaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Tankovaya Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada Narodnogo Opolcheniya" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1-ya Slavyanskaya Gvardeyskaya Brigada" 
+		location = 6474
+		division_template = "Gvardeyskaya Udarnaya Brigada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.75 
+	}
+	division = {
+		name = "5-ya Donetskaya Gvardeyskaya Brigada"
+		location = 6474
+		division_template = "Gvardeyskaya Udarnaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.7
+	}
+	division = {
+		name = "4-ya Luganskaya Gvardeyskaya Brigada" 
+		location = 6474
+		division_template = "Gvardeyskaya Udarnaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.7
+	}
+
+
+	division = {
+		name = "70-ya Motostrelkovaya Brigada" 
+		location = 6474
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "24-ya Motostrelkovaya Brigada" 
+		location = 6474
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "Somalia Battalion" 
+		location = 6474
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "Sparta Battalion" 
+		location = 6474
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "144-ya Motostrelkovaya Brigada" 
+		location = 6474
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.5
+	}
+
+
+	division = {
+		name = "10-ya Otdelnaya Tankovaya Brigada" 
+		location = 6474
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.65 
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "9-ya Otdelnaya Tankovaya Brigada" 
+		location = 6474
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.65 
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "25-ya Otdelnaya Tankovaya Brigada" 
+		location = 6474
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.65 
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "1-ya Khersonskaya Brigada Opolcheniya"
+		location = 6474
+		division_template = "Brigada Narodnogo Opolcheniya"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "2-ya Zaporozhskaya Brigada Opolcheniya"
+		location = 6474
+		division_template = "Brigada Narodnogo Opolcheniya"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3-ya Donetskaya Brigada Opolcheniya"
+		location = 6474
+		division_template = "Brigada Narodnogo Opolcheniya"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "4-ya Luganskaya Brigada Opolcheniya"
+		location = 6474
+		division_template = "Brigada Narodnogo Opolcheniya"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.3
+	}
+}

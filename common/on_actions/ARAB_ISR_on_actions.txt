@@ -1,0 +1,186 @@
+on_actions = {
+    on_daily = {
+        effect = {
+            if = {
+                limit = {
+                    tag = ISR
+                    has_war_with = EGY
+                    NOT = { EGY = { has_country_flag = lost_to_ISR } }
+                    controls_province = 10002
+                    controls_province = 4161
+                    controls_province = 12073
+                    controls_province = 11979
+                    controls_province = 11922
+                    controls_province = 10099
+                    controls_province = 1112
+                    controls_province = 9947
+                    controls_province = 1155
+                }
+                EGY = { 
+                    set_country_flag = lost_to_ISR
+                    white_peace = ISR 
+                }
+                453 = { transfer_state_to = ISR }
+            }
+
+            if = {
+                limit = {
+                    tag = ISR
+                    NOT = { has_global_flag = isr_ultimate_victory }
+                    NOT = { country_exists = JOR }
+                    EGY = { has_country_flag = lost_to_ISR }
+                    SYR = { has_country_flag = lost_to_isr }
+                    LEB = { has_country_flag = lost_to_isr }
+                }
+                set_global_flag = isr_ultimate_victory
+
+                1055 = { transfer_state_to = ISR }
+                1067 = { transfer_state_to = ISR }
+                1058 = { transfer_state_to = ISR }
+
+                ISR = {
+                    add_state_core = 1055
+                    add_state_core = 1067
+                }
+
+                PAL = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                SYR = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                LEB = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                JOR = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                ISR = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                EGY = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+
+                every_country = {
+                    country_event = { id = arab_isr_news.2 }
+                }
+            }
+
+            if = {
+                limit = {
+                    tag = EGY 
+                    has_global_flag = arab_isr_war_started
+                    NOT = { has_global_flag = arab_ultimate_victory }
+                    NOT = { country_exists = ISR }
+                }
+                set_global_flag = arab_ultimate_victory
+                
+                1096 = { transfer_state_to = PAL }
+                1097 = { transfer_state_to = PAL }
+                1098 = { transfer_state_to = PAL }
+                1099 = { transfer_state_to = PAL }
+                1100 = { transfer_state_to = PAL }
+                454 = { transfer_state_to = PAL }
+                453 = { transfer_state_to = EGY }
+                455 = { transfer_state_to = JOR }
+                553 = { transfer_state_to = LEB }
+		554 = { transfer_state_to = SYR }
+		680 = { transfer_state_to = SYR }
+		677 = { transfer_state_to = SYR }
+		764 = { transfer_state_to = SYR }
+
+                1055 = { transfer_state_to = PAL }
+                1067 = { transfer_state_to = PAL }
+                1058 = { transfer_state_to = SYR }
+                1057 = { transfer_state_to = SYR }
+
+                SYR = {
+                    add_state_core = 1057
+                }
+
+                PAL = {
+                    add_state_core = 454
+                    add_state_core = 1096
+                    add_state_core = 1097
+                    add_state_core = 1098
+                    add_state_core = 1099
+                    add_state_core = 1100
+                    add_state_core = 1055
+                    add_state_core = 1067
+		    remove_ideas = intifada
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                SYR = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                LEB = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                JOR = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                ISR = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                EGY = {
+		    remove_ideas = fifth_arab_israeli_war
+                }
+                launch_nuke = {
+                    province = 7011
+                }
+                launch_nuke = {
+                    province = 7151
+                }
+                launch_nuke = {
+                    province = 4111
+                }
+                launch_nuke = {
+                    province = 792
+                }
+                launch_nuke = {
+                    province = 10837
+                }
+
+        907 = {
+            add_dynamic_modifier = {
+                modifier = nuke_attack
+                days = 730 
+            }
+        }
+
+        455 = {
+            add_dynamic_modifier = {
+                modifier = nuke_attack
+                days = 730 
+            }
+        }
+
+        553 = {
+            add_dynamic_modifier = {
+                modifier = nuke_attack
+                days = 730 
+            }
+        }
+
+        554 = {
+            add_dynamic_modifier = {
+                modifier = nuke_attack
+                days = 730 
+            }
+        }
+
+        266 = {
+            add_dynamic_modifier = {
+                modifier = nuke_attack
+                days = 730 
+            }
+        }
+
+                every_country = {
+                    country_event = { id = arab_isr_news.3 }
+                }
+            }
+        }
+    }
+}

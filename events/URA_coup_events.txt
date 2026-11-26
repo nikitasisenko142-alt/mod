@@ -1,0 +1,46 @@
+add_namespace = ura_coup
+ 
+country_event = {
+	id = ura_coup.1
+	title = ura_coup.1.t
+	desc = ura_coup.1.d
+
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = ura_coup.1.a
+
+
+        	every_country = {
+            	   country_event = { id = ctw_news.2 }
+        	}
+
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.40
+		}
+
+		set_cosmetic_tag = URA_FASCIST
+
+		hidden_effect = {
+			load_focus_tree = {
+				tree = URA_greenists_1
+				keep_completed = no
+			}
+		}
+
+		add_political_power = -100
+		add_stability = -0.05
+		add_war_support = -0.10
+
+		remove_ideas = URA_active_authoritarianism
+	        set_country_flag = ura_greenist_coup_complete
+
+	}
+}

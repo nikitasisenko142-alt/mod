@@ -1,0 +1,29 @@
+state = {
+	id = 1064
+	name = "STATE_1064" 
+	manpower = 1284293 
+
+	resources = {
+		chromium = 2
+	}
+	
+	state_category = town
+
+	history = {
+
+		owner = EEC
+		add_core_of = EEC
+
+		buildings = {
+			infrastructure = 2
+		}
+
+	
+	}
+
+	provinces = {
+		641 680 817 3650 3652 6639 6668 9590
+	}
+
+	local_supplies = 0.0 
+}

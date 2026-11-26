@@ -1,0 +1,164 @@
+
+division_template = {
+	name = "Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Mountain Brigade" 
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Armoured Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "16 Armoured Brigade"
+		location = 10278
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 1.0 
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "9 Armoured Brigade"
+		location = 10278
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "4 Independent Armoured Brigade"
+		location = 10278
+		division_template = "Armoured Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.55
+	}
+
+
+	division = {
+		name = "9 Mountain Brigade"
+		location = 10278
+		division_template = "Mountain Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "51 Mountain Brigade"
+		location = 10278
+		division_template = "Mountain Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "63 Mountain Brigade"
+		location = 10278
+		division_template = "Mountain Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.5
+	}
+
+
+	division = {
+		name = "4 Infantry Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "54 Infantry Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "72 Infantry Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "91 Infantry Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "115 Infantry Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.45
+	}
+
+
+	division = {
+		name = "104 Democratic Guard Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.35 
+	}
+	division = {
+		name = "202 Democratic Guard Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "340 Democratic Guard Brigade"
+		location = 10278
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.3
+	}
+}

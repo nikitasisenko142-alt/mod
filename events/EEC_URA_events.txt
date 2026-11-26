@@ -1,0 +1,56 @@
+add_namespace = URA_EEC_events
+
+country_event = {
+	id = URA_EEC_events.1
+	title = URA_EEC_events.1.t
+	desc = URA_EEC_events.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_EEC_events.1.a
+
+		ai_chance = {
+			factor = 100
+
+			modifier = {
+				factor = 0
+				has_global_flag = eec_collapsed
+			}
+		}
+
+		EEC = {
+			add_to_faction = URA
+		}
+
+		URA = {
+			country_event = { id = URA_flavor.6 }
+		}
+
+		hidden_effect = {
+			every_country = {
+       			limit = {
+            		    is_ai = no
+        		}
+				country_event = { id = superevent_ural_eec.1 }
+			}
+		}
+	}
+
+	option = {
+		name = URA_EEC_events.1.b
+
+		ai_chance = {
+			factor = 0
+
+			modifier = {
+				factor = 100
+				has_global_flag = eec_collapsed
+			}
+		}
+
+		URA = {
+			country_event = { id = URA_flavor.7 }
+		}
+	}
+}

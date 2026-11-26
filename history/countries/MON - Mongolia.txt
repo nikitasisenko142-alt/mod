@@ -1,0 +1,145 @@
+capital = 330
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2033.06.26"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 0
+	socialism = 7
+	progressivism = 66
+	social_liberalism = 5
+	liberalism = 1
+	liberal_conservatism = 3
+	conservatism = 0
+	authoritarianism = 14
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 1
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "MON_leader_erdenebatyn_bold"
+	picture = "gfx/leaders/MON/portrait_erdenebatyn_bold.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "MON_leader_ganboldyn_sukhbaatar"
+	picture = "gfx/leaders/MON/portrait_ganboldyn_sukhbaatar.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "MON_leader_altangereliyn_bayar"
+	picture = "gfx/leaders/MON/portrait_altangereliyn_bayar.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "MON_leader_bat_erdenehiyn_purov"
+	picture = "gfx/leaders/MON/portrait_bat_erdenehiyn_purov.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "MON_leader_anarchism"
+	picture = "gfx/leaders/MON/portrait_altan_ganzorig.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "MON_leader_progressivism"
+	picture = "gfx/leaders/MON/portrait_tsogt_dashzeveg.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "MON_leader_social_liberalism"
+	picture = "gfx/leaders/MON/portrait_munkh_choijil.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "MON_leader_liberalism"
+	picture = "gfx/leaders/MON/portrait_bold_purev.png"
+	ideology = idg_market_liberalism
+}
+
+create_country_leader = {
+	name = "MON_leader_liberal_conservatism"
+	picture = "gfx/leaders/MON/portrait_ganbold_tserendorj.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "MON_leader_authoritarianism"
+	picture = "gfx/leaders/MON/portrait_naranbaatar_lkhagva.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "MON_leader_despotism"
+	picture = "gfx/leaders/MON/portrait_dorj_jamsran.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "MON_leader_fundamentalism"
+	picture = "gfx/leaders/MON/portrait_temuulen_bat_erdene.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "MON_leader_fascism"
+	picture = "gfx/leaders/MON/portrait_gantulga_dambadarjaa.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "MON_leader_national_socialism"
+	picture = "gfx/leaders/MON/portrait_erdene_gombo.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

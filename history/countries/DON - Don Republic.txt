@@ -1,0 +1,147 @@
+capital = 218
+oob = DON_2032
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2033.11.14"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 1
+	socialism = 6
+	progressivism = 3
+	social_liberalism = 3
+	liberalism = 14
+	liberal_conservatism = 3
+	conservatism = 6
+	authoritarianism = 36
+	despotism = 5
+	fundamentalism = 0
+	ultra_statism = 16
+	fascism = 5
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+add_manpower = 30000
+
+create_country_leader = {
+	name = "DON_leader_mikhail_kaledin"
+	picture = "gfx/leaders/DON/portrait_mikhail_kaledin.png"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "DON_leader_yevgeny_boldyrev"
+	picture = "gfx/leaders/DON/portrait_yevgeny_boldyrev.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "DON_leader_pyotr_krasnov"
+	picture = "gfx/leaders/DON/portrait_pyotr_krasnov.dds"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "DON_leader_stepan_razov"
+	picture = "gfx/leaders/DON/portrait_stepan_razov.png"
+	ideology = idg_market_socialism
+}
+
+create_country_leader = {
+	name = "DON_leader_anarchism"
+	picture = "gfx/leaders/DON/portrait_vladimir_tikhonov.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "DON_leader_communism"
+	picture = "gfx/leaders/DON/portrait_konstantin_yermolov.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "DON_leader_progressivism"
+	picture = "gfx/leaders/DON/portrait_yuri_maslov.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "DON_leader_social_liberalism"
+	picture = "gfx/leaders/DON/portrait_andrey_larin.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "DON_leader_liberal_conservatism"
+	picture = "gfx/leaders/DON/portrait_mikhail_rybakov.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "DON_leader_conservatism"
+	picture = "gfx/leaders/DON/portrait_dmitry_gromov.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "DON_leader_despotism"
+	picture = "gfx/leaders/DON/portrait_igor_voronov.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "DON_leader_fundamentalism"
+	picture = "gfx/leaders/DON/portrait_sergey_orlov.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "DON_leader_fascism"
+	picture = "gfx/leaders/DON/portrait_viktor_kirillov.png"
+	ideology = idg_national_bolshevism
+}
+
+create_country_leader = {
+	name = "DON_leader_national_socialism"
+	picture = "gfx/leaders/DON/portrait_oleg_sokolov.png"
+	ideology = gen_nazism
+}
+set_convoys = 50

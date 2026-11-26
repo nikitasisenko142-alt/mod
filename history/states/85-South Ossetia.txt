@@ -1,0 +1,26 @@
+state={
+	id=85
+	name="STATE_85"
+
+	history={
+		owner = OSE
+		add_core_of = OSE
+		add_claim_by = GEO
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			1530 4
+		}
+	}
+
+	provinces={
+		1530
+	}
+	manpower = 76692
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+
+	local_supplies=0.0 
+}

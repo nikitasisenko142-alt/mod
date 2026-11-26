@@ -1,0 +1,161 @@
+capital = 1102
+oob = "BAZ_2032"
+
+set_politics = {
+	ruling_party = despotism
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 30
+	despotism = 70
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "BAZ_leader_rogelio_salcido"
+	picture = "gfx/leaders/BAZ/portrait_rogelio_salcido.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_alma_trevino"
+	picture = "gfx/leaders/BAZ/portrait_alma_trevino.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_emiliano_barraza"
+	picture = "gfx/leaders/BAZ/portrait_emiliano_barraza.png"
+	ideology = idg_revolutionary_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_heriberto_quiroz"
+	picture = "gfx/leaders/BAZ/portrait_heriberto_quiroz.png"
+	ideology = idg_ultranationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_anarchism"
+	picture = "gfx/leaders/BAZ/portrait_rafael_navarro.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_communism"
+	picture = "gfx/leaders/BAZ/portrait_alejandro_herrera.png"
+	ideology = idg_maoism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_social_liberalism"
+	picture = "gfx/leaders/BAZ/portrait_santiago_mendoza.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_liberalism"
+	picture = "gfx/leaders/BAZ/portrait_joaquin_ortega.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_liberal_conservatism"
+	picture = "gfx/leaders/BAZ/portrait_carlos_villanueva.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_conservatism"
+	picture = "gfx/leaders/BAZ/portrait_andres_aguilar.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_authoritarianism"
+	picture = "gfx/leaders/BAZ/portrait_eduardo_cordero.png"
+	ideology = idg_military_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_fundamentalism"
+	picture = "gfx/leaders/BAZ/portrait_ignacio_rivas.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_fascism"
+	picture = "gfx/leaders/BAZ/portrait_fernando_castillo.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BAZ_leader_national_socialism"
+	picture = "gfx/leaders/BAZ/portrait_hector_salazar.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+add_ideas = {
+    usa_cw
+}
+
+set_convoys = 50

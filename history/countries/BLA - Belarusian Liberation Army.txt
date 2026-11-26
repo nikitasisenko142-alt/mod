@@ -1,0 +1,165 @@
+capital = 1082
+oob = BLA_2032
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 1
+	social_liberalism = 1
+	liberalism = 6
+	liberal_conservatism = 3
+	conservatism = 0
+	authoritarianism = 22
+	despotism = 5
+	fundamentalism = 0
+	ultra_statism = 6
+	fascism = 56
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "BLA_leader_ihar_karpenka"
+	picture = "gfx/leaders/BLA/portrait_ihar_karpenka.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_uladzislau_kazlou"
+	picture = "gfx/leaders/BLA/portrait_uladzislau_kazlou.png"
+	ideology = idg_nationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_artsiom_navicki"
+	picture = "gfx/leaders/BLA/portrait_artsiom_navicki.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_dzmitry_hancharou"
+	picture = "gfx/leaders/BLA/portrait_dzmitry_hancharou.png"
+	ideology = idg_clerical_fascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_anarchism"
+	picture = "gfx/leaders/BLA/portrait_dmitry_tikhonov.png"
+	ideology = anarchism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_socialism"
+	picture = "gfx/leaders/BLA/portrait_vladimir_maslov.png"
+	ideology = idg_syndicalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_progressivism"
+	picture = "gfx/leaders/BLA/portrait_mikhail_voronov.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_social_liberalism"
+	picture = "gfx/leaders/BLA/portrait_andrey_yermolov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_liberal_conservatism"
+	picture = "gfx/leaders/BLA/portrait_igor_zhukovsky.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_authoritarianism"
+	picture = "gfx/leaders/BLA/portrait_konstantin_sokolov.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_despotism"
+	picture = "gfx/leaders/BLA/portrait_oleg_larin.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_fascism"
+	picture = "gfx/leaders/BLA/portrait_sergey_safonov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_ultranationalism"
+	picture = "gfx/leaders/BLA/portrait_pavel_kirillov.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLA_leader_national_socialism"
+	picture = "gfx/leaders/BLA/portrait_yuri_gromov.png"
+	ideology = gen_nazism
+	traits = { }
+}
+add_ideas = {
+    blr_cw
+}
+
+
+set_convoys = 50

@@ -1,0 +1,60 @@
+add_namespace = irq_victory_check
+add_namespace = irq_victory
+add_namespace = per_victory
+
+country_event = {
+    id = irq_victory_check.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = {
+                tag = IRQ
+                controls_province = 10837
+                has_war_with = PER
+            }
+
+            white_peace = PER
+
+            PER = {
+                413 = { transfer_state_to = IRQ }
+            }
+
+            every_country = {
+                limit = { NOT = { tag = IRQ } }
+                country_event = { id = irq_victory.1 }
+            }
+        }
+
+        else_if = {
+            limit = {
+                tag = IRQ
+                has_war_with = PER
+            }
+            country_event = { id = irq_victory_check.1 days = 1 }
+        }
+    }
+}
+
+country_event = {
+    id = irq_victory.1
+    title = irq_victory.1.t
+    desc = irq_victory.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = irq_victory.1.a
+    }
+}
+
+country_event = {
+    id = per_victory.1
+    title = per_victory.1.t
+    desc = per_victory.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = per_victory.1.a
+    }
+}

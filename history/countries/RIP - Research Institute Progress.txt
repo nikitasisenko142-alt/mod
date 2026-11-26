@@ -1,0 +1,164 @@
+capital = 225
+oob = RIP_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 0
+	despotism = 100
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "RIP_leader_direktor"
+	picture = "gfx/leaders/RIP/portrait_the_director.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_direktor"
+	picture = "gfx/leaders/RIP/portrait_the_director.png"
+	ideology = idg_meritocratic_scientism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_direktor"
+	picture = "gfx/leaders/RIP/portrait_the_director.png"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_direktor"
+	picture = "gfx/leaders/RIP/portrait_the_director.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_anarchism"
+	picture = "gfx/leaders/RIP/portrait_andrey_larin.png"
+	ideology = idg_anarcho_syndicalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_communism"
+	picture = "gfx/leaders/RIP/portrait_yuri_tikhonov.png"
+	ideology = leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_progressivism"
+	picture = "gfx/leaders/RIP/portrait_sergey_rybakov.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_social_liberalism"
+	picture = "gfx/leaders/RIP/portrait_viktor_kirillov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_liberal_conservatism"
+	picture = "gfx/leaders/RIP/portrait_boris_lukin.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_conservatism"
+	picture = "gfx/leaders/RIP/portrait_aleksandr_yermolov.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_despotism"
+	picture = "gfx/leaders/RIP/portrait_nikolay_zhukovsky.png"
+	ideology = idg_guided_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_fundamentalism"
+	picture = "gfx/leaders/RIP/portrait_oleg_belyaev.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_ultranationalism"
+	picture = "gfx/leaders/RIP/portrait_vladimir_voronov.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "RIP_leader_fascism"
+	picture = "gfx/leaders/RIP/portrait_dmitry_safonov.png"
+	ideology = idg_national_bolshevism
+	traits = { }
+}
+add_ideas = {
+    ukr_cw
+}
+
+set_convoys = 50

@@ -1,0 +1,40 @@
+
+state = {
+	id = 192
+	name = "STATE_192"
+	manpower = 1479173 #1 8th removed due to Balta-Tiraspol
+	
+	state_category = city
+
+	history = {
+		owner = BSR
+		victory_points = {
+			13402 20 
+		}
+		victory_points = {
+			3757 2 
+		}
+		buildings = {
+			infrastructure = 3 #was: 5
+			industrial_complex = 4
+			arms_factory = 2
+			air_base = 6
+			11670 ={
+				naval_base = 3
+				coastal_bunker = 1
+			}
+		}
+		add_core_of = BSR
+		9999.1.1 = {
+			buildings = {
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces = {
+		741 754 3575 3757 3738 9576 9698 9714 11670 11703 13402
+	}
+
+	local_supplies = 6.0 
+}

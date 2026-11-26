@@ -1,0 +1,150 @@
+capital = 44
+oob = ALB_2032
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "2032.06.15"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 2
+	socialism = 0
+	progressivism = 2
+	social_liberalism = 1
+	liberalism = 1
+	liberal_conservatism = 4
+	conservatism = 6
+	authoritarianism = 14
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 65
+	national_socialism = 5
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "ALB_leader_albin_kurti"
+	picture = "gfx/leaders/ALB/portrait_albin_kurti.png"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "ALB_leader_edi_rama"
+	picture = "gfx/leaders/ALB/portrait_edi_rama.png"
+	ideology = idg_left_populism
+}
+
+create_country_leader = {
+	name = "ALB_leader_lulzim_basha"
+	picture = "gfx/leaders/ALB/portrait_lulzim_basha.dds"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "ALB_leader_edi_rama"
+	picture = "gfx/leaders/ALB/portrait_edi_rama.png"
+	ideology = idg_market_socialism
+}
+
+create_country_leader = {
+	name = "ALB_leader_anarchism"
+	picture = "gfx/leaders/ALB/portrait_genc_cela.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "ALB_leader_communism"
+	picture = "gfx/leaders/ALB/portrait_agim_dervishi.png"
+	ideology = idg_anti_revisionism
+}
+
+create_country_leader = {
+	name = "ALB_leader_progressivism"
+	picture = "gfx/leaders/ALB/portrait_ilir_krasniqi.png"
+	ideology = idg_green_politics
+}
+
+create_country_leader = {
+	name = "ALB_leader_social_liberalism"
+	picture = "gfx/leaders/ALB/portrait_skender_ndreu.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "ALB_leader_liberalism"
+	picture = "gfx/leaders/ALB/portrait_besnik_kola.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "ALB_leader_conservatism"
+	picture = "gfx/leaders/ALB/portrait_kujtim_hysaj.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "ALB_leader_despotism"
+	picture = "gfx/leaders/ALB/portrait_mentor_marku.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "ALB_leader_fundamentalism"
+	picture = "gfx/leaders/ALB/portrait_gentian_leka.png"
+	ideology = idg_jihadism
+}
+
+create_country_leader = {
+	name = "ALB_leader_fascism"
+	picture = "gfx/leaders/ALB/portrait_arben_mema.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "ALB_leader_national_socialism"
+	picture = "gfx/leaders/ALB/portrait_ermal_bejko.png"
+	ideology = idg_national_socialism
+}
+add_ideas = {
+    prion
+}
+
+set_convoys = 50

@@ -1,0 +1,56 @@
+division_template = {
+	name = "Jamaat"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Katiba"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Jamaati Ansarullah"
+		location = 8027
+		division_template = "Jamaat"
+		start_equipment_factor = 0.35
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "Katiba al-Ghuraba"
+		location = 8027
+		division_template = "Katiba"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Jamaati Mujahideeni Tojikiston"
+		location = 8027
+		division_template = "Jamaat"
+		start_equipment_factor = 0.3
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Katiba al-Muwahhidin"
+		location = 8027
+		division_template = "Katiba"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.55
+	}
+}

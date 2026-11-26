@@ -1,0 +1,53 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "URA_war_red_threat"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_red_threat.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_to_moscow"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_to_moscow.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_mobilize_industry"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_mobilize_industry.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_reclaim_ural"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_reclaim_ural.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_no_mercy"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_no_mercy.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_economy"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_economy.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_requisition"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_requisition.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_break_will"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_break_will.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_air_support"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_air_support.dds"
+	}
+
+	SpriteType = {
+		name = "URA_war_moscow_must_fall"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_moscow_must_fall.dds"
+	}
+
+}

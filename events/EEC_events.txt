@@ -1,0 +1,1131 @@
+add_namespace = eec_events
+add_namespace = eec_balkan
+country_event = {
+	id = eec_events.1
+	title = eec_events.1.t
+	desc = eec_events.1.d
+
+	is_triggered_only = yes
+
+	trigger = {
+		date > 2032.4.10
+	}
+
+	option = {
+		name = eec_events.1.a
+		add_stability = -0.03
+		
+	}
+}
+country_event = {
+	id = eec_events.2
+	title = eec_events.2.t
+	desc = eec_events.2.d
+
+	is_triggered_only = yes
+
+	trigger = {
+		date > 2032.6.1
+	}
+
+	option = {
+		name = eec_events.2.a
+		add_opinion_modifier = {
+			target = PRC
+			modifier = CHI_cooperation_with_the_communists_negative
+		}
+	}
+}
+country_event = {
+	id = eec_events.3
+	title = eec_events.3.t
+	desc = eec_events.3.d
+
+
+	is_triggered_only = yes
+
+	trigger = {
+		date > 2032.8.15
+	}
+
+	option = {
+		name = eec_events.3.a
+		GHA = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = 400
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_0
+			amount = 400
+		}
+		add_stability = 0.03
+		
+	}
+}
+country_event = {
+	id = eec_events.4
+	title = eec_events.4.t
+	desc = eec_events.4.d
+
+	is_triggered_only = yes
+
+	trigger = {
+		date > 2033.1.3
+	}
+
+	option = {
+		name = eec_events.4.a
+
+		
+	}
+}
+country_event = {
+	id = eec_events.5
+	title = eec_events.5.t
+	desc = eec_events.5.d
+
+	is_triggered_only = yes
+
+	trigger = {
+		date > 2033.2.4
+	}
+	
+
+
+	option = {
+		name = eec_events.5.a
+		EEC = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = -500
+			}
+			add_equipment_to_stockpile = {
+				type = mechanized_equipment_1
+				amount = -50
+			}
+			add_stability = -0.03
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+		}
+		
+		
+	}
+}
+country_event = {
+	id = eec_events.6
+	title = eec_events.6.t
+	desc = eec_events.6.d
+
+	is_triggered_only = yes
+	trigger = {
+		date > 2032.8.4
+	}
+
+	option = {
+		name = eec_events.6.a
+		EEC = {
+		add_popularity = {
+			ideology = socialism
+			popularity = 0.03
+		}
+		add_stability = -0.01
+	}
+	
+		
+	}
+}
+country_event = {
+	id = eec_events.7
+	title = eec_events.7.t
+	desc = eec_events.7.d
+
+	is_triggered_only = yes
+	trigger = {
+		date > 2033.5.6
+	}
+
+	option = {
+		name = eec_events.7.a
+		add_resource = {
+			type = steel
+			amount = 2
+			state = 55
+		}
+		add_resource = {
+			type = coal
+			amount = 2
+			state = 50
+		}
+		
+	}
+}
+country_event = {
+	id = eec_events.9
+	title = eec_events.9.t
+	desc = eec_events.9.d
+
+	is_triggered_only = yes
+
+	trigger = {
+		date > 2032.6.10
+	}
+
+	option = {
+		name = eec_events.9.a
+		ALG = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = 750
+				type = support_equipment
+				amount = 50
+			}
+		}
+		MOR = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = 750
+				type = support_equipment
+				amount = 50
+			}
+		}
+		LBA = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = 750
+				type = support_equipment
+				amount = 50
+			}
+		}
+		TUN = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = 750
+				type = support_equipment
+				amount = 50
+			}
+		}
+	}
+}
+country_event = {
+	id = eec_events.11
+	title = eec_events.11.t
+	desc = eec_events.11.d
+
+	trigger = {
+		EEC = {
+			has_completed_focus = EEC_dark_in_eec
+			surrender_progress = 0.05
+		}
+		CPH = {
+			has_war_with = EEC
+			NOT = {
+				surrender_progress = 0.05
+			}
+		}
+		
+	}
+	fire_only_once = yes
+
+	option = {
+		name = eec_events.11.a
+		add_war_support = -0.03
+		hidden_effect = {
+            EEC = {
+			load_oob = EEC_2035
+            }
+		}
+
+		
+	}
+}
+country_event = {
+	id = eec_events.12
+	title = eec_events.12.t
+	desc = eec_events.12.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.12.a
+		custom_effect_tooltip = e_u_tip
+		hidden_effect = {
+            EEC = {
+			load_oob = EEC_2035
+            }
+		}
+		
+
+		
+	}
+}
+country_event = {
+	id = eec_events.14
+
+	hidden = yes
+
+	is_triggered_only = no
+
+	fire_only_once = yes
+
+	trigger = {
+		CPH = {
+			has_war_with = EEC
+			controls_state = 162
+			controls_state = 1061
+			controls_state = 14
+			controls_state = 23
+			controls_state = 165
+			controls_state = 171
+			controls_state = 41
+			controls_state = 20
+			controls_state = 24
+			controls_state = 21
+			controls_state = 169
+			controls_state = 173
+			controls_state = 179
+			controls_state = 167
+			controls_state = 2
+			controls_state = 27
+			controls_state = 15
+		}
+		EEC = {
+			has_war_with = CPH
+		}
+	}
+	mean_time_to_happen = {
+		days = 7
+	}
+
+	option = {
+		name = eec_events.14.a
+		hidden_effect = {
+			CPH = { 
+			white_peace = EEC 
+			add_stability = 0.1
+			add_war_support = 0.2
+			}
+			EEC = {
+				load_focus_tree = generic_focus
+				white_peace = CPH
+				add_stability = -0.5
+				add_war_support = -0.7
+				remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+				add_ideas = total_war
+			}
+
+			
+
+			173 = { transfer_state_to = CPH }
+			169 = { transfer_state_to = CPH }
+			118 = { transfer_state_to = CPH }
+			179 = { transfer_state_to = CPH }
+			789 = { transfer_state_to = CPH }
+			168 = { transfer_state_to = CPH }
+			167 = { transfer_state_to = CPH }
+			177 = { transfer_state_to = CPH }
+			173 = { transfer_state_to = CPH }
+			114 = { transfer_state_to = CPH }
+			1 = { transfer_state_to = CPH }
+			115 = { transfer_state_to = CPH }
+			156 = { transfer_state_to = CPH }
+			849 = { transfer_state_to = CPH }
+			117 = { transfer_state_to = CPH }
+			290 = { transfer_state_to = CPH }
+			116 = { transfer_state_to = CPH }
+			795 = { transfer_state_to = CPH }
+			112 = { transfer_state_to = CPH }
+			180 = { transfer_state_to = CPH }
+			171 = { transfer_state_to = CPH }
+			170 = { transfer_state_to = CPH }
+			175 = { transfer_state_to = CPH }
+			41 = { transfer_state_to = CPH }
+			166 = { transfer_state_to = CPH }
+			165 = { transfer_state_to = CPH }
+			794 = { transfer_state_to = CPH }
+			793 = { transfer_state_to = CPH }
+			788 = { transfer_state_to = CPH }
+			791 = { transfer_state_to = CPH }
+			176 = { transfer_state_to = CPH }
+			172 = { transfer_state_to = CPH }
+			792 = { transfer_state_to = CPH }
+			790 = { transfer_state_to = CPH }
+			174 = { transfer_state_to = CPH }
+			181 = { transfer_state_to = CPH }
+			31 = { transfer_state_to = CPH }
+			806 = { transfer_state_to = CPH }
+			19 = { transfer_state_to = CPH }
+			25 = { transfer_state_to = CPH }
+			22 = { transfer_state_to = CPH }
+			26 = { transfer_state_to = CPH }
+			20 = { transfer_state_to = CPH }
+			32 = { transfer_state_to = CPH }
+			21 = { transfer_state_to = CPH }
+			851 = { transfer_state_to = CPH }
+			735 = { transfer_state_to = CPH }
+			158 = { transfer_state_to = CPH }
+			161 = { transfer_state_to = CPH }
+			162 = { transfer_state_to = CPH }
+			157 = { transfer_state_to = CPH }
+			2 = { transfer_state_to = CPH }
+			19 = { transfer_state_to = CPH }
+			23 = { transfer_state_to = CPH }
+			30 = { transfer_state_to = CPH }
+			15 = { transfer_state_to = CPH }
+			24 = { transfer_state_to = CPH }
+			33 = { transfer_state_to = CPH }
+			27 = { transfer_state_to = CPH }
+			16 = { transfer_state_to = CPH }
+			1061 = { transfer_state_to = CPH }
+			1075 = { transfer_state_to = CPH }
+			1076 = { transfer_state_to = CPH }
+
+			
+
+		173 = { add_core_of = CPH }
+169 = { add_core_of = CPH }
+118 = { add_core_of = CPH }
+179 = { add_core_of = CPH }
+789 = { add_core_of = CPH }
+168 = { add_core_of = CPH }
+167 = { add_core_of = CPH }
+177 = { add_core_of = CPH }
+173 = { add_core_of = CPH }
+114 = { add_core_of = CPH }
+1 = { add_core_of = CPH }
+115 = { add_core_of = CPH }
+156 = { add_core_of = CPH }
+849 = { add_core_of = CPH }
+117 = { add_core_of = CPH }
+290 = { add_core_of = CPH }
+116 = { add_core_of = CPH }
+795 = { add_core_of = CPH }
+112 = { add_core_of = CPH }
+180 = { add_core_of = CPH }
+171 = { add_core_of = CPH }
+170 = { add_core_of = CPH }
+175 = { add_core_of = CPH }
+41 = { add_core_of = CPH }
+166 = { add_core_of = CPH }
+165 = { add_core_of = CPH }
+794 = { add_core_of = CPH }
+793 = { add_core_of = CPH }
+788 = { add_core_of = CPH }
+791 = { add_core_of = CPH }
+176 = { add_core_of = CPH }
+172 = { add_core_of = CPH }
+792 = { add_core_of = CPH }
+790 = { add_core_of = CPH }
+174 = { add_core_of = CPH }
+181 = { add_core_of = CPH }
+31 = { add_core_of = CPH }
+806 = { add_core_of = CPH }
+19 = { add_core_of = CPH }
+25 = { add_core_of = CPH }
+22 = { add_core_of = CPH }
+26 = { add_core_of = CPH }
+20 = { add_core_of = CPH }
+32 = { add_core_of = CPH }
+21 = { add_core_of = CPH }
+851 = { add_core_of = CPH }
+735 = { add_core_of = CPH }
+158 = { add_core_of = CPH }
+161 = { add_core_of = CPH }
+162 = { add_core_of = CPH }
+157 = { add_core_of = CPH }
+2 = { add_core_of = CPH }
+19 = { add_core_of = CPH }
+23 = { add_core_of = CPH }
+30 = { add_core_of = CPH }
+15 = { add_core_of = CPH }
+24 = { add_core_of = CPH }
+33 = { add_core_of = CPH }
+27 = { add_core_of = CPH }
+16 = { add_core_of = CPH }
+1061 = { add_core_of = CPH }
+1075 = { add_core_of = CPH }
+1076 = { add_core_of = CPH }
+
+CPH = {
+			release_puppet = CPH
+			release_puppet = CPH
+			release_puppet = CPH
+}
+
+			
+
+			1060 = { set_demilitarized_zone = yes }
+			1059 = { set_demilitarized_zone = yes }
+			1064 = { set_demilitarized_zone = yes }
+			1050 = { set_demilitarized_zone = yes }
+			160 = { set_demilitarized_zone = yes }
+			159 = { set_demilitarized_zone = yes }
+
+			country_event = {
+				id = eec_events.15
+				days = 20
+			}
+			country_event = {
+				id = eec_c_events.0
+				days = 7
+			}
+			country_event = {
+				id = eec_c_events.2
+				days = 14
+			}
+
+		}
+		
+	}
+}
+country_event = {
+	id = eec_events.21
+
+	hidden = yes
+
+	fire_only_once = yes
+
+	trigger = {
+		EEC = {
+		has_war_with = CPH
+		}
+		CPH = {
+			NOT = {
+			any_controlled_state = {
+				is_on_continent = europe
+			}
+		}
+		}
+	}
+	mean_time_to_happen = {
+		days = 7
+	}
+
+	option = {
+		name = eec_events.21.a
+		hidden_effect = {
+			CPH = {
+				white_peace = EEC
+				load_oob = CPH_eec2
+				set_capital = {
+					state = 459
+				}
+			}
+			EEC = {
+			white_peace = CPH
+			24 = { transfer_state_to = EEC }
+			15 = { transfer_state_to = EEC }
+			851 = { transfer_state_to = EEC }
+			173 = { transfer_state_to = EEC }
+			118 = { transfer_state_to = CPH }
+			179 = { transfer_state_to = EEC }
+			849 = { transfer_state_to = EEC }
+			169 = { transfer_state_to = EEC }
+			19 = { transfer_state_to = EEC }
+			290 = { transfer_state_to = CPH }
+			country_event = eec_events.22
+		
+		add_stability = 0.2
+		add_war_support = 0.2
+		EEC = {
+		if = {
+			limit = {
+				has_idea = euroarmy_9
+			}
+			remove_ideas = euroarmy_9
+		}
+		if = {
+			limit = {
+				has_idea = euroarmy_8_1
+			}
+			remove_ideas = euroarmy_8_1
+		}
+		if = {
+			limit = {
+				has_idea = euroarmy_8_2
+			}
+			remove_ideas = euroarmy_8_2
+		}
+		if = {
+			limit = {
+				has_idea = dark_in_europe
+			}
+			remove_ideas = dark_in_europe
+		}
+		if = {
+			limit = {
+				has_idea = dark_in_europe_2
+			}
+			remove_ideas = dark_in_europe_2
+		}
+		if = {
+			limit = {
+				has_idea = colonna
+			}
+			remove_ideas = colonna
+		}
+		if = {
+			limit = {
+				has_idea = euro_bank_3
+			}
+			remove_ideas = euro_bank_3
+		}
+		if = {
+			limit = {
+				has_idea = eurobank_4
+			}
+			remove_ideas = eurobank_4
+		}
+		if = {
+			limit = {
+				has_idea = eurobank_5
+			}
+			remove_ideas = eurobank_5
+		}
+		if = {
+			limit = {
+				has_idea = euroarmy_10
+			}
+			remove_ideas = euroarmy_10
+		}
+	}
+				
+		}
+	}
+		  
+	}
+}
+country_event = {
+	id = eec_events.22
+	title = eec_events.22.t
+	desc = eec_events.22.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.22.a
+		custom_effect_tooltip = eec_won_fw
+		hidden_effect = {
+		EEC = {
+			load_focus_tree = eec_focus_tree_three
+		}	
+	}
+	}
+}
+country_event = {
+	id = eec_events.23
+	title = eec_events.23.t
+	desc = eec_events.23.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.23.a
+		add_war_support = 0.03
+	}
+}
+country_event = {
+	id = eec_events.24
+	title = eec_events.24.t
+	desc = eec_events.24.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.24.a
+		add_war_support = -0.03
+	}
+}
+country_event = {
+	id = eec_events.25
+	title = eec_events.25.t
+	desc = eec_events.25.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.25.a
+	}
+}
+country_event = {
+	id = eec_events.26
+
+	hidden = yes
+	
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.26.a
+		1069 = { transfer_state_to = KAB add_core_of = KAB }
+		country_event = {
+			id = eec_events.27
+			days = 1
+		}
+		1070 = {
+			transfer_state_to = FEZ add_core_of = FEZ
+		}
+}
+}
+country_event = {
+	id = eec_events.27
+
+	hidden = yes
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.27.a
+		CPH = {
+			declare_war_on = {
+				target = KAB
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = FEZ
+				type = annex_everything
+			}
+			KAB = {
+				add_to_faction = EEC
+			}
+		}
+	}
+}
+country_event = {
+	id = eec_events.27e
+	title = eec_events.27e.t
+	desc = eec_events.27e.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.27e.a
+	}
+}
+country_event = {
+	id = eec_events.28
+	hidden = yes
+	
+	trigger = {
+		NOT = {
+			country_exists = CPH
+            has_global_flag = the_end
+		}
+		date > 2035.1.1
+	}
+	
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = eec_events.28.a
+		hidden_effect = {
+
+			665 = { transfer_state_to = TUN }
+			458 = { transfer_state_to = TUN }
+			459 = { transfer_state_to = ALG }
+			460 = { transfer_state_to = ALG }
+			1074 = { transfer_state_to = ALG }
+			1073 = { transfer_state_to = ALG }
+			1052 = { transfer_state_to = ALG }
+			513 = { transfer_state_to = ALG }
+			514 = { transfer_state_to = ALG }
+			1065 = { transfer_state_to = MOR }
+			1069 = { transfer_state_to = KAB add_core_of = KAB }
+			1071 = { transfer_state_to = RIF add_core_of = RIF }
+			1070 = { transfer_state_to = FEZ add_core_of = FEZ }
+			461 = { transfer_state_to = MOR }
+			462 = { transfer_state_to = MOR }
+			699 = { transfer_state_to = WES }
+			783 = { transfer_state_to = WES }
+			118 = { transfer_state_to = EEC }
+			290 = { transfer_state_to = RIF add_core_of = RIF }
+			448 = { transfer_state_to = LBA }
+			661 = { transfer_state_to = LBA }
+			662 = { transfer_state_to = LBA }
+			449 = { transfer_state_to = LBA }
+			1072 = { transfer_state_to = LBA }
+			450 = { transfer_state_to = LEU  }
+			451 = { transfer_state_to = LEU  }
+			273 = { transfer_state_to = LEU  }
+			663 = { transfer_state_to = LEU  }
+			
+			EEC = {
+				puppet = RIF
+				puppet = KAB
+				puppet = LEU
+			}
+
+        RIF = {
+            set_politics = { ruling_party = liberalism }
+        add_popularity = {
+            ideology = liberalism
+            popularity = 0.30
+        }
+        }
+        LEU = {
+            set_politics = { ruling_party = despotism }
+        add_popularity = {
+            ideology = despotism
+            popularity = 0.85
+        }
+        }
+        KAB = {
+            set_politics = { ruling_party = social_liberalism }
+        add_popularity = {
+            ideology = social_liberalism
+            popularity = 0.30
+        }
+        }
+
+			TUN = { give_military_access = EEC }
+			ALG = { give_military_access = EEC }
+			MOR = { give_military_access = EEC }
+			KAB = { give_military_access = EEC }
+			RIF = { give_military_access = EEC }
+			FEZ = { give_military_access = EEC }
+			WES = { give_military_access = EEC }
+			LBA = { give_military_access = EEC }
+			LEU = { give_military_access = EEC }
+		}
+	}
+}
+}
+country_event = {
+	id = eec_events.28e
+	title = eec_events.28e.t
+	desc = eec_events.28e.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.28e.a
+		custom_effect_tooltip = eec_won_sw
+		set_country_flag = eec_won_sw_flag
+	}
+}
+country_event = {
+	id = eec_events.29
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.29.a
+		CPH = {
+			white_peace = EEC
+			290 = { transfer_state_to = CPH add_core_of = CPH }
+			697 = { transfer_state_to = CPH add_core_of = CPH }
+			if = {
+				limit = {
+					FEZ = {
+						exists = no
+					}
+				}
+				CPH = {
+					annex_country = {
+						target = FEZ
+					}
+				}
+			}
+			if = {
+				limit = {
+					KAB = {
+						exists = no
+					}
+				}
+				CPH = {
+					annex_country = {
+						target = KAB
+					}
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = eec_events.29e
+	title = eec_events.29e.t
+	desc = eec_events.29e.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.29e.a
+		custom_effect_tooltip = eec_lose_sw
+		set_country_flag = eec_lose_sw_flag
+	}
+}
+country_event = {
+	id = eec_events.15
+
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.15.a
+		hidden_effect = {
+			126 = { set_demilitarized_zone = yes }
+			128 = { set_demilitarized_zone = yes }
+			338 = { set_demilitarized_zone = yes }
+			130 = { set_demilitarized_zone = yes }
+			129 = { set_demilitarized_zone = yes }
+			127 = { set_demilitarized_zone = yes }
+			
+			country_event = {
+				id = eec_events.17
+				days = 14
+			}
+			country_event = {
+				id = eec_c_events.1
+				days = 7
+			}
+		}
+		
+
+		
+	}
+}
+country_event = {
+	id = eec_events.16
+	title = eec_events.16.t
+	desc = eec_events.16.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.16.a
+		add_war_support = 0.1
+		add_stability = -0.08
+	}
+}
+country_event = {
+	id = eec_events.17
+
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.17.a
+		hidden_effect = {
+			785 = { set_demilitarized_zone = yes }
+			29 = { set_demilitarized_zone = yes }
+			17 = { set_demilitarized_zone = yes }
+			28 = { set_demilitarized_zone = yes }
+			980 = { set_demilitarized_zone = yes }
+			1063 = { set_demilitarized_zone = yes }
+
+			country_event = {
+				id = eec_events.18
+				days = 14
+			}
+			country_event = {
+				id = eec_c_events.3
+				days = 7
+			}
+		}
+
+		
+	}
+}
+country_event = {
+	id = eec_events.18
+
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.18.a
+		hidden_effect = {
+			50 = { set_demilitarized_zone = yes }
+			53 = { set_demilitarized_zone = yes }
+			64 = { set_demilitarized_zone = yes }
+			51 = { set_demilitarized_zone = yes }
+			909 = { set_demilitarized_zone = yes }
+			56 = { set_demilitarized_zone = yes }
+
+			country_event = {
+				id = eec_events.19
+				days = 14
+			}
+			country_event = {
+				id = eec_c_events.5
+				days = 7
+			}
+		}
+
+		
+	}
+}
+country_event = {
+	id = eec_events.19
+
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.19.a
+		hidden_effect = {
+			5 = { set_demilitarized_zone = yes }
+			97 = { set_demilitarized_zone = yes }
+			88 = { set_demilitarized_zone = yes }
+			67 = { set_demilitarized_zone = yes }
+			86 = { set_demilitarized_zone = yes }
+			10 = { set_demilitarized_zone = yes }
+			country_event = {
+				id = eec_events.20
+				days = 14
+			}
+			country_event = {
+				id = eec_c_events.4
+				days = 14
+			}
+		}
+
+		
+	}
+}
+country_event = {
+	id = eec_events.20
+
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_events.20.a
+		hidden_effect = {
+			9 = { set_demilitarized_zone = yes }
+			69 = { set_demilitarized_zone = yes }
+			4 = { set_demilitarized_zone = yes }
+			152 = { set_demilitarized_zone = yes }
+			70 = { set_demilitarized_zone = yes }
+			664 = { set_demilitarized_zone = yes }
+			850 = { set_demilitarized_zone = yes }
+			39 = { set_demilitarized_zone = yes }
+			country_event = {
+				id = eec_c_events.7
+				days = 30
+			}
+		}
+
+		
+	}
+}
+country_event = {
+	id = eec_events.100
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	option = {
+		name = eec_events.100.a
+		every_country = {
+        limit = {
+            is_ai = yes
+            NOT = { tag = ZZZ } 
+		}
+        every_owned_state = {
+        }
+        ZZZ = {
+            annex_country = { target = PREV transfer_troops = no }
+        }
+    }
+    every_country = {
+        limit = {
+            is_ai = no
+            NOT = { tag = ZZZ } 
+        }
+        every_owned_state = {
+            limit = {
+                NOT = { is_capital = yes }
+            }
+            
+            transfer_state_to = ZZZ
+        }
+        
+
+        add_war_support = -0.5
+    }
+    
+	}
+}
+country_event = {
+	id = eec_events.50
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	fire_only_once = yes
+
+	option = {
+		name = eec_events.50.a
+		set_country_flag = cph_holy_war_eec
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+country_event = {
+    id = eec_balkan.1
+    title = eec_balkan.1.t
+    desc = eec_balkan.1.d
+    picture = GFX_report_event_generic_meeting_02
+
+    is_triggered_only = yes
+    hidden = yes
+
+    immediate = {
+        EEC = {
+            if = { limit = { HUN = { exists = yes } } declare_war_on = { target = HUN type = annex_everything } }
+            if = { limit = { YUG = { exists = yes } } declare_war_on = { target = YUG type = annex_everything } }
+            if = { limit = { CRO = { exists = yes } } declare_war_on = { target = CRO type = annex_everything } }
+            if = { limit = { BOS = { exists = yes } } declare_war_on = { target = BOS type = annex_everything } }
+            if = { limit = { SLV = { exists = yes } } declare_war_on = { target = SLV type = annex_everything } }
+            if = { limit = { KOS = { exists = yes } } declare_war_on = { target = KOS type = annex_everything } }
+            if = { limit = { VOJ = { exists = yes } } declare_war_on = { target = VOJ type = annex_everything } }
+            if = { limit = { MNT = { exists = yes } } declare_war_on = { target = MNT type = annex_everything } }
+            if = { limit = { MAC = { exists = yes } } declare_war_on = { target = MAC type = annex_everything } }
+            if = { limit = { ALB = { exists = yes } } declare_war_on = { target = ALB type = annex_everything } }
+
+            155 = { add_core_of = EEC }
+            974 = { add_core_of = EEC }
+            973 = { add_core_of = EEC }
+            43 = { add_core_of = EEC }
+            154 = { add_core_of = EEC }
+            163 = { add_core_of = EEC }
+        }
+        set_country_flag = eec_balkan_attack_cd
+    }
+
+    option = { name = eec_balkan.1.a }
+}

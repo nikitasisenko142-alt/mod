@@ -1,0 +1,266 @@
+add_namespace = kdz_transition
+
+country_event = {
+    id = kdz_transition.1
+    title = kdz_transition.1.t
+    desc = kdz_transition.1.d
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = KDZ
+        date > 2033.6.11
+        NOT = { has_country_flag = kdz_transition_fired }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = kdz_transition_fired
+    }
+
+    option = {
+        name = kdz_transition.1.a
+        ai_chance = { factor = 30 }
+
+        set_country_flag = kdz_stayed
+        set_global_flag = kdz_outcome_stayed
+        1062 = { set_demilitarized_zone = no }
+    }
+
+    option = {
+        name = kdz_transition.1.b
+        ai_chance = { factor = 25 }
+
+        KDZ = {
+            set_cosmetic_tag = KDZ_COMM
+        }
+
+        set_politics = {
+            ruling_party = socialism
+            elections_allowed = yes
+        }
+
+        add_popularity = {
+            ideology = socialism
+            popularity = 1.0
+        }
+
+        create_country_leader = {
+            name = "KDZ_leader_maksym_moroz"
+            picture = "gfx/leaders/KDZ/portrait_maksym_moroz.png"
+            ideology = idg_neosocialism
+            traits = {}
+        }
+
+        set_country_flag = kdz_went_comm
+        1062 = { set_demilitarized_zone = no }
+        country_event = { id = kdz_transition.2 days = 25 }
+    }
+
+    option = {
+        name = kdz_transition.1.c
+        ai_chance = { factor = 20 }
+        1062 = { set_demilitarized_zone = no }
+        KDZ = {
+            set_cosmetic_tag = KDZ_AZOV
+        }
+
+        set_politics = {
+            ruling_party = despotism
+            elections_allowed = no
+        }
+
+        create_country_leader = {
+            name = "KDZ_leader_ihor_boyko"
+            picture = "gfx/leaders/KDZ/portrait_ihor_boyko.png"
+            ideology = idg_military_junta
+            traits = {}
+        }
+
+	set_party_name = {
+		ideology = despotism
+		long_name = KDZ_azov_party_long
+		name = KDZ_azov_party
+	}
+
+        set_country_flag = kdz_went_azov
+
+        country_event = { id = kdz_transition.3 days = 25 }
+    }
+
+    option = {
+        name = kdz_transition.1.d
+        ai_chance = { factor = 20 }
+        1062 = { set_demilitarized_zone = no }
+        KDZ = {
+            set_cosmetic_tag = KDZ_NATIONALIST
+        }
+
+        set_politics = {
+            ruling_party = fascism
+            elections_allowed = no
+        }
+
+        add_popularity = {
+            ideology = fascism
+            popularity = 1.0
+        }
+
+        create_country_leader = {
+            name = "KDZ_leader_roman_bondarenko"
+            picture = "gfx/leaders/KDZ/portrait_roman_bondarenko.png"
+            ideology = idg_ethnonationalism
+            traits = {}
+        }
+
+	set_party_name = {
+		ideology = fascism
+		long_name = KDZ_nationalist_party_long
+		name = KDZ_nationalist_party
+	}
+
+        set_country_flag = kdz_went_nationalist
+
+        country_event = { id = kdz_transition.4 days = 25 }
+    }
+
+    option = {
+        name = kdz_transition.1.e
+        ai_chance = { factor = 5 }
+        1062 = { set_demilitarized_zone = no }
+        KDZ = {
+            set_cosmetic_tag = KDZ_GENERALBEZIRK
+        }
+
+        set_politics = {
+            ruling_party = national_socialism
+            elections_allowed = no
+        }
+
+        add_popularity = {
+            ideology = national_socialism
+            popularity = 1.0
+        }
+
+        create_country_leader = {
+            name = "KDZ_leader_rainhard_kryuger"
+            picture = "gfx/leaders/KDZ/portrait_rainhard_kryuger.png"
+            ideology = idg_national_socialism
+            traits = {}
+        }
+
+	set_party_name = {
+		ideology = national_socialism
+		long_name = KDZ_nsdap_party_long
+		name = KDZ_nsdap_party
+	}
+
+        set_country_flag = kdz_went_generalbezirk
+        set_global_flag = kdz_outcome_generalbezirk
+    }
+}
+
+country_event = {
+    id = kdz_transition.2
+    title = kdz_transition.2.t
+    desc = kdz_transition.2.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = kdz_transition.2.a
+        ai_chance = { factor = 0 }
+
+        KDZ = {
+            every_owned_state = {
+                add_core_of = USR
+            }
+        }
+
+        USR = {
+            annex_country = { target = KDZ }
+        }
+
+        USR = {
+            add_state_core = 1062
+            add_state_core = 202
+            set_capital = 1062
+            load_oob = KDZ_2032
+        }
+
+        set_global_flag = kdz_outcome_comm_annexed_usr
+    }
+
+    option = {
+        name = kdz_transition.2.b
+        ai_chance = { factor = 100 }
+
+        set_country_flag = kdz_comm_independent
+        set_global_flag = kdz_outcome_comm_independent
+    }
+}
+
+country_event = {
+    id = kdz_transition.3
+    title = kdz_transition.3.t
+    desc = kdz_transition.3.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = kdz_transition.3.a
+
+        KDZ = {
+            every_owned_state = {
+                add_core_of = AFU
+            }
+        }
+
+        AFU = {
+            annex_country = { target = KDZ }
+        }
+
+        AFU = {
+            add_state_core = 1062
+            add_state_core = 202
+            set_capital = 1062
+            load_oob = KDZ_2032
+        }
+
+        set_global_flag = kdz_outcome_azov_annexed_afu
+    }
+}
+
+country_event = {
+    id = kdz_transition.4
+    title = kdz_transition.4.t
+    desc = kdz_transition.4.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = kdz_transition.4.a
+
+        KDZ = {
+            every_owned_state = {
+                add_core_of = UKR
+            }
+        }
+
+        UKR = {
+            annex_country = { target = KDZ }
+        }
+
+        UKR = {
+            add_state_core = 1062
+            add_state_core = 202
+            set_capital = 1062
+            load_oob = KDZ_2032
+        }
+
+        set_global_flag = kdz_outcome_nationalist_annexed_ukr
+    }
+}

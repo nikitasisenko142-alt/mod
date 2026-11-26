@@ -1,0 +1,145 @@
+capital = 126
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2036.06.20"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 7
+	progressivism = 34
+	social_liberalism = 3
+	liberalism = 2
+	liberal_conservatism = 7
+	conservatism = 0
+	authoritarianism = 36
+	despotism = 0
+	fundamentalism = 2
+	ultra_statism = 0
+	fascism = 7
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "ENG_leader_arthur_pennell"
+	picture = "gfx/leaders/ENG/portrait_arthur_pennell.png"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "ENG_leader_arthur_pennell"
+	picture = "gfx/leaders/ENG/portrait_arthur_pennell.png"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "ENG_leader_arthur_pennell"
+	picture = "gfx/leaders/ENG/portrait_arthur_pennell.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "ENG_leader_arthur_pennell"
+	picture = "gfx/leaders/ENG/portrait_arthur_pennell.png"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "ENG_leader_anarchism"
+	picture = "gfx/leaders/ENG/portrait_samuel_hale.png"
+	ideology = idg_anarcho_capitalism
+}
+
+create_country_leader = {
+	name = "ENG_leader_progressivism"
+	picture = "gfx/leaders/ENG/portrait_robert_calloway.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "ENG_leader_social_liberalism"
+	picture = "gfx/leaders/ENG/portrait_gordon_brooks.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "ENG_leader_liberalism"
+	picture = "gfx/leaders/ENG/portrait_edward_holloway.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "ENG_leader_liberal_conservatism"
+	picture = "gfx/leaders/ENG/portrait_daniel_pearson.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "ENG_leader_authoritarianism"
+	picture = "gfx/leaders/ENG/portrait_arthur_sterling.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "ENG_leader_despotism"
+	picture = "gfx/leaders/ENG/portrait_henry_maddox.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "ENG_leader_fundamentalism"
+	picture = "gfx/leaders/ENG/portrait_victor_garrison.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "ENG_leader_fascism"
+	picture = "gfx/leaders/ENG/portrait_james_langley.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "ENG_leader_national_socialism"
+	picture = "gfx/leaders/ENG/portrait_marcus_radcliffe.png"
+	ideology = idg_misanthropic_nihilism
+}
+set_convoys = 50

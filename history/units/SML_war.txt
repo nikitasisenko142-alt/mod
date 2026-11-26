@@ -1,0 +1,104 @@
+﻿division_template = {
+	name = "Guutada Lugta"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Guutada Tiknikada"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Guutada Gaashaaman"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Ilaalada Xuduudaha"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Guutada 12-aad 'Hargeysa'"
+		location = 10921
+		division_template = "Guutada Lugta"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Guutada 17-aad 'Oodweyne'"
+		location = 12814
+		division_template = "Guutada Lugta"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Guutada 31-aad 'Boorama'"
+		location = 8094
+		division_template = "Guutada Lugta"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Guutada 93-aad 'Laas Caanood'"
+		location = 1905
+		division_template = "Guutada Lugta"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Guutada 99-aad 'Kumaandooska'"
+		location = 10921
+		division_template = "Guutada Tiknikada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Guutada Gaashaaman 'Somaliland'"
+		location = 12814
+		division_template = "Guutada Gaashaaman"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.4
+	}
+}

@@ -1,0 +1,127 @@
+division_template = {
+	name = "Jund al-Khilafa"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Katiba Mujahideen"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Katiba al-Ghazwa"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Ansar al-Sahara"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1a Katiba al-Moraabitoun"
+		location = 7954
+		division_template = "Jund al-Khilafa"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "2a Katiba al-Ansar"
+		location = 7954
+		division_template = "Katiba Mujahideen"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "3a Katiba al-Furqan"
+		location = 7930
+		division_template = "Katiba Mujahideen"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "4a Katiba al-Ghuraba (Motorizada)"
+		location = 7930
+		division_template = "Katiba al-Ghazwa"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "5a Katiba Liptako"
+		location = 7930
+		division_template = "Katiba al-Ghazwa"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "6a Katiba Menaka"
+		location = 2044
+		division_template = "Katiba Mujahideen"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "7a Katiba Gourma"
+		location = 10788
+		division_template = "Ansar al-Sahara"
+		start_equipment_factor = 0.35
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "8a Katiba al-Tawhid"
+		location = 10788
+		division_template = "Ansar al-Sahara"
+		start_equipment_factor = 0.35
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "9a Katiba al-Tawhid"
+		location = 5101
+		division_template = "Ansar al-Sahara"
+		start_equipment_factor = 0.35
+		start_experience_factor = 0.25
+	}
+}

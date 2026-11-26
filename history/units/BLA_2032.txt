@@ -1,0 +1,105 @@
+division_template = {
+	name = "Natsional'naya Shturmovaya Brigada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Motostrelkovaya Brigada BNOA"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		armored_car = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Dobrovol'cheskiy Otryad Soprotivleniya"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Natsional'naya Shturmovaya Brigada 'Kastus Kalinouski'"
+		location = 6249
+		division_template = "Natsional'naya Shturmovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2-ya Natsional'naya Shturmovaya Brigada 'Pahonia'"
+		location = 6249
+		division_template = "Natsional'naya Shturmovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1-ya Motostrelkovaya Brigada 'Polatsk'"
+		location = 6249
+		division_template = "Motostrelkovaya Brigada BNOA"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2-ya Motostrelkovaya Brigada 'Vitebsk'"
+		location = 6249
+		division_template = "Motostrelkovaya Brigada BNOA"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1-y Dobrovol'cheskiy Otryad im. Bulak-Balakhovicha"
+		location = 6249
+		division_template = "Natsional'naya Shturmovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2-y Dobrovol'cheskiy Otryad 'Dvina'"
+		location = 6249
+		division_template = "Dobrovol'cheskiy Otryad Soprotivleniya"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Otdel'naya Yeger'skaya Brigada 'Polotskiy Rubezh'"
+		location = 6249
+		division_template = "Dobrovol'cheskiy Otryad Soprotivleniya"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+}

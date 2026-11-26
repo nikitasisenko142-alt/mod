@@ -1,0 +1,29 @@
+state = {
+	id = 1055
+	name = "STATE_1055" #Palestine
+	manpower = 2100364
+	
+	state_category = city
+	resources={
+		steel = 2
+	}
+
+	history = {
+
+		owner = ISR
+		add_core_of = PAL
+
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13395 1 # Gaza
+		}
+		
+	}
+
+	provinces = {
+		13395
+	}
+	local_supplies = 0.0 
+}

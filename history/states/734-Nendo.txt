@@ -1,0 +1,25 @@
+state={
+	id=734
+	name="STATE_734"
+	manpower = 41336
+	state_category = small_island
+
+	history={
+		owner = GUM
+		add_core_of = GUM
+		buildings = {
+			infrastructure = 2
+			7390 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	buildings_max_level_factor=1.000
+
+	provinces={
+		7390 
+	}
+
+	local_supplies=0.0 
+}

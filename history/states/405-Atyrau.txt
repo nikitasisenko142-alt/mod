@@ -1,0 +1,42 @@
+state = {
+
+	id = 405
+	name = "STATE_405" #Tashkent
+
+	history = {
+	
+		owner = UZB
+		
+		victory_points = {
+			1459 3 
+		}
+		victory_points = {
+			10488 1 
+		}
+		buildings = {
+			infrastructure = 3 #was: 5
+			industrial_complex = 2
+			air_base = 1
+		}
+		
+		add_core_of = UZB
+		
+		9999.1.1 = {
+			buildings = {
+				industrial_complex = 3
+
+			}
+		}
+	}
+
+	provinces = {
+		1459 4629 7682 10488 11687 
+	}
+	
+	manpower = 19792952 		
+	buildings_max_level_factor = 1.000
+	state_category = city
+
+	local_supplies = 2.0 
+	
+}

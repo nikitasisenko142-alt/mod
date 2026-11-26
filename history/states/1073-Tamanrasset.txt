@@ -1,0 +1,22 @@
+state={
+	id=1073
+	name="STATE_1073"
+	manpower = 332712
+	
+	
+	state_category = wasteland
+	
+	resources={
+	}
+
+	history={
+		owner = ALG
+		add_core_of = ALG
+	}
+
+	provinces = {
+		1043 12849 5095 10749
+	}
+
+	local_supplies = 0.0 
+}

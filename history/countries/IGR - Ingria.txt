@@ -1,0 +1,158 @@
+capital = 195
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 6
+	socialism = 0
+	progressivism = 8
+	social_liberalism = 6
+	liberalism = 29
+	liberal_conservatism = 5
+	conservatism = 4
+	authoritarianism = 24
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 15
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "IGR_leader_alexander_smirnov"
+	picture = "gfx/leaders/IGR/portrait_alexander_smirnov.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_victor_orlov"
+	picture = "gfx/leaders/IGR/portrait_victor_orlov.png"
+	ideology = idg_left_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_boris_volkov"
+	picture = "gfx/leaders/IGR/portrait_boris_volkov.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_denis_gromov"
+	picture = "gfx/leaders/IGR/portrait_denis_gromov.png"
+	ideology = idg_ethnonationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_anarchism"
+	picture = "gfx/leaders/IGR/portrait_mikhail_gromov.png"
+	ideology = anarchism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_authoritarianism"
+	picture = "gfx/leaders/IGR/portrait_pavel_safonov.png"
+	ideology = idg_revolutionary_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_progressivism"
+	picture = "gfx/leaders/IGR/portrait_viktor_tikhonov.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_social_liberalism"
+	picture = "gfx/leaders/IGR/portrait_nikolay_maslov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_liberal_conservatism"
+	picture = "gfx/leaders/IGR/portrait_yuri_belyaev.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_conservatism"
+	picture = "gfx/leaders/IGR/portrait_vladimir_orlov.png"
+	ideology = idg_traditionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_despotism"
+	picture = "gfx/leaders/IGR/portrait_boris_voronov.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_fundamentalism"
+	picture = "gfx/leaders/IGR/portrait_aleksandr_lukin.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_fascism"
+	picture = "gfx/leaders/IGR/portrait_dmitry_larin.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "IGR_leader_national_socialism"
+	picture = "gfx/leaders/IGR/portrait_oleg_rybakov.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+set_convoys = 50

@@ -1,0 +1,20 @@
+scripted_gui = {
+    superevent_rsfsr_reunification_gui = {
+        window_name = "superevent_rsfsr_reunification_window"
+        context_type = player_context
+
+        visible = {
+            has_country_flag = rsfsr_reunification_triggered
+            NOT = {
+                has_country_flag = rsfsr_reunification_flag_NOT_visible
+            }
+            is_ai = no
+        }
+
+        effects = {
+            button_text_exit_click = {
+                set_country_flag = rsfsr_reunification_flag_NOT_visible
+            }
+        }
+    }
+}

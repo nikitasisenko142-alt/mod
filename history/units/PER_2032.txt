@@ -1,0 +1,288 @@
+division_template = {
+	name = "Tip-e Piadeh" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Tip-e Mechanizeh" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+		medium_armor = { x = 2 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Tip-e Zerehi" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+		motorized = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		maintenance_company = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "16-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "37-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "38-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "81-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "88-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "92-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "292-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "316-ye Tip-e Zerehi"
+		location = 10837
+		division_template = "Tip-e Zerehi"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "64-ye Tip-e Mechanizeh"
+		location = 10837
+		division_template = "Tip-e Mechanizeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "71-ye Tip-e Mechanizeh"
+		location = 10837
+		division_template = "Tip-e Mechanizeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "72-ye Tip-e Mechanizeh"
+		location = 10837
+		division_template = "Tip-e Mechanizeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "116-ye Tip-e Mechanizeh"
+		location = 10837
+		division_template = "Tip-e Mechanizeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "216-ye Tip-e Mechanizeh"
+		location = 10837
+		division_template = "Tip-e Mechanizeh"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "258-ye Tip-e Mechanizeh"
+		location = 10837
+		division_template = "Tip-e Mechanizeh"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.1
+	}
+
+	division = {
+		name = "21-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "23-ye Tip-e Takavar"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "25-ye Tip-e Takavar"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "30-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "35-ye Tip-e Takavar"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "40-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "41-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "45-ye Tip-e Takavar"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "55-ye Tip-e Havabord"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "58-ye Tip-e Takavar"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "65-ye Tip-e Havabord"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "77-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "84-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "128-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "130-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.1
+	}
+	division = {
+		name = "177-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "223-ye Tip-e Takavar"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "377-ye Tip-e Piadeh"
+		location = 10837
+		division_template = "Tip-e Piadeh"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+}

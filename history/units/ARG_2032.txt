@@ -1,0 +1,124 @@
+division_template = {
+	name = "Brigada Blindada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada Mecanizada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada de Infanteria" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Brigada Blindada I 'Br Gral Belgrano'"
+		location = 12364
+		division_template = "Brigada Blindada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Brigada Blindada II 'Gral Justo Jose de Urquiza'"
+		location = 12364
+		division_template = "Brigada Blindada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Brigada Mecanizada IX 'Coronel Luis Jorge Fontana'"
+		location = 12364
+		division_template = "Brigada Mecanizada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Brigada Mecanizada X 'Teniente General Nicolas Levalle'"
+		location = 12364
+		division_template = "Brigada Mecanizada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Brigada Mecanizada XI 'Brigadier General Juan Manuel de Rosas'"
+		location = 12364
+		division_template = "Brigada Mecanizada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Brigada de Montaña V 'General Belgrano'"
+		location = 12364
+		division_template = "Brigada de Infanteria"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Brigada de Montaña VI 'General de Division Conrado Villegas'"
+		location = 12364
+		division_template = "Brigada de Infanteria"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Brigada de Monte XII 'General Manuel Obligado'"
+		location = 12364
+		division_template = "Brigada de Infanteria"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Fuerza de Despliegue Rapido IV"
+		location = 12364
+		division_template = "Brigada Mecanizada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+}

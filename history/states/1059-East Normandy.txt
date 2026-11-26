@@ -1,0 +1,36 @@
+state={
+	id=1059
+	name="STATE_1059"
+	manpower = 2474281
+	resources={
+		aluminium = 4
+	}
+	
+	state_category = city
+
+	history={
+		owner = EEC
+		victory_points = {
+			9434 10
+		}
+		victory_points = {
+			11563 5
+		}
+		victory_points = {
+			485 3
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 2
+		}
+		add_core_of = EEC
+	}
+
+	provinces={
+		485 6569 6949 9434 9534 11491 11506 11518 11563
+	}
+
+	local_supplies=0.0 
+}
+

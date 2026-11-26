@@ -1,0 +1,6 @@
+URA_roll_ai_lean = {
+	random_list = {
+		50 = { set_country_flag = URA_ai_leans_greenist }
+		50 = { set_country_flag = URA_ai_leans_government }
+	}
+}

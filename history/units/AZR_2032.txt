@@ -1,0 +1,241 @@
+division_template = {
+	name = "Motoatici Briqada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Mexaniklesdirilmis Briqada"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+		artillery = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Xususi Teyinatli Briqada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Tank Briqadasi"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ci Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "2-ci Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "3-cu Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "4-cu Xususi Teyinatli Briqadasi"
+		location = 7661
+		division_template = "Xususi Teyinatli Briqada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "5-ci Mexaniklesdirilmis Briqadasi"
+		location = 7661
+		division_template = "Mexaniklesdirilmis Briqada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "6-ci Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "7-ci Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "8-ci Tank Briqadasi"
+		location = 7661
+		division_template = "Tank Briqadasi"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "9-cu Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "10-cu Mexaniklesdirilmis Briqadasi"
+		location = 7661
+		division_template = "Mexaniklesdirilmis Briqada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "11-ci Xususi Teyinatli Briqadasi"
+		location = 7661
+		division_template = "Xususi Teyinatli Briqada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "12-ci Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "13-cu Mexaniklesdirilmis Briqadasi"
+		location = 7661
+		division_template = "Mexaniklesdirilmis Briqada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "14-cu Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "15-ci Tank Briqadasi"
+		location = 7661
+		division_template = "Tank Briqadasi"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "16-ci Motoatici Briqadasi"
+		location = 7661
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "17-ci Mexaniklesdirilmis Briqadasi"
+		location = 7661
+		division_template = "Mexaniklesdirilmis Briqada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "18-ci Xususi Teyinatli Briqadasi"
+		location = 7661
+		division_template = "Xususi Teyinatli Briqada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "19-cu Motoatici Briqadasi"
+		location = 6997
+		division_template = "Motoatici Briqada"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "20-ci Mexaniklesdirilmis Briqadasi"
+		location = 6997
+		division_template = "Mexaniklesdirilmis Briqada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "21-ci Xususi Teyinatli Briqadasi"
+		location = 7661
+		division_template = "Xususi Teyinatli Briqada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.5
+	}
+}

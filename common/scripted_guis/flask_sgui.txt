@@ -1,0 +1,253 @@
+scripted_gui = {
+	flask_gui = {
+		context_type = decision_category
+		window_name = "flask_window"
+
+		visible = {
+			always = yes
+		}
+
+		effects = {
+			# --- DEBUG: ЛКМ +10, ПКМ -10, каждое за 500 политвласти. Удалить, когда переменные будут менять решения/события ---
+			pw_btn_click = {
+				add_political_power = -500
+				add_to_variable = { power_influence = 10 }
+				clamp_variable = { var = power_influence min = 0 max = 100 }
+			}
+			pw_btn_right_click = {
+				add_political_power = -500
+				add_to_variable = { power_influence = -10 }
+				clamp_variable = { var = power_influence min = 0 max = 100 }
+			}
+			bu_btn_click = {
+				add_political_power = -500
+				add_to_variable = { bureaucrat_loyalty = 10 }
+				clamp_variable = { var = bureaucrat_loyalty min = 0 max = 100 }
+			}
+			bu_btn_right_click = {
+				add_political_power = -500
+				add_to_variable = { bureaucrat_loyalty = -10 }
+				clamp_variable = { var = bureaucrat_loyalty min = 0 max = 100 }
+			}
+			ol_btn_click = {
+				add_political_power = -500
+				add_to_variable = { oligarch_support = 10 }
+				clamp_variable = { var = oligarch_support min = 0 max = 100 }
+			}
+			ol_btn_right_click = {
+				add_political_power = -500
+				add_to_variable = { oligarch_support = -10 }
+				clamp_variable = { var = oligarch_support min = 0 max = 100 }
+			}
+		}
+
+		triggers = {
+			# --- power_influence ---
+			pw_btn_click_enabled = {
+				has_political_power > 499
+				check_variable = { var = power_influence value = 100 compare = less_than }
+			}
+			pw_btn_right_click_enabled = {
+				has_political_power > 499
+				check_variable = { var = power_influence value = 10 compare = greater_than_or_equals }
+			}
+			pw_cell_1_visible = {
+				check_variable = { var = power_influence value = 1 compare = greater_than_or_equals }
+			}
+			pw_cell_2_visible = {
+				check_variable = { var = power_influence value = 11 compare = greater_than_or_equals }
+			}
+			pw_cell_3_visible = {
+				check_variable = { var = power_influence value = 21 compare = greater_than_or_equals }
+			}
+			pw_cell_4_visible = {
+				check_variable = { var = power_influence value = 31 compare = greater_than_or_equals }
+			}
+			pw_cell_5_visible = {
+				check_variable = { var = power_influence value = 41 compare = greater_than_or_equals }
+			}
+			pw_cell_6_visible = {
+				check_variable = { var = power_influence value = 51 compare = greater_than_or_equals }
+			}
+			pw_cell_7_visible = {
+				check_variable = { var = power_influence value = 61 compare = greater_than_or_equals }
+			}
+			pw_cell_8_visible = {
+				check_variable = { var = power_influence value = 71 compare = greater_than_or_equals }
+			}
+			pw_cell_9_visible = {
+				check_variable = { var = power_influence value = 81 compare = greater_than_or_equals }
+			}
+			pw_cell_10_visible = {
+				check_variable = { var = power_influence value = 91 compare = greater_than_or_equals }
+			}
+			pw_lvl_1_on_visible = {
+				check_variable = { var = power_influence value = 20 compare = greater_than_or_equals }
+			}
+			pw_lvl_2_on_visible = {
+				check_variable = { var = power_influence value = 40 compare = greater_than_or_equals }
+			}
+			pw_lvl_3_on_visible = {
+				check_variable = { var = power_influence value = 60 compare = greater_than_or_equals }
+			}
+			pw_lvl_4_on_visible = {
+				check_variable = { var = power_influence value = 80 compare = greater_than_or_equals }
+			}
+			pw_lvl_5_on_visible = {
+				check_variable = { var = power_influence value = 100 compare = greater_than_or_equals }
+			}
+			# --- bureaucrat_loyalty ---
+			bu_btn_click_enabled = {
+				has_political_power > 499
+				check_variable = { var = bureaucrat_loyalty value = 100 compare = less_than }
+			}
+			bu_btn_right_click_enabled = {
+				has_political_power > 499
+				check_variable = { var = bureaucrat_loyalty value = 10 compare = greater_than_or_equals }
+			}
+			bu_cell_1_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 1 compare = greater_than_or_equals }
+			}
+			bu_cell_2_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 11 compare = greater_than_or_equals }
+			}
+			bu_cell_3_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 21 compare = greater_than_or_equals }
+			}
+			bu_cell_4_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 31 compare = greater_than_or_equals }
+			}
+			bu_cell_5_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 41 compare = greater_than_or_equals }
+			}
+			bu_cell_6_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 51 compare = greater_than_or_equals }
+			}
+			bu_cell_7_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 61 compare = greater_than_or_equals }
+			}
+			bu_cell_8_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 71 compare = greater_than_or_equals }
+			}
+			bu_cell_9_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 81 compare = greater_than_or_equals }
+			}
+			bu_cell_10_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 91 compare = greater_than_or_equals }
+			}
+			bu_lvl_1_on_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 20 compare = greater_than_or_equals }
+			}
+			bu_lvl_2_on_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 40 compare = greater_than_or_equals }
+			}
+			bu_lvl_3_on_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 60 compare = greater_than_or_equals }
+			}
+			bu_lvl_4_on_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 80 compare = greater_than_or_equals }
+			}
+			bu_lvl_5_on_visible = {
+				check_variable = { var = bureaucrat_loyalty value = 100 compare = greater_than_or_equals }
+			}
+			# --- oligarch_support ---
+			ol_btn_click_enabled = {
+				has_political_power > 499
+				check_variable = { var = oligarch_support value = 100 compare = less_than }
+			}
+			ol_btn_right_click_enabled = {
+				has_political_power > 499
+				check_variable = { var = oligarch_support value = 10 compare = greater_than_or_equals }
+			}
+			ol_cell_1_visible = {
+				check_variable = { var = oligarch_support value = 1 compare = greater_than_or_equals }
+			}
+			ol_cell_2_visible = {
+				check_variable = { var = oligarch_support value = 11 compare = greater_than_or_equals }
+			}
+			ol_cell_3_visible = {
+				check_variable = { var = oligarch_support value = 21 compare = greater_than_or_equals }
+			}
+			ol_cell_4_visible = {
+				check_variable = { var = oligarch_support value = 31 compare = greater_than_or_equals }
+			}
+			ol_cell_5_visible = {
+				check_variable = { var = oligarch_support value = 41 compare = greater_than_or_equals }
+			}
+			ol_cell_6_visible = {
+				check_variable = { var = oligarch_support value = 51 compare = greater_than_or_equals }
+			}
+			ol_cell_7_visible = {
+				check_variable = { var = oligarch_support value = 61 compare = greater_than_or_equals }
+			}
+			ol_cell_8_visible = {
+				check_variable = { var = oligarch_support value = 71 compare = greater_than_or_equals }
+			}
+			ol_cell_9_visible = {
+				check_variable = { var = oligarch_support value = 81 compare = greater_than_or_equals }
+			}
+			ol_cell_10_visible = {
+				check_variable = { var = oligarch_support value = 91 compare = greater_than_or_equals }
+			}
+			ol_lvl_1_on_visible = {
+				check_variable = { var = oligarch_support value = 20 compare = greater_than_or_equals }
+			}
+			ol_lvl_2_on_visible = {
+				check_variable = { var = oligarch_support value = 40 compare = greater_than_or_equals }
+			}
+			ol_lvl_3_on_visible = {
+				check_variable = { var = oligarch_support value = 60 compare = greater_than_or_equals }
+			}
+			ol_lvl_4_on_visible = {
+				check_variable = { var = oligarch_support value = 80 compare = greater_than_or_equals }
+			}
+			ol_lvl_5_on_visible = {
+				check_variable = { var = oligarch_support value = 100 compare = greater_than_or_equals }
+			}
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+}
+scripted_gui = {
+    ural_map_gui = {
+        context_type = player_context
+        window_name = "ural_map_root"
+        ai_enabled = { always = no }
+        visible = { has_variable = ural_map_open }
+
+        properties = {
+            ural_reg1_icon = { frame = ural_reg1_frame }
+            ural_reg2_icon = { frame = ural_reg2_frame }
+            ural_reg3_icon = { frame = ural_reg3_frame }
+            ural_reg4_icon = { frame = ural_reg4_frame }
+            ural_reg5_icon = { frame = ural_reg5_frame }
+            ural_reg6_icon = { frame = ural_reg6_frame }
+        }
+
+        effects = {
+            ural_close_button_click = { clear_variable = ural_map_open }
+
+            ural_r1_good_button_click = { ural_choice_good = { N = 1 } }
+            ural_r1_neutral_button_click = { ural_choice_neutral = { N = 1 } }
+            ural_r1_bad_button_click = { ural_choice_bad = { N = 1 } }
+            ural_r2_good_button_click = { ural_choice_good = { N = 2 } }
+            ural_r2_neutral_button_click = { ural_choice_neutral = { N = 2 } }
+            ural_r2_bad_button_click = { ural_choice_bad = { N = 2 } }
+            ural_r3_good_button_click = { ural_choice_good = { N = 3 } }
+            ural_r3_neutral_button_click = { ural_choice_neutral = { N = 3 } }
+            ural_r3_bad_button_click = { ural_choice_bad = { N = 3 } }
+            ural_r4_good_button_click = { ural_choice_good = { N = 4 } }
+            ural_r4_neutral_button_click = { ural_choice_neutral = { N = 4 } }
+            ural_r4_bad_button_click = { ural_choice_bad = { N = 4 } }
+            ural_r5_good_button_click = { ural_choice_good = { N = 5 } }
+            ural_r5_neutral_button_click = { ural_choice_neutral = { N = 5 } }
+            ural_r5_bad_button_click = { ural_choice_bad = { N = 5 } }
+            ural_r6_good_button_click = { ural_choice_good = { N = 6 } }
+            ural_r6_neutral_button_click = { ural_choice_neutral = { N = 6 } }
+            ural_r6_bad_button_click = { ural_choice_bad = { N = 6 } }
+        }
+    }
+}

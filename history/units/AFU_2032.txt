@@ -1,0 +1,166 @@
+division_template = {
+	name = "Mekhanizovana Bryhada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Motopikhotna Bryhada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 } 
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Tankova Bryhada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Bryhada TrO" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1-a Okrema Tankova Siverska Bryhada"
+		location = 3520
+		division_template = "Tankova Bryhada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.75 
+	}
+
+
+	division = {
+		name = "9-a Okrema Tankova Bryhada"
+		location = 3520
+		division_template = "Tankova Bryhada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.75 
+	}
+
+
+	division = {
+		name = "6-a Okrema Tankova Bryhada"
+		location = 3520
+		division_template = "Tankova Bryhada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.75 
+	}
+
+	division = {
+		name = "11-a Okrema Tankova Bryhada"
+		location = 3520
+		division_template = "Tankova Bryhada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.75 
+	}
+
+	division = {
+		name = "14-a Okrema Tankova Bryhada"
+		location = 3520
+		division_template = "Tankova Bryhada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.75 
+	}
+
+
+	division = {
+		name = "58-a Okrema Motopikhotna Bryhada" 
+		location = 3520
+		division_template = "Motopikhotna Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "61-a Okrema Motopikhotna Bryhada" 
+		location = 3520
+		division_template = "Motopikhotna Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "76-a Okrema Motopikhotna Bryhada" 
+		location = 3520
+		division_template = "Motopikhotna Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "32-a Okrema Motopikhotna Bryhada" 
+		location = 3520
+		division_template = "Motopikhotna Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "41-a Okrema Mekhanizovana Bryhada" 
+		location = 3520
+		division_template = "Mekhanizovana Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.55
+	}
+
+
+	division = {
+		name = "119-a Okrema Chernihivska Bryhada TrO"
+		location = 3520
+		division_template = "Bryhada TrO"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.5 
+	}
+	division = {
+		name = "117-a Okrema Sumska Bryhada TrO"
+		location = 3520
+		division_template = "Bryhada TrO"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.45
+	}
+}

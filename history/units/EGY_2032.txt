@@ -1,0 +1,182 @@
+division_template = {
+	name = "Al-Firqah al-Mushat" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Al-Firqah al-Mukanazah" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+		medium_armor = { x = 2 y = 1 }
+		medium_armor = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Al-Firqah al-Mudarra'a" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		medium_armor = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+		motorized = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Al-Liwa'a al-Sa'ka" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Al-Firqah al-Mudarra'a 4"
+		location = 7011
+		division_template = "Al-Firqah al-Mudarra'a"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Al-Firqah al-Mudarra'a 9"
+		location = 7011
+		division_template = "Al-Firqah al-Mudarra'a"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Al-Firqah al-Mudarra'a 21"
+		location = 7011
+		division_template = "Al-Firqah al-Mudarra'a"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Al-Firqah al-Mukanazah 6"
+		location = 7011
+		division_template = "Al-Firqah al-Mukanazah"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Al-Firqah al-Mukanazah 7"
+		location = 7011
+		division_template = "Al-Firqah al-Mukanazah"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Al-Firqah al-Mukanazah 16"
+		location = 7011
+		division_template = "Al-Firqah al-Mukanazah"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Al-Firqah al-Mukanazah 18"
+		location = 7011
+		division_template = "Al-Firqah al-Mukanazah"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Al-Firqah al-Mukanazah 23"
+		location = 7011
+		division_template = "Al-Firqah al-Mukanazah"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Al-Firqah al-Mushat 2"
+		location = 7011
+		division_template = "Al-Firqah al-Mushat"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Al-Firqah al-Mushat 3"
+		location = 7011
+		division_template = "Al-Firqah al-Mushat"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Al-Firqah al-Mushat 19"
+		location = 7011
+		division_template = "Al-Firqah al-Mushat"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Al-Firqah al-Mushat 33"
+		location = 7011
+		division_template = "Al-Firqah al-Mushat"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "Al-Liwa'a al-Sa'ka 135"
+		location = 7011
+		division_template = "Al-Liwa'a al-Sa'ka"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "Al-Liwa'a al-Sa'ka 141"
+		location = 7011
+		division_template = "Al-Liwa'a al-Sa'ka"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.45
+	}
+}

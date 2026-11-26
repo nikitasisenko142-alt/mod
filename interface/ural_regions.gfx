@@ -1,0 +1,58 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_ural_regions_map"
+        texturefile = "gfx/interface/ural_regions.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_kurgan_on_map"
+        texturefile = "gfx/interface/kurgan.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_uralgrad_oblast_on_map"
+        texturefile = "gfx/interface/uralgrad_oblast.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_uralgrad_on_map"
+        texturefile = "gfx/interface/uralgrad.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_chelyabinskaya_oblast_on_map"
+        texturefile = "gfx/interface/chelyabinsk_oblast.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_chelyabinsk_on_map"
+        texturefile = "gfx/interface/chelyabinsk.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_yamal_on_map"
+        texturefile = "gfx/interface/yamal.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_salehard_on_map"
+        texturefile = "gfx/interface/salehard.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_tobolsk_on_map"
+        texturefile = "gfx/interface/tobolsk.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_tumen_on_map"
+        texturefile = "gfx/interface/tumen.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_shadrinsk_on_map"
+        texturefile = "gfx/interface/shadrinsk.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_nizhni_tagil_on_map"
+        texturefile = "gfx/interface/nizhni_tagil.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_zlatoust_on_map"
+        texturefile = "gfx/interface/zlatoust.dds"
+    }
+    spriteType = {
+        name = "GFX_overlay_surgut_on_map"
+        texturefile = "gfx/interface/surgut.dds"
+    }
+}

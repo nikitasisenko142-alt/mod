@@ -1,0 +1,103 @@
+division_template = {
+	name = "Brigade d'Infanterie Motorisee"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigade Blindee"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Groupement des Forces Speciales"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Bataillon Autonome d'Infanterie"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1er Groupement des Forces Speciales 'Conakry'"
+		location = 1909
+		division_template = "Groupement des Forces Speciales"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "1ere Brigade Blindee 'BATA'"
+		location = 1909
+		division_template = "Brigade Blindee"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1ere Brigade d'Infanterie Motorisee 'Kindia'"
+		location = 1909
+		division_template = "Brigade d'Infanterie Motorisee"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "2eme Brigade d'Infanterie Motorisee 'Kankan'"
+		location = 1909
+		division_template = "Brigade d'Infanterie Motorisee"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "3eme Brigade d'Infanterie 'Labe'"
+		location = 1909
+		division_template = "Bataillon Autonome d'Infanterie"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.3
+	}
+}

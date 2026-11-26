@@ -1,0 +1,22 @@
+add_namespace = chelyabinsk_uprising
+
+country_event = {
+    id = chelyabinsk_uprising.1
+    hidden = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    immediate = {
+        PCU = {
+            add_state_core = 1079
+            add_state_core = 572
+            add_state_core = 573
+	    set_province_controller = 9292
+	    transfer_state = 1079
+            load_oob = "PCU_chelyabinsk"
+            declare_war_on = { target = URA type = annex_everything }
+        }
+    }
+
+    option = { name = chelyabinsk_uprising.1.a }
+}

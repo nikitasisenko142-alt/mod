@@ -1,0 +1,41 @@
+
+state={
+	id=290
+	name="STATE_290"
+	manpower = 89743
+	
+	
+	state_category = rural
+	
+	resources={
+		steel=5
+	}
+
+	history={
+		owner = EEC
+		add_core_of = EEC
+		add_core_of = MOR
+		victory_points = {
+			13391 3
+		}
+		victory_points = {
+			13392 3
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+			13391 = {
+				naval_base = 2
+			}
+			13392 = {
+				naval_base = 6
+			}
+		}
+	}
+
+	provinces = {
+		13391 13392
+	}
+
+	local_supplies = 0.0 
+}

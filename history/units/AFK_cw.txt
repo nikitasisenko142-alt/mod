@@ -1,0 +1,100 @@
+division_template = {
+	name = "Ekspeditsionnaya Shturmovaya Brigada"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Otryad Spetsialnogo Naznacheniya"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Takticheskaya Gruppa Okhrany"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Ekspeditsionnaya Brigada 'Afrika'"
+		location = 10829
+		division_template = "Ekspeditsionnaya Shturmovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.7
+	}
+
+	division = {
+		name = "2-ya Ekspeditsionnaya Brigada 'Sahara'"
+		location = 10829
+		division_template = "Ekspeditsionnaya Shturmovaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "1-ya Shturmovaya Gruppa 'Vagner'"
+		location = 10829
+		division_template = "Otryad Spetsialnogo Naznacheniya"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.75
+	}
+
+	division = {
+		name = "2-ya Shturmovaya Gruppa 'Vagner'"
+		location = 10812
+		division_template = "Otryad Spetsialnogo Naznacheniya"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.7
+	}
+
+	division = {
+		name = "1-y Otryad Spetsnaz 'Afrikanskiy Korpus'"
+		location = 10812
+		division_template = "Otryad Spetsialnogo Naznacheniya"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.8
+	}
+
+	division = {
+		name = "Svodnaya Gruppa Okhrany Ob'yektov"
+		location = 10812
+		division_template = "Takticheskaya Gruppa Okhrany"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.5
+	}
+}

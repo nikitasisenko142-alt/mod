@@ -1,0 +1,130 @@
+division_template = {
+	name = "Armoured Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		motorized_artillery = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Mechanised Infantry Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Motorised Infantry Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Private Military Contractor Brigade"
+	is_locked = yes
+	force_allow_recruiting = no
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+units = {
+	division = { name = "1st Armoured Brigade" location = 11805 division_template = "Armoured Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "2nd Armoured Brigade" location = 6906 division_template = "Armoured Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "3rd Armoured Brigade" location = 9764 division_template = "Armoured Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "4th Armoured Brigade" location = 9737 division_template = "Armoured Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "5th Armoured Brigade" location = 6657 division_template = "Armoured Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "6th Armoured Brigade" location = 3552 division_template = "Armoured Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "7th Armoured Brigade" location = 6384 division_template = "Armoured Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "8th Armoured Brigade" location = 3501 division_template = "Armoured Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "9th Armoured Brigade" location = 540 division_template = "Armoured Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "10th Armoured Brigade" location = 6598 division_template = "Armoured Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "11th Armoured Brigade" location = 9498 division_template = "Armoured Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+
+	division = { name = "16th Mechanised Infantry Brigade" location = 11773 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "17th Mechanised Infantry Brigade" location = 10074 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "18th Mechanised Infantry Brigade" location = 11837 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "19th Mechanised Infantry Brigade" location = 819 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "20th Mechanised Infantry Brigade" location = 6973 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "21st Mechanised Infantry Brigade" location = 6788 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "22nd Mechanised Infantry Brigade" location = 11584 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "23rd Mechanised Infantry Brigade" location = 6389 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "24th Mechanised Infantry Brigade" location = 6364 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "25th Mechanised Infantry Brigade" location = 6287 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "26th Mechanised Infantry Brigade" location = 6332 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "27th Mechanised Infantry Brigade" location = 3581 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "28th Mechanised Infantry Brigade" location = 3410 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "29th Mechanised Infantry Brigade" location = 6499 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "30th Mechanised Infantry Brigade" location = 11507 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "31st Mechanised Infantry Brigade" location = 9521 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "32nd Mechanised Infantry Brigade" location = 11506 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "33rd Mechanised Infantry Brigade" location = 13398 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "34th Mechanised Infantry Brigade" location = 11506 division_template = "Mechanised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+
+	division = { name = "42nd Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "43rd Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "44th Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "45th Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "46th Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "47th Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "48th Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "49th Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "50th Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.40 }
+	division = { name = "51st Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "52nd Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "53rd Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "54th Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "55th Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.40 }
+	division = { name = "56th Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "57th Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "58th Motorised Infantry Brigade" location = 13398 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+	division = { name = "59th Motorised Infantry Brigade" location = 11506 division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.90 start_experience_factor = 0.35 }
+
+	division = { name = "Euroarm - Tactical Group I" location = 13398 division_template = "Private Military Contractor Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.75 }
+	division = { name = "Euroarm - Tactical Group II" location = 11506 division_template = "Private Military Contractor Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.75 }
+	division = { name = "Euroarm - Tactical Group III" location = 13398 division_template = "Private Military Contractor Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.70 }
+	division = { name = "Euroarm - Tactical Group IV" location = 11506 division_template = "Private Military Contractor Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.70 }
+}

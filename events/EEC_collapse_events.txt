@@ -1,0 +1,405 @@
+add_namespace = eec_c_events
+country_event = {
+	id = eec_c_events.0
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.0.a
+		remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+		14 = { transfer_state_to = EMS add_core_of = EMS }
+		100 = { transfer_state_to = EMS add_core_of = EMS }
+		101 = { transfer_state_to = EMS add_core_of = EMS }
+		337 = { transfer_state_to = EMS add_core_of = EMS }
+		933 = { transfer_state_to = EMS add_core_of = EMS }
+		912 = { transfer_state_to = EMS add_core_of = EMS }
+		99 = { transfer_state_to = EMS add_core_of = EMS }
+		911 = { transfer_state_to = EMS add_core_of = EMS }
+		37 = { transfer_state_to = EMS add_core_of = EMS }
+		910 = { transfer_state_to = EMS add_core_of = EMS }
+		697 = { transfer_state_to = EMS add_core_of = EMS }
+		178 = { transfer_state_to = EMS add_core_of = EMS }
+		698 = { transfer_state_to = EMS add_core_of = EMS }
+		730 = { transfer_state_to = EMS add_core_of = EMS }
+		696 = { transfer_state_to = EMS add_core_of = EMS }
+		703 = { transfer_state_to = EMS add_core_of = EMS }
+		704 = { transfer_state_to = EMS add_core_of = EMS }
+		720 = { transfer_state_to = EMS add_core_of = EMS }
+		299 = { transfer_state_to = EMS add_core_of = EMS }
+		270 = { transfer_state_to = EMS add_core_of = EMS }
+		707 = { transfer_state_to = EMS add_core_of = EMS }
+		713 = { transfer_state_to = EMS add_core_of = EMS }
+		709 = { transfer_state_to = EMS add_core_of = EMS }
+		710 = { transfer_state_to = EMS add_core_of = EMS }
+        set_global_flag = eec_collapsed
+           	EEC = { leave_faction = EEC }
+	}
+}
+country_event = {
+	id = eec_c_events.1
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.1.a
+		remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+		1060 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		785 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		1059 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		29 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		18 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		1050 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		1064 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		17 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		28 = { transfer_state_to = BRG add_core_of = BRG remove_core_of = EEC }
+		
+		980 = { transfer_state_to = BEL add_core_of = BEL remove_core_of = EEC }
+		6 = { transfer_state_to = BEL add_core_of = BEL remove_core_of = EEC }	
+		34 = { transfer_state_to = BEL add_core_of = BEL remove_core_of = EEC }
+		
+		1063 = { transfer_state_to = EUC add_core_of = EUC remove_core_of = EEC }
+		
+		977 = { transfer_state_to = HOL add_core_of = HOL remove_core_of = EEC }
+		35 = { transfer_state_to = HOL add_core_of = HOL remove_core_of = EEC }
+		36 = { transfer_state_to = HOL add_core_of = HOL remove_core_of = EEC }
+		7 = { transfer_state_to = HOL add_core_of = HOL remove_core_of = EEC }
+		BRG = {
+			load_oob = BRG_2036
+		}
+		BEL = {
+			load_oob = BEL_2036
+		}
+		EUC = {
+			load_oob = EUC
+		}
+		HOL = {
+			load_oob = HOL_2036
+		}
+	}
+}
+country_event = {
+	id = eec_c_events.2
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.2.a
+		remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+		338 = { transfer_state_to = ENG add_core_of = ENG remove_core_of = EEC }
+		932 = { transfer_state_to = ENG add_core_of = ENG remove_core_of = EEC }
+		128 = { transfer_state_to = ING add_core_of = ING remove_core_of = EEC }
+		132 = { transfer_state_to = ING add_core_of = ING remove_core_of = EEC }
+		
+		130 = { transfer_state_to = ONA add_core_of = ENG remove_core_of = EEC }
+		131 = { transfer_state_to = ONA add_core_of = ENG remove_core_of = EEC }
+		123 = { transfer_state_to = ENG add_core_of = ENG remove_core_of = EEC }
+		931 = { transfer_state_to = ONA add_core_of = ENG remove_core_of = EEC }
+		
+		125 = { transfer_state_to = ENG add_core_of = ENG remove_core_of = EEC }
+		126 = { transfer_state_to = ENG add_core_of = ENG remove_core_of = EEC }
+		127 = { transfer_state_to = ENG add_core_of = ENG remove_core_of = EEC }
+		129 = { transfer_state_to = ONA add_core_of = ONA remove_core_of = EEC }
+		
+		122 = { transfer_state_to = WLS add_core_of = WLS remove_core_of = EEC }
+		
+		121 = { transfer_state_to = SCO add_core_of = SCO remove_core_of = EEC }
+		133 = { transfer_state_to = SCO add_core_of = SCO remove_core_of = EEC }
+		136 = { transfer_state_to = SCO add_core_of = SCO remove_core_of = EEC }
+		120 = { transfer_state_to = SCO add_core_of = SCO remove_core_of = EEC }
+		
+		135 = { transfer_state_to = IRE add_core_of = IRE remove_core_of = EEC }
+		113 = { transfer_state_to = IRE add_core_of = IRE remove_core_of = EEC }
+		134 = { transfer_state_to = IRE add_core_of = IRE remove_core_of = EEC }
+		119 = { transfer_state_to = IRE add_core_of = IRE remove_core_of = EEC }
+		ENG = {
+			load_oob = ENG_2036
+		}
+		SCO = {
+			load_oob = SCO_2036
+		}
+		WLS = {
+			load_oob = WLS_2036
+		}
+		ONA = {
+			load_oob = ONA_2036
+		}
+		ING = {
+			load_oob = ING_2036
+		}
+	}
+}
+country_event = {
+	id = eec_c_events.3
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.3.a
+		remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+		56 = { transfer_state_to = DDR add_core_of = DDR remove_core_of = EEC }
+		909 = { transfer_state_to = HMR add_core_of = HMR remove_core_of = EEC }
+		
+		58 = { transfer_state_to = HMR add_core_of = HMR remove_core_of = EEC }
+		59 = { transfer_state_to = DDR add_core_of = DDR remove_core_of = EEC }
+		978 = { transfer_state_to = DDW add_core_of = DDW remove_core_of = EEC }
+		
+		51 = { transfer_state_to = VLK add_core_of = VLK remove_core_of = EEC }
+		42 = { transfer_state_to = VLK add_core_of = VLK remove_core_of = EEC }
+		8 = { transfer_state_to = VLK add_core_of = VLK remove_core_of = EEC }
+		
+		57 = { transfer_state_to = IRG add_core_of = IRG remove_core_of = EEC }
+		1051 = { transfer_state_to = IRG add_core_of = IRG remove_core_of = EEC }
+		
+		52 = { transfer_state_to = BAY add_core_of = BAY remove_core_of = EEC }
+		53 = { transfer_state_to = BAY add_core_of = BAY remove_core_of = EEC }
+		54 = { transfer_state_to = BAY add_core_of = BAY remove_core_of = EEC }
+		
+		50 = { transfer_state_to = DDW add_core_of = DDW remove_core_of = EEC }
+		55 = { transfer_state_to = IRG add_core_of = IRG remove_core_of = EEC }
+		61 = { transfer_state_to = GER add_core_of = GER remove_core_of = EEC }
+		
+		60 = { transfer_state_to = GER add_core_of = GER remove_core_of = EEC }
+		62 = { transfer_state_to = GER add_core_of = GER remove_core_of = EEC }
+		65 = { transfer_state_to = GER add_core_of = GER remove_core_of = EEC }
+		64 = { transfer_state_to = GER add_core_of = GER remove_core_of = EEC }
+		GER = {
+			load_oob = GER_2036
+		}
+		IRG = {
+			load_oob = IRG
+		}
+		DDR = {
+			load_oob = DDR_2036
+		}
+		HMR = {
+			load_oob = HMR
+		}
+		DDW = {
+			load_oob = DDW_2036
+		}
+		VLK = {
+			load_oob = VLK_2036
+		}
+		BAY = {
+			load_oob = BAY_2036
+		}
+	}
+}
+country_event = {
+	id = eec_c_events.4
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.4.a
+		remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+		153 = { transfer_state_to = AUS add_core_of = AUS remove_core_of = EEC }
+		848 = { transfer_state_to = AUS add_core_of = AUS remove_core_of = EEC }
+		152 = { transfer_state_to = AUS add_core_of = AUS remove_core_of = EEC }
+		976 = { transfer_state_to = AUS add_core_of = AUS remove_core_of = EEC }
+		4 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		972 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		70 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		
+		69 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		9 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		74 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		75 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		71 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		664 = { transfer_state_to = DKK add_core_of = DKK remove_core_of = EEC }
+		AUS = {
+			load_oob = AUS_2036
+		}
+		DKK = {
+			load_oob = DKK_2036
+		}
+	}
+}
+country_event = {
+	id = eec_c_events.5
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.5.a
+		remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+		10 = { transfer_state_to = POL add_core_of = POL remove_core_of = EEC }
+		92 = { transfer_state_to = PPR add_core_of = PPR remove_core_of = EEC }
+		87 = { transfer_state_to = POL add_core_of = POL remove_core_of = EEC }
+		86 = { transfer_state_to = POL add_core_of = POL remove_core_of = EEC }
+		98 = { transfer_state_to = POL add_core_of = POL remove_core_of = EEC }
+		
+		88 = { transfer_state_to = PPR add_core_of = PPR remove_core_of = EEC }
+		72 = { transfer_state_to = PPR add_core_of = PPR remove_core_of = EEC }
+		90 = { transfer_state_to = PPR add_core_of = PPR remove_core_of = EEC }
+		5 = { transfer_state_to = POL add_core_of = POL remove_core_of = EEC }
+		97 = { transfer_state_to = PPR add_core_of = PPR remove_core_of = EEC }
+		
+		67 = { transfer_state_to = SIL add_core_of = SIL remove_core_of = EEC }
+		762 = { transfer_state_to = SIL add_core_of = SIL remove_core_of = EEC }
+		66 = { transfer_state_to = SIL add_core_of = SIL remove_core_of = EEC }
+		
+		68 = { transfer_state_to = CHN add_core_of = CHN remove_core_of = EEC }
+		63 = { transfer_state_to = CHN add_core_of = CHN remove_core_of = EEC }
+		807 = { transfer_state_to = POL add_core_of = POL remove_core_of = EEC }
+		
+		763 = { transfer_state_to = LIT add_core_of = LIT remove_core_of = EEC }
+		EEC = {
+		create_country_leader = {
+			name = "EEC_leader_jacob_feist"
+			picture = "gfx/leaders/EEC/portrait_jacob_feist.png"
+			ideology = idg_corporatocracy
+			traits = { }
+		}
+		set_party_name = {
+			ideology = liberalism
+			long_name = EEC_euroarm_party
+			name = EEC_euroarm_party_long
+		}
+		country_event = {
+			id = eec_c_events.7
+			days = 3
+		}
+		set_cosmetic_tag = EEC_EUROARM
+        }
+		CHN = {
+			load_oob = CHN_2036
+		}
+		POL = {
+			load_oob = POL_2036
+		}
+		PPR = {
+			load_oob = PPR_2036
+		}
+		SIL = {
+			load_oob = SIL
+		}
+	}
+}
+country_event = {
+	id = eec_c_events.7
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.7.a
+		hidden_effect = {
+			remove_ideas = euroarmy_9
+				remove_ideas = euroarmy_8_2
+				remove_ideas = euroarmy_8_1
+				remove_ideas = dark_in_europe
+				remove_ideas = dark_in_europe_2
+				remove_ideas = colonna
+				remove_ideas = euro_bank_3
+				remove_ideas = eurobank_4
+				9 = { set_demilitarized_zone = no }
+				69 = { set_demilitarized_zone = no }
+				4 = { set_demilitarized_zone = no }
+				152 = { set_demilitarized_zone = no }
+				70 = { set_demilitarized_zone = no }
+				664 = { set_demilitarized_zone = no }
+				850 = { set_demilitarized_zone = no }
+				39 = { set_demilitarized_zone = no }
+				5 = { set_demilitarized_zone = no }
+				97 = { set_demilitarized_zone = no }
+				88 = { set_demilitarized_zone = no }
+				67 = { set_demilitarized_zone = no }
+				86 = { set_demilitarized_zone = no }
+				10 = { set_demilitarized_zone = no }
+				50 = { set_demilitarized_zone = no }
+				53 = { set_demilitarized_zone = no }
+				64 = { set_demilitarized_zone = no }
+				51 = { set_demilitarized_zone = no }
+				909 = { set_demilitarized_zone = no }
+				56 = { set_demilitarized_zone = no }
+				785 = { set_demilitarized_zone = no }
+				29 = { set_demilitarized_zone = no }
+				17 = { set_demilitarized_zone = no }
+				28 = { set_demilitarized_zone = no }
+				980 = { set_demilitarized_zone = no }
+				1063 = { set_demilitarized_zone = no }
+				126 = { set_demilitarized_zone = no }
+				128 = { set_demilitarized_zone = no }
+				338 = { set_demilitarized_zone = no }
+				130 = { set_demilitarized_zone = no }
+				129 = { set_demilitarized_zone = no }
+				127 = { set_demilitarized_zone = no }
+				country_event = {
+					id = eec_c_events.8
+					days = 28
+				}
+		}
+
+	}
+}
+ountry_event = {
+	id = eec_c_events.8
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_c_events.7.8
+		hidden_effect = {
+			set_global_flag = start_eec_warlords_war
+		}
+
+	}
+}

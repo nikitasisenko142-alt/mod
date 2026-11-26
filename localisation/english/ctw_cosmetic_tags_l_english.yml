@@ -1,0 +1,224 @@
+﻿l_english:
+  BSR_ukraine: "Ukrainian Federation"
+  BSR_ukraine_DEF: "Ukrainian Federation"
+  BSR_ukraine_ADJ: "Ukrainian"
+  
+  AFU_ukraine: "Ukrainian Provisional Government"
+  AFU_ukraine_DEF: "Ukrainian Provisional Government"
+  AFU_ukraine_ADJ: "Ukrainian"
+  
+  MALORUSSIA: "Malorussia"
+  MALORUSSIA_DEF: "Malorussia"
+  MALORUSSIA_ADJ: "Malorussian"
+  
+  CAL_USA: "Commonwealth of America"
+  CAL_USA_DEF: "Commonwealth of America"
+  CAL_USA_ADJ: "American"
+  
+  NLM_USA: "The Territory"
+  NLM_USA_DEF: "The Territory"
+  NLM_USA_ADJ: "Nihilistic"
+  
+  PLG_india: "People's Republic of India"
+  PLG_india_DEF: "People's Republic of India"
+  PLG_india_ADJ: "Indian"
+  
+  NSC_india: "Provisional Government of India"
+  NSC_india_DEF: "Provisional Government of India"
+  NSC_india_ADJ: "Indian"
+  
+  HPU_india: "Kali-Dharma"
+  HPU_india_DEF: "Kali-Dharma"
+  HPU_india_ADJ: "Kali-Dharmic"
+  
+  MPU_india: "Socialist Federal Republic of India"
+  MPU_india_DEF: "Socialist Federal Republic of India"
+  MPU_india_ADJ: "Indian"
+  
+  HNR_india: "Republic of Hindustan"
+  HNR_india_DEF: "Republic of Hindustan"
+  HNR_india_ADJ: "Hindustani"
+
+  PMR_MS: "Russian Peacekeeping Contingent in Transnistria"
+  PMR_MS_DEF: "Russian Peacekeeping Contingent in Transnistria"
+  PMR_MS_ADJ: "Peacekeeping"
+  
+  PMR_MR: "Moldavian Republic"
+  PMR_MR_DEF: "Moldavian Republic"
+  PMR_MR_ADJ: "Moldavian"
+  
+  YUG_YUG: "Socialist Federal Republic of Yugoslavia"
+  YUG_YUG_DEF: "Socialist Federal Republic of Yugoslavia"
+  YUG_YUG_ADJ: "Yugoslavian"
+  
+  GOM_BELARUS: "Socialist Soviet Republic of Byelorussia"
+  GOM_BELARUS_DEF: "Socialist Soviet Republic of Byelorussia"
+  GOM_BELARUS_ADJ: "Byelorussian"
+ 
+  BRA_SOUTH_AMERICA: "South American Union"
+  BRA_SOUTH_AMERICA_DEF: "South American Union"
+  BRA_SOUTH_AMERICA_ADJ: "South American"
+  
+  KDZ_AZOV: "12th Special Forces Brigade 'Azov'"
+  KDZ_AZOV_DEF: "12th Special Forces Brigade 'Azov'"
+  KDZ_AZOV_ADJ: "Azovian"
+  
+  KDZ_COMM: "Kiev Commune"
+  KDZ_COMM_DEF: "Kiev Commune"
+  KDZ_COMM_ADJ: "Kievan"
+  
+  KDZ_COMM_UNIFIED: "Ukrainian People's Republic of Soviets"
+  KDZ_COMM_UNIFIED_DEF: "Ukrainian People's Republic of Soviets"
+  KDZ_COMM_UNIFIED_ADJ: "Ukrainian"
+  
+  KDZ_ukraine: "Ukrainian Directorate"
+  KDZ_ukraine_DEF: "Ukrainian Directorate"
+  KDZ_ukraine_ADJ: "Ukrainian"
+  
+  KDZ_GENERALBEZIRK: "Generalbezirk Kiew"
+  KDZ_GENERALBEZIRK_DEF: "Generalbezirk Kiew"
+  KDZ_GENERALBEZIRK_ADJ: "Kievan"
+  
+  KDZ_RK: "Reichskommissariat Ukraine"
+  KDZ_RK_DEF: "Reichskommissariat Ukraine"
+  KDZ_RK_ADJ: "Ukrainian"
+  
+  KDZ_NATIONALIST: "Ukrainian State"
+  KDZ_NATIONALIST_DEF: "Ukrainian State"
+  KDZ_NATIONALIST_ADJ: "Ukrainian"
+  
+  UKR_ukraine: "Ukraine"
+  UKR_ukraine_DEF: "Ukraine"
+  UKR_ukraine_ADJ: "Ukrainian"
+  
+  MSK_COMM: "Moscow Republic"
+  MSK_COMM_DEF: "Moscow Republic"
+  MSK_COMM_ADJ: "Muscovite"
+  
+  MLI_VGA: "Mali Military-Civilian Administration"
+  MLI_VGA_DEF: "Mali Military-Civilian Administration"
+  MLI_VGA_ADJ: "Malian"
+  
+  ECU_galapagos_regime: "Republic of Ecuador"
+  ECU_galapagos_regime_DEF: "Republic of Ecuador"
+  ECU_galapagos_regime_ADJ: "Ecuadorian"
+  
+  SAH_WAF: "Wilayah Garb Ifriqiya"
+  SAH_WAF_DEF: "Wilayah Garb Ifriqiya"
+  SAH_WAF_ADJ: "Caliphate"
+  
+  AZA_IND: "Independent State of Azawad"
+  AZA_IND_DEF: "Independent State of Azawad"
+  AZA_IND_ADJ: "Azawadian"
+  
+  NGR_PANAFRICAN: "Union of African States"
+  NGR_PANAFRICAN_DEF: "Union of African States"
+  NGR_PANAFRICAN_ADJ: "African"
+  
+  ARG_LA_PLATA: "United Provinces of the Rio de la Plata"
+  ARG_LA_PLATA_DEF: "United Provinces of the Rio de la Plata"
+  ARG_LA_PLATA_ADJ: "Argentinian"
+  
+  AST_ADF: "State of Australia"
+  AST_ADF_DEF: "State of Australia"
+  AST_ADF_ADJ: "Australian"
+  
+  AST_OCEANIA: "Oceania"
+  AST_OCEANIA_DEF: "Oceania"
+  AST_OCEANIA_ADJ: "Oceanian"
+  
+  AST_POLICE: "Provisional Government of Australia"
+  AST_POLICE_DEF: "Provisional Government of Australia"
+  AST_POLICE_ADJ: "Australian"
+  
+  IPF_INS: "People's Republic of Indonesia"
+  IPF_INS_DEF: "People's Republic of Indonesia"
+  IPF_INS_ADJ: "Indonesian"
+  
+  PPG_ukraine: "Chervona Sich"
+  PPG_ukraine_DEF: "Chervona Sich"
+  PPG_ukraine_ADJ: "Chervona Sich"
+  
+  LGS_USA: "Confederate States of America"
+  LGS_USA_DEF: "Confederate States of America"
+  LGS_USA_ADJ: "American"
+  
+  RGS_USA: "United Soviet States of America"
+  RGS_USA_DEF: "United Soviet States of America"
+  RGS_USA_ADJ: "American"
+
+  EEC_EUROARM: "Euroarm Corporation"
+  EEC_EUROARM_DEF: "Euroarm Corporation"
+  EEC_EUROARM_ADJ: "European"
+  
+  BLA_BELARUS: "Belarusian State"
+  BLA_BELARUS_DEF: "Belarusian State"
+  BLA_BELARUS_ADJ: "Belarusian"
+  
+  MEX_CARTEL: "Mexican State"
+  MEX_CARTEL_DEF: "Mexican State"
+  MEX_CARTEL_ADJ: "Mexican"
+  
+  ZPS_MEX: "La Comuna de Mexico"
+  ZPS_MEX_DEF: "La Comuna de Mexico"
+  ZPS_MEX_ADJ: "Mexican"
+  
+  YUC_SUDESTE: "Federation of Sudeste"
+  YUC_SUDESTE_DEF: "Federation of Sudeste"
+  YUC_SUDESTE_ADJ: "Southeastern"
+  
+  MEX_FED: "Mexican Federal Republic"
+  MEX_FED_DEF: "Mexican Federal Republic"
+  MEX_FED_ADJ: "Mexican"
+  
+  RIP_RESEARCH_ZONE: "Southeast Research Zone"
+  RIP_RESEARCH_ZONE_DEF: "Southeast Research Zone"
+  RIP_RESEARCH_ZONE_ADJ: "Southeastern"
+  
+  KHP_ukraine: "Kingdom of Ukraine"
+  KHP_ukraine_DEF: "Kingdom of Ukraine"
+  KHP_ukraine_ADJ: "Ukrainian"
+  
+  PLT_ukraine: "All-Ukrainian Central Military Revolutionary Committee"
+  PLT_ukraine_DEF: "All-Ukrainian Central Military Revolutionary Committee"
+  PLT_ukraine_ADJ: "Ukrainian"
+  
+  PLS_BELARUS: "State of Krivia"
+  PLS_BELARUS_DEF: "State of Krivia"
+  PLS_BELARUS_ADJ: "Krivian"
+ 
+  ARB_NWD: "Northwestern Division"
+  ARB_NWD_DEF: "Northwestern Division"
+  ARB_NWD_ADJ: "Northwestern"
+  
+  MSK_PROV: "Provisional Government of the Moscow Republic"
+  MSK_PROV_DEF: "Provisional Government of the Moscow Republic"
+  MSK_PROV_ADJ: "Moscovian"
+  
+  UIA_URA: "Ural Workers' Republic"
+  UIA_URA_DEF: "Ural Workers' Republic"
+  UIA_URA_ADJ: "Ural"
+  
+  KAZ_PROV: "Provisional Government of the Republic of Kazakhstan"
+  KAZ_PROV_DEF: "Provisional Government of the Republic of Kazakhstan"
+  KAZ_PROV_ADJ: "Kazakh"
+  
+  KUB_COMM: "Kuban Soviet Republic"
+  KUB_COMM_DEF: "Kuban Soviet Republic"
+  KUB_COMM_ADJ: "Kuban"
+  
+  DON_COMM: "Don People's Republic"
+  DON_COMM_DEF: "Don People's Republic"
+  DON_COMM_ADJ: "Don"
+  
+  CIN_COMM: "North Caucasian People's Republic"
+  CIN_COMM_DEF: "North Caucasian People's Republic"
+  CIN_COMM_ADJ: "Caucasian"
+  
+  MSK_RF: "Russian Federation"
+  MSK_RF_DEF: "Russian Federation"
+  MSK_RF_ADJ: "Russian"
+  
+  RSFSR_cosmetic: "Russian Soviet Federative Socialist Republic"
+  RSFSR_cosmetic_DEF: "Russian Soviet Federative Socialist Republic"
+  RSFSR_cosmetic_ADJ: "Russian"

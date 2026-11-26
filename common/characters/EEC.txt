@@ -1,0 +1,84 @@
+characters = {
+
+	EEC_jean_dupont = {
+		name = EEC_jean_dupont_loc
+		portraits = { army = { large = "GFX_portrait_jean_dupont" } }
+		field_marshal = { skill = 5 attack_skill = 4 defense_skill = 5 planning_skill = 4 logistics_skill = 5 }
+	}
+	EEC_pierre_martin = {
+		name = EEC_pierre_martin_loc
+		portraits = { army = { large = "GFX_portrait_pierre_martin" } }
+		field_marshal = { skill = 4 attack_skill = 3 defense_skill = 5 planning_skill = 4 logistics_skill = 4 }
+	}
+	EEC_luc_bernard = {
+		name = EEC_luc_bernard_loc
+		portraits = { army = { large = "GFX_portrait_luc_bernard" } }
+		field_marshal = { skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 5 }
+	}
+	EEC_marcel_thomas = {
+		name = EEC_marcel_thomas_loc
+		portraits = { army = { large = "GFX_portrait_marcel_thomas" } }
+		field_marshal = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 5 logistics_skill = 3 }
+	}
+
+	EEC_francois_richard = {
+		name = EEC_francois_richard_loc
+		portraits = { army = { large = "GFX_portrait_francois_richard" } }
+		corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 2 }
+	}
+	EEC_louis_petit = {
+		name = EEC_louis_petit_loc
+		portraits = { army = { large = "GFX_portrait_louis_petit" } }
+		corps_commander = { skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 3 }
+	}
+	EEC_alain_robert = {
+		name = EEC_alain_robert_loc
+		portraits = { army = { large = "GFX_portrait_alain_robert" } }
+		corps_commander = { skill = 5 attack_skill = 5 defense_skill = 4 planning_skill = 5 logistics_skill = 3 }
+	}
+	EEC_michel_dubois = {
+		name = EEC_michel_dubois_loc
+		portraits = { army = { large = "GFX_portrait_michel_dubois" } }
+		corps_commander = { skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 1 logistics_skill = 3 }
+	}
+	EEC_rene_moreau = {
+		name = EEC_rene_moreau_loc
+		portraits = { army = { large = "GFX_portrait_rene_moreau" } }
+		corps_commander = { skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+	}
+	EEC_claude_laurent = {
+		name = EEC_claude_laurent_loc
+		portraits = { army = { large = "GFX_portrait_claude_laurent" } }
+		corps_commander = { skill = 4 attack_skill = 3 defense_skill = 5 planning_skill = 2 logistics_skill = 4 }
+	}
+	EEC_henri_simon = {
+		name = EEC_henri_simon_loc
+		portraits = { army = { large = "GFX_portrait_henri_simon" } }
+		corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+	}
+	EEC_jacques_michel = {
+		name = EEC_jacques_michel_loc
+		portraits = { army = { large = "GFX_portrait_jacques_michel" } }
+		corps_commander = { skill = 4 attack_skill = 5 defense_skill = 2 planning_skill = 4 logistics_skill = 3 }
+	}
+	EEC_thierry_lefevre = {
+		name = EEC_thierry_lefevre_loc
+		portraits = { army = { large = "GFX_portrait_thierry_lefevre" } }
+		corps_commander = { skill = 2 attack_skill = 1 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+	}
+	EEC_paul_leroy = {
+		name = EEC_paul_leroy_loc
+		portraits = { army = { large = "GFX_portrait_paul_leroy" } }
+		corps_commander = { skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 2 logistics_skill = 3 }
+	}
+	EEC_charles_roux = {
+		name = EEC_charles_roux_loc
+		portraits = { army = { large = "GFX_portrait_charles_roux" } }
+		corps_commander = { skill = 5 attack_skill = 4 defense_skill = 5 planning_skill = 4 logistics_skill = 4 }
+	}
+	EEC_guy_david = {
+		name = EEC_guy_david_loc
+		portraits = { army = { large = "GFX_portrait_guy_david" } }
+		corps_commander = { skill = 1 attack_skill = 1 defense_skill = 1 planning_skill = 1 logistics_skill = 2 }
+	}
+}

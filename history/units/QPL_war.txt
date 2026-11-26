@@ -1,0 +1,87 @@
+division_template = {
+	name = "State Police Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Tactical Operations Command"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Public Order & Reserve Unit"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "QPS Special Emergency Response Team (SERT)"
+		location = 7564
+		division_template = "Tactical Operations Command"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "QPS Brisbane Region Command"
+		location = 7564
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "QPS South Eastern Region Command"
+		location = 7564
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "QPS Northern & Central Region Command"
+		location = 7564
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "QPS Southern & Far Northern Region Command"
+		location = 7564
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "QPS Public Safety Response Team (PSRT)"
+		location = 7564
+		division_template = "Public Order & Reserve Unit"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+}

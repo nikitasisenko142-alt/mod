@@ -1,0 +1,33 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "RSFSR_ashes_of_moskovia"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_ashes_of_moskovia.dds"
+	}
+
+	SpriteType = {
+		name = "RSFSR_edge_of_era"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_edge_of_era.dds"
+	}
+
+	SpriteType = {
+		name = "RSFSR_inventory_heritage"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_inventory_heritage.dds"
+	}
+
+	SpriteType = {
+		name = "RSFSR_centralize_planning"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_centralize_planning.dds"
+	}
+
+	SpriteType = {
+		name = "RSFSR_contours_of_victory"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_contours_of_victory.dds"
+	}
+
+	SpriteType = {
+		name = "RSFSR_bright_future"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_bright_future.dds"
+	}
+
+}

@@ -1,0 +1,29 @@
+﻿l_english:
+
+ ast_civil_news.1.t:0 "Power Crisis in Australia"
+ ast_civil_news.1.d:0 "The federal government of Australia has definitively lost control of the situation in the country. Mass riots, economic paralysis, and paranoia against the backdrop of global instability have led to the total collapse of central government institutions.\n\nAmidst the power vacuum, individual state governments have begun closing internal borders and mobilizing local police departments to protect their sovereignty. The police no longer obey Canberra—the country is rapidly spiraling into anarchy."
+ ast_civil_news.1.a:0 "The Commonwealth is fracturing."
+
+ ast_civil_news.2.t:0 "Police Uprising in Australia"
+ ast_civil_news.2.d:0 "The Commonwealth of Australia has officially ceased to exist. The former states, relying on their loyal, reinforced police forces, have declared war on one another for control of the continent.\n\nThis is no ordinary civil war fought by ideological armies. Cities are cordoned off by tactical police units, battles involving SWAT armored vehicles rage along highways, and each state is striving to establish its own dictatorship of law and order. Amidst this chaos, the regular Australian Defence Force has also entered the fray, intending to put an end to the madness."
+ ast_civil_news.2.a:0 "The law has become a weapon."
+
+ ast_civil_victory_news.1.t:0 "Restoration of Order in Australia"
+ ast_civil_victory_news.1.d:0 "The bloody war of the states has come to an end. One of the regional police factions has managed to suppress its rivals' resistance and establish full control over the mainland.\n\nA Provisional Government of Australia has been proclaimed in Canberra. The victors claim that harsh police measures are strictly transitional and promise to return the country to civilian life once the final pockets of unrest are eliminated. The continent returns to unified governance, albeit under the strict watch of security forces."
+ ast_civil_victory_news.1.a:0 "The curfew continues."
+
+ ast_civil_victory_news.2.t:0 "Canberra Reclaims Control of Australia"
+ ast_civil_victory_news.2.d:0 "Federal government forces have managed to accomplish the impossible—suppress the rebellion of regional police departments and restore constitutional order across Australia.\n\nSeparatist state leaders have been arrested, while the police forces have been reorganized and once again placed under central authority. The government thanks its citizens for their resilience and begins the long process of rebuilding the shattered economy and infrastructure."
+ ast_civil_victory_news.2.a:0 "The Commonwealth has endured."
+
+ ast_civil_victory_news.3.t:0 "Junta in Australia"
+ ast_civil_victory_news.3.d:0 "The Australian Defence Force has put an end to the chaos of the civil war, crushing both government troops and state police forces with an iron fist. The high command has announced the creation of a Provisional Military Council.\n\nHowever, international observers are alarmed by the new junta's rhetoric. Instead of the promised stabilization, the generals have imposed ultranationalist censorship, total militarization of society, and declared the entire continent a single military camp. It seems the new military leadership sees the country's future exclusively through a gun sight."
+ ast_civil_victory_news.3.a:0 "Military flags fly over Canberra."
+
+ ast_adf_news.1.t:0 "Invasion of New Zealand"
+ ast_adf_news.1.d:0 "The military regime in Canberra has cast aside all propriety. This morning, the Australian Defence Force launched a sudden, full-scale invasion of New Zealand without a declaration of war or any diplomatic pretext.\n\nAustralian propaganda no longer speaks of defense or security. The regime openly asserts a 'natural right' to total dominance in the region. New Zealand has been subjected to massive bombardments and amphibious landings—Australia's militaristic machine demands new conquests."
+ ast_adf_news.1.a:0 "They have lost their minds."
+
+ ast_bombing.2.t:0 "Missile Strike on Melbourne"
+ ast_bombing.2.d:0 "Last night, strategic bombers of the state of Oceania dropped super-heavy bombs on Melbourne, reducing city blocks to smoking ruins.\n\nOceania is at war with no one. There were no uprisings or unrest in the city. The government in Canberra has not issued a single statement, given no reasons for the strike, and accused no external enemies. Oceania's state television channels simply broadcast footage of burning ruins accompanied by marching music.\n\nNo one in the world understands why the state destroyed its own city. Oceania has no intention of stopping."
+ ast_bombing.2.a:0 "There is no one left to talk to."

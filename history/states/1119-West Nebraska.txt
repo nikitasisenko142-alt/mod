@@ -1,0 +1,16 @@
+state = {
+	id = 1119
+	name = "STATE_1119"
+	manpower = 148235
+	state_category = town
+	history = {
+		owner = OKP
+		add_core_of = OKP
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 4830 5 }
+		add_claim_by = USA
+	}
+	provinces = { 4760 4830 10606 }
+}

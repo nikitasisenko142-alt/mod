@@ -1,0 +1,31 @@
+state = {
+	id = 481
+	name = "STATE_481"
+	manpower = 6024451
+	resources = {
+		coal = 1
+	}
+	state_category = rural
+	history = {
+		owner = CNG
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			8057 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = MEX
+		add_core_of = CNG
+		victory_points = { 7921 10 }
+	}
+	provinces = {
+		4946
+		7921
+		8003
+		10853
+		10871
+		12804
+	}
+	local_supplies = 6.0
+}

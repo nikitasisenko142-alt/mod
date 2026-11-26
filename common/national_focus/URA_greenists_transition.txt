@@ -1,0 +1,204 @@
+focus_tree = {
+	id = URA_greenists_transition
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = URA
+		}
+	}
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = URA_greenist_power_in_our_hands
+		icon = URA_greenist_power_in_our_hands
+		x = 15
+		y = 0
+		cost = 2
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+			add_stability = -0.05
+			custom_effect_tooltip = URA_greenist_power_in_our_hands_tt
+			set_country_flag = URA_greenist_transition_started
+		}
+	}
+	focus = {
+		id = URA_greenist_oust_the_police
+		icon = URA_greenist_oust_the_police
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_power_in_our_hands
+		prerequisite = {
+			focus = URA_greenist_power_in_our_hands
+		}
+		cost = 2
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.26 days = 7 }
+			add_stability = -0.05
+			add_war_support = 0.03
+			custom_effect_tooltip = URA_greenist_oust_the_police_tt
+			set_country_flag = URA_greenist_police_ousted
+		}
+	}
+	focus = {
+		id = URA_greenist_conspire_with_elites
+		icon = URA_greenist_conspire_with_elites
+		x = 2
+		y = 1
+		relative_position_id = URA_greenist_power_in_our_hands
+		prerequisite = {
+			focus = URA_greenist_power_in_our_hands
+		}
+		cost = 2
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = URA_greenist_conspire_with_elites_tt
+			set_country_flag = URA_greenist_elites_contacted
+		}
+	}
+	focus = {
+		id = URA_greenist_recruit_the_guards
+		icon = URA_greenist_recruit_the_guards
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_oust_the_police
+		prerequisite = {
+			focus = URA_greenist_oust_the_police
+		}
+		cost = 2
+		completion_reward = {
+		country_event = { id = URA_greenist_flavor.7 days = 7 }
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.01
+			}
+			add_manpower = 4000
+			custom_effect_tooltip = URA_greenist_recruit_the_guards_tt
+		}
+	}
+	focus = {
+		id = URA_greenist_expand_territorial_defence
+		icon = URA_greenist_expand_territorial_defence
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_oust_the_police
+		prerequisite = {
+			focus = URA_greenist_oust_the_police
+		}
+		cost = 2
+		completion_reward = {
+			add_manpower = 3000
+			add_war_support = 0.02
+			custom_effect_tooltip = URA_greenist_expand_territorial_defence_tt
+			set_country_flag = URA_greenist_terodefence_expanded
+		}
+	}
+	focus = {
+		id = URA_greenist_work_with_society
+		icon = URA_greenist_work_with_society
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_expand_territorial_defence
+		prerequisite = {
+			focus = URA_greenist_expand_territorial_defence
+		}
+		prerequisite = {
+			focus = URA_greenist_recruit_the_guards
+		}
+		cost = 2
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+			add_stability = 0.01
+			custom_effect_tooltip = URA_greenist_work_with_society_tt
+		}
+	}
+	focus = {
+		id = URA_greenist_negotiate_with_feduleev
+		icon = URA_greenist_negotiate_with_feduleev
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_conspire_with_elites
+		prerequisite = {
+			focus = URA_greenist_conspire_with_elites
+		}
+		cost = 2
+		completion_reward = {
+			add_popularity = {
+				ideology = authoritarianism
+				popularity = 0.05
+			}
+			add_political_power = -50
+			custom_effect_tooltip = URA_greenist_negotiate_with_feduleev_tt
+			set_country_flag = URA_greenist_feduleev_agreed
+		}
+	}
+	focus = {
+		id = URA_greenist_bribe_the_officials
+		icon = URA_greenist_bribe_the_officials
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_conspire_with_elites
+		prerequisite = {
+			focus = URA_greenist_conspire_with_elites
+		}
+		cost = 2
+		completion_reward = {
+			add_political_power = -50
+			custom_effect_tooltip = URA_greenist_bribe_the_officials_tt
+			set_country_flag = URA_greenist_officials_bribed
+		}
+	}
+	focus = {
+		id = URA_greenist_hands_untied
+		icon = URA_greenist_hands_untied
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_bribe_the_officials
+		prerequisite = {
+			focus = URA_greenist_bribe_the_officials
+		}
+		prerequisite = {
+			focus = URA_greenist_negotiate_with_feduleev
+		}
+		cost = 2
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.02
+			}
+			add_war_support = 0.05
+			custom_effect_tooltip = URA_greenist_hands_untied_tt
+			set_country_flag = URA_greenist_hands_untied
+		}
+	}
+	focus = {
+		id = URA_greenist_turn_in_the_right_direction
+		icon = URA_greenist_turn_in_the_right_direction
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_hands_untied
+		prerequisite = {
+			focus = URA_greenist_hands_untied
+		}
+		prerequisite = {
+			focus = URA_greenist_work_with_society
+		}
+		cost = 3
+		completion_reward = {
+			custom_effect_tooltip = URA_greenist_turn_in_the_right_direction_tt
+			country_event = {
+				id = ura_coup.1
+			}
+		}
+	}
+}

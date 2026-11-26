@@ -1,0 +1,158 @@
+capital = 517
+
+set_politics = {
+	ruling_party = liberal_conservatism
+	last_election = "2030.1.26"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 5
+	liberalism = 11
+	liberal_conservatism = 70
+	conservatism = 11
+	authoritarianism = 3
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "VCP_leader_lachlan_smith"
+	picture = "gfx/leaders/VCP/portrait_lachlan_smith.png"
+	ideology = idg_anocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_lachlan_smith"
+	picture = "gfx/leaders/VCP/portrait_lachlan_smith.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_lachlan_smith"
+	picture = "gfx/leaders/VCP/portrait_lachlan_smith.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_lachlan_smith"
+	picture = "gfx/leaders/VCP/portrait_lachlan_smith.png"
+	ideology = idg_ethnonationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_anarchism"
+	picture = "gfx/leaders/VCP/portrait_marcus_radcliffe.png"
+	ideology = idg_anarcho_primitivism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_socialism"
+	picture = "gfx/leaders/VCP/portrait_thomas_carrington.png"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_progressivism"
+	picture = "gfx/leaders/VCP/portrait_arthur_pearson.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_social_liberalism"
+	picture = "gfx/leaders/VCP/portrait_daniel_whitfield.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_liberalism"
+	picture = "gfx/leaders/VCP/portrait_victor_maddox.png"
+	ideology = idg_libertarianism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_conservatism"
+	picture = "gfx/leaders/VCP/portrait_gordon_ashford.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_despotism"
+	picture = "gfx/leaders/VCP/portrait_nathan_whitmore.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_fundamentalism"
+	picture = "gfx/leaders/VCP/portrait_james_brooks.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_fascism"
+	picture = "gfx/leaders/VCP/portrait_henry_sterling.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "VCP_leader_national_socialism"
+	picture = "gfx/leaders/VCP/portrait_walter_hale.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+set_convoys = 50

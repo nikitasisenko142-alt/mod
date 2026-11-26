@@ -1,0 +1,178 @@
+capital = 500
+oob = BRA_2032
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2034.10.01"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 5
+	socialism = 34
+	progressivism = 8
+	social_liberalism = 9
+	liberalism = 2
+	liberal_conservatism = 5
+	conservatism = 0
+	authoritarianism = 19
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 14
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+create_equipment_variant = {
+    name = "Leopard 1A5BR"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_country_leader = {
+	name = "BRA_leader_gabriel_santos"
+	picture = "gfx/leaders/BRA/portrait_gabriel_santos.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "BRA_leader_matheus_souza"
+	picture = "gfx/leaders/BRA/portrait_matheus_souza.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "BRA_leader_hamilton_mourao_filho"
+	picture = "gfx/leaders/BRA/portrait_hamilton_mourao.dds"
+	ideology = idg_nationalism
+}
+
+create_country_leader = {
+	name = "BRA_leader_carlos_henrique_silva"
+	picture = "gfx/leaders/BRA/portrait_carlos_henrique_silva.png"
+	ideology = idg_neosocialism
+}
+
+create_country_leader = {
+	name = "BRA_leader_anarchism"
+	picture = "gfx/leaders/BRA/portrait_tiago_ferraz.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "BRA_leader_communism"
+	picture = "gfx/leaders/BRA/portrait_paulo_lacerda.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "BRA_leader_progressivism"
+	picture = "gfx/leaders/BRA/portrait_pedro_pacheco.png"
+	ideology = populism
+}
+
+create_country_leader = {
+	name = "BRA_leader_liberalism"
+	picture = "gfx/leaders/BRA/portrait_antonio_tavares.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "BRA_leader_liberal_conservatism"
+	picture = "gfx/leaders/BRA/portrait_rui_valente.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "BRA_leader_authoritarianism"
+	picture = "gfx/leaders/BRA/portrait_manuel_sequeira.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "BRA_leader_despotism"
+	picture = "gfx/leaders/BRA/portrait_joao_barbosa.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "BRA_leader_fundamentalism"
+	picture = "gfx/leaders/BRA/portrait_henrique_matos.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "BRA_leader_fascism"
+	picture = "gfx/leaders/BRA/portrait_duarte_carvalho.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "BRA_leader_national_socialism"
+	picture = "gfx/leaders/BRA/portrait_rafael_monteiro.png"
+	ideology = idg_national_socialism
+}
+2032.1.1 = {
+    create_faction = "BRA_faction"
+    add_to_faction = VEN
+    add_to_faction = CUB
+}
+
+set_convoys = 200

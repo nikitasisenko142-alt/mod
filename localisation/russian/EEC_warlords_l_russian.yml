@@ -1,0 +1,25 @@
+﻿l_russian:
+ EEC_warlords_war_GER:0 "Борьба за Германию"
+ german_state_declare_war:0 "Объявить войну: [FROM.GetName]"
+ EEC_unification_ger_states:0 "Объединение Германии"
+ german_infighting_cooldown:0 "Уже идет атака"
+
+ EEC_warlords_war_POL:0 "Борьба за Польшу"
+ polish_state_declare_war:0 "Объявить войну: [FROM.GetName]"
+ EEC_unification_pol_states:0 "Объединение Польши"
+ poland_infighting_cooldown:0 "Уже идет атака"
+
+ EEC_warlords_war_AUS:0 "Борьба за Дунай"
+ dunai_state_declare_war:0 "Объявить войну: [FROM.GetName]"
+ EEC_unification_aus_states:0 "Объединение Дуная"
+ dunai_infighting_cooldown:0 "Уже идет атака"
+
+ EEC_warlords_war_FRA:0 "Борьба за Бенилюкс"
+ french_state_declare_war:0 "Объявить войну: [FROM.GetName]"
+ EEC_unification_fra_states:0 "Объединение Бенилюкса и Франции"
+ blx_infighting_cooldown:0 "Уже идет атака"
+
+ EEC_warlords_war_ENG:0 "Борьба за Англию"
+ english_state_declare_war:0 "Объявить войну: [FROM.GetName]"
+ EEC_unification_eng_states:0 "Объединение Англии"
+ eng_infighting_cooldown:0 "Уже идет атака"

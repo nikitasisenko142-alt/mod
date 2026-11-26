@@ -1,0 +1,333 @@
+division_template = {
+	name = "Kyongpyohyong Podang Yeodan"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Chongcharyong Podang Yeodan"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Pobyong Yeodan"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Sanak Pobyong Yeodan"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Ronomandonggun"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "105-ho Tank Yeodan 'Seoul Ryu Kyong Su'"
+		location = 4052
+		division_template = "Chongcharyong Podang Yeodan"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "108-ho Tank Yeodan"
+		location = 4052
+		division_template = "Chongcharyong Podang Yeodan"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "806-ho Tank Yeodan"
+		location = 4052
+		division_template = "Chongcharyong Podang Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "815-ho Tank Yeodan"
+		location = 4052
+		division_template = "Chongcharyong Podang Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "805-ho Kyongpyohyong Yeodan"
+		location = 4052
+		division_template = "Kyongpyohyong Podang Yeodan"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "810-ho Kyongpyohyong Yeodan"
+		location = 4052
+		division_template = "Kyongpyohyong Podang Yeodan"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "820-ho Kyongpyohyong Yeodan"
+		location = 4052
+		division_template = "Kyongpyohyong Podang Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "869-ho Kyongpyohyong Yeodan"
+		location = 4052
+		division_template = "Kyongpyohyong Podang Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "870-ho Kyongpyohyong Yeodan"
+		location = 4052
+		division_template = "Kyongpyohyong Podang Yeodan"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "930-ho Kyongpyohyong Yeodan"
+		location = 4052
+		division_template = "Kyongpyohyong Podang Yeodan"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "3-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "4-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "5-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "7-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "8-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "9-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "10-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "12-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "15-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "46-ho Pobyong Yeodan"
+		location = 4052
+		division_template = "Pobyong Yeodan"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "88-ho Sanak Pobyong Yeodan"
+		location = 4052
+		division_template = "Sanak Pobyong Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "89-ho Sanak Pobyong Yeodan"
+		location = 4052
+		division_template = "Sanak Pobyong Yeodan"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "90-ho Sanak Pobyong Yeodan"
+		location = 4052
+		division_template = "Sanak Pobyong Yeodan"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "91-ho Sanak Pobyong Yeodan"
+		location = 4052
+		division_template = "Sanak Pobyong Yeodan"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+
+	division = {
+		name = "Pyongyang Ronomandonggun Yeodan"
+		location = 4052
+		division_template = "Ronomandonggun"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "Pyeongan-namdo Ronomandonggun Yeodan"
+		location = 4052
+		division_template = "Ronomandonggun"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Hwanghae-namdo Ronomandonggun Yeodan"
+		location = 4052
+		division_template = "Ronomandonggun"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Hamgyeong-bukto Ronomandonggun Yeodan"
+		location = 4052
+		division_template = "Ronomandonggun"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.20
+	}
+}

@@ -1,0 +1,64 @@
+add_namespace = afu_borderwar2
+
+country_event = {
+    id = afu_borderwar2.1
+    title = afu_borderwar2.1.t
+    desc = afu_borderwar2.1.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = AFU
+        date > 2032.5.8
+        NOT = { has_country_flag = afu_borderwar2_fired }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = afu_borderwar2_fired
+    }
+
+    option = {
+        name = afu_borderwar2.1.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 225
+                num_provinces = 2
+                on_win = afu_borderwar2.2
+                on_lose = afu_borderwar2.2
+                on_cancel = afu_borderwar2.2
+            }
+            defender = {
+                state = 1091
+                num_provinces = 3
+            }
+        }
+    }
+}
+
+country_event = {
+    id = afu_borderwar2.2
+    title = afu_borderwar2.2.t
+    desc = afu_borderwar2.2.d
+
+    hidden = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = afu_borderwar2.2.a
+
+        AFU = {
+            transfer_state = 1091
+            1091 = { add_core_of = AFU }
+        }
+
+        1091 = { remove_core_of = JGF }
+    }
+}

@@ -1,0 +1,60 @@
+spriteTypes = {
+    spriteType = {
+		name = "GFX_idea_super_project_ura_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/super_project_ura_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_URA_greenist_power_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_greenist_power_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_URA_greenists_army_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_greenists_army_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_URA_greenists_factories_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_greenists_factories_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_URA_isolation_dm_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_isolation_dm_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_URA_justicialist_economy_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_justicialist_economy_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_URA_pax_uralica_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_pax_uralica_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_URA_sgbu_greenists_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_sgbu_greenists_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_URA_crisis_dm_icon"
+		texturefile = "gfx/interface/ideas/URA_greenists/URA_crisis_dm_icon.dds"
+	}
+
+
+
+
+
+
+    spriteType = {
+		name = "GFX_URA_greenists_korennie_narodi_icon"
+		texturefile = "gfx/interface/dynamic_modifiers/URA_greenists/URA_greenists_korennie_narodi_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_URA_greenists_mer_zelenistov_bad_icon"
+		texturefile = "gfx/interface/dynamic_modifiers/URA_greenists/URA_greenists_mer_zelenistov_bad_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_URA_greenists_mer_zelenistov_neutral_icon"
+		texturefile = "gfx/interface/dynamic_modifiers/URA_greenists/URA_greenists_mer_zelenistov_neutral_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_URA_greenists_mer_zelenistov_good_icon"
+		texturefile = "gfx/interface/dynamic_modifiers/URA_greenists/URA_greenists_mer_zelenistov_good_icon.dds"
+	}
+}

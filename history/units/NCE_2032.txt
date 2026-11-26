@@ -1,0 +1,155 @@
+division_template = {
+	name = "New England Mechanized Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "New England Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "New England Mountain Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "New England State Guard"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st New England Infantry Brigade 'Boston Guard'"
+		location = 6732
+		division_template = "New England Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "86th Infantry Brigade Combat Team 'Vermont Guard'"
+		location = 6732
+		division_template = "New England Mountain Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "102nd Infantry Regiment 'Iron Guard'"
+		location = 6732
+		division_template = "New England Mechanized Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "197th Field Artillery Brigade"
+		location = 6732
+		division_template = "New England Infantry Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1st Coastal Defense Regiment 'Cape Cod'"
+		location = 6732
+		division_template = "New England Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd Mountain Defense Regiment 'Green Mountain Boys'"
+		location = 6732
+		division_template = "New England Mountain Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "172nd Cavalry Regiment 'Mountain Rangers'"
+		location = 6732
+		division_template = "New England Mountain Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "101st Engineer Battalion 'Providence'"
+		location = 6732
+		division_template = "New England Infantry Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "1st Regiment Massachusetts State Defense"
+		location = 6732
+		division_template = "New England State Guard"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "2nd Regiment Connecticut Volunteer Guard"
+		location = 6732
+		division_template = "New England State Guard"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+}

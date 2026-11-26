@@ -1,0 +1,20 @@
+state = {
+	id = 1083
+	name = "STATE_1083"
+	manpower = 2767761
+	state_category = town
+	history = {
+		owner = CDS
+		add_core_of = CDS
+		add_core_of = MEX
+		victory_points = {
+			8057 15
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 2
+		}
+	}
+	provinces = { 1945 8057 10895 }
+}

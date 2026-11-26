@@ -1,0 +1,145 @@
+capital = 656
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2033.11.26"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 10
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 10
+	despotism = 78
+	fundamentalism = 2
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "KUW_leader_mishal_al_ahmad"
+	picture = "gfx/leaders/KUW/portrait_mishal_al_ahmad.png"
+	ideology = idg_absolute_monarchy
+}
+
+create_country_leader = {
+	name = "KUW_leader_fahad_al_sabah"
+	picture = "gfx/leaders/KUW/portrait_fahad_al_sabah.dds"
+	ideology = idg_fascism_sub
+}
+
+create_country_leader = {
+	name = "KUW_leader_jassem_al_mutawa"
+	picture = "gfx/leaders/KUW/portrait_jassem_al_mutawa.dds"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "KUW_leader_anwar_al_shammari"
+	picture = "gfx/leaders/KUW/portrait_anwar_al_shammari.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "KUW_leader_anarchism"
+	picture = "gfx/leaders/KUW/portrait_jamal_barakat.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "KUW_leader_socialism"
+	picture = "gfx/leaders/KUW/portrait_khalid_darwish.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "KUW_leader_progressivism"
+	picture = "gfx/leaders/KUW/portrait_yusuf_nasser.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "KUW_leader_social_liberalism"
+	picture = "gfx/leaders/KUW/portrait_samir_al_hashimi.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "KUW_leader_liberal_conservatism"
+	picture = "gfx/leaders/KUW/portrait_ahmad_suleiman.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "KUW_leader_conservatism"
+	picture = "gfx/leaders/KUW/portrait_omar_al_zahrani.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "KUW_leader_authoritarianism"
+	picture = "gfx/leaders/KUW/portrait_idris_al_mansouri.png"
+	ideology = idg_guided_democracy
+}
+
+create_country_leader = {
+	name = "KUW_leader_fundamentalism"
+	picture = "gfx/leaders/KUW/portrait_karim_qasim.png"
+	ideology = idg_wahhabism
+}
+
+create_country_leader = {
+	name = "KUW_leader_ultranationalism"
+	picture = "gfx/leaders/KUW/portrait_rashid_al_najjar.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "KUW_leader_national_socialism"
+	picture = "gfx/leaders/KUW/portrait_faisal_al_rahman.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

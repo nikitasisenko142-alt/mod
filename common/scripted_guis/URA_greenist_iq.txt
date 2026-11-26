@@ -1,0 +1,107 @@
+scripted_gui = {
+    ura_indigenous_question_window = {
+        context_type = decision_category
+        window_name = "ura_indigenous_question_window"
+
+        visible = { always = yes }
+        ai_enabled = { always = no }
+    }
+}
+scripted_gui = {
+    ura_kazakh_regions_integrate_window = {
+        context_type = decision_category
+        window_name = "ura_kazakh_regions_integrate_window"
+
+        visible = { always = yes }
+        ai_enabled = { always = no }
+    }
+}
+scripted_gui = {
+    ural_regions_script_gui = {
+        context_type = decision_category
+        window_name = "ural_regions_window"
+
+        visible = { always = yes }
+        ai_enabled = { always = no }
+
+        triggers = {
+            overlay_kurgan_visible = {
+                has_country_flag = kurgan_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_shadrinsk_visible = {
+                has_country_flag = shadrinsk_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_chelyabinsk_visible = {
+                has_country_flag = chelyabinsk_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_chelyabinsk_oblast_visible = {
+                has_country_flag = chelyabinsk_oblast_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_uralgrad_visible = {
+                has_country_flag = uralgrad_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_uralgrad_oblast_visible = {
+                has_country_flag = uralgrad_oblast_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_zlatoust_visible = {
+                has_country_flag = zlatoust_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_nizhni_tagil_visible = {
+                has_country_flag = nizhni_tagil_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_tumen_visible = {
+                has_country_flag = tumen_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_tobolsk_visible = {
+                has_country_flag = tobolsk_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_surgut_visible = {
+                has_country_flag = surgut_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_yamal_visible = {
+                has_country_flag = yamal_is_greenist_yes
+            }
+        }
+        triggers = {
+            overlay_salehard_visible = {
+                has_country_flag = salehard_is_greenist_yes
+            }
+        }
+    }
+}
+scripted_gui = {
+	isolation_ura_g_script_gui = {
+		context_type = decision_category
+		window_name = "ura_isolation_window"
+
+		visible = {
+			always = yes
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+}

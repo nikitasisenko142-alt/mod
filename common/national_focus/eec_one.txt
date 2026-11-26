@@ -1,0 +1,508 @@
+focus_tree = {
+	id = eec_focus_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = EEC
+		}
+	 }
+	 continuous_focus_position = {
+		x = 9999
+		y = 9999
+	 }
+	 focus = {
+		id = EEC_new_year
+		icon = GFX_new_2032
+		cost = 6
+		x = 20
+		y = 0
+
+		completion_reward = {
+			country_event = eec_event.1
+			custom_effect_tooltip = new_year_unlock_resh
+		 }
+	 }
+	 focus = {
+		id = EEC_info_euroarmy
+		icon = GFX_info_euroarmy
+		cost = 7
+		x = 13
+		y = 1
+		prerequisite = {
+	focus = EEC_new_year
+}
+		completion_reward = {
+                        air_experience = 50
+                        army_experience = 50
+			swap_ideas = {
+				remove_idea = euroarmy
+				add_idea = euroarmy_2
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_info_euroindustry
+		icon = GFX_info_euroindustry
+		cost = 7
+		x = 27
+		y = 1
+prerequisite = {
+	focus = EEC_new_year
+}
+		completion_reward = {
+			add_ideas = industry_1
+		 }
+	 }
+	 focus = {
+		id = EEC_diktat
+		icon = GFX_diktat
+		cost = 7
+		x = 20
+		y = 1
+		prerequisite = {
+	focus = EEC_new_year
+}
+		completion_reward = {
+			country_event = eec_event.10
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.03
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = authoritarianism
+				popularity = 0.08
+			}
+		}
+	 }
+	 focus = {
+		id = EEC_kill_zones
+		icon = GFX_kill_zones
+		cost = 7
+		x = 21
+		y = 2
+		prerequisite = {
+	focus = EEC_diktat
+}
+		completion_reward = { 
+			country_event = eec_event.2
+		}
+	 }
+	 focus = {
+		id = EEC_control
+		icon = GFX_control
+		cost = 7
+		x = 19
+		y = 2
+		prerequisite = {
+	focus = EEC_diktat
+}
+		completion_reward = {
+			country_event = eec_event.3
+		 }
+	 }
+	 focus = {
+		id = EEC_global_congress
+		icon = GFX_global_congress
+		cost = 7
+		x = 20
+		y = 4
+		prerequisite = {
+	focus = EEC_control
+}
+prerequisite = {
+	focus = EEC_kill_zones
+}
+		completion_reward = {
+			country_event = eec_event.4
+		 }
+	 }
+	 focus = {
+		id = EEC_standart_euroarmy
+		icon = GFX_standart_euroarmy
+		cost = 7
+		x = 10
+		y = 2
+		prerequisite = {
+	focus = EEC_info_euroarmy
+}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_2
+				add_idea = euroarmy_3
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_guard_resources
+		icon = GFX_guard_resources
+		cost = 7
+		x = 14
+		y = 2
+		prerequisite = {
+	focus = EEC_info_euroarmy
+}
+		completion_reward = {
+			add_resource = {
+				type = coal
+				amount = 2
+				state = 54
+			}
+			add_resource = {
+				type = steel
+				amount = 6
+				state = 51
+			}
+			add_resource = {
+				type = aluminium
+				amount = 3
+				state = 29
+			}
+			add_resource = {
+				type = chromium
+				amount = 4
+				state = 181
+			}
+			add_resource = {
+				type = rubber
+				amount = 5
+				state = 133
+			}
+			add_resource = {
+				type = steel
+				amount = 7
+				state = 159
+			}
+			add_tech_bonus = {
+				name = resource
+				bonus = 0.5
+				technology = excavation3
+			}
+			add_tech_bonus = {
+				name = resource
+				bonus = 1
+				technology = excavation4
+			}
+			add_tech_bonus = {
+				name = resource
+				bonus = 2
+				technology = excavation5
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_control_infrastructure
+		icon = GFX_control_infrastructure
+		cost = 7
+		x = 26
+		y = 2
+		prerequisite = {
+	focus = EEC_info_euroindustry
+}
+		completion_reward = {
+			add_stability = -0.05
+			add_command_power = 15
+			16 = {
+add_building_construction = {
+	type = infrastructure
+	level = 2
+	
+}
+add_compliance = 0.1
+			}
+			2 = {
+add_building_construction = {
+	type = infrastructure
+	level = 2
+}
+add_compliance = 0.1
+			}
+			126 = {
+add_building_construction = {
+	type = infrastructure
+	level = 2
+}
+add_compliance = 0.1
+			}
+			64 = {
+add_building_construction = {
+	type = infrastructure
+	level = 2
+}
+add_compliance = 0.1
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_support_from_yenbank
+		icon = GFX_support_from_yenbank
+		cost = 7
+		x = 30
+		y = 2
+		prerequisite = {
+	focus = EEC_info_euroindustry
+}
+		completion_reward = {
+		swap_ideas = {
+			remove_idea = industry_1
+			add_idea = industry_2
+		}
+		 }
+	 }
+	 focus = {
+		id = EEC_reorg_euroarm
+		icon = GFX_reorg_euroarm
+		cost = 7
+		x = 10
+		y = 4
+		prerequisite = {
+	focus = EEC_standart_euroarmy
+}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_3
+				add_idea = euroarmy_4
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_restructuring_factories
+		icon = GFX_restructuring_factories
+		cost = 7
+		x = 30
+		y = 4
+		prerequisite = {
+	focus = EEC_support_from_yenbank
+}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = industry_2
+				add_idea = industry_3
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_consolidation_factories
+		icon = GFX_consolidation_factories
+		cost = 7
+		x = 25
+		y = 4
+		prerequisite = {
+	focus = EEC_control_infrastructure
+}
+		completion_reward = {
+			add_timed_idea = {
+				idea = united_factories days = 180
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_mobilization_sf
+		icon = GFX_specnaz
+		cost = 7
+		x = 15
+		y = 4
+		prerequisite = {
+	focus = EEC_guard_resources
+}
+		completion_reward = {
+			add_timed_idea = {
+				idea = specnaz days = 420
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_ros_actives
+		icon = GFX_ros_actives
+		cost = 7
+		x = 24
+		y = 5
+		prerequisite = {
+	focus = EEC_consolidation_factories
+}
+prerequisite = {
+	focus = EEC_global_congress
+}
+		completion_reward = {
+			country_event = eec_event.5
+			add_timed_idea = {
+				idea = ros_actives days = 180
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_patrule
+		icon = GFX_patrule
+		cost = 7
+		x = 16
+		y = 5
+		prerequisite = {
+	focus = EEC_mobilization_sf
+}
+prerequisite = {
+	focus = EEC_global_congress
+}
+		completion_reward = {
+			country_event = eec_event.6
+			add_timed_idea = {
+				idea = patrule days = 365
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_digital_front
+		icon = GFX_digital_front
+		cost = 7
+		x = 11
+		y = 5
+		prerequisite = {
+	focus = EEC_reorg_euroarm
+}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_3
+				add_idea = euroarmy_4
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_automation_of_factory_lines
+		icon = GFX_automation_of_factory_lines
+		cost = 7
+		x = 29
+		y = 5
+		prerequisite = {
+	focus = EEC_restructuring_factories
+}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = industry_3
+				add_idea = industry_4
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_euro_shield
+		icon = GFX_euro_shield
+		cost = 7
+		x = 19
+		y = 6
+		prerequisite = { focus = EEC_patrule }
+prerequisite = { focus = EEC_digital_front }
+prerequisite = {
+focus = EEC_ros_actives
+}
+prerequisite = {
+	focus = EEC_automation_of_factory_lines
+}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = euroarmy_4
+				add_idea = euroarmy_5
+			}
+		 }
+	 }
+	 focus = {
+		id = EEC_defense_order
+		icon = GFX_defense_order
+		cost = 7
+		x = 21
+		y = 6
+		prerequisite = { focus = EEC_patrule }
+prerequisite = { focus = EEC_digital_front }
+prerequisite = {
+focus = EEC_ros_actives
+}
+prerequisite = {
+	focus = EEC_automation_of_factory_lines
+}
+		completion_reward = { 
+			swap_ideas = {
+				remove_idea = industry_4
+				add_idea = industry_5
+			}
+		}
+	 }
+	 focus = {
+		id = EEC_final_reform
+		icon = GFX_final_reform
+		cost = 7
+		x = 19
+		y = 7
+		prerequisite = {
+	focus = EEC_euro_shield
+}
+		completion_reward = { 
+			country_event = eec_event.7
+			swap_ideas = {
+				remove_idea = euroarmy_5
+				add_idea = euroarmy_6
+			}
+			add_command_power = 50
+			add_war_support = 0.05
+		}
+	 }
+	 focus = {
+		id = EEC_miracle_of_eurobank
+		icon = GFX_miracle_of_eurobank
+		cost = 7
+		x = 21
+		y = 7
+		prerequisite = {
+	focus = EEC_defense_order
+}
+		completion_reward = {
+			country_event = eec_event.8
+			remove_ideas = eurobank
+			swap_ideas = {
+				remove_idea = industry_5
+				add_idea = eurobank_2
+			}
+			add_tech_bonus = {
+				name = euro_ngsw
+				bonus = 0.5
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				name = euro_tank
+				bonus = 0.5
+				category = armor
+			}
+			add_tech_bonus = {
+				name = euro_aviation
+				bonus = 0.5
+				category = air_equipment
+			}
+			add_tech_bonus = {
+				name = euro_btr
+				bonus = 0.5
+				category = motorized_equipment
+			}
+			
+			
+			
+		 }
+	 }
+	 focus = {
+		id = EEC_eco_forum
+		icon = GFX_eco_forum_2
+		cost = 7
+		x = 20
+		y = 8
+		prerequisite = { focus = EEC_final_reform }
+prerequisite = { focus = EEC_miracle_of_eurobank }
+		completion_reward = { 
+			country_event = { id = eec_event.9 days = 1}
+			add_stability = 0.05
+		}
+	 }
+	
+}

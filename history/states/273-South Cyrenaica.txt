@@ -1,0 +1,21 @@
+state={
+	id=273
+	name="STATE_273"
+	history = {
+
+		owner = LBA
+		add_core_of = LBA
+
+		buildings = {
+			infrastructure = 0
+		}
+		
+	}
+	provinces={
+		1060 1140 10104 10785 11951
+	}
+	manpower=62394
+	buildings_max_level_factor=1
+	state_category=wasteland
+	local_supplies=0
+}

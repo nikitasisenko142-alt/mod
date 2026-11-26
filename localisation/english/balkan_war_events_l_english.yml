@@ -1,0 +1,34 @@
+﻿l_english:
+
+ bal_news.1.t:0 "Annexation of Republika Srpska"
+ bal_news.1.d:0 "The government in Belgrade has taken an unprecedented geopolitical step: the Serbian army entered the territory of Republika Srpska without firing a single shot, officially declaring its secession from Bosnia and its full integration into Serbia. Local authorities capitulated without resistance, welcoming the reunification of the nation. \n\nHowever, this bloodless triumph has sparked a storm of indignation abroad. The Hungarian-Albanian Alliance, which includes Croatia and Albania, issued a joint communiqué categorically condemning the 'flagrant act of aggression and the shattering of the Balkan balance.' Expressing deep outrage at Belgrade's actions, the member states of the pact have severed diplomatic ties and placed their armed forces on the highest state of combat readiness. The powder keg of Europe is once again ready to explode."
+ bal_news.1.a:0 "Tensions in the region have reached a breaking point."
+
+ bal_news.2.t:0 "The Balkan War"
+ bal_news.2.d:0 "The fragile peace in the Balkans has finally collapsed. The crisis surrounding Republika Srpska has reached the point of no return. The forces of the Hungarian-Albanian Alliance, refusing to recognize the territorial changes, have launched a coordinated military invasion. Hungary, Croatia, and Albania have simultaneously declared war on the states of the Serbian Coalition—Serbia, Montenegro, and Macedonia. \n\nFrontlines now stretch across the entire peninsula. The situation is further aggravated by the raging epidemic of the RV-5 prion, turning the rears of the warring factions into zones of quarantine and chaos. This war promises to be one of the most brutal and destructive in the modern history of Europe."
+ bal_news.2.a:0 "The Balkans are drenched in blood once more."
+
+ bal_victory.1.t:0 "The Fall of Budapest"
+ bal_victory.1.d:0 "The grueling war has concluded with an unconditional victory for Belgrade and its allies. Following fierce fighting, the forces of the Serbian Coalition entered Budapest, forcing the Hungarian-Albanian Alliance to sign an instrument of surrender. The hostile bloc has ceased to exist. \n\nUnder the terms of the peace treaty, the geopolitical map of the Balkans has been redrawn: Republika Srpska is definitively annexed to Serbia, and the government of Montenegro has signed a historic act of peaceful integration into the Serbian state. A hardline pro-Serbian regime, entirely loyal to Belgrade, has been established in Albania. \n\nYet, perhaps the greatest victory was the breakthrough in the fight against the invisible enemy. The cessation of hostilities and the pooling of resources among the victorious nations have allowed the RV-5 prion epidemic to be brought under control, permanently ridding the coalition of this devastating biological threat."
+ bal_victory.1.a:0 "A historic triumph for Belgrade."
+
+ bal_victory.2.t:0 "The Fall of Belgrade"
+ bal_victory.2.d:0 "The Serbian Coalition is defeated. The troops of the Hungarian-Albanian Alliance have entered the ruined streets of Belgrade in a victorious march. The defeat has brought catastrophic consequences for Serbian statehood: the alliance has been dissolved, and the country dismembered. Kosovo and Vojvodina have declared their independence, backed by the bayonets of the victors. In Montenegro and Macedonia, the previous governments have been overthrown, and puppet regimes installed in their place. Republika Srpska has been severed from Serbia and returned to Bosnia with significantly reduced rights.\n\nIn Belgrade itself, amid territorial losses and national humiliation, a radical military junta has seized power, proclaiming a policy of total isolationism. Cut off from the outside world, stripped of resources and hope, Serbia plunges into darkness as the RV-5 prion epidemic spirals out of control, turning the remnants of a once-great nation into a living hell, while the victors successfully cleanse their own territories of the contagion."
+ bal_victory.2.a:0 "Woe to the vanquished."
+ 
+ bal_election.1.t:0 "Fateful Elections to the Skupstina"
+ bal_election.1.d:0 "The political atmosphere in Belgrade is tense to the limit. The crisis surrounding the Serbian population in neighboring republics has brought the country to the threshold of historic change. In the current elections to the Skupština, what is at stake is not merely a parliamentary majority, but the very trajectory of the nation's development.\n\nThe incumbent government calls for maintaining stability and the consistent strengthening of Serbian statehood. However, the Communist Party of Serbia is gaining increasing popularity. Its leaders advance a radical agenda: cast aside national strife, unite the Balkan peoples under the red banner, and revive a great socialist Yugoslavia, ready to deliver a decisive rebuff to any external threats."
+ bal_election.1.a:0 "We will continue our current course."
+ bal_election.1.b:0 "Unity of the Balkan peoples under the red banner!"
+ 
+ bal_news.3.t:0 "The Second Balkan War"
+ bal_news.3.d:0 "The communist victory in the Serbian elections and their drive to forcibly revive Yugoslavia have shattered the fragile status quo. In response to declarations of war on Croatia, Slovenia, and Bosnia, the region has plunged into a new total conflict. Former neighbors have once again clashed in a deadly struggle for the future of the peninsula, where not just borders, but the very existence of independent republics is at stake."
+ bal_news.3.a:0 "Again?"
+
+ bal_comm_victory.1.t:0 "Rebirth of Yugoslavia"
+ bal_comm_victory.1.d:0 "The red banner flies over the Balkans once more. Having crushed the resistance of Croatia, Slovenia, and Bosnia, while peacefully integrating Montenegro and Macedonia, Belgrade has officially proclaimed the restoration of a unified socialist Yugoslavia. In Albania, loyal communists have come to power, securing a reliable rear for the new state. The South Slavic peoples are once again united in a powerful union, ready to challenge any imperialist threat."
+ bal_comm_victory.1.a:0 "Brotherhood and Unity."
+
+ bal_comm_victory.2.t:0 "The Fall of Socialist Serbia"
+ bal_comm_victory.2.d:0 "The gamble to forcibly revive Yugoslavia has turned into a catastrophe. By taking Belgrade, the victorious coalition put an end to the red project and dismembered the country. Vojvodina fell under a Hungarian protectorate, Albania expanded its borders and established control over an independent Kosovo, while Bosnia reclaimed disputed territories. Croatia installed puppet regimes in Montenegro and Macedonia. Pushed back to its minimal borders, Serbia has been forced to abandon its socialist course and accept humiliating peace terms."
+ bal_comm_victory.2.a:0 "The dream of a united Yugoslavia is buried."

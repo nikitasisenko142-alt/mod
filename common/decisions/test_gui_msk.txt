@@ -1,0 +1,22 @@
+#MSK_test_gui_cate = {
+    #msk_destroy_mitings = {
+        #icon = GFX_eec_static_resh_icon_0
+
+        #allowed = {
+        #    tag = MSK
+        #}
+
+        #visible = {
+        #    tag = MSK
+    #}
+    #available = {
+    #    always = yes
+    #}
+    #fire_only_once = no
+   # cost = 80
+
+    #complete_effect = {
+        
+    #}
+#}
+#}

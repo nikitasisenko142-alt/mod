@@ -1,0 +1,29 @@
+﻿l_english:
+
+ irq_transition.1.d:0 "The political landscape of Iraq is on the verge of a tectonic shift. The old Ba'ath Party cells, having operated underground for so long, are once again openly asserting themselves, fueled by popular discontent and dreams of past glory. In the streets of Baghdad, slogans demanding national revival and uncompromising leadership in the Arab world are growing louder. The nation's leadership now faces a fateful choice: attempt to maintain the current moderate course at the risk of a political crisis, or entrust the destiny of the nation to the hands of radical Ba'athists."
+ irq_transition.1.a:0 "We must remain committed to our current course."
+ irq_transition.1.b:0 "Long live the Ba'ath! Restore the glory of the nation!"
+
+ irq_transition.2.t:0 "Collapse of the Pro-Iranian Regime in Iraq"
+ irq_transition.2.d:0 "The ruling pro-Iranian regime has been swiftly overthrown in a military coup. Paramilitary units and loyal army factions, acting under the aegis of the resurgent Ba'ath Party, have seized control of key government institutions in Baghdad, entirely eliminating Tehran's political influence within the country. The new Ba'athist leadership has already announced the annulment of former alliance treaties and a transition to a hardline policy of national sovereignty and regional domination. Neighboring states are anxiously putting their armed forces on high alert, anticipating an inevitable reaction from Iran."
+ irq_transition.2.a:0 "The Middle East is once again on the brink of a massive storm."
+
+ irq_news.1.t:0 "Iraqi Invasion of Kurdistan"
+ irq_news.1.d:0 "The new regime in Baghdad has moved from threats to decisive action. Iraqi regular army units and armored divisions have crossed the border into Kurdistan, launching a large-scale offensive operation. Baghdad's stated goal is the final resolution of the Kurdish separatism issue and the complete eradication of the separatist stronghold in the north. Despite protests from regional powers, the gears of war have been set in motion."
+ irq_news.1.a:0 "The region is in flames once again."
+
+ irq_news.2.t:0 "Iraqi Invasion of Kuwait"
+ irq_news.2.d:0 "Before the gunpowder smoke in the north could even settle, Iraqi expansionism has set its sights on the strategic frontiers of the Persian Gulf. Baghdad's forces have crossed the border into the neighboring state in a bid to expand their geopolitical foothold, seize key ports, and establish absolute control over vital oil terminals. It is becoming abundantly clear that Baghdad does not intend to stop here."
+ irq_news.2.a:0 "Their appetite is only growing."
+
+ irq_news.3.t:0 "The Second Iran-Iraq War"
+ irq_news.3.d:0 "The culmination of Baghdad's aggressive foreign policy has arrived. Iraq has officially declared an all-out war against the Islamic Republic of Iran. Clashes have erupted across the entire border. This conflict promises to be the bloodiest in the region's modern history, as both sides view it as an existential struggle for absolute supremacy in the Middle East."
+ irq_news.3.a:0 "This will be a total bloodbath."
+
+ irq_victory.1.t:0 "Iraqi Victory in the Second Iran-Iraq War"
+ irq_victory.1.d:0 "The bloody confrontation in the Middle East has ended in a crushing Iraqi victory. The Iranian armed forces, exhausted by the relentless onslaught, were unable to withstand the blow and retreated. Under the terms of the signed peace treaty, the oil-rich province of Khuzestan officially passes under Baghdad's control. The Ba'athist regime has secured its status as the undisputed hegemon of the region."
+ irq_victory.1.a:0 "The map of the Middle East has been redrawn by the victor."
+
+ per_victory.1.t:0 "Iranian Victory in the Second Iran-Iraq War"
+ per_victory.1.d:0 "Iraq's attempt to redraw the region's borders has resulted in a geopolitical catastrophe for Baghdad. The Iranian army not only withstood the initial onslaught but also launched a decisive counter-offensive, utterly routing the aggressor. The Ba'athist regime has fallen. A puppet government loyal to Tehran has been established in Baghdad. Meanwhile, Kurdistan and the Gulf states, taking advantage of their neighbor's collapse, have definitively secured their complete independence."
+ per_victory.1.a:0 "Baghdad's ambitions are buried forever."

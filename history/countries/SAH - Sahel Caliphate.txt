@@ -1,0 +1,145 @@
+capital = 898
+
+set_politics = {
+	ruling_party = fundamentalism
+	last_election = "2031.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 0
+	despotism = 0
+	fundamentalism = 100
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "SAH_leader_boubacar_keita"
+	picture = "gfx/leaders/SAH/portrait_boubacar_keita.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "SAH_leader_boubacar_keita"
+	picture = "gfx/leaders/SAH/portrait_boubacar_keita.png"
+	ideology = idg_jihadism
+}
+
+create_country_leader = {
+	name = "SAH_leader_boubacar_keita"
+	picture = "gfx/leaders/SAH/portrait_boubacar_keita.png"
+	ideology = idg_baathism
+}
+
+create_country_leader = {
+	name = "SAH_leader_boubacar_keita"
+	picture = "gfx/leaders/SAH/portrait_boubacar_keita.png"
+	ideology = idg_war_communism
+}
+
+create_country_leader = {
+	name = "SAH_leader_anarchism"
+	picture = "gfx/leaders/SAH/portrait_mansour_al_hashimi.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "SAH_leader_socialism"
+	picture = "gfx/leaders/SAH/portrait_yusuf_al_mansouri.png"
+	ideology = idg_revolutionary_socialism
+}
+
+create_country_leader = {
+	name = "SAH_leader_progressivism"
+	picture = "gfx/leaders/SAH/portrait_karim_nasser.png"
+	ideology = idg_progressivism_sub
+}
+
+create_country_leader = {
+	name = "SAH_leader_social_liberalism"
+	picture = "gfx/leaders/SAH/portrait_tariq_darwish.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "SAH_leader_liberalism"
+	picture = "gfx/leaders/SAH/portrait_samir_haddad.png"
+	ideology = idg_market_liberalism
+}
+
+create_country_leader = {
+	name = "SAH_leader_liberal_conservatism"
+	picture = "gfx/leaders/SAH/portrait_omar_al_sayyed.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "SAH_leader_authoritarianism"
+	picture = "gfx/leaders/SAH/portrait_faisal_al_farouq.png"
+	ideology = idg_military_democracy
+}
+
+create_country_leader = {
+	name = "SAH_leader_despotism"
+	picture = "gfx/leaders/SAH/portrait_ahmad_mahdi.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "SAH_leader_fascism"
+	picture = "gfx/leaders/SAH/portrait_idris_barakat.png"
+	ideology = idg_reformist_fascism
+}
+
+create_country_leader = {
+	name = "SAH_leader_national_socialism"
+	picture = "gfx/leaders/SAH/portrait_hassan_al_rahman.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

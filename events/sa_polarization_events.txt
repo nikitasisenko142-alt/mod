@@ -1,0 +1,43 @@
+add_namespace = sa_polar
+
+country_event = {
+    id = sa_polar.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2037.6.1
+        has_global_flag = sa_bolpar_war_over
+        NOT = { has_global_flag = sa_polarization_done }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = sa_polarization_done
+
+        ARG = { add_to_faction = CHL }
+        ARG = { add_to_faction = PRU }
+        ARG = { add_to_faction = ECU }
+        ARG = { add_to_faction = COL }
+
+        BRA = { add_to_faction = URG }
+
+        every_country = {
+            country_event = { id = sa_news.2 }
+        }
+    }
+
+    option = { name = sa_polar.1.a }
+}
+
+country_event = {
+    id = sa_news.2
+    title = sa_news.2.t
+    desc = sa_news.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = sa_news.2.a
+    }
+}

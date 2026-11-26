@@ -1,0 +1,142 @@
+division_template = {
+	name = "Mekanisert Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Infanteribrigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Kystjeger og Heimevernet"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Forsvarets Spesialkommando"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Panserbataljonen 'Brigade Nord'"
+		location = 6115
+		division_template = "Mekanisert Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "Telemark Bataljon"
+		location = 6115
+		division_template = "Mekanisert Brigade"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "2. Bataljon 'Skjold'"
+		location = 6115
+		division_template = "Infanteribrigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Hans Majestet Kongens Garde"
+		location = 6115
+		division_template = "Infanteribrigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "Finnmark Landforsvar"
+		location = 6115
+		division_template = "Infanteribrigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "Garnisonen i Sør-Varanger"
+		location = 6115
+		division_template = "Infanteribrigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Kystjegerkommandoen"
+		location = 6115
+		division_template = "Kystjeger og Heimevernet"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "Heimevernsdistrikt 02 'Oslo og Akershus'"
+		location = 6115
+		division_template = "Kystjeger og Heimevernet"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Forsvarets Spesialkommando (FSK)"
+		location = 6115
+		division_template = "Forsvarets Spesialkommando"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.75
+	}
+}

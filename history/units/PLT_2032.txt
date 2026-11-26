@@ -1,0 +1,165 @@
+division_template = {
+	name = "Gvardeyskaya Motostrelkovaya Brigada"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+		medium_armor = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Tankovaya Brigada PRK"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Krasnogvardeyskaya Udarnaya Brigada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		mechanized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Tyazhelaya Artillerijskaya Brigada"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "13-ya Gvardeyskaya MSB 'Poltavskaya'"
+		location = 11504
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.75
+	}
+
+	division = {
+		name = "1-ya Motostrelkovaya Brigada 'Kremenchug'"
+		location = 11504
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2-ya Motostrelkovaya Brigada 'Mirgorod'"
+		location = 11504
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "13-y Otdel'nyy Tankovyy Polk 'Krasnyy Zheleznnyak'"
+		location = 11504
+		division_template = "Tankovaya Brigada PRK"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "2-ya Tankovaya Brigada 'Komsomol'skaya'"
+		location = 11504
+		division_template = "Tankovaya Brigada PRK"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1-ya Udarnaya Krasnogvardeyskaya Brigada 'Iskra'"
+		location = 11504
+		division_template = "Krasnogvardeyskaya Udarnaya Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2-ya Udarnaya Brigada im. Chapaeva"
+		location = 11504
+		division_template = "Krasnogvardeyskaya Udarnaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "3-ya Raboche-Krest'yanskaya Udarnaya Brigada"
+		location = 11504
+		division_template = "Krasnogvardeyskaya Udarnaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "13-ya Gvardeyskaya Artillerijskaya Brigada RGK"
+		location = 11504
+		division_template = "Tyazhelaya Artillerijskaya Brigada"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "Otdel'nyy Komendantskiy Polk Voennogo Soveta"
+		location = 11504
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "Otryad Spetsial'nogo Naznacheniya 'Krasnyy Shturm'"
+		location = 11504
+		division_template = "Krasnogvardeyskaya Udarnaya Brigada"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.75
+	}
+}

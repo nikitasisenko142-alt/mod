@@ -1,0 +1,138 @@
+division_template = {
+	name = "Bataillon d'Intervention Rapide"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Regiment d'Infanterie Commando"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Regiment de Cavalerie Blindee"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Volontaires pour la Defense de la Patrie"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1er Bataillon d'Intervention Rapide"
+		location = 10836
+		division_template = "Bataillon d'Intervention Rapide"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2e Bataillon d'Intervention Rapide"
+		location = 10836
+		division_template = "Bataillon d'Intervention Rapide"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "3e Bataillon d'Intervention Rapide"
+		location = 10836
+		division_template = "Bataillon d'Intervention Rapide"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "11e Regiment d'Infanterie Commando"
+		location = 10836
+		division_template = "Regiment d'Infanterie Commando"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "21e Regiment d'Infanterie Commando"
+		location = 10836
+		division_template = "Regiment d'Infanterie Commando"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "31e Regiment d'Infanterie Commando"
+		location = 10836
+		division_template = "Regiment d'Infanterie Commando"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "1er Regiment de Cavalerie Blindee"
+		location = 10836
+		division_template = "Regiment de Cavalerie Blindee"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "VDP 'Ouagadougou'"
+		location = 10836
+		division_template = "Volontaires pour la Defense de la Patrie"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "VDP 'Sahel'"
+		location = 10836
+		division_template = "Volontaires pour la Defense de la Patrie"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "VDP 'Centre-Nord'"
+		location = 10836
+		division_template = "Volontaires pour la Defense de la Patrie"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.2
+	}
+}

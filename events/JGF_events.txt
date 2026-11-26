@@ -1,0 +1,138 @@
+add_namespace = jgf_transition
+
+country_event = {
+    id = jgf_transition.1
+    title = jgf_transition.1.t
+    desc = jgf_transition.1.d
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = JGF
+        date > 2032.7.26
+        NOT = { has_country_flag = jgf_transition_fired }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = jgf_transition_fired
+    }
+
+
+    option = {
+        name = jgf_transition.1.a
+        ai_chance = { factor = 50 }
+        AFU = {
+	    1091 = { add_core_of = AFU }
+	    1090 = { add_core_of = AFU }
+	    transfer_state = 1090
+            transfer_state = 1091
+        }
+        1091 = { remove_core_of = JGF }
+        1090 = { remove_core_of = JGF }
+
+    }
+
+    option = {
+        name = jgf_transition.1.b
+        ai_chance = { factor = 50 }
+
+        JGF = {
+	    set_cosmetic_tag = JGF_chernozem
+        }
+
+        set_politics = {
+            ruling_party = progressivism
+            elections_allowed = yes
+            election_frequency = 48
+        }
+
+        add_popularity = {
+            ideology = progressivism
+            popularity = 0.6
+        }
+
+        set_country_flag = jgf_went_democratic
+        AFU = {
+	    1091 = { add_core_of = AFU }
+	    1090 = { add_core_of = AFU }
+	    transfer_state = 1090
+            transfer_state = 1091
+        }
+        1091 = { remove_core_of = JGF }
+        1090 = { remove_core_of = JGF }
+
+        every_country = {
+            limit = { NOT = { tag = JGF } }
+            country_event = { id = jgf_transition.2 }
+        }
+
+        country_event = { id = jgf_transition.3 days = 30 }
+    }
+}
+
+country_event = {
+    id = jgf_transition.2
+    title = jgf_transition.2.t
+    desc = jgf_transition.2.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = jgf_transition.2.a
+        JGF = {
+	    set_capital = { state = 240 }
+        }
+    }
+}
+
+country_event = {
+    id = jgf_transition.3
+    title = jgf_transition.3.t
+    desc = jgf_transition.3.d
+
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = JGF
+        has_country_flag = jgf_went_democratic
+    }
+
+    option = {
+        name = jgf_transition.3.a
+
+
+        JGF = {
+            transfer_state = 257
+            transfer_state = 258
+            transfer_state = 260
+            257 = { add_core_of = JGF }
+            258 = { add_core_of = JGF }
+            260 = { add_core_of = JGF }
+	    set_capital = { state = 260 }
+        }
+
+        MSK = {
+            country_event = { id = jgf_transition.4 }
+        }
+    }
+}
+
+country_event = {
+    id = jgf_transition.4
+    title = jgf_transition.4.t
+    desc = jgf_transition.4.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = jgf_transition.4.a
+
+        add_stability = -0.10
+        add_war_support = -0.10
+    }
+}

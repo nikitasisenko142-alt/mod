@@ -1,0 +1,191 @@
+capital = 382
+oob = WMC_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 3
+	socialism = 2
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 1
+	liberal_conservatism = 2
+	conservatism = 9
+	authoritarianism = 12
+	despotism = 52
+	fundamentalism = 4
+	ultra_statism = 10
+	fascism = 4
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_equipment_variant = {
+    name = "M1 Abrams"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_country_leader = {
+	name = "WMC_leader_mitt_mattis"
+	picture = "gfx/leaders/WMC/portrait_mitt_mattis.dds"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_scott_romney"
+	picture = "gfx/leaders/WMC/portrait_scott_romney.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_chelsea_manning"
+	picture = "gfx/leaders/WMC/portrait_chelsea_manning.dds"
+	ideology = idg_war_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_michael_flynn"
+	picture = "gfx/leaders/WMC/portrait_michael_flynn.dds"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_anarchism"
+	picture = "gfx/leaders/WMC/portrait_samuel_ashford.png"
+	ideology = idg_anarcho_primitivism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_socialism"
+	picture = "gfx/leaders/WMC/portrait_victor_hale.png"
+	ideology = socialism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_progressivism"
+	picture = "gfx/leaders/WMC/portrait_raymond_radcliffe.png"
+	ideology = idg_green_politics
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_social_liberalism"
+	picture = "gfx/leaders/WMC/portrait_nathan_maddox.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_liberalism"
+	picture = "gfx/leaders/WMC/portrait_walter_carrington.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_liberal_conservatism"
+	picture = "gfx/leaders/WMC/portrait_daniel_sterling.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_authoritarianism"
+	picture = "gfx/leaders/WMC/portrait_arthur_holloway.png"
+	ideology = idg_guided_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_fundamentalism"
+	picture = "gfx/leaders/WMC/portrait_thomas_calloway.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_fascism"
+	picture = "gfx/leaders/WMC/portrait_robert_brooks.png"
+	ideology = idg_corporativism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WMC_leader_national_socialism"
+	picture = "gfx/leaders/WMC/portrait_henry_whitmore.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+add_manpower = 65000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+}
+
+declare_war_on = {
+    target = BAZ
+    type = annex_everything 
+}
+
+set_convoys = 50

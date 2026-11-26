@@ -1,0 +1,47 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "URA_protest_what_now"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_what_now.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_prepare_specnaz"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_prepare_specnaz.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_patrol_cities"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_patrol_cities.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_counter_rallies"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_counter_rallies.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_rearm"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_rearm.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_mobilize_army"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_mobilize_army.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_unleash_greens"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_unleash_greens.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_redeploy"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_redeploy.dds"
+	}
+
+	SpriteType = {
+		name = "URA_take_barricades"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_take_barricades.dds"
+	}
+}

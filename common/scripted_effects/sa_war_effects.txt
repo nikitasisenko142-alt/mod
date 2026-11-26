@@ -1,0 +1,27 @@
+sa_war_add_spirit = {
+	if = { limit = { country_exists = BRA } BRA = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = URG } URG = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = BOL } BOL = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = CUB } CUB = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = VEN } VEN = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = ARG } ARG = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = CHL } CHL = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = PRU } PRU = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = ECU } ECU = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = COL } COL = { add_ideas = patria_o_muerte } }
+	if = { limit = { country_exists = PAR } PAR = { add_ideas = patria_o_muerte } }
+}
+
+sa_war_remove_spirit = {
+	if = { limit = { country_exists = BRA } BRA = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = URG } URG = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = BOL } BOL = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = CUB } CUB = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = VEN } VEN = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = ARG } ARG = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = CHL } CHL = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = PRU } PRU = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = ECU } ECU = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = COL } COL = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+	if = { limit = { country_exists = PAR } PAR = { if = { limit = { has_idea = patria_o_muerte } remove_ideas = patria_o_muerte } } }
+}

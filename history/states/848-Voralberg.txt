@@ -1,0 +1,25 @@
+
+state={
+	id=848
+	name="STATE_848"
+	manpower = 192942
+	state_category = pastoral
+	history={
+		owner = EEC
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = EEC
+		9999.1.1 = {
+			owner = EEC
+			controller = GER
+			add_core_of = EEC
+		}
+	}
+	provinces={
+		6678 6680 
+	}
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

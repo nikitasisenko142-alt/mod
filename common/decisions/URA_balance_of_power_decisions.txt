@@ -1,0 +1,310 @@
+URA_balance_of_power_category = {
+
+	URA_bop_use_sskp_against_rallies = {
+		icon = GFX_URA_bop_use_sskp_against_rallies_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		visible = {
+			is_power_balance_side_active = {
+				id = URA_greenists_bop
+				side = URA_bop_greenists
+			}
+		}
+
+		cost = 30
+		days_re_enable = 25
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = 0.05
+			}
+			add_stability = 0.05
+			add_war_support = -0.05
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_government
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_greenists
+				}
+			}
+		}
+	}
+
+	URA_bop_galtsev_media_speech = {
+		icon = GFX_URA_bop_galtsev_media_speech_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		cost = 25
+		days_re_enable = 25
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = 0.02
+			}
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.03
+			}
+			add_stability = 0.02
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_government
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_greenists
+				}
+			}
+		}
+	}
+
+	URA_bop_increase_police_budget = {
+		icon = GFX_URA_bop_increase_police_budget_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		cost = 50
+		days_re_enable = 25
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = 0.1
+			}
+			add_stability = 0.08
+			add_political_power = 50
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_government
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_greenists
+				}
+			}
+		}
+	}
+
+	URA_bop_marginalize_greenists = {
+		icon = GFX_URA_bop_marginalize_greenists_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		cost = 25
+		days_re_enable = 25
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = 0.05
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.04
+			}
+			add_stability = 0.05
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_government
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_greenists
+				}
+			}
+		}
+	}
+
+	URA_bop_use_strazhi_against_rallies = {
+		icon = GFX_URA_bop_use_strazhi_against_rallies_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		visible = {
+			is_power_balance_side_active = {
+				id = URA_greenists_bop
+				side = URA_bop_galtsev
+			}
+		}
+
+		cost = 25
+		days_re_enable = 25
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = -0.05
+			}
+			add_war_support = 0.03
+			add_stability = 0.05
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_greenist
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_galtsev
+				}
+			}
+		}
+	}
+
+	URA_bop_increase_teroborona_squads = {
+		icon = GFX_URA_bop_increase_teroborona_squad_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		cost = 50
+		days_re_enable = 35
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = -0.1
+			}
+			add_war_support = 0.03
+			add_manpower = 2000
+			country_event = ura_bop.1
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_greenist
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_galtsev
+				}
+			}
+		}
+	}
+
+	URA_bop_popularize_right_views = {
+		icon = GFX_URA_bop_popularize_right_views_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		cost = 30
+		days_re_enable = 25
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = -0.05
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+			add_war_support = 0.02
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_greenist
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_galtsev
+				}
+			}
+		}
+	}
+
+	URA_bop_strazhi_oligarch_contracts = {
+		icon = GFX_URA_bop_strazhi_oligarch_contracts_icon
+
+		allowed = {
+			original_tag = URA
+		}
+
+		cost = 25
+		days_re_enable = 25
+
+		complete_effect = {
+			add_power_balance_value = {
+				id = URA_greenists_bop
+				value = -0.1
+			}
+			add_war_support = 0.05
+			add_popularity = {
+				ideology = authoritarianism
+				popularity = 0.05
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 200
+				has_country_flag = URA_ai_leans_greenist
+			}
+			modifier = {
+				factor = 2
+				is_power_balance_side_active = {
+					id = URA_greenists_bop
+					side = URA_bop_galtsev
+				}
+			}
+		}
+	}
+
+}

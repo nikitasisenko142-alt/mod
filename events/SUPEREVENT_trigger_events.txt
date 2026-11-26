@@ -1,0 +1,73 @@
+add_namespace = superevent_rsfsr_reunification
+add_namespace = superevent_ural_eec
+add_namespace = superevent_eec_caliphate
+add_namespace = superevent_the_end
+
+country_event = {
+	id = superevent_rsfsr_reunification.1
+	title = superevent_rsfsr_reunification.1.t
+	desc = superevent_rsfsr_reunification.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = superevent_rsfsr_reunification.1.a
+		hidden_effect = {
+			set_country_flag = rsfsr_reunification_triggered
+			scoped_sound_effect = superevent_sound_rsfsr
+			scoped_play_song = "___"
+		}
+	}
+}
+
+country_event = {
+	id = superevent_ural_eec.1
+	title = superevent_ural_eec.1.t
+	desc = superevent_ural_eec.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = superevent_ural_eec.1.a
+		hidden_effect = {
+			set_country_flag = ural_eec_triggered
+			scoped_sound_effect = superevent_sound_ural
+			scoped_play_song = "___"
+		}
+	}
+}
+
+country_event = {
+	id = superevent_eec_caliphate.1
+	title = superevent_eec_caliphate.1.t
+	desc = superevent_eec_caliphate.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = superevent_eec_caliphate.1.a
+		hidden_effect = {
+			set_country_flag = eec_caliphate_triggered
+			scoped_sound_effect = superevent_sound_eec_caliphate
+			scoped_play_song = "___"
+		}
+	}
+}
+
+country_event = {
+	id = superevent_the_end.1
+	title = superevent_the_end.1.t
+	desc = superevent_the_end.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = superevent_the_end.1.a
+		hidden_effect = {
+			set_country_flag = the_end_triggered
+			scoped_sound_effect = superevent_sound_the_end
+			scoped_play_song = "___"
+		}
+	}
+
+}

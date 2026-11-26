@@ -1,0 +1,87 @@
+division_template = {
+	name = "Armoured Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		motorized_artillery = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Mechanised Infantry Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Motorised Infantry Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Private Military Contractor Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+units = {
+
+	division = { name = "59th Motorised Infantry Brigade" location = 540
+	division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "60th Motorised Infantry Brigade" location = 540
+	division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "Euroarm - Tactical Group VIII" location = 540 division_template = "Private Military Contractor Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.70 }
+	division = { name = "3rd Armoured Brigade" location = 540 division_template = "Armoured Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+	division = { name = "61st Motorised Infantry Brigade" location = 540
+	division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "62nd Motorised Infantry Brigade" location = 540
+	division_template = "Motorised Infantry Brigade" start_equipment_factor = 0.95 start_experience_factor = 0.45 }
+	division = { name = "Euroarm - Tactical Group IX" location = 540 division_template = "Private Military Contractor Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.70 }
+	division = { name = "4th Armoured Brigade" location = 540 division_template = "Armoured Brigade" start_equipment_factor = 1.0 start_experience_factor = 0.50 }
+
+}

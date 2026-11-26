@@ -1,0 +1,254 @@
+ capital = 1078
+ oob = "URA_2032"
+
+ set_politics = {
+	ruling_party = liberalism
+	last_election = "2031.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+ }
+
+ set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 9
+	progressivism = 4
+	social_liberalism = 5
+	liberalism = 49
+	liberal_conservatism = 7
+	conservatism = 5
+	authoritarianism = 12
+	despotism = 2
+	fundamentalism = 0
+	ultra_statism = 2
+	fascism = 4
+	national_socialism = 0
+}
+
+ set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+ }
+ 
+ URA_set_army_reform_defaults = yes
+ 
+ add_ideas = {
+    URA_mass_poverty
+    URA_crumbling_industry
+    URA_active_authoritarianism
+    URA_guardians_of_independence
+    limited_conscription
+ }
+
+ add_dynamic_modifier = {
+	modifier = URA_army_reform 
+}	
+
+create_country_leader = {
+	name = "URA_leader_valentin_galtsev"
+	picture = "gfx/leaders/URA/portrait_valentin_galtsev.png"
+	ideology = idg_oligarchic_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_petr_feduleev"
+	picture = "gfx/leaders/URA/portrait_petr_feduleev.png"
+	ideology = oligarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_anton_cherin"
+	picture = "gfx/leaders/URA/portrait_anton_cherin.dds"
+	ideology = idg_authoritarian_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_oleg_byk_streltsov"
+	picture = "gfx/leaders/URA/portrait_byk.png"
+	ideology = idg_ural_fascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_anarchism"
+	picture = "gfx/leaders/URA/portrait_yuri_sokolov.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_timofey_komissarov"
+	picture = "gfx/leaders/PCU/portrait_timofey_komissarov.png"
+	ideology = idg_soviet_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_progressivism"
+	picture = "gfx/leaders/URA/portrait_boris_tikhonov.png"
+	ideology = idg_social_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_social_liberalism"
+	picture = "gfx/leaders/URA/portrait_nikolay_larin.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_liberal_conservatism"
+	picture = "gfx/leaders/URA/portrait_pavel_rybakov.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_conservatism"
+	picture = "gfx/leaders/URA/portrait_vladimir_voronov.png"
+	ideology = idg_neoconservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_despotism"
+	picture = "gfx/leaders/URA/portrait_andrey_kirillov.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_fundamentalism"
+	picture = "gfx/leaders/URA/portrait_dmitry_maslov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_ultranationalism"
+	picture = "gfx/leaders/URA/portrait_viktor_zhukovsky.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "URA_leader_national_socialism"
+	picture = "gfx/leaders/URA/portrait_igor_yermolov.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+URA_set_greenist_power_defaults = yes
+URA_set_sgbu_greenists_defaults = yes
+
+set_convoys = 200
+
+recruit_character = URA_viktor_altunin
+recruit_character = URA_boris_sukhov
+recruit_character = URA_leonid_kuznetsov
+recruit_character = URA_andrey_braginsky
+recruit_character = URA_vitaly_balashin
+recruit_character = URA_ruslan_yudin
+recruit_character = URA_maxim_shestakov
+recruit_character = URA_oleg_popov
+recruit_character = URA_roman_chernykh
+recruit_character = URA_evgeny_rozhkov
+recruit_character = URA_denis_kravtsov
+recruit_character = URA_anton_bazhov
+
+create_equipment_variant = {
+    name = "T-72"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_equipment_variant = {
+	name = "MiG-29"
+	type = small_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = empty
+		fixed_auxiliary_weapon_slot_2 = empty
+		engine_slot = engine_1_1x
+		special_slot_1 = non_strategic_materials_small
+	}
+}
+create_equipment_variant = {
+	name = "Su-34"
+	type = medium_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		fixed_auxiliary_weapon_slot_1 = empty
+		turret_weapon_slot_1 = lmg_defense_turret
+		engine_slot = engine_1_2x
+		special_slot_1 = non_strategic_materials_medium
+	}
+}
+create_equipment_variant = {
+	name = "Tu-160"
+	type = large_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = large_bomb_bay
+		turret_weapon_slot_1 = lmg_defense_turret_2x
+		turret_weapon_slot_2 = lmg_defense_turret_2x
+		engine_slot = engine_1_4x
+		special_slot_1 = non_strategic_materials_large
+	}
+}
+
+set_research_slots = 3
+
+set_variable = { var = URA_army_reform velue = -3.0 }

@@ -1,0 +1,145 @@
+capital = 544
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2034.10.15"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 4
+	communism = 0
+	socialism = 52
+	progressivism = 12
+	social_liberalism = 5
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 1
+	authoritarianism = 18
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 7
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "MZB_leader_carlos_chissano"
+	picture = "gfx/leaders/MZB/portrait_carlos_chissano.dds"
+	ideology = idg_left_populism
+}
+
+create_country_leader = {
+	name = "MZB_leader_armando_guebuza"
+	picture = "gfx/leaders/MZB/portrait_armando_guebuza.png"
+	ideology = idg_democratic_socialism
+}
+
+create_country_leader = {
+	name = "MZB_leader_afonso_matsinhe"
+	picture = "gfx/leaders/MZB/portrait_afonso_matsinhe.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "MZB_leader_anarchism"
+	picture = "gfx/leaders/MZB/portrait_nuno_almeida.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "MZB_leader_authoritarianism"
+	picture = "gfx/leaders/MZB/portrait_joao_barbosa.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "MZB_leader_progressivism"
+	picture = "gfx/leaders/MZB/portrait_fernando_tavares.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "MZB_leader_social_liberalism"
+	picture = "gfx/leaders/MZB/portrait_henrique_carvalho.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "MZB_leader_liberalism"
+	picture = "gfx/leaders/MZB/portrait_afonso_ferraz.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "MZB_leader_liberal_conservatism"
+	picture = "gfx/leaders/MZB/portrait_vasco_sequeira.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "MZB_leader_conservatism"
+	picture = "gfx/leaders/MZB/portrait_tiago_valente.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "MZB_leader_despotism"
+	picture = "gfx/leaders/MZB/portrait_rafael_cardoso.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "MZB_leader_fundamentalism"
+	picture = "gfx/leaders/MZB/portrait_duarte_lacerda.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "MZB_leader_fascism"
+	picture = "gfx/leaders/MZB/portrait_manuel_monteiro.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "MZB_leader_national_socialism"
+	picture = "gfx/leaders/MZB/portrait_pedro_matos.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

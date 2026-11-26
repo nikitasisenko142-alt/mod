@@ -1,0 +1,145 @@
+capital = 1097
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2035.04.30"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 13
+	progressivism = 60
+	social_liberalism = 4
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 2
+	authoritarianism = 2
+	despotism = 2
+	fundamentalism = 12
+	ultra_statism = 0
+	fascism = 2
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "PAL_leader_omar_al_masri"
+	picture = "gfx/leaders/PAL/portrait_omar_al_masri.png"
+	ideology = idg_jihadism
+}
+
+create_country_leader = {
+	name = "PAL_leader_mahmoud_dahbour"
+	picture = "gfx/leaders/PAL/portrait_mahmoud_dahbour.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "PAL_leader_yousef_abu_kishk"
+	picture = "gfx/leaders/PAL/portrait_yousef_abu_kish.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "PAL_leader_ibrahim_al_khatib"
+	picture = "gfx/leaders/PAL/portrait_ibrahim_al_khatib.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "PAL_leader_anarchism"
+	picture = "gfx/leaders/PAL/portrait_yusuf_haddad.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "PAL_leader_progressivism"
+	picture = "gfx/leaders/PAL/portrait_ahmad_nasser.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "PAL_leader_social_liberalism"
+	picture = "gfx/leaders/PAL/portrait_hassan_darwish.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "PAL_leader_liberalism"
+	picture = "gfx/leaders/PAL/portrait_nabil_al_sayyed.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "PAL_leader_liberal_conservatism"
+	picture = "gfx/leaders/PAL/portrait_karim_al_mansouri.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "PAL_leader_conservatism"
+	picture = "gfx/leaders/PAL/portrait_faisal_mahdi.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "PAL_leader_authoritarianism"
+	picture = "gfx/leaders/PAL/portrait_omar_al_zahrani.png"
+	ideology = idg_military_democracy
+}
+
+create_country_leader = {
+	name = "PAL_leader_despotism"
+	picture = "gfx/leaders/PAL/portrait_idris_suleiman.png"
+	ideology = idg_leftwing_military_junta
+}
+
+create_country_leader = {
+	name = "PAL_leader_fascism"
+	picture = "gfx/leaders/PAL/portrait_jamal_al_farouq.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "PAL_leader_national_socialism"
+	picture = "gfx/leaders/PAL/portrait_mansour_qasim.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

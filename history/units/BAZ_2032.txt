@@ -1,0 +1,133 @@
+division_template = {
+	name = "Barrio Azteca Hit Squad"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Barrio Azteca Urban Militia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Barrio Azteca Heavy Convoy"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Barrio Azteca Command 'Juarez Sector'"
+		location = 853
+		division_template = "Barrio Azteca Hit Squad"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "2nd Barrio Azteca Command 'El Paso Border'"
+		location = 853
+		division_template = "Barrio Azteca Hit Squad"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "3rd Border Crossings Task Force 'Los Aztecas'"
+		location = 853
+		division_template = "Barrio Azteca Hit Squad"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "4th Rapid Hit Squad 'Sicarios de la Plaza'"
+		location = 853
+		division_template = "Barrio Azteca Hit Squad"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "1st Heavy Armored Convoy 'Monstruos de Juarez'"
+		location = 853
+		division_template = "Barrio Azteca Heavy Convoy"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2nd Heavy Escort Unit 'Plaza Defense'"
+		location = 853
+		division_template = "Barrio Azteca Heavy Convoy"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1st Urban Militia 'Chihuahua Turf'"
+		location = 853
+		division_template = "Barrio Azteca Urban Militia"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "2nd Urban Militia 'West Texas Network'"
+		location = 853
+		division_template = "Barrio Azteca Urban Militia"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "3rd Prison Cell Network 'La Eme Contingent'"
+		location = 853
+		division_template = "Barrio Azteca Urban Militia"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "4th Neighborhood Patrol 'Barrio Alto'"
+		location = 853
+		division_template = "Barrio Azteca Urban Militia"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.25
+	}
+}

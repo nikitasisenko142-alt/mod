@@ -1,0 +1,37 @@
+﻿l_russian:
+ URA_balance_of_power_category:0 "Борьба за влияние на Урале"
+
+ URA_greenists_bop:0 "Борьба за влияние на Урале"
+
+ URA_bop_galtsev:0 "Правительство Уральской Республики"
+ URA_bop_greenists:0 "«Стражи независимости Урала»"
+
+ URA_bop_galtsev_win_range:0 "Полный контроль Гальцева"
+ URA_bop_galtsev_range_3:0 "Хрупкий контроль власти"
+ URA_bop_galtsev_range_2:0 "Умеренное доминирование правительства"
+
+ URA_bop_greenists_win_range:0 "Перехват власти Зеленистами"
+ URA_bop_greenists_range_2:0 "Сильные позиции Быка"
+ URA_bop_greenists_range_1:0 "Растущее влияние «Стражей»"
+
+ URA_bop_greenists_neutral_range:0 "Силы равны..."
+ 
+ URA_bop_greenists_growth:0 "§RРост влияния Зеленистов...§!"
+
+ URA_bop_use_sskp_against_rallies:0 "Использовать силы ССКП против митингов"
+ URA_bop_use_sskp_against_rallies_desc:0 "Задействовать специальные службы и полицию для разгона протестов и контроля над улицами."
+ URA_bop_galtsev_media_speech:0 "Выступление Гальцева в СМИ"
+ URA_bop_galtsev_media_speech_desc:0 "Обращение главы государства к гражданам с призывом к единству и поддержке официального курса."
+ URA_bop_increase_police_budget:0 "Увеличить бюджет полиции"
+ URA_bop_increase_police_budget_desc:0 "Дополнительное финансирование правоохранительных органов повысит их лояльность и эффективность."
+ URA_bop_marginalize_greenists:0 "Маргинализировать Зеленистов"
+ URA_bop_marginalize_greenists_desc:0 "Запустить информационную кампанию, дискредитирующую Быка и его сторонников."
+
+ URA_bop_use_strazhi_against_rallies:0 "Использовать силы «Стражей» против митингов"
+ URA_bop_use_strazhi_against_rallies_desc:0 "Отправить боевиков «Стражей» для силового решения уличных конфликтов и давления на оппозицию."
+ URA_bop_increase_teroborona_squads:0 "Увеличить отряды Теробороны"
+ URA_bop_increase_teroborona_squads_desc:0 "Формирование и расширение добровольческих отрядов под контролем праворадикалов."
+ URA_bop_popularize_right_views:0 "Популяризировать правые взгляды"
+ URA_bop_popularize_right_views_desc:0 "Пропаганда национальной и независимой уральской идеологии среди населения."
+ URA_bop_strazhi_oligarch_contracts:0 "Контракты «Стражей» с олигархами"
+ URA_bop_strazhi_oligarch_contracts_desc:0 "Заключить соглашения с местными олигархами на предоставление «защитных услуг» в обмен на финансирование."

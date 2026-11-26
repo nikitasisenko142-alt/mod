@@ -1,0 +1,145 @@
+capital = 468
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2035.10.01"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 7
+	progressivism = 3
+	social_liberalism = 5
+	liberalism = 35
+	liberal_conservatism = 10
+	conservatism = 0
+	authoritarianism = 23
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 14
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "QUE_leader_jean_francois_tremblay"
+	picture = "gfx/leaders/QUE/portrait_jean_francois_tremblay.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "QUE_leader_marc_andre_roy"
+	picture = "gfx/leaders/QUE/portrait_marc_andre_roy.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "QUE_leader_pierre_luc_gagne"
+	picture = "gfx/leaders/QUE/portrait_pierre_luc_gagne.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "QUE_leader_mathieu_bouchard"
+	picture = "gfx/leaders/QUE/portrait_mathieu_bouchard.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "QUE_leader_anarchism"
+	picture = "gfx/leaders/QUE/portrait_antoine_marchand.png"
+	ideology = idg_anarcho_capitalism
+}
+
+create_country_leader = {
+	name = "QUE_leader_socialism"
+	picture = "gfx/leaders/QUE/portrait_bastien_navarre.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "QUE_leader_progressivism"
+	picture = "gfx/leaders/QUE/portrait_etienne_guerin.png"
+	ideology = idg_green_politics
+}
+
+create_country_leader = {
+	name = "QUE_leader_social_liberalism"
+	picture = "gfx/leaders/QUE/portrait_julien_girard.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "QUE_leader_liberal_conservatism"
+	picture = "gfx/leaders/QUE/portrait_henri_colbert.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "QUE_leader_authoritarianism"
+	picture = "gfx/leaders/QUE/portrait_remy_perrin.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "QUE_leader_despotism"
+	picture = "gfx/leaders/QUE/portrait_lucien_blanchard.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "QUE_leader_fundamentalism"
+	picture = "gfx/leaders/QUE/portrait_pierre_lambert.png"
+	ideology = idg_radical_satanism
+}
+
+create_country_leader = {
+	name = "QUE_leader_fascism"
+	picture = "gfx/leaders/QUE/portrait_olivier_fontaine.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "QUE_leader_national_socialism"
+	picture = "gfx/leaders/QUE/portrait_jacques_roussel.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

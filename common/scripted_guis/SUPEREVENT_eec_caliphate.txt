@@ -1,0 +1,20 @@
+scripted_gui = {
+    superevent_eec_caliphate_gui = {
+        window_name = "superevent_eec_caliphate_window"
+        context_type = player_context
+
+        visible = {
+            has_country_flag = eec_caliphate_triggered
+            NOT = {
+                has_country_flag = eec_caliphate_flag_NOT_visible
+            }
+            is_ai = no
+        }
+
+        effects = {
+            button_text_exit_click = {
+                set_country_flag = eec_caliphate_flag_NOT_visible
+            }
+        }
+    }
+}

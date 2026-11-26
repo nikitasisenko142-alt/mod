@@ -1,0 +1,203 @@
+division_template = {
+	name = "BLA Urban Guerrilla Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "BLA Motorized Assault Task Force"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st BLA Brigade 'Assata Shakur'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "2nd BLA Brigade 'Sundiata Acoli'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "3rd BLA Brigade 'Malcolm X'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "4th BLA Brigade 'Huey P Newton'"
+		location = 12384
+		division_template = "BLA Motorized Assault Task Force"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "5th BLA Brigade 'Robert F Williams'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "6th BLA Brigade 'Kuwasi Balagoon'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "7th BLA Brigade 'George Jackson'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "8th BLA Brigade 'Sekou Odinga'"
+		location = 12384
+		division_template = "BLA Motorized Assault Task Force"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "9th BLA Brigade 'New Afrikan Vanguard'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "10th BLA Brigade 'Harlem Defense'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "11th BLA Brigade 'Black Liberation'"
+		location = 12384
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "12th BLA Brigade 'Fred Hampton'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "13th BLA Brigade 'Mark Essex'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "14th BLA Brigade 'Zayd Malik Shakur'"
+		location = 12313
+		division_template = "BLA Motorized Assault Task Force"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "15th BLA Brigade 'Twyman Meyers'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "16th BLA Brigade 'Ashanti Alston'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "17th BLA Brigade 'Dhoruba al-Mujahid'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "18th BLA Brigade 'Mutulu Shakur'"
+		location = 12313
+		division_template = "BLA Motorized Assault Task Force"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "19th BLA Brigade 'Sojourner Truth'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "20th BLA Brigade 'Nat Turner Militia'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "21st BLA Brigade 'Marcus Garvey Corps'"
+		location = 12313
+		division_template = "BLA Urban Guerrilla Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.35
+	}
+}

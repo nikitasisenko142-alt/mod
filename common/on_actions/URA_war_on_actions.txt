@@ -1,0 +1,37 @@
+on_capitulation = {
+	effect = {
+
+		if = {
+			limit = {
+				tag = MSK
+				has_war_with = URA
+				surrender_progress > 0.99
+			}
+			white_peace = URA
+			URA = {
+				annex_country = {
+					target = MSK
+					transfer_troops = no
+				}
+				country_event = { id = ura_victory.1 }
+			}
+		}
+
+
+		if = {
+			limit = {
+				tag = URA
+				has_war_with = MSK
+				surrender_progress > 0.99
+			}
+			white_peace = MSK
+			MSK = {
+				annex_country = {
+					target = URA
+					transfer_troops = no
+				}
+				country_event = { id = msk_victory.1 }
+			}
+		}
+	}
+}

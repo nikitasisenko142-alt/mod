@@ -1,0 +1,65 @@
+division_template = {
+	name = "Al-Liwa'a al-Mudarra'a" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		medium_armor = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+		motorized = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+units = {
+
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 1"
+		location = 7166
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 8"
+		location = 13077
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 12"
+		location = 7065
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 1"
+		location = 7166
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 8"
+		location = 13077
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Al-Liwa'a al-Mudarra'a 12"
+		location = 7065
+		division_template = "Al-Liwa'a al-Mudarra'a"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+}

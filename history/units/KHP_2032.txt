@@ -1,0 +1,146 @@
+division_template = {
+	name = "Knyazheskaya Gvardiya"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Peshaya Druzhina"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Kazach'ya Motorizovannaya Sotnya"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Beregovaya i Dneprovskaya Strazha"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Knyazheskaya Gvardeyskaya Brigada 'Kherson'"
+		location = 11715
+		division_template = "Knyazheskaya Gvardiya"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "Lejb-Gvardejskij Polk Knyazya"
+		location = 11715
+		division_template = "Knyazheskaya Gvardiya"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "1-ya Khersonskaya Peshaya Druzhina"
+		location = 11715
+		division_template = "Peshaya Druzhina"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "2-ya Novokakhovskaya Druzhina"
+		location = 11715
+		division_template = "Peshaya Druzhina"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "3-ya Skadovskaya Druzhina"
+		location = 11715
+		division_template = "Peshaya Druzhina"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "4-ya Genicheskaya Druzhina"
+		location = 11715
+		division_template = "Peshaya Druzhina"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "1-ya Dneprovskaya Kazach'ya Motobrigada"
+		location = 11715
+		division_template = "Kazach'ya Motorizovannaya Sotnya"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2-ya Tavricheskaya Motokazach'ya Brigada"
+		location = 11715
+		division_template = "Kazach'ya Motorizovannaya Sotnya"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "Otryad Dneprovskoy Flotilii 'Kakhovka'"
+		location = 11715
+		division_template = "Beregovaya i Dneprovskaya Strazha"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "Ochakovsky Batal'on Beregovoy Okhrany"
+		location = 11715
+		division_template = "Beregovaya i Dneprovskaya Strazha"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+}

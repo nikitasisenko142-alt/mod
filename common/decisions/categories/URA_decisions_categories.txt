@@ -1,0 +1,77 @@
+URA_election_decisions = {
+    icon = GFX_URA_election_decisions_icon
+
+    allowed = {
+        tag = URA
+    }
+
+    visible = {
+        has_completed_focus = URA_begin_selection
+    }
+}
+
+URA_protest_category = {
+    icon = GFX_URA_protest_category_icon
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        has_country_flag = URA_protest_active
+        NOT = { has_country_flag = URA_protest_resolved }
+    }
+}
+
+URA_static_category = {
+    icon = GFX_URA_static_category_icon
+ 
+    allowed = {
+        tag = URA
+    }
+ 
+    visible = {
+        tag = URA
+        NOT = {
+            has_government = fascism
+        }
+    }
+}
+
+RSFSR_static_category = {
+    icon = GFX_RSFSR_static_category_icon
+
+    allowed = {
+        tag = MSK
+    }
+
+    visible = {
+        has_government = communism
+        has_country_flag = rsfsr_coup_complete
+    }
+}
+
+RSFSR_sponsorship_category = {
+    icon = GFX_communist_global_support_category
+
+    allowed = {
+        tag = MSK
+    }
+
+    visible = {
+        has_government = communism
+        has_country_flag = rsfsr_coup_complete
+    }
+}
+
+URA_army_reform_category = {
+    icon = GFX_URA_army_reform_category_icon
+ 
+    allowed = {
+        tag = URA
+    }
+
+    visible = {
+        has_completed_focus = URA_army_reform_start
+        NOT = { has_country_flag = URA_army_reform_complete }
+    }
+
+}

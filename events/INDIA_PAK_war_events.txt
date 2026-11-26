@@ -1,0 +1,297 @@
+add_namespace = india_pak_war
+add_namespace = india_pak_check
+add_namespace = india_pak_news
+add_namespace = india_ban_war
+
+country_event = {
+    id = india_pak_war.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        date > 2039.5.5
+        has_global_flag = india_cw_ended
+        NOT = { has_global_flag = india_pak_war_started }
+        country_exists = PAK
+        OR = {
+            tag = RAJ
+            tag = HPU
+            tag = NSC
+            tag = INF
+            tag = HNR
+        }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_pak_war_started
+
+        add_ideas = tryst_with_destiny
+        PAK = { add_ideas = tryst_with_destiny }
+
+        declare_war_on = { target = PAK type = annex_everything }
+
+        if = {
+            limit = { tag = HPU }
+            every_country = {
+                country_event = { id = india_pak_news.2 }
+            }
+        }
+        else = {
+            every_country = {
+                country_event = { id = india_pak_news.1 }
+            }
+        }
+
+        country_event = { id = india_pak_check.1 days = 1 }
+    }
+
+    option = { name = india_pak_war.1.a }
+}
+
+country_event = {
+    id = india_pak_check.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = {
+                tag = HPU
+                has_global_flag = india_pak_war_started
+                NOT = { country_exists = PAK }
+            }
+
+            set_global_flag = india_pak_war_ended
+            set_global_flag = india_won_pak_war
+            india_pak_war_remove_spirit = yes
+
+            country_event = { id = india_ban_war.1 days = 60 }
+        }
+        else_if = {
+            limit = {
+                NOT = { tag = HPU }
+                has_war_with = PAK
+                any_country = {
+                    OR = {
+                        tag = ROOT
+                        is_subject_of = ROOT
+                        is_in_faction_with = ROOT
+                    }
+                    controls_province = 10173
+                }
+            }
+
+            white_peace = PAK
+
+            set_global_flag = india_pak_war_ended
+            set_global_flag = india_won_pak_war
+            india_pak_war_remove_spirit = yes
+
+            if = {
+                limit = {
+                    OR = {
+                        tag = RAJ
+                        tag = NSC
+                    }
+                }
+
+                441 = { transfer_state_to = ROOT }
+                787 = { transfer_state_to = ROOT }
+                add_state_core = 441
+                add_state_core = 787
+
+                989 = { transfer_state_to = WPZ }
+                WPZ = { add_state_core = 989 }
+                set_autonomy = { target = WPZ autonomous_state = autonomy_integrated_puppet }
+            	WPZ = {
+            		add_popularity = {
+                		ideology = despotism
+            			popularity = 1.0
+            		}
+        		set_politics = {
+            			ruling_party = despotism
+            			elections_allowed = no
+        		}
+
+            	}
+            }
+            else_if = {
+                limit = { tag = INF }
+
+                441 = { transfer_state_to = ROOT }
+                787 = { transfer_state_to = ROOT }
+                add_state_core = 441
+                add_state_core = 787
+            }
+            else_if = {
+                limit = { tag = HNR }
+
+                441 = { transfer_state_to = ROOT }
+                787 = { transfer_state_to = ROOT }
+                add_state_core = 441
+                add_state_core = 787
+
+                443 = { transfer_state_to = ROOT }
+                989 = { transfer_state_to = ROOT }
+            }
+        }
+        else_if = {
+            limit = {
+                has_war_with = PAK
+                country_exists = PAK
+                any_country = {
+                    OR = {
+                        tag = PAK
+                        is_subject_of = PAK
+                        is_in_faction_with = PAK
+                    }
+                    controls_province = 2086
+                }
+            }
+
+            white_peace = PAK
+
+            set_global_flag = india_pak_war_ended
+            set_global_flag = pak_won_pak_war
+            india_pak_war_remove_spirit = yes
+
+            433 = { transfer_state_to = MIA }
+            439 = { transfer_state_to = MIA }
+            986 = { transfer_state_to = MIA }
+            428 = { transfer_state_to = MIA }
+
+            MIA = {
+                add_state_core = 433
+                add_state_core = 439
+                add_state_core = 986
+                add_state_core = 428
+            }
+
+            PAK = {
+                set_autonomy = { target = MIA autonomous_state = autonomy_integrated_puppet }
+            }
+            MIA = {
+            	add_popularity = {
+                	ideology = despotism
+            		popularity = 1.0
+            	}
+        	set_politics = {
+            		ruling_party = despotism
+            		elections_allowed = no
+        	}
+            }
+            982 = { transfer_state_to = NSC }
+            423 = { transfer_state_to = NSC }
+            425 = { transfer_state_to = NSC }
+            424 = { transfer_state_to = NSC }
+            983 = { transfer_state_to = NSC }
+            321 = { transfer_state_to = NSC }
+            427 = { transfer_state_to = NSC }
+            429 = { transfer_state_to = NSC }
+            426 = { transfer_state_to = NSC }
+            984 = { transfer_state_to = NSC }
+            436 = { transfer_state_to = NSC }
+            437 = { transfer_state_to = NSC }
+            438 = { transfer_state_to = NSC }
+            435 = { transfer_state_to = NSC }
+            431 = { transfer_state_to = NSC }
+            985 = { transfer_state_to = NSC }
+            432 = { transfer_state_to = NSC }
+            990 = { transfer_state_to = NSC }
+            320 = { transfer_state_to = NSC }
+            991 = { transfer_state_to = NSC }
+            733 = { transfer_state_to = NSC }
+
+            NSC = {
+                add_state_core = 982
+        	annex_country = {
+            		target = RAJ 
+            		transfer_troops = yes 
+        	}
+                add_state_core = 423
+                add_state_core = 425
+                add_state_core = 424
+                add_state_core = 983
+                add_state_core = 321
+                add_state_core = 427
+                add_state_core = 429
+                add_state_core = 426
+                add_state_core = 984
+                add_state_core = 436
+                add_state_core = 437
+                add_state_core = 438
+                add_state_core = 435
+                add_state_core = 431
+                add_state_core = 985
+                add_state_core = 432
+                add_state_core = 990
+            	add_state_core = 320
+            	add_state_core = 991
+            	add_state_core = 733
+
+                set_cosmetic_tag = NSC_india
+                set_capital = { state = 429 }
+            }
+        }
+        else_if = {
+            limit = { has_war_with = PAK }
+            country_event = { id = india_pak_check.1 days = 1 }
+        }
+    }
+}
+
+country_event = {
+    id = india_ban_war.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = {
+                country_exists = BAN
+                NOT = { has_war_with = BAN }
+            }
+
+            declare_war_on = { target = BAN type = annex_everything }
+
+            every_country = {
+                country_event = { id = india_pak_news.3 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = india_pak_news.1
+    title = india_pak_news.1.t
+    desc = india_pak_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = india_pak_news.1.a
+    }
+}
+
+country_event = {
+    id = india_pak_news.2
+    title = india_pak_news.2.t
+    desc = india_pak_news.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = india_pak_news.2.a
+    }
+}
+
+country_event = {
+    id = india_pak_news.3
+    title = india_pak_news.3.t
+    desc = india_pak_news.3.d
+    is_triggered_only = yes
+
+    option = {
+        name = india_pak_news.3.a
+    }
+}

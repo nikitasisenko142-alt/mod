@@ -1,0 +1,146 @@
+capital = 110
+oob = NOR_2032
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2033.09.12"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 14
+	progressivism = 47
+	social_liberalism = 4
+	liberalism = 1
+	liberal_conservatism = 3
+	conservatism = 0
+	authoritarianism = 17
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 9
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "NOR_leader_jonas_bakke"
+	picture = "gfx/leaders/NOR/portrait_jonas_bakke.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "NOR_leader_magnus_solberg"
+	picture = "gfx/leaders/NOR/portrait_magnus_solberg.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "NOR_leader_kristoffer_hansen"
+	picture = "gfx/leaders/NOR/portrait_kristoffer_hansen.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "NOR_leader_henrik_nygaard"
+	picture = "gfx/leaders/NOR/portrait_henrik_nygaard.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "NOR_leader_anarchism"
+	picture = "gfx/leaders/NOR/portrait_erik_sundberg.png"
+	ideology = idg_anarcho_capitalism
+}
+
+create_country_leader = {
+	name = "NOR_leader_progressivism"
+	picture = "gfx/leaders/NOR/portrait_lars_halvorsen.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "NOR_leader_social_liberalism"
+	picture = "gfx/leaders/NOR/portrait_mikael_korhonen.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "NOR_leader_liberalism"
+	picture = "gfx/leaders/NOR/portrait_magnus_strand.png"
+	ideology = idg_libertarianism
+}
+
+create_country_leader = {
+	name = "NOR_leader_liberal_conservatism"
+	picture = "gfx/leaders/NOR/portrait_juha_holm.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "NOR_leader_authoritarianism"
+	picture = "gfx/leaders/NOR/portrait_gunnar_nyberg.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "NOR_leader_despotism"
+	picture = "gfx/leaders/NOR/portrait_olav_dahl.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "NOR_leader_fundamentalism"
+	picture = "gfx/leaders/NOR/portrait_torben_virtanen.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "NOR_leader_fascism"
+	picture = "gfx/leaders/NOR/portrait_henrik_johansson.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "NOR_leader_national_socialism"
+	picture = "gfx/leaders/NOR/portrait_anders_eriksen.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

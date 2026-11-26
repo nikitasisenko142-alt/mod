@@ -1,0 +1,705 @@
+focus_tree = {
+	id = RSFSR_postwar
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = MSK
+		}
+	}
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	default = no
+	focus = {
+		id = RSFSR_pw_victory_ural
+		icon = RSFSR_pw_victory_ural
+		x = 15
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_war_support = 0.15
+			add_stability = 0.10
+			add_political_power = 50
+			country_event = {
+				id = MSK_flavor.6
+				days = 1
+			}
+		}
+	}
+	focus = {
+		id = RSFSR_pw_integrate_factories
+		icon = RSFSR_pw_integrate_factories
+		prerequisite = {
+			focus = RSFSR_pw_victory_ural
+		}
+		x = 14
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = RSFSR_pw_clear_rubble
+		icon = RSFSR_pw_clear_rubble
+		prerequisite = {
+			focus = RSFSR_pw_victory_ural
+		}
+		x = 16
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 10000
+		}
+	}
+	focus = {
+		id = RSFSR_pw_put_on_trial
+		icon = RSFSR_pw_put_on_trial
+		prerequisite = {
+			focus = RSFSR_pw_integrate_factories
+		}
+		x = 14
+		y = 2
+		cost = 5
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = RSFSR_pw_pacify_region
+		icon = RSFSR_pw_pacify_region
+		prerequisite = {
+			focus = RSFSR_pw_clear_rubble
+		}
+		x = 16
+		y = 2
+		cost = 5
+		completion_reward = {
+			add_state_core = 572
+			add_state_core = 573
+			add_state_core = 653
+			add_state_core = 403
+			add_state_core = 577
+			add_state_core = 580
+			add_state_core = 579
+			add_state_core = 824
+			add_state_core = 1048
+			add_state_core = 1049
+			add_state_core = 1077
+			add_state_core = 1078
+			add_state_core = 1079
+			add_stability = 0.08
+			add_war_support = -0.05
+		}
+	}
+	focus = {
+		id = RSFSR_pw_new_horizons
+		icon = RSFSR_pw_new_horizons
+		prerequisite = {
+			focus = RSFSR_pw_put_on_trial
+		}
+		prerequisite = {
+			focus = RSFSR_pw_pacify_region
+		}
+		x = 15
+		y = 3
+		cost = 5
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = RSFSR_pw_magnitka_rebirth
+		icon = RSFSR_pw_magnitka_rebirth
+		prerequisite = {
+			focus = RSFSR_pw_new_horizons
+		}
+		x = 7
+		y = 4
+		cost = 5
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 3
+			}
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = RSFSR_pw_forge_republic
+		icon = RSFSR_pw_forge_republic
+		prerequisite = {
+			focus = RSFSR_pw_new_horizons
+		}
+		x = 9
+		y = 4
+		cost = 5
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = RSFSR_pw_transsib_restore
+		icon = RSFSR_pw_transsib_restore
+		prerequisite = {
+			focus = RSFSR_pw_magnitka_rebirth
+		}
+		x = 7
+		y = 5
+		cost = 5
+		completion_reward = {
+			573 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant = yes
+				}
+			}
+			403 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant = yes
+				}
+			}
+			580 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant = yes
+				}
+			}
+			577 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RSFSR_pw_siberian_audit
+		icon = RSFSR_pw_siberian_audit
+		prerequisite = {
+			focus = RSFSR_pw_forge_republic
+		}
+		x = 9
+		y = 5
+		cost = 5
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = RSFSR_pw_unified_gosplan
+		icon = RSFSR_pw_unified_gosplan
+		prerequisite = {
+			focus = RSFSR_pw_transsib_restore
+		}
+		prerequisite = {
+			focus = RSFSR_pw_siberian_audit
+		}
+		x = 8
+		y = 6
+		cost = 5
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = RSFSR_pw_economic_autarky
+		icon = RSFSR_pw_economic_autarky
+		prerequisite = {
+			focus = RSFSR_pw_unified_gosplan
+		}
+		x = 8
+		y = 7
+		cost = 5
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = RSFSR_pw_reclaim_chernozem
+		icon = RSFSR_pw_reclaim_chernozem
+		prerequisite = {
+			focus = RSFSR_pw_new_horizons
+		}
+		mutually_exclusive = {
+			focus = RSFSR_pw_bryansk_conference
+		}
+		x = 14
+		y = 4
+		cost = 5
+		available = {
+			country_exists = JGF
+			JGF = {
+				NOT = {
+					has_government = neutrality
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = JGF
+				}
+				declare_war_on = {
+					target = JGF
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = JGF
+				}
+				add_core_of = ROOT
+			}
+		}
+		will_lead_to_war_with = JGF
+	}
+	focus = {
+		id = RSFSR_pw_bryansk_conference
+		icon = RSFSR_pw_bryansk_conference
+		prerequisite = {
+			focus = RSFSR_pw_new_horizons
+		}
+		mutually_exclusive = {
+			focus = RSFSR_pw_reclaim_chernozem
+		}
+		x = 16
+		y = 4
+		cost = 5
+		available = {
+			country_exists = JGF
+			JGF = {
+				has_government = neutrality
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = JGF
+				}
+				annex_country = {
+					target = JGF
+					transfer_troops = no
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = JGF
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+	focus = {
+		id = RSFSR_pw_look_south
+		icon = RSFSR_pw_look_south
+		prerequisite = {
+			focus = RSFSR_pw_reclaim_chernozem
+			focus = RSFSR_pw_bryansk_conference
+		}
+		x = 15
+		y = 5
+		cost = 5
+		completion_reward = {
+			army_experience = 25
+			add_war_support = 0.10
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = RSFSR_pw_subdue_kalmyk
+		icon = RSFSR_pw_subdue_kalmyk
+		prerequisite = {
+			focus = RSFSR_pw_look_south
+		}
+		x = 12
+		y = 6
+		cost = 5
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = KAL
+				}
+				declare_war_on = {
+					target = KAL
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = KAL
+				}
+				add_core_of = ROOT
+			}
+		}
+		will_lead_to_war_with = KAL
+	}
+	focus = {
+		id = RSFSR_pw_march_on_don
+		icon = RSFSR_pw_march_on_don
+		prerequisite = {
+			focus = RSFSR_pw_look_south
+		}
+		x = 14
+		y = 6
+		cost = 5
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = DON
+					has_government = socialism
+				}
+				annex_country = {
+					target = DON
+					transfer_troops = no
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = DON
+				}
+				declare_war_on = {
+					target = DON
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = DON
+				}
+				add_core_of = ROOT
+			}
+		}
+		will_lead_to_war_with = DON
+	}
+	focus = {
+		id = RSFSR_pw_return_breadbasket
+		icon = RSFSR_pw_return_breadbasket
+		prerequisite = {
+			focus = RSFSR_pw_look_south
+		}
+		x = 16
+		y = 6
+		cost = 5
+		available = {
+			NOT = {
+				country_exists = DON
+			}
+			NOT = {
+				country_exists = KAL
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = KUB
+					has_government = communism
+				}
+				annex_country = {
+					target = KUB
+					transfer_troops = no
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = KUB
+				}
+				declare_war_on = {
+					target = KUB
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = KUB
+				}
+				add_core_of = ROOT
+			}
+		}
+		will_lead_to_war_with = KUB
+	}
+	focus = {
+		id = RSFSR_pw_end_ichkeria
+		icon = RSFSR_pw_end_ichkeria
+		prerequisite = {
+			focus = RSFSR_pw_look_south
+		}
+		x = 18
+		y = 6
+		cost = 5
+		available = {
+			NOT = {
+				country_exists = DON
+			}
+			NOT = {
+				country_exists = KAL
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = CIN
+					has_government = communism
+				}
+				annex_country = {
+					target = CIN
+					transfer_troops = no
+				}
+			}
+			else_if = {
+				limit = {
+					country_exists = CIN
+				}
+				declare_war_on = {
+					target = CIN
+					type = annex_everything
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = CIN
+				}
+				add_core_of = ROOT
+			}
+		}
+		will_lead_to_war_with = CIN
+	}
+	focus = {
+		id = RSFSR_pw_question_of_power
+		icon = RSFSR_pw_question_of_power
+		prerequisite = {
+			focus = RSFSR_pw_new_horizons
+		}
+		x = 21
+		y = 4
+		cost = 5
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = RSFSR_pw_eradicate_defeatism
+		icon = RSFSR_pw_eradicate_defeatism
+		prerequisite = {
+			focus = RSFSR_pw_new_horizons
+		}
+		x = 23
+		y = 4
+		cost = 5
+		completion_reward = {
+			country_event = { id = MSK_flavor.19 days = 7 }
+			add_stability = 0.08
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = RSFSR_pw_power_to_soviets
+		icon = RSFSR_pw_power_to_soviets
+		prerequisite = {
+			focus = RSFSR_pw_question_of_power
+		}
+		x = 21
+		y = 5
+		cost = 5
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = RSFSR_pw_end_desertion
+		icon = RSFSR_pw_end_desertion
+		prerequisite = {
+			focus = RSFSR_pw_eradicate_defeatism
+		}
+		x = 23
+		y = 5
+		cost = 5
+		completion_reward = {
+			add_manpower = 15000
+			add_war_support = 0.08
+		}
+	}
+	focus = {
+		id = RSFSR_pw_rally_around_party
+		icon = RSFSR_pw_rally_around_party
+		prerequisite = {
+			focus = RSFSR_pw_power_to_soviets
+		}
+		prerequisite = {
+			focus = RSFSR_pw_end_desertion
+		}
+		x = 21
+		y = 6
+		cost = 5
+		completion_reward = {
+			add_stability = 0.08
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = RSFSR_pw_infiltrate_universities
+		icon = RSFSR_pw_infiltrate_universities
+		prerequisite = {
+			focus = RSFSR_pw_end_desertion
+		}
+		x = 23
+		y = 6
+		cost = 5
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 30
+		}
+	}
+	focus = {
+		id = RSFSR_pw_monolithic_state
+		icon = RSFSR_pw_monolithic_state
+		prerequisite = {
+			focus = RSFSR_pw_infiltrate_universities
+		}
+		x = 21
+		y = 7
+		cost = 5
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = RSFSR_pw_from_baltic_to_pacific
+		icon = RSFSR_pw_from_baltic_to_pacific
+		prerequisite = {
+			focus = RSFSR_pw_economic_autarky
+		}
+		prerequisite = {
+			focus = RSFSR_pw_monolithic_state
+		}
+		prerequisite = {
+			focus = RSFSR_pw_subdue_kalmyk
+		}
+		prerequisite = {
+			focus = RSFSR_pw_march_on_don
+		}
+		prerequisite = {
+			focus = RSFSR_pw_return_breadbasket
+		}
+		prerequisite = {
+			focus = RSFSR_pw_end_ichkeria
+		}
+		available = {
+			NOT = {
+				country_exists = DON
+			}
+			NOT = {
+				country_exists = KUB
+			}
+			NOT = {
+				country_exists = KAL
+			}
+			NOT = {
+				country_exists = CIN
+			}
+			NOT = {
+				country_exists = JGF
+			}
+		}
+		x = 15
+		y = 8
+		cost = 5
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = SIB
+				}
+				annex_country = {
+					target = SIB
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = FER
+				}
+				annex_country = {
+					target = FER
+					transfer_troops = no
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CRI
+				}
+				annex_country = {
+					target = CRI
+					transfer_troops = no
+				}
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = SIB
+						is_core_of = FER
+						is_core_of = CRI
+					}
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+	focus = {
+		id = RSFSR_pw_russia_lives
+		icon = RSFSR_pw_russia_lives
+		prerequisite = {
+			focus = RSFSR_pw_from_baltic_to_pacific
+		}
+		x = 15
+		y = 9
+		cost = 5
+		completion_reward = {
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_political_power = 150
+			add_manpower = 50000
+			custom_effect_tooltip = allow_diplomacy_tt
+			set_country_flag = allow_diplomacy_flag
+			country_event = {
+				id = MSK_flavor.4
+				days = 1
+			}
+		}
+	}
+}

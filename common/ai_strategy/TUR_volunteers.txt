@@ -1,0 +1,18 @@
+TUR_send_volunteers_to_AZR = {
+    allowed = {
+        original_tag = TUR
+    }
+    enable = {
+        country_exists = AZR
+        NOT = { has_war_with = AZR }
+    }
+    abort = {
+        has_war_with = AZR
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = AZR
+        value = 200
+    }
+}

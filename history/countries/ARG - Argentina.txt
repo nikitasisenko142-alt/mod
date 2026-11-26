@@ -1,0 +1,190 @@
+capital = 278
+oob = ARG_2032
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2031.10.26"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 9
+	socialism = 4
+	progressivism = 4
+	social_liberalism = 4
+	liberalism = 34
+	liberal_conservatism = 11
+	conservatism = 0
+	authoritarianism = 25
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 6
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+create_equipment_variant = {
+    name = "TAM"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_country_leader = {
+	name = "ARG_leader_diego_rivero"
+	picture = "gfx/leaders/ARG/portrait_diego_rivero.png"
+	ideology = idg_libertarianism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_victoria_villarruel"
+	picture = "gfx/leaders/ARG/portrait_victoria_villarruel.dds"
+	ideology = idg_right_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_nicolas_del_cano"
+	picture = "gfx/leaders/ARG/portrait_nicolas_del_cano.dds"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_alejandro_biondini"
+	picture = "gfx/leaders/ARG/portrait_alejandro_biondini.dds"
+	ideology = idg_ultranationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_anarchism"
+	picture = "gfx/leaders/ARG/portrait_rafael_montoya.png"
+	ideology = anarchism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_socialism"
+	picture = "gfx/leaders/ARG/portrait_eduardo_quintero.png"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_progressivism"
+	picture = "gfx/leaders/ARG/portrait_alejandro_navarro.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_social_liberalism"
+	picture = "gfx/leaders/ARG/portrait_luis_aguilar.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_liberal_conservatism"
+	picture = "gfx/leaders/ARG/portrait_miguel_mendoza.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_authoritarianism"
+	picture = "gfx/leaders/ARG/portrait_santiago_valdez.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_despotism"
+	picture = "gfx/leaders/ARG/portrait_ricardo_ortega.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_fundamentalism"
+	picture = "gfx/leaders/ARG/portrait_ignacio_cordero.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_fascism"
+	picture = "gfx/leaders/ARG/portrait_andres_villanueva.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "ARG_leader_national_socialism"
+	picture = "gfx/leaders/ARG/portrait_emilio_herrera.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+2032.1.1 = {
+    create_faction = "ARG_faction"
+}
+
+set_convoys = 50

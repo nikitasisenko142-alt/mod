@@ -1,0 +1,146 @@
+capital = 306
+oob = COL_2032
+
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2034.05.28"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 17
+	progressivism = 3
+	social_liberalism = 2
+	liberalism = 0
+	liberal_conservatism = 9
+	conservatism = 28
+	authoritarianism = 22
+	despotism = 1
+	fundamentalism = 1
+	ultra_statism = 6
+	fascism = 9
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "COL_leader_juan_fernando_cristo"
+	picture = "gfx/leaders/COL/portrait_juan_fernando_cristo.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "COL_leader_francia_marquez"
+	picture = "gfx/leaders/COL/portrait_francia_marquez.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "COL_leader_federico_gutierrez"
+	picture = "gfx/leaders/COL/portrait_federico_gutierrez.dds"
+	ideology = idg_pragmatism
+}
+
+create_country_leader = {
+	name = "COL_leader_miguel_polo_polo"
+	picture = "gfx/leaders/COL/portrait_miguel_polo_polo.dds"
+	ideology = idg_fascism_sub
+}
+
+create_country_leader = {
+	name = "COL_leader_anarchism"
+	picture = "gfx/leaders/COL/portrait_emilio_valdez.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "COL_leader_socialism"
+	picture = "gfx/leaders/COL/portrait_andres_castillo.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "COL_leader_progressivism"
+	picture = "gfx/leaders/COL/portrait_alejandro_cordero.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "COL_leader_social_liberalism"
+	picture = "gfx/leaders/COL/portrait_joaquin_quintero.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "COL_leader_authoritarianism"
+	picture = "gfx/leaders/COL/portrait_miguel_navarro.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "COL_leader_liberal_conservatism"
+	picture = "gfx/leaders/COL/portrait_hector_montoya.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "COL_leader_despotism"
+	picture = "gfx/leaders/COL/portrait_santiago_herrera.png"
+	ideology = idg_leftwing_military_junta
+}
+
+create_country_leader = {
+	name = "COL_leader_fundamentalism"
+	picture = "gfx/leaders/COL/portrait_luis_ortega.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "COL_leader_ultranationalism"
+	picture = "gfx/leaders/COL/portrait_ignacio_villanueva.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "COL_leader_national_socialism"
+	picture = "gfx/leaders/COL/portrait_carlos_rojas.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

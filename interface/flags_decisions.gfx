@@ -1,0 +1,58 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_support_arg_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_arg_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_gana_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_gana_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_india_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_india_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_isr_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_isr_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_phi_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_phi_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_somaliland_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_somaliland_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_ural_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_ural_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_usa_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_usa_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_chernomorie_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_chernomorie_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_com_blr_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_com_blr_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_com_india_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_com_india_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_com_usa_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_com_usa_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_usr_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_usr_icon_decision.dds"
+    }
+    spriteType = {
+        name = "GFX_support_yukatan_icon_decision"
+        texturefile = "gfx/interface/decisions/flags/support_yukatan_icon_decision.dds"
+    }
+}

@@ -1,0 +1,98 @@
+on_actions = {
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = destroyed_2
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_sc
+					}
+					remove_ideas = destroyed_sc
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_sc1
+					}
+					remove_ideas = destroyed_sc1
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_sc2
+					}
+					remove_ideas = destroyed_sc2
+				}
+			}
+			if = {
+				limit = {
+					has_idea = destroyed_3
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_2_sc
+					}
+					remove_ideas = destroyed_2_sc
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_2_sc1
+					}
+					remove_ideas = destroyed_2_sc1
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_2_sc2
+					}
+					remove_ideas = destroyed_2_sc2
+				}
+			}
+			if = {
+				limit = {
+					has_idea = destroyed_4
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_3_sc
+					}
+					remove_ideas = destroyed_3_sc
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_3_sc1
+					}
+					remove_ideas = destroyed_3_sc1
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_3_sc2
+					}
+					remove_ideas = destroyed_3_sc2
+				}
+			}
+			if = {
+				limit = {
+					has_idea = destroyed_5
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_4_sc
+					}
+					remove_ideas = destroyed_4_sc
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_4_sc1
+					}
+					remove_ideas = destroyed_4_sc1
+				}
+				if = {
+					limit = {
+						has_idea = destroyed_4_sc2
+					}
+					remove_ideas = destroyed_4_sc2
+				}
+			}
+		}
+	}
+}

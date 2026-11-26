@@ -1,0 +1,98 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_MSK_new_90s"
+		texturefile = "gfx/interface/ideas/MSK/MSK_new_90s.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_support_people"
+		texturefile = "gfx/interface/ideas/MSK/MSK_support_people.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK1_new_90s"
+		texturefile = "gfx/interface/ideas/MSK/MSK_new_90s.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK2_new_90s"
+		texturefile = "gfx/interface/ideas/MSK/MSK_new_90s.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK3_new_90s"
+		texturefile = "gfx/interface/ideas/MSK/MSK_new_90s.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_chaotic_army"
+		texturefile = "gfx/interface/ideas/MSK/MSK_chaotic_army.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK1_chaotic_army"
+		texturefile = "gfx/interface/ideas/MSK/MSK_chaotic_army.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK2_chaotic_army"
+		texturefile = "gfx/interface/ideas/MSK/MSK_chaotic_army.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK3_chaotic_army"
+		texturefile = "gfx/interface/ideas/MSK/MSK_chaotic_army.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_incompetent_government"
+		texturefile = "gfx/interface/ideas/MSK/MSK_incompetent_government.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK1_incompetent_government"
+		texturefile = "gfx/interface/ideas/MSK/MSK_incompetent_government.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK2_incompetent_government"
+		texturefile = "gfx/interface/ideas/MSK/MSK_incompetent_government.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK3_incompetent_government"
+		texturefile = "gfx/interface/ideas/MSK/MSK_incompetent_government.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_market_economy"
+		texturefile = "gfx/interface/ideas/MSK/MSK_market_economy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK1_market_economy"
+		texturefile = "gfx/interface/ideas/MSK/MSK_market_economy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_russian_pmc"
+		texturefile = "gfx/interface/ideas/MSK/MSK_russian_pmc.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_strong_army"
+		texturefile = "gfx/interface/ideas/MSK/MSK_strong_army.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_transparent_government"
+		texturefile = "gfx/interface/ideas/MSK/MSK_transparent_government.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_MSK_old_kremlin_band"
+		texturefile = "gfx/interface/ideas/MSK/MSK_old_kremlin_band.dds"
+	}
+
+}

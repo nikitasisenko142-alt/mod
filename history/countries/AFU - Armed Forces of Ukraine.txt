@@ -1,0 +1,166 @@
+capital = 225
+oob = AFU_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 1
+	liberal_conservatism = 2
+	conservatism = 10
+	authoritarianism = 13
+	despotism = 52
+	fundamentalism = 4
+	ultra_statism = 13
+	fascism = 4
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+add_manpower = 120000
+
+create_country_leader = {
+	name = "AFU_leader_oleksiy_reznikov"
+	picture = "gfx/leaders/AFU/portrait_oleksiy_reznikov.dds"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_valerii_zaluzhnyi"
+	picture = "gfx/leaders/AFU/portrait_valerii_zaluzhnyi.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_taras_bilous"
+	picture = "gfx/leaders/AFU/portrait_taras_bilous.dds"
+	ideology = idg_national_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_kyrylo_budanov"
+	picture = "gfx/leaders/AFU/portrait_kyrylo_budanov.dds"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_anarchism"
+	picture = "gfx/leaders/AFU/portrait_oleksandr_zinchenko.png"
+	ideology = idg_anarchy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_socialism"
+	picture = "gfx/leaders/AFU/portrait_mykola_palamarchuk.png"
+	ideology = socialism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_progressivism"
+	picture = "gfx/leaders/AFU/portrait_oleh_lysenko.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_social_liberalism"
+	picture = "gfx/leaders/AFU/portrait_bohdan_honchar.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_liberalism"
+	picture = "gfx/leaders/AFU/portrait_petro_moroz.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_liberal_conservatism"
+	picture = "gfx/leaders/AFU/portrait_vasyl_tkachenko.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_authoritarianism"
+	picture = "gfx/leaders/AFU/portrait_yaroslav_melnyk.png"
+	ideology = idg_putinism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_fundamentalism"
+	picture = "gfx/leaders/AFU/portrait_maksym_kovalenko.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_fascism"
+	picture = "gfx/leaders/AFU/portrait_dmytro_savchenko.png"
+	ideology = idg_national_bolshevism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "AFU_leader_national_socialism"
+	picture = "gfx/leaders/AFU/portrait_taras_kravets.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+add_ideas = {
+    zsu
+    ukr_cw
+}
+
+set_convoys = 50

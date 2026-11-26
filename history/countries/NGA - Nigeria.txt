@@ -1,0 +1,157 @@
+capital = 902
+oob = NGA_2032
+
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2035.02.24"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 0
+	socialism = 9
+	progressivism = 5
+	social_liberalism = 2
+	liberalism = 2
+	liberal_conservatism = 6
+	conservatism = 31
+	authoritarianism = 24
+	despotism = 0
+	fundamentalism = 2
+	ultra_statism = 0
+	fascism = 16
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "NGA_leader_babajide_adebayo"
+	picture = "gfx/leaders/NGA/portrait_babajide_adebayo.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "NGA_leader_chidi_chukwu"
+	picture = "gfx/leaders/NGA/portrait_chidi_chukwu.dds"
+	ideology = idg_left_populism
+}
+
+create_country_leader = {
+	name = "NGA_leader_mustapha_bello"
+	picture = "gfx/leaders/NGA/portrait_mustapha_bello.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "NGA_leader_emeka_okafor"
+	picture = "gfx/leaders/NGA/portrait_emeka_okafor.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "NGA_leader_anarchism"
+	picture = "gfx/leaders/NGA/portrait_chinedu_dube.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "NGA_leader_authoritarianism"
+	picture = "gfx/leaders/NGA/portrait_kwame_nkosi.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "NGA_leader_progressivism"
+	picture = "gfx/leaders/NGA/portrait_emmanuel_ndlovu.png"
+	ideology = idg_progressivism_sub
+}
+
+create_country_leader = {
+	name = "NGA_leader_social_liberalism"
+	picture = "gfx/leaders/NGA/portrait_daniel_mwangi.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "NGA_leader_liberalism"
+	picture = "gfx/leaders/NGA/portrait_isaac_chukwu.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "NGA_leader_liberal_conservatism"
+	picture = "gfx/leaders/NGA/portrait_thabo_phiri.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "NGA_leader_despotism"
+	picture = "gfx/leaders/NGA/portrait_peter_osei.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "NGA_leader_fundamentalism"
+	picture = "gfx/leaders/NGA/portrait_joseph_mensah.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "NGA_leader_fascism"
+	picture = "gfx/leaders/NGA/portrait_moses_moyo.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "NGA_leader_national_socialism"
+	picture = "gfx/leaders/NGA/portrait_kofi_okafor.png"
+	ideology = idg_national_socialism
+}
+2032.1.1 = {
+    create_faction = "NGA_faction"
+    add_to_faction = DAH
+    add_to_faction = TOG
+    add_to_faction = GHA
+    add_to_faction = IVO
+    add_to_faction = LIB
+    add_to_faction = GNA
+    add_to_faction = SIE
+}
+
+set_convoys = 50

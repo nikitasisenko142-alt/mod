@@ -1,0 +1,30 @@
+state = {
+	id = 975
+	name = "STATE_975"
+	manpower = 23000
+
+	resources = {
+	}
+	
+	state_category = rural
+	
+	history = {
+		owner = EGY
+		add_core_of = EGY
+		add_core_of = SUD
+		victory_points = {
+			1977 1 
+		}
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		1977
+	}
+
+	local_supplies = 0.0 
+}

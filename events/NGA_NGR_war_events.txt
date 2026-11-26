@@ -1,0 +1,477 @@
+add_namespace = nga_ngr_war
+add_namespace = nga_ngr_news
+add_namespace = nga_ngr_victory_news
+
+country_event = {
+    id = nga_ngr_war.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = NGR
+        has_global_flag = mli_civil_war_ended
+        date > 2038.7.2
+        NOT = { has_global_flag = nga_ngr_war_started }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = nga_ngr_war_started
+
+        NGR = {
+            declare_war_on = { target = NGA type = annex_everything }
+            declare_war_on = { target = DAH type = annex_everything }
+            declare_war_on = { target = TOG type = annex_everything }
+            declare_war_on = { target = GHA type = annex_everything }
+            declare_war_on = { target = IVO type = annex_everything }
+            declare_war_on = { target = LIB type = annex_everything }
+            declare_war_on = { target = GNA type = annex_everything }
+            declare_war_on = { target = SIE type = annex_everything }
+        }
+
+        VOL = {
+            declare_war_on = { target = NGA type = annex_everything }
+            declare_war_on = { target = DAH type = annex_everything }
+            declare_war_on = { target = TOG type = annex_everything }
+            declare_war_on = { target = GHA type = annex_everything }
+            declare_war_on = { target = IVO type = annex_everything }
+            declare_war_on = { target = LIB type = annex_everything }
+            declare_war_on = { target = GNA type = annex_everything }
+            declare_war_on = { target = SIE type = annex_everything }
+        }
+
+        if = {
+            limit = { country_exists = MLI }
+
+            MLI = {
+                declare_war_on = { target = NGA type = annex_everything }
+                declare_war_on = { target = DAH type = annex_everything }
+                declare_war_on = { target = TOG type = annex_everything }
+                declare_war_on = { target = GHA type = annex_everything }
+                declare_war_on = { target = IVO type = annex_everything }
+                declare_war_on = { target = LIB type = annex_everything }
+                declare_war_on = { target = GNA type = annex_everything }
+                declare_war_on = { target = SIE type = annex_everything }
+            }
+        }
+
+        if = {
+            limit = { country_exists = AZA }
+
+            NGR = {
+                declare_war_on = { target = AZA type = annex_everything }
+            }
+            VOL = {
+                declare_war_on = { target = AZA type = annex_everything }
+            }
+            if = {
+                limit = { country_exists = MLI }
+                MLI = {
+                    declare_war_on = { target = AZA type = annex_everything }
+                }
+            }
+        }
+
+        if = {
+            limit = {
+                NOT = { country_exists = MLI }
+                country_exists = SAH
+            }
+
+            NGR = { declare_war_on = { target = SAH type = annex_everything } }
+            VOL = { declare_war_on = { target = SAH type = annex_everything } }
+            NGA = { declare_war_on = { target = SAH type = annex_everything } }
+            DAH = { declare_war_on = { target = SAH type = annex_everything } }
+            TOG = { declare_war_on = { target = SAH type = annex_everything } }
+            GHA = { declare_war_on = { target = SAH type = annex_everything } }
+            IVO = { declare_war_on = { target = SAH type = annex_everything } }
+            LIB = { declare_war_on = { target = SAH type = annex_everything } }
+            GNA = { declare_war_on = { target = SAH type = annex_everything } }
+            SIE = { declare_war_on = { target = SAH type = annex_everything } }
+        }
+
+        if = {
+            limit = {
+                NOT = { country_exists = MLI }
+                country_exists = AFK
+            }
+
+            NGR = { declare_war_on = { target = AFK type = annex_everything } }
+            VOL = { declare_war_on = { target = AFK type = annex_everything } }
+            NGA = { declare_war_on = { target = AFK type = annex_everything } }
+            DAH = { declare_war_on = { target = AFK type = annex_everything } }
+            TOG = { declare_war_on = { target = AFK type = annex_everything } }
+            GHA = { declare_war_on = { target = AFK type = annex_everything } }
+            IVO = { declare_war_on = { target = AFK type = annex_everything } }
+            LIB = { declare_war_on = { target = AFK type = annex_everything } }
+            GNA = { declare_war_on = { target = AFK type = annex_everything } }
+            SIE = { declare_war_on = { target = AFK type = annex_everything } }
+        }
+
+        every_country = {
+            country_event = { id = nga_ngr_news.1 }
+        }
+    }
+
+    option = { name = nga_ngr_war.1.a }
+}
+
+country_event = {
+    id = nga_ngr_news.1
+    title = nga_ngr_news.1.t
+    desc = nga_ngr_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = nga_ngr_news.1.a
+    }
+}
+
+country_event = {
+    id = nga_ngr_war.2
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        OR = {
+            tag = NGR
+            tag = VOL
+            tag = MLI
+        }
+        has_global_flag = nga_ngr_war_started
+        NOT = { has_global_flag = nga_ngr_war_ended }
+
+        NOT = { country_exists = NGA }
+        NOT = { country_exists = DAH }
+        NOT = { country_exists = TOG }
+        NOT = { country_exists = GHA }
+        NOT = { country_exists = IVO }
+        NOT = { country_exists = LIB }
+        NOT = { country_exists = GNA }
+        NOT = { country_exists = SIE }
+        NOT = { country_exists = AZA }
+        NOT = { country_exists = SAH }
+        NOT = { country_exists = AFK }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = nga_ngr_war_ended
+
+        if = {
+            limit = { country_exists = VOL }
+            NGR = { annex_country = { target = VOL transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = MLI }
+            NGR = { annex_country = { target = MLI transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = NGA }
+            NGR = { annex_country = { target = NGA transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = DAH }
+            NGR = { annex_country = { target = DAH transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = TOG }
+            NGR = { annex_country = { target = TOG transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = GHA }
+            NGR = { annex_country = { target = GHA transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = IVO }
+            NGR = { annex_country = { target = IVO transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = LIB }
+            NGR = { annex_country = { target = LIB transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = GNA }
+            NGR = { annex_country = { target = GNA transfer_troops = no } }
+        }
+        if = {
+            limit = { country_exists = SIE }
+            NGR = { annex_country = { target = SIE transfer_troops = no } }
+        }
+
+        NGR = {
+            set_cosmetic_tag = NGR_PANAFRICAN
+        }
+
+        every_country = {
+            country_event = { id = nga_ngr_victory_news.1 }
+        }
+    }
+
+    option = { name = nga_ngr_war.2.a }
+}
+
+country_event = {
+    id = nga_ngr_victory_news.1
+    title = nga_ngr_victory_news.1.t
+    desc = nga_ngr_victory_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = nga_ngr_victory_news.1.a
+    }
+}
+
+country_event = {
+    id = nga_ngr_war.3
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        OR = {
+            tag = NGA
+            tag = DAH
+            tag = TOG
+            tag = GHA
+            tag = IVO
+            tag = LIB
+            tag = GNA
+            tag = SIE
+        }
+        has_global_flag = nga_ngr_war_started
+        NOT = { has_global_flag = nga_ngr_war_ended }
+
+        NOT = { country_exists = NGR }
+        NOT = { country_exists = VOL }
+        NOT = { country_exists = MLI }
+        NOT = { country_exists = SAH }
+        NOT = { country_exists = AFK }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = nga_ngr_war_ended
+
+        NGR = {
+            add_state_core = 515
+            add_state_core = 781
+            transfer_state = 515
+            transfer_state = 781
+        }
+        NGA = {
+            set_autonomy = { target = NGR autonomous_state = autonomy_puppet }
+            add_to_faction = AZA
+        }
+
+        VOL = {
+            add_state_core = 778
+            transfer_state = 778
+        }
+        GHA = {
+            set_autonomy = { target = VOL autonomous_state = autonomy_puppet }
+        }
+
+        MLI = {
+            add_state_core = 556
+            add_state_core = 899
+            transfer_state = 556
+            transfer_state = 899
+        }
+        IVO = {
+            set_autonomy = { target = MLI autonomous_state = autonomy_puppet }
+        }
+
+        AZA = {
+            add_state_core = 898
+            add_state_core = 782
+            transfer_state = 898
+            transfer_state = 782
+            set_cosmetic_tag = AZA_IND
+        }
+        VOL = {
+            set_politics = { ruling_party = liberalism elections_allowed = yes }
+        add_popularity = {
+            ideology = liberalism
+            popularity = 0.45
+        }
+        }
+        NGR = {
+            set_politics = { ruling_party = progressivism elections_allowed = yes }
+        add_popularity = {
+            ideology = progressivism
+            popularity = 0.45
+        }
+        }
+        MLI = {
+            set_politics = { ruling_party = liberalism elections_allowed = yes }
+        add_popularity = {
+            ideology = liberalism
+            popularity = 0.45
+        }
+        }
+
+        every_country = {
+            country_event = { id = nga_ngr_victory_news.2 }
+        }
+    }
+
+    option = { name = nga_ngr_war.3.a }
+}
+
+country_event = {
+    id = nga_ngr_victory_news.2
+    title = nga_ngr_victory_news.2.t
+    desc = nga_ngr_victory_news.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = nga_ngr_victory_news.2.a
+    }
+}
+
+country_event = {
+    id = nga_ngr_war.4
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = SAH
+        has_global_flag = nga_ngr_war_started
+        NOT = { has_global_flag = nga_ngr_war_ended }
+
+        NOT = { country_exists = NGR }
+        NOT = { country_exists = VOL }
+        NOT = { country_exists = MLI }
+        NOT = { country_exists = AZA }
+        NOT = { country_exists = AFK }
+        NOT = { country_exists = NGA }
+        NOT = { country_exists = DAH }
+        NOT = { country_exists = TOG }
+        NOT = { country_exists = GHA }
+        NOT = { country_exists = IVO }
+        NOT = { country_exists = LIB }
+        NOT = { country_exists = GNA }
+        NOT = { country_exists = SIE }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = nga_ngr_war_ended
+
+        SAH = {
+            set_cosmetic_tag = SAH_WAF
+        }
+        every_country = {
+            country_event = { id = nga_ngr_victory_news.3 }
+        }
+    }
+
+    option = { name = nga_ngr_war.4.a }
+}
+
+country_event = {
+    id = nga_ngr_victory_news.3
+    title = nga_ngr_victory_news.3.t
+    desc = nga_ngr_victory_news.3.d
+    is_triggered_only = yes
+
+    option = {
+        name = nga_ngr_victory_news.3.a
+    }
+}
+
+country_event = {
+    id = nga_ngr_war.5
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = AFK
+        has_global_flag = nga_ngr_war_started
+        NOT = { has_global_flag = nga_ngr_war_ended }
+
+        NOT = { country_exists = NGR }
+        NOT = { country_exists = VOL }
+        NOT = { country_exists = MLI }
+        NOT = { country_exists = AZA }
+        NOT = { country_exists = SAH }
+        NOT = { country_exists = NGA }
+        NOT = { country_exists = DAH }
+        NOT = { country_exists = TOG }
+        NOT = { country_exists = GHA }
+        NOT = { country_exists = IVO }
+        NOT = { country_exists = LIB }
+        NOT = { country_exists = GNA }
+        NOT = { country_exists = SIE }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = nga_ngr_war_ended
+
+        AFK = {
+            set_autonomy = { target = VMS autonomous_state = autonomy_puppet }
+            set_autonomy = { target = VMN autonomous_state = autonomy_puppet }
+            set_autonomy = { target = VMG autonomous_state = autonomy_puppet }
+        }
+
+        VMS = {
+            add_state_core = 778
+            add_state_core = 781
+            add_state_core = 515
+            transfer_state = 778
+            transfer_state = 781
+            transfer_state = 515
+        }
+
+        VMN = {
+            add_state_core = 902
+            add_state_core = 901
+            add_state_core = 900
+            add_state_core = 558
+            transfer_state = 902
+            transfer_state = 901
+            transfer_state = 900
+            transfer_state = 558
+        }
+
+        VMG = {
+            add_state_core = 780
+            add_state_core = 700
+            add_state_core = 298
+            add_state_core = 779
+            add_state_core = 274
+            add_state_core = 777
+            add_state_core = 776
+            transfer_state = 780
+            transfer_state = 700
+            transfer_state = 298
+            transfer_state = 779
+            transfer_state = 274
+            transfer_state = 777
+            transfer_state = 776
+        }
+
+        every_country = {
+            country_event = { id = nga_ngr_victory_news.4 }
+        }
+    }
+
+    option = { name = nga_ngr_war.5.a }
+}
+
+country_event = {
+    id = nga_ngr_victory_news.4
+    title = nga_ngr_victory_news.4.t
+    desc = nga_ngr_victory_news.4.d
+    is_triggered_only = yes
+
+    option = {
+        name = nga_ngr_victory_news.4.a
+    }
+}

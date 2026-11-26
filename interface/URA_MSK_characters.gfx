@@ -1,0 +1,123 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_portrait_alexandr_kovalev"
+		texturefile = "gfx/leaders/MSK/portrait_alexandr_kovalev.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_dmitry_voronov"
+		texturefile = "gfx/leaders/MSK/portrait_dmitry_voronov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_vladimir_savitsky"
+		texturefile = "gfx/leaders/MSK/portrait_vladimir_savitsky.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ilya_temit"
+		texturefile = "gfx/leaders/MSK/portrait_ilya_temit.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_mikhail_enotov"
+		texturefile = "gfx/leaders/MSK/portrait_mikhail_enotov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_fedor_bredyuk"
+		texturefile = "gfx/leaders/MSK/portrait_fedor_bredyuk.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_sergey_baranov"
+		texturefile = "gfx/leaders/MSK/portrait_sergey_baranov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_artem_rumyantsev"
+		texturefile = "gfx/leaders/MSK/portrait_artem_rumyantsev.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_nikolay_borisov"
+		texturefile = "gfx/leaders/MSK/portrait_nikolay_borisov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_konstantin_zubov"
+		texturefile = "gfx/leaders/MSK/portrait_konstantin_zubov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_aleksey_tarasov"
+		texturefile = "gfx/leaders/MSK/portrait_aleksey_tarasov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_pavel_melnikov"
+		texturefile = "gfx/leaders/MSK/portrait_pavel_melnikov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_viktor_altunin"
+		texturefile = "gfx/leaders/URA/portrait_viktor_altunin.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_boris_sukhov"
+		texturefile = "gfx/leaders/URA/portrait_boris_sukhov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_leonid_kuznetsov"
+		texturefile = "gfx/leaders/URA/portrait_leonid_kuznetsov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_andrey_braginsky"
+		texturefile = "gfx/leaders/URA/portrait_andrey_braginsky.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_vitaly_balashin"
+		texturefile = "gfx/leaders/URA/portrait_vitaly_balashin.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ruslan_yudin"
+		texturefile = "gfx/leaders/URA/portrait_ruslan_yudin.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_maxim_shestakov"
+		texturefile = "gfx/leaders/URA/portrait_maxim_shestakov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_oleg_popov"
+		texturefile = "gfx/leaders/URA/portrait_oleg_popov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_roman_chernykh"
+		texturefile = "gfx/leaders/URA/portrait_roman_chernykh.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_evgeny_rozhkov"
+		texturefile = "gfx/leaders/URA/portrait_evgeny_rozhkov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_denis_kravtsov"
+		texturefile = "gfx/leaders/URA/portrait_denis_kravtsov.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_anton_bazhov"
+		texturefile = "gfx/leaders/URA/portrait_anton_bazhov.png"
+	}
+
+}

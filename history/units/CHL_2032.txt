@@ -1,0 +1,116 @@
+division_template = {
+	name = "Brigada Acorazada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada Motorizada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada de Infanteria" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1a Brigada Acorazada 'Coraceros'"
+		location = 650
+		division_template = "Brigada Acorazada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "2a Brigada Acorazada 'Cazadores'"
+		location = 650
+		division_template = "Brigada Acorazada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "3a Brigada Acorazada 'La Concepcion'"
+		location = 650
+		division_template = "Brigada Acorazada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "4a Brigada Acorazada 'Chorrillos'"
+		location = 650
+		division_template = "Brigada Acorazada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Brigada Motorizada N° 4 'Rancagua'"
+		location = 650
+		division_template = "Brigada Motorizada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Brigada Motorizada N° 24 'Huamachuco'"
+		location = 650
+		division_template = "Brigada Motorizada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Destacamento de Montana N° 3 'Rio Los Cipreses'"
+		location = 650
+		division_template = "Brigada de Infanteria"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Destacamento de Montana N° 8 'Tucapel'"
+		location = 650
+		division_template = "Brigada de Infanteria"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+}

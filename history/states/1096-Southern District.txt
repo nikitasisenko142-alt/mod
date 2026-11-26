@@ -1,0 +1,39 @@
+state = {
+	id = 1096
+	name = "STATE_1096"
+	manpower = 1462600
+	state_category = rural
+	history = {
+		owner = ISR
+		add_core_of = ISR
+		buildings = {
+			industrial_complex = 8
+			arms_factory = 5
+			infrastructure = 4
+			air_base = 6
+		}
+		victory_points = {
+			4088 1
+		}
+		victory_points = {
+			11970 15
+		}
+		victory_points = {
+			4206 16
+		}
+	}
+	provinces = {
+		1015
+		4088
+		4206
+		7176
+		11970
+		13523
+		13524
+		13525
+	}
+	resources = {
+		chromium = 6
+		oil = 25
+	}
+}

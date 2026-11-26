@@ -1,0 +1,24 @@
+state = {
+	id = 1092
+	name = "STATE_1092"
+	manpower = 852280
+	state_category = town
+	history = {
+		owner = JGF
+		add_core_of = JGF
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = { 11412 1 }
+	}
+	provinces = {
+		3469
+		3567
+		6477
+		6591
+		9552
+		11396
+		11412
+		11475
+	}
+}

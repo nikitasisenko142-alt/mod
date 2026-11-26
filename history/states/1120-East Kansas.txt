@@ -1,0 +1,20 @@
+state = {
+	id = 1120
+	name = "STATE_1120"
+	manpower = 1146716
+	state_category = town
+	history = {
+		owner = USA
+		add_core_of = USA
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 2
+		}
+		victory_points = { 7834 1 }
+	}
+	provinces = { 1352 4757 7834 9802 12513 }
+	resources = {
+		oil = 10
+		coal = 1
+	}
+}

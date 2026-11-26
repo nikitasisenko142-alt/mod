@@ -1,0 +1,146 @@
+capital = 315
+oob = CUB_2032
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2033.03.26"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 53
+	progressivism = 24
+	social_liberalism = 3
+	liberalism = 0
+	liberal_conservatism = 2
+	conservatism = 1
+	authoritarianism = 12
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 2
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "CUB_leader_manuel_marrero_cruz"
+	picture = "gfx/leaders/CUB/portrait_manuel_marrero.png"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "CUB_leader_miguel_diaz_canel_jr"
+	picture = "gfx/leaders/CUB/portrait_miguel_diaz_canel_jr.dds"
+	ideology = idg_pragmatism
+}
+
+create_country_leader = {
+	name = "CUB_leader_manuel_cuesta_morua"
+	picture = "gfx/leaders/CUB/portrait_manuel_cuesta.dds"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "CUB_leader_orlando_gutierrez_boronat"
+	picture = "gfx/leaders/CUB/portrait_orlando_gutierrez.dds"
+	ideology = idg_fascism_sub
+}
+
+create_country_leader = {
+	name = "CUB_leader_anarchism"
+	picture = "gfx/leaders/CUB/portrait_santiago_cordero.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "CUB_leader_progressivism"
+	picture = "gfx/leaders/CUB/portrait_eduardo_navarro.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "CUB_leader_social_liberalism"
+	picture = "gfx/leaders/CUB/portrait_luis_ortega.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "CUB_leader_authoritarianism"
+	picture = "gfx/leaders/CUB/portrait_andres_mendoza.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "CUB_leader_liberal_conservatism"
+	picture = "gfx/leaders/CUB/portrait_alejandro_herrera.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "CUB_leader_conservatism"
+	picture = "gfx/leaders/CUB/portrait_rafael_villanueva.png"
+	ideology = idg_ultraconservatism
+}
+
+create_country_leader = {
+	name = "CUB_leader_despotism"
+	picture = "gfx/leaders/CUB/portrait_miguel_quintero.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "CUB_leader_fundamentalism"
+	picture = "gfx/leaders/CUB/portrait_ricardo_rojas.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "CUB_leader_ultranationalism"
+	picture = "gfx/leaders/CUB/portrait_ignacio_rivas.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "CUB_leader_national_socialism"
+	picture = "gfx/leaders/CUB/portrait_emilio_montoya.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

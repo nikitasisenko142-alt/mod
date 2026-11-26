@@ -1,0 +1,144 @@
+add_namespace = arb_transition
+
+country_event = {
+    id = arb_transition.1
+    title = arb_transition.1.t
+    desc = arb_transition.1.d
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = ARB
+        date > 2032.11.15
+        NOT = { has_country_flag = arb_transition_fired }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = arb_transition_fired
+    }
+
+    option = {
+        name = arb_transition.1.a
+        ai_chance = { factor = 40 }
+
+        set_country_flag = arb_transition_outcome_1
+    }
+
+    option = {
+        name = arb_transition.1.b
+        ai_chance = { factor = 40 }
+
+        set_country_flag = arb_transition_outcome_2
+
+        AOG = {
+            set_politics = {
+                ruling_party = fundamentalism
+                elections_allowed = no
+            }
+            add_popularity = {
+                ideology = fundamentalism
+                popularity = 1.0
+            }
+            set_cosmetic_tag = AOG_ARMY
+        }
+
+        ARB = {
+            set_politics = {
+                ruling_party = conservatism
+                elections_allowed = no
+            }
+            add_popularity = {
+                ideology = conservatism
+                popularity = 1.0
+            }
+            set_cosmetic_tag = ARB_REDOUBT
+        }
+
+        SCM = {
+            set_politics = {
+                ruling_party = fascism
+                elections_allowed = no
+            }
+            add_popularity = {
+                ideology = fascism
+                popularity = 1.0
+            }
+            set_cosmetic_tag = SCM_MOVEMENT
+        }
+
+        every_country = {
+            limit = { NOT = { tag = ARB } }
+            country_event = { id = arb_transition.2 }
+        }
+    }
+
+    option = {
+        name = arb_transition.1.c
+        ai_chance = { factor = 20 }
+
+        set_country_flag = arb_transition_outcome_3
+
+        ARB = {
+            set_politics = {
+                ruling_party = despotism
+                elections_allowed = no
+            }
+            add_popularity = {
+                ideology = despotism
+                popularity = 50.0
+            }
+            set_cosmetic_tag = ARB_NWD
+
+            create_country_leader = {
+                name = "ARB_leader_united_states_army_corps_of_engineers"
+                picture = "gfx/leaders/ARB/portrait_usace.png"
+                ideology = idg_military_junta
+                traits = {}
+            }
+        }
+
+        ARB = {
+            annex_country = { target = SCM transfer_troops = no }
+        }
+        ARB = {
+            annex_country = { target = AOG transfer_troops = yes }
+        }
+        ARB = {
+            add_state_core = 388
+            add_state_core = 387
+        }
+
+        every_country = {
+            limit = { NOT = { tag = ARB } }
+            country_event = { id = arb_transition.3 }
+        }
+    }
+}
+
+country_event = {
+    id = arb_transition.2
+    title = arb_transition.2.t
+    desc = arb_transition.2.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = arb_transition.2.a
+    }
+}
+
+country_event = {
+    id = arb_transition.3
+    title = arb_transition.3.t
+    desc = arb_transition.3.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = arb_transition.3.a
+    }
+}

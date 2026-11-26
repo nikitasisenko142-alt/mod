@@ -1,0 +1,63 @@
+﻿l_english:
+
+ URA_war_red_threat:0 "The Red Threat"
+ URA_war_red_threat_desc:0 "Moscow is no longer what it used to be. The communists rule there now, which means our former sympathies for a liberal Moscow can be forgotten. The red nationalists will not stop until they swallow all of former Russia. If we do not strike first, they will. We must mass our forces at the border, conduct reconnaissance, and prepare staging grounds. Without this, any offensive will choke on its very first day."
+
+ URA_war_to_moscow:0 "To Moscow!"
+ URA_war_to_moscow_desc:0 "Enough waiting—it is time to act. We must declare a mobilization and begin a rapid advance into the border regions. The first strike must be stunning, so that the Reds do not even have time to grasp what is happening."
+
+ URA_war_mobilize_industry:0 "Mobilize Industry"
+ URA_war_mobilize_industry_desc:0 "The Uralvagon and Uralmash plants, along with other enterprises, have recently been restored, which means they must be utilized for military purposes. We will spin up the workshops, hire personnel, and launch night shifts. Every factory, every machine tool must stamp out shells, hulls, and engines. Industry is the second front, and we have no right to lose on it."
+
+ URA_war_reclaim_ural:0 "Reclaim the Greater Urals"
+ URA_war_reclaim_ural_desc:0 "Perm, Bashkortostan, the Orenburg region, and Udmurtia—all of these are ancestral Ural lands. Moscow has occupied them for decades, and their return is our paramount objective. The Greater Urals must be whole, and we will take back what belongs to us by right of history."
+
+ URA_war_no_mercy:0 "No Mercy for the Reds"
+ URA_war_no_mercy_desc:0 "The communists are the direct enemies of the Urals. They destroyed the country, ruined the economy, and now they are coming after us. There can be no pity and no mercy for them. We will untie the army's hands—let them do whatever they deem necessary."
+
+ URA_war_economy:0 "War Economy"
+ URA_war_economy_desc:0 "Civilian factories are transitioning to a war footing. Drones that once flew over fields will now carry ammunition. We must confiscate the remaining civilian firearms from the population—they are needed more at the front. Transport, fuel, and construction materials will be requisitioned. Everything that can work toward victory must work."
+
+ URA_war_requisition:0 "Requisition Enterprises"
+ URA_war_requisition_desc:0 "The captured lands are full of factories and specialists. Why leave them to the Reds for a counterattack? It is better to relocate the equipment and people to the agrarian Kurgan Oblast—it has always been quite poor there, so let Kurgan become our new industrial center. Are the locals dissatisfied? Who is ever happy during a war?"
+
+ URA_war_break_will:0 "Break Their Will"
+ URA_war_break_will_desc:0 "A lightning-fast advance, constant drone strikes, leaflets urging surrender, and radio broadcasts about the atrocities of Red commanders—this is our weapon. They must be shown that resistance is futile. Their depots, their headquarters, and their homes will be destroyed. Let every Red soldier know: tomorrow may never come for him."
+
+ URA_war_air_support:0 "Air Support"
+ URA_war_air_support_desc:0 "We lack a proper military air force, but we have civilian drones and helicopters. Reassembling them for military tasks will not be difficult: drones will handle reconnaissance and munitions drops, while helicopters will manage communications and casualty evacuation. We will link the factories, command, and the front into a single network. The sky over the Urals will be ours."
+
+ URA_war_moscow_must_fall:0 "Moscow Must Fall"
+ URA_war_moscow_must_fall_desc:0 "Moscow is the heart of the hydra and the source of an eternal threat to the Urals. As long as the Kremlin walls stand and Red commissars issue orders, we will never be safe. The hour has come to put a final end to this centuries-old confrontation. Our troops must march onto Red Square and crush the communist regime once and for all. There is no turning back—Moscow must fall!"
+
+ URA_protest_what_now:0 "What Now?"
+ URA_protest_what_now_desc:0 "The elections are won. Formally. But the people are not happy. Whispers echo through the factories, arguments break out in lines, and small crowds of the disgruntled gather on the streets more and more often. And yet, the war still rages on! Why are those who are supposed to support us suddenly turning angry?"
+
+ URA_protest_prepare_specnaz:0 "Prepare Special Forces"
+ URA_protest_prepare_specnaz_desc:0 "The regular police cannot cope with unrest on this scale. We must accelerate the training of SSKP special units—they will have to work harshly and without idle talk. Simultaneously, it is necessary to identify communist cells, which are bound to be embedded in every corner, stirring up the populace. We must catch, interrogate, and isolate them before they organize into a serious force."
+
+ URA_protest_patrol_cities:0 "Patrol the Cities"
+ URA_protest_patrol_cities_desc:0 "We need to tighten checks on citizens in the streets of major cities, introduce a curfew, and redeploy police units from peaceful regions to problematic ones. Every patrol must clearly understand: any suspicious citizen is a potential rebel."
+
+ URA_protest_counter_rallies:0 "Counter the Rallies"
+ URA_protest_counter_rallies_desc:0 "Are the special forces ready? Good. Now we must give them a free hand in using violence against the protesters. From now on, all rallies are outlawed. Disperse the crowds with rubber bullets and batons, and if that fails, use live ammunition. Concurrently, the SGBU will conduct intensified background checks among civil servants. Any spark must be snuffed out immediately before a wildfire erupts."
+
+ URA_protest_rearm:0 "De-archive Weaponry"
+ URA_protest_rearm_desc:0 "We possess old Soviet and Russian arsenals. It is time to open up the warehouses and distribute weapons to the police, the Greenists, and local garrisons. The frontline army needs modern gear, but archival junk will suffice for maintaining internal order. The crucial part is that the weapons end up in the hands of our supporters, not the rebels."
+
+ URA_protest_mobilize_army:0 "Mobilize the Army"
+ URA_protest_mobilize_army_desc:0 "The protests are spreading, and law enforcement forces alone are no longer enough. We must bring in regular army units to guard key infrastructure and suppress internal unrest. True, soldiers are trained to fight on the front lines, but right now, the front line runs directly through the streets of our cities."
+
+ URA_protest_unleash_greens:0 "Unleash the Greenists"
+ URA_protest_unleash_greens_desc:0 "The 'Guardians of Ural Independence' are young, angry, and absolutely devoted to us. We must issue them firearms and completely give them a free hand. Let them act where the official law enforcement structures are powerless or simply afraid to get their hands dirty. More violence means fewer foolish questions."
+
+ URA_protest_redeploy:0 "Redeploy Forces"
+ URA_protest_redeploy_desc:0 "We must urgently redeploy additional military and police units to the cities gripped by protests. However, there are plenty of problems near the front line as well. In the frontline zone, fortifications must be hastily erected: if the internal rebels manage to link up with Moscow's advancing troops, the Urals will be finished."
+
+ URA_take_barricades:0 "To the Barricades!"
+ URA_take_barricades_desc:0 "It has begun. The rebels have seized small towns and raised red flags over them. Simultaneously, Moscow has reached our borders and is fully attacking the national territory of the Urals. Now we are fighting two wars at once—external and civil. We must dig in on the barricades, hold at least the major industrial centers, and try to endure. If we retreat, everything collapses. If we stand firm, perhaps we can still pull through."
+ 
+ URA_take_barricades_tooltip: "§RWe will suppress all discontent with force...§!"
+ URA_protest_active: "§R The protests are escalating!§!"
+ URA_protest_resolved: "§G We have resolved the protests by force.§!"
+ 

@@ -1,0 +1,149 @@
+capital = 46
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2034.11.26"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 11
+	progressivism = 41
+	social_liberalism = 3
+	liberalism = 1
+	liberal_conservatism = 0
+	conservatism = 3
+	authoritarianism = 17
+	despotism = 4
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 16
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "ROM_leader_andrei_popescu"
+	picture = "gfx/leaders/ROM/portrait_andrei_popescu.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "ROM_leader_bogdan_dumitrescu"
+	picture = "gfx/leaders/ROM/portrait_bogdan_dumitrescu.dds"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "ROM_leader_claudiu_radu"
+	picture = "gfx/leaders/ROM/portrait_claudiu_radu.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "ROM_leader_marius_ionescu"
+	picture = "gfx/leaders/ROM/portrait_marius_ionescu.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "ROM_leader_anarchism"
+	picture = "gfx/leaders/ROM/portrait_mihai_constantinescu.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "ROM_leader_progressivism"
+	picture = "gfx/leaders/ROM/portrait_bogdan_ciobanu.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "ROM_leader_social_liberalism"
+	picture = "gfx/leaders/ROM/portrait_dorin_munteanu.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "ROM_leader_liberalism"
+	picture = "gfx/leaders/ROM/portrait_vasile_dragan.png"
+	ideology = idg_market_liberalism
+}
+
+create_country_leader = {
+	name = "ROM_leader_liberal_conservatism"
+	picture = "gfx/leaders/ROM/portrait_sorin_lupu.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "ROM_leader_conservatism"
+	picture = "gfx/leaders/ROM/portrait_florin_cojocaru.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "ROM_leader_despotism"
+	picture = "gfx/leaders/ROM/portrait_ion_balan.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "ROM_leader_fundamentalism"
+	picture = "gfx/leaders/ROM/portrait_cristian_marin.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "ROM_leader_fascism"
+	picture = "gfx/leaders/ROM/portrait_nicolae_stanescu.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "ROM_leader_national_socialism"
+	picture = "gfx/leaders/ROM/portrait_radu_moldovan.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 200
+
+add_ideas = {
+    prion
+}

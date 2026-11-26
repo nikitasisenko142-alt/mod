@@ -1,0 +1,145 @@
+capital = 701
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2032.12.04"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 7
+	progressivism = 3
+	social_liberalism = 5
+	liberalism = 37
+	liberal_conservatism = 9
+	conservatism = 0
+	authoritarianism = 23
+	despotism = 0
+	fundamentalism = 2
+	ultra_statism = 5
+	fascism = 7
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "GAM_leader_lamin_barrow"
+	picture = "gfx/leaders/GAM/portrait_lamin_barrow.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "GAM_leader_ousman_jammeh"
+	picture = "gfx/leaders/GAM/portrait_ousman_jammeh.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "GAM_leader_dawda_touray"
+	picture = "gfx/leaders/GAM/portrait_dawda_touray.dds"
+	ideology = idg_fascism_sub
+}
+
+create_country_leader = {
+	name = "GAM_leader_bakary_jatta"
+	picture = "gfx/leaders/GAM/portrait_bakary_jatta.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "GAM_leader_anarchism"
+	picture = "gfx/leaders/GAM/portrait_tendai_chukwu.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "GAM_leader_socialism"
+	picture = "gfx/leaders/GAM/portrait_peter_moyo.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "GAM_leader_progressivism"
+	picture = "gfx/leaders/GAM/portrait_kofi_banda.png"
+	ideology = idg_progressivism_sub
+}
+
+create_country_leader = {
+	name = "GAM_leader_social_liberalism"
+	picture = "gfx/leaders/GAM/portrait_thabo_phiri.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "GAM_leader_liberal_conservatism"
+	picture = "gfx/leaders/GAM/portrait_chinedu_okafor.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "GAM_leader_authoritarianism"
+	picture = "gfx/leaders/GAM/portrait_isaac_mwangi.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "GAM_leader_despotism"
+	picture = "gfx/leaders/GAM/portrait_daniel_ndlovu.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "GAM_leader_fundamentalism"
+	picture = "gfx/leaders/GAM/portrait_joshua_kamau.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "GAM_leader_ultranationalism"
+	picture = "gfx/leaders/GAM/portrait_samuel_adeyemi.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "GAM_leader_national_socialism"
+	picture = "gfx/leaders/GAM/portrait_joseph_nkosi.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

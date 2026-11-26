@@ -1,0 +1,12 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_bop_galtsev"
+		texturefile = "gfx/interface/bop/URA_BOP_galtsev.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bop_greenists"
+		texturefile = "gfx/interface/bop/URA_BOP_greenists.dds"
+	}
+}

@@ -1,0 +1,134 @@
+division_template = {
+	name = "Agnihotra Vahini"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Kalki Shuddhi Sena"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		recon = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Pralaya Dasta"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Kali Yajna Brigade"
+		location = 4106
+		division_template = "Kalki Shuddhi Sena"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2nd Agnihotra Brigade"
+		location = 4106
+		division_template = "Agnihotra Vahini"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3rd Tandava Brigade"
+		location = 4106
+		division_template = "Kalki Shuddhi Sena"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "4th Rudra Shuddhi Brigade"
+		location = 4106
+		division_template = "Pralaya Dasta"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "5th Kalki Avatar Brigade"
+		location = 4106
+		division_template = "Kalki Shuddhi Sena"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "6th Satya Yuga Brigade"
+		location = 4106
+		division_template = "Agnihotra Vahini"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "7th Maha Pralaya Brigade"
+		location = 4106
+		division_template = "Pralaya Dasta"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "8th Atmaghatak Brigade"
+		location = 4106
+		division_template = "Agnihotra Vahini"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "9th Vinaash Brigade"
+		location = 4106
+		division_template = "Kalki Shuddhi Sena"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "10th Shiva Tandava Brigade"
+		location = 4106
+		division_template = "Agnihotra Vahini"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.45
+	}
+}

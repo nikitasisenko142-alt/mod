@@ -1,0 +1,3 @@
+URA_bop_greenists_growth = {
+	power_balance_weekly = -0.02
+}

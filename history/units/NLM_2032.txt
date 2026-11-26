@@ -1,0 +1,135 @@
+division_template = {
+	name = "Type I"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Type II"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Type III"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Cult of Silence"
+		location = 4799
+		division_template = "Type I"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "Abyss Marauders"
+		location = 4799
+		division_template = "Type I"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Black Ash Task Force"
+		location = 4799
+		division_template = "Type I"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "Null Generation"
+		location = 4799
+		division_template = "Type I"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "Iron Oblivion"
+		location = 4799
+		division_template = "Type III"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Scorched Reality"
+		location = 4799
+		division_template = "Type III"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Absolute Decay"
+		location = 4799
+		division_template = "Type II"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "Terminal Entropy"
+		location = 4799
+		division_template = "Type II"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Void Covenant"
+		location = 4799
+		division_template = "Type II"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "End of Flesh"
+		location = 4799
+		division_template = "Type II"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.30
+	}
+}

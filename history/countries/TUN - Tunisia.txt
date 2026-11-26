@@ -1,0 +1,146 @@
+capital = 458
+oob = TUN_2032
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2034.10.06"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 10
+	progressivism = 4
+	social_liberalism = 4
+	liberalism = 29
+	liberal_conservatism = 5
+	conservatism = 7
+	authoritarianism = 23
+	despotism = 2
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 14
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "TUN_leader_kais_saied"
+	picture = "gfx/leaders/TUN/portrait_kais_saied.png"
+	ideology = idg_islamic_democracy
+}
+
+create_country_leader = {
+	name = "TUN_leader_nabil_karoui"
+	picture = "gfx/leaders/TUN/portrait_nabil_karoui.dds"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "TUN_leader_rached_ghannouchi"
+	picture = "gfx/leaders/TUN/portrait_rached_ghannouchi.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "TUN_leader_hamma_hammami"
+	picture = "gfx/leaders/TUN/portrait_hamma_hammami.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "TUN_leader_anarchism"
+	picture = "gfx/leaders/TUN/portrait_yusuf_qasim.png"
+	ideology = idg_anarchy
+}
+
+create_country_leader = {
+	name = "TUN_leader_socialism"
+	picture = "gfx/leaders/TUN/portrait_karim_al_farouq.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "TUN_leader_progressivism"
+	picture = "gfx/leaders/TUN/portrait_idris_haddad.png"
+	ideology = populism
+}
+
+create_country_leader = {
+	name = "TUN_leader_social_liberalism"
+	picture = "gfx/leaders/TUN/portrait_samir_al_sayyed.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "TUN_leader_liberal_conservatism"
+	picture = "gfx/leaders/TUN/portrait_tariq_darwish.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "TUN_leader_conservatism"
+	picture = "gfx/leaders/TUN/portrait_omar_nasser.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "TUN_leader_despotism"
+	picture = "gfx/leaders/TUN/portrait_faisal_al_najjar.png"
+	ideology = idg_leftwing_military_junta
+}
+
+create_country_leader = {
+	name = "TUN_leader_authoritarianism"
+	picture = "gfx/leaders/TUN/portrait_nabil_al_hashimi.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "TUN_leader_fascism"
+	picture = "gfx/leaders/TUN/portrait_ahmad_suleiman.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "TUN_leader_national_socialism"
+	picture = "gfx/leaders/TUN/portrait_khalid_al_mansouri.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

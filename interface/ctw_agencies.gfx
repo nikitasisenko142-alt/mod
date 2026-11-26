@@ -1,0 +1,17 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_intelligence_agency_logo_sgbu"
+        texturefile = "gfx/interface/operatives/agencies/intelligence_agency_logo_sgbu.dds"
+	noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_intelligence_agency_logo_dgse"
+        texturefile = "gfx/interface/operatives/agencies/intelligence_agency_logo_dgse.dds"
+	noOfFrames = 2
+    }
+    spriteType = {
+        name = "GFX_intelligence_agency_logo_svr"
+        texturefile = "gfx/interface/operatives/agencies/intelligence_agency_logo_svr.dds"
+	noOfFrames = 2
+    }
+}

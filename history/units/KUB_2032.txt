@@ -1,0 +1,95 @@
+division_template = {
+	name = "Plastunskaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 } 
+		artillery = { x = 0 y = 1 } 
+	}
+}
+
+division_template = {
+	name = "Gvardeyskaya Plastunskaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 } 
+	}
+}
+
+# ЮНИТЫ КУБАНИ (8 пластунских бригад)
+units = {
+	# РЕСПУБЛИКАНСКАЯ ГВАРДИЯ (1 бригада)
+	division = {
+		name = "1-ya Krasnodarskaya Gvardeyskaya Plastunskaya Brigada" 
+		location = 3734
+		division_template = "Gvardeyskaya Plastunskaya Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.35
+	}
+
+	# ЛИНЕЙНАЯ ПЕХОТА (7 бригад)
+	division = {
+		name = "2-ya Novorossiyskaya Plastunskaya Brigada"
+		location = 3734
+		division_template = "Plastunskaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3-ya Sochinskaya Plastunskaya Brigada" 
+		location = 3734
+		division_template = "Plastunskaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "4-ya Armavirskaya Plastunskaya Brigada"
+		location = 3734
+		division_template = "Plastunskaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "5-ya Yeyskaya Plastunskaya Brigada" 
+		location = 3734
+		division_template = "Plastunskaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "6-ya Kropotkinskaya Plastunskaya Brigada"
+		location = 3734
+		division_template = "Plastunskaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.15
+	}
+	division = {
+		name = "7-ya Tikhoretskaya Plastunskaya Brigada"
+		location = 3734
+		division_template = "Plastunskaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.15
+	}
+	division = {
+		name = "8-ya Slavyanskaya Plastunskaya Brigada"
+		location = 3734
+		division_template = "Plastunskaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.1
+	}
+}

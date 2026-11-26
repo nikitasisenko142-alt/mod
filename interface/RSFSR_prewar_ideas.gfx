@@ -1,0 +1,17 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_idea_RSFSR_planned_economy"
+		texturefile = "gfx/interface/ideas/RSFSR_prewar/RSFSR_planned_economy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_idea_RSFSR_soviet_army"
+		texturefile = "gfx/interface/ideas/RSFSR_prewar/RSFSR_soviet_army.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_idea_RSFSR_international_brigades"
+		texturefile = "gfx/interface/ideas/RSFSR_prewar/RSFSR_international_brigades.dds"
+	}
+}

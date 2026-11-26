@@ -1,0 +1,147 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_eublr"
+		texturefile = "gfx/interface/ideas/general/eublr.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_china_arm"
+		texturefile = "gfx/interface/ideas/general/china_arm.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_cahal"
+		texturefile = "gfx/interface/ideas/general/cahal.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_ksir"
+		texturefile = "gfx/interface/ideas/general/ksir.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_nationalism_ukr"
+		texturefile = "gfx/interface/ideas/general/nationalism_ukr.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_novorossia"
+		texturefile = "gfx/interface/ideas/general/novorossia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_prion"
+		texturefile = "gfx/interface/ideas/general/prion.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_raj_cw"
+		texturefile = "gfx/interface/ideas/general/raj_cw.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_terror"
+		texturefile = "gfx/interface/ideas/general/terror.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ukr_anarch"
+		texturefile = "gfx/interface/ideas/general/ukr_anarch.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_ukr_cw"
+		texturefile = "gfx/interface/ideas/general/ukr_cw.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_ukr_ssr"
+		texturefile = "gfx/interface/ideas/general/ukr_ssr.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_usa_cw"
+		texturefile = "gfx/interface/ideas/general/usa_cw.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_zsu"
+		texturefile = "gfx/interface/ideas/general/zsu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_saddamsghosts"
+		texturefile = "gfx/interface/ideas/general/saddamsghosts.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_resistance_khalifat"
+		texturefile = "gfx/interface/ideas/general/resistance_khalifat.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_blr_cw"
+		texturefile = "gfx/interface/ideas/general/blr_cw.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_mexico_drug_war"
+		texturefile = "gfx/interface/ideas/general/mexico_drug_war.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_intifada"
+		texturefile = "gfx/interface/ideas/general/intifada.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_california_dreamin"
+		texturefile = "gfx/interface/ideas/general/california_dreamin.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_warfare_inc"
+		texturefile = "gfx/interface/ideas/general/warfare_inc.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_confederate_spirit"
+		texturefile = "gfx/interface/ideas/general/confederate_spirit.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_black_vanguard"
+		texturefile = "gfx/interface/ideas/general/black_vanguard.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_remember_the_alamo"
+		texturefile = "gfx/interface/ideas/general/remember_the_alamo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_hostis_humani_generis"
+		texturefile = "gfx/interface/ideas/general/hostis_humani_generis.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_corporate_sovereignty"
+		texturefile = "gfx/interface/ideas/general/corporate_sovereignty.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_fifth_arab_israeli_war"
+		texturefile = "gfx/interface/ideas/general/fifth_arab_israeli_war.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_serve_the_people"
+		texturefile = "gfx/interface/ideas/general/serve_the_people.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_tryst_with_destiny"
+		texturefile = "gfx/interface/ideas/general/tryst_with_destiny.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_noble_wrath"
+		texturefile = "gfx/interface/ideas/general/noble_wrath.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_patria_o_muerte"
+		texturefile = "gfx/interface/ideas/general/patria_o_muerte.dds"
+	}
+}

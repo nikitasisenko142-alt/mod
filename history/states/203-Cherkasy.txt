@@ -1,0 +1,33 @@
+
+state={
+	id=203
+	name="STATE_203"
+	manpower = 2765968
+	
+	state_category = large_town
+
+	history={
+		victory_points = {
+			488 15
+		}
+		victory_points = {
+			6451 3
+		}
+		victory_points = {
+			11409 1
+		}
+		owner = VNT
+		buildings = {
+			infrastructure = 3 #was: 5
+			arms_factory = 1
+			industrial_complex = 4
+		}
+		add_core_of = VNT
+	}
+
+	provinces={
+		434 458 488 3452 3468 6451 6478 9451 9491 11409 11424 11438 11454 11530 
+	}
+
+	local_supplies=0.0 
+}

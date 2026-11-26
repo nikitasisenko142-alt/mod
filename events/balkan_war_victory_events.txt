@@ -1,0 +1,274 @@
+add_namespace = bal_victory_check
+add_namespace = bal_victory
+
+country_event = {
+    id = bal_victory_check.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        if = {
+            limit = {
+                tag = YUG
+                has_war_with = HUN
+                OR = {
+                    controls_province = 9660
+                    controls_province = 6720
+                    MNT = { controls_province = 9660 }
+                    MNT = { controls_province = 6720 }
+                    MAC = { controls_province = 9660 }
+                    MAC = { controls_province = 6720 }
+                }
+            }
+
+            HUN = { white_peace = YUG }
+            HUN = { white_peace = MNT }
+            HUN = { white_peace = MAC }
+            CRO = { white_peace = YUG }
+            CRO = { white_peace = MNT }
+            CRO = { white_peace = MAC }
+            ALB = { white_peace = YUG }
+            ALB = { white_peace = MNT }
+            ALB = { white_peace = MAC }
+
+            HUN = { leave_faction = HUN }
+            CRO = { leave_faction = HUN }
+            ALB = { leave_faction = HUN }
+
+            HUN = {
+                154 = { secede_state = HUN }
+                43 = { secede_state = HUN }
+                155 = { secede_state = HUN }
+                974 = { secede_state = HUN }
+                973 = { secede_state = HUN }
+            }
+            CRO = {
+                109 = { secede_state = CRO }
+                852 = { secede_state = CRO }
+                103 = { secede_state = CRO }
+                163 = { secede_state = CRO }
+            }
+            YUG = {
+                annex_country = {
+                    target = MNT
+                    transfer_troops = no
+                }
+                105 = { secede_state = YUG }
+                add_state_core = 105
+            }
+            MAC = {
+                106 = { secede_state = MAC }
+            }
+            ALB = {
+                934 = { secede_state = ALB }
+                44 = { secede_state = ALB }
+                805 = { secede_state = ALB }
+            }
+
+            YUG = {
+                set_autonomy = {
+                    target = ALB
+                    autonomous_state = autonomy_puppet
+                }
+            }
+
+            ALB = {
+                set_politics = {
+                    ruling_party = authoritarianism
+                    elections_allowed = no
+                }
+                add_popularity = {
+                    ideology = authoritarianism
+                    popularity = 0.20
+                }
+            }
+
+            YUG = { remove_ideas = prion }
+            MNT = { remove_ideas = prion }
+            MAC = { remove_ideas = prion }
+
+            every_country = {
+                country_event = { id = bal_victory.1 }
+            }
+
+            YUG = {
+                country_event = { id = bal_election.1 days = 120 }
+            }
+        }
+
+        else_if = {
+            limit = {
+                tag = YUG
+                has_war_with = HUN
+                OR = {
+                    HUN = { controls_province = 11586 }
+                    CRO = { controls_province = 11586 }
+                    ALB = { controls_province = 11586 }
+                    HUN = { controls_province = 9602 }
+                    CRO = { controls_province = 9602 }
+                    ALB = { controls_province = 9602 }
+                }
+            }
+
+            HUN = { white_peace = YUG }
+            HUN = { white_peace = MNT }
+            HUN = { white_peace = MAC }
+            CRO = { white_peace = YUG }
+            CRO = { white_peace = MNT }
+            CRO = { white_peace = MAC }
+            ALB = { white_peace = YUG }
+            ALB = { white_peace = MNT }
+            ALB = { white_peace = MAC }
+
+            YUG = { leave_faction = YUG }
+            MNT = { leave_faction = YUG }
+            MAC = { leave_faction = YUG }
+
+            CRO = {
+                109 = { secede_state = CRO }
+                852 = { secede_state = CRO }
+                103 = { secede_state = CRO }
+                163 = { secede_state = CRO }
+            }
+
+            YUG = {
+                45 = { transfer_state_to = VOJ }
+            }
+            VOJ = {
+                add_state_core = 45
+            }
+            HUN = {
+                set_autonomy = {
+                    target = VOJ
+                    autonomous_state = autonomy_puppet
+                }
+            }
+            VOJ = {
+                set_politics = {
+                    ruling_party = progressivism
+                    elections_allowed = yes
+                }
+                add_popularity = {
+                    ideology = progressivism
+                    popularity = 0.50
+                }
+            }
+
+            YUG = {
+                802 = { transfer_state_to = KOS }
+            }
+            KOS = {
+                add_state_core = 802
+            }
+            ALB = {
+                set_autonomy = {
+                    target = KOS
+                    autonomous_state = autonomy_puppet
+                }
+            }
+            KOS = {
+                set_politics = {
+                    ruling_party = progressivism
+                    elections_allowed = yes
+                }
+                add_popularity = {
+                    ideology = progressivism
+                    popularity = 0.50
+                }
+            }
+
+            YUG = {
+                set_politics = {
+                    ruling_party = despotism
+                    elections_allowed = no
+                }
+                add_popularity = {
+                    ideology = despotism
+                    popularity = 0.35
+                }
+            }
+
+            MAC = {
+                106 = { secede_state = MAC }
+            }
+            CRO = {
+                set_autonomy = {
+                    target = MAC
+                    autonomous_state = autonomy_puppet
+                }
+            }
+
+            ALB = {
+                934 = { secede_state = ALB }
+                44 = { secede_state = ALB }
+                805 = { secede_state = ALB }
+            }
+
+            MNT = {
+                105 = { secede_state = MNT }
+            }
+            CRO = {
+                set_autonomy = {
+                    target = MNT
+                    autonomous_state = autonomy_puppet
+                }
+            }
+            MNT = {
+                set_politics = {
+                    ruling_party = liberalism
+                    elections_allowed = yes
+                }
+                add_popularity = {
+                    ideology = liberalism
+                    popularity = 0.50
+                }
+            }
+
+            YUG = {
+                104 = { transfer_state_to = BOS }
+            }
+            BOS = {
+                add_state_core = 104
+            }
+
+            HUN = { remove_ideas = prion }
+            CRO = { remove_ideas = prion }
+            ALB = { remove_ideas = prion }
+
+            every_country = {
+                country_event = { id = bal_victory.2 }
+            }
+
+        }
+
+        else_if = {
+            limit = {
+                tag = YUG
+                has_war_with = HUN
+            }
+            country_event = { id = bal_victory_check.1 days = 1 }
+        }
+    }
+}
+
+country_event = {
+    id = bal_victory.1
+    title = bal_victory.1.t
+    desc = bal_victory.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = bal_victory.1.a
+    }
+}
+
+country_event = {
+    id = bal_victory.2
+    title = bal_victory.2.t
+    desc = bal_victory.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = bal_victory.2.a
+    }
+}

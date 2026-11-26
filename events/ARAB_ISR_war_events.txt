@@ -1,0 +1,254 @@
+add_namespace = arab_isr_war
+add_namespace = arab_isr_news
+add_namespace = arab_isr_nuke
+
+country_event = {
+    id = arab_isr_war.2
+    title = arab_isr_war.2.t
+    desc = arab_isr_war.2.d
+
+    trigger = {
+        date > 2035.1.26
+        tag = EGY
+        NOT = { has_global_flag = arab_isr_demil_started }
+    }
+
+    immediate = {
+        set_global_flag = arab_isr_demil_started
+
+        1055 = { set_demilitarized_zone = yes }
+        1067 = { set_demilitarized_zone = yes }
+
+        every_country = {
+            country_event = { id = arab_isr_news.4 }
+        }
+
+        country_event = {
+            id = arab_isr_war.3
+            days = 14
+        }
+    }
+
+    option = {
+        name = arab_isr_war.2.a
+    }
+}
+
+country_event = {
+    id = arab_isr_war.3
+    title = arab_isr_war.3.t
+    desc = arab_isr_war.3.d
+    is_triggered_only = yes
+
+    immediate = {
+        set_global_flag = arab_isr_pal_transferred
+
+        1055 = { transfer_state_to = PAL }
+        1067 = { transfer_state_to = PAL }
+
+        1055 = { set_demilitarized_zone = no }
+        1067 = { set_demilitarized_zone = no }
+
+        PAL = {
+            add_state_core = 1055
+            add_state_core = 1067
+            load_oob = PAL_war
+        }
+
+        every_country = {
+            country_event = { id = arab_isr_news.5 }
+        }
+
+        country_event = {
+            id = arab_isr_war.4
+            days = 14
+        }
+    }
+
+    option = {
+        name = arab_isr_war.3.a
+    }
+}
+
+country_event = {
+    id = arab_isr_war.4
+    title = arab_isr_war.4.t
+    desc = arab_isr_war.4.d
+    is_triggered_only = yes
+
+    immediate = {
+        set_global_flag = arab_isr_pal_war_started
+
+        ISR = {
+            create_wargoal = {
+                type = annex_everything
+                target = PAL
+                expire = 7
+            }
+            declare_war_on = { target = PAL type = annex_everything }
+        }
+
+	PAL = {
+	    add_ideas = intifada
+	}
+
+        country_event = {
+            id = arab_isr_war.5
+            days = 10
+        }
+
+        every_country = {
+            country_event = { id = arab_isr_news.6 }
+        }
+    }
+
+    option = {
+        name = arab_isr_war.4.a
+    }
+}
+
+country_event = {
+    id = arab_isr_war.1
+    title = arab_isr_war.1.t
+    desc = arab_isr_war.1.d
+    
+    trigger = {
+        date > 2035.4.18
+        tag = EGY
+        NOT = { has_global_flag = arab_isr_war_started }
+    }
+
+    immediate = {
+
+        EGY = {
+            create_wargoal = {
+                type = annex_everything
+                target = ISR
+                expire = 7
+            }
+        }
+        JOR = {
+            create_wargoal = {
+                type = annex_everything
+                target = ISR
+                expire = 7
+            }
+        }
+        SYR = {
+            create_wargoal = {
+                type = annex_everything
+                target = ISR
+                expire = 7
+            }
+        }
+        LEB = {
+            create_wargoal = {
+                type = annex_everything
+                target = ISR
+                expire = 7
+            }
+        }
+
+        set_global_flag = arab_isr_war_started
+        
+        declare_war_on = { target = ISR type = annex_everything }
+        JOR = { declare_war_on = { target = ISR type = annex_everything } }
+        SYR = { declare_war_on = { target = ISR type = annex_everything } }
+        LEB = { declare_war_on = { target = ISR type = annex_everything } }
+                EGY = {
+		    add_ideas = fifth_arab_israeli_war
+                }
+                SYR = {
+		    add_ideas = fifth_arab_israeli_war
+                }
+                LEB = {
+		    add_ideas = fifth_arab_israeli_war
+                }
+                JOR = {
+		    add_ideas = fifth_arab_israeli_war
+                }
+                ISR = {
+		    add_ideas = fifth_arab_israeli_war
+                }
+                PAL = {
+		    add_ideas = fifth_arab_israeli_war
+                }
+
+        every_country = {
+            country_event = { id = arab_isr_news.1 }
+        }
+    }
+
+    option = {
+        name = arab_isr_war.1.a
+    }
+}
+
+country_event = {
+    id = arab_isr_news.1
+    title = arab_isr_news.1.t
+    desc = arab_isr_news.1.d
+    is_triggered_only = yes
+    option = { name = arab_isr_news.1.a }
+}
+
+country_event = {
+    id = arab_isr_news.2
+    title = arab_isr_news.2.t
+    desc = arab_isr_news.2.d
+    is_triggered_only = yes
+    option = { name = arab_isr_news.2.a }
+}
+
+country_event = {
+    id = arab_isr_news.3
+    title = arab_isr_news.3.t
+    desc = arab_isr_news.3.d
+    is_triggered_only = yes
+
+    option = {
+        name = arab_isr_news.3.a
+        
+        hidden_effect = {
+            country_event = {
+                id = arab_isr_nuke.1 
+                days = 1
+            }
+        }
+    }
+}
+
+country_event = {
+    id = arab_isr_news.4
+    title = arab_isr_news.4.t
+    desc = arab_isr_news.4.d
+    is_triggered_only = yes
+    option = { name = arab_isr_news.4.a }
+}
+
+country_event = {
+    id = arab_isr_news.5
+    title = arab_isr_news.5.t
+    desc = arab_isr_news.5.d
+    is_triggered_only = yes
+    option = { name = arab_isr_news.5.a }
+}
+
+country_event = {
+    id = arab_isr_news.6
+    title = arab_isr_news.6.t
+    desc = arab_isr_news.6.d
+    is_triggered_only = yes
+    option = { name = arab_isr_news.6.a }
+}
+
+country_event = {
+    id = arab_isr_nuke.1
+    title = arab_isr_nuke.1.t
+    desc = arab_isr_nuke.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = arab_isr_nuke.1.a
+    }
+}

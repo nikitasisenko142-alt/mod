@@ -1,0 +1,38 @@
+add_namespace = ura_war
+
+country_event = {
+	id = ura_war.1
+	title = ura_war.1.t
+	desc = ura_war.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_war.1.a
+		add_stability = -0.10
+		add_war_support = -0.05
+		add_political_power = -50
+
+		custom_effect_tooltip = ura_war.1.a.tt
+	}
+}
+
+country_event = {
+    id = ura_war.2
+    title = ura_war.2.t
+    desc = ura_war.2.d
+
+    is_triggered_only = yes
+
+    trigger = {
+        tag = URA
+    }
+
+    option = {
+        name = ura_war.2.a
+
+        add_stability = -1.00
+        add_political_power = -2000
+        add_war_support = -1.00
+    }
+}

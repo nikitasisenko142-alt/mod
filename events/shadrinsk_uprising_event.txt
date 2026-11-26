@@ -1,0 +1,20 @@
+add_namespace = shadrinsk_uprising
+
+country_event = {
+    id = shadrinsk_uprising.1
+    hidden = yes
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    immediate = {
+        PCU = {
+            add_state_core = 1077
+            add_state_core = 1048
+            transfer_state = 1077
+            load_oob = "PCU_shadrinsk"
+            declare_war_on = { target = URA type = annex_everything }
+        }
+    }
+
+    option = { name = shadrinsk_uprising.1.a }
+}

@@ -1,0 +1,146 @@
+capital = 303
+oob = PRU_2032
+
+set_politics = {
+	ruling_party = liberal_conservatism
+	last_election = "2036.04.13"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 10
+	progressivism = 0
+	social_liberalism = 3
+	liberalism = 7
+	liberal_conservatism = 35
+	conservatism = 0
+	authoritarianism = 28
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 14
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "PRU_leader_carlos_flores"
+	picture = "gfx/leaders/PRU/portrait_carlos_flores.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "PRU_leader_alejandro_benavides"
+	picture = "gfx/leaders/PRU/portrait_alejandro_benavides.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "PRU_leader_gonzalo_humala"
+	picture = "gfx/leaders/PRU/portrait_gonzalo_humala.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "PRU_leader_manuel_quispe"
+	picture = "gfx/leaders/PRU/portrait_manuel_quispe.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "PRU_leader_anarchism"
+	picture = "gfx/leaders/PRU/portrait_miguel_montoya.png"
+	ideology = idg_anarchy
+}
+
+create_country_leader = {
+	name = "PRU_leader_socialism"
+	picture = "gfx/leaders/PRU/portrait_santiago_rojas.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "PRU_leader_progressivism"
+	picture = "gfx/leaders/PRU/portrait_ignacio_castillo.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "PRU_leader_social_liberalism"
+	picture = "gfx/leaders/PRU/portrait_joaquin_valdez.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "PRU_leader_liberalism"
+	picture = "gfx/leaders/PRU/portrait_hector_rivas.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "PRU_leader_authoritarianism"
+	picture = "gfx/leaders/PRU/portrait_rafael_salazar.png"
+	ideology = idg_traditionalism
+}
+
+create_country_leader = {
+	name = "PRU_leader_despotism"
+	picture = "gfx/leaders/PRU/portrait_fernando_mendoza.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "PRU_leader_fundamentalism"
+	picture = "gfx/leaders/PRU/portrait_andres_ortega.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "PRU_leader_fascism"
+	picture = "gfx/leaders/PRU/portrait_emilio_navarro.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "PRU_leader_national_socialism"
+	picture = "gfx/leaders/PRU/portrait_eduardo_herrera.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

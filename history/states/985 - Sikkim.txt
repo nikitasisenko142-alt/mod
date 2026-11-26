@@ -1,0 +1,31 @@
+
+state={
+	id=985
+	name="STATE_985" #
+	manpower = 560020 
+	
+	state_category = rural
+	
+	resources={
+
+	}
+
+	history={
+		owner = HNR
+		add_core_of = HNR
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			4435 1 # Gangtok
+		}
+
+	}
+
+	provinces={
+		4435
+	}
+
+	local_supplies=0.0 
+}

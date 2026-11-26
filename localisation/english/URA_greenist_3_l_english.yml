@@ -1,0 +1,78 @@
+﻿l_english:
+ URA_full_sovereignty:0 "Full Sovereignty"
+ URA_greenist_consolidation_around_urals:0 "Consolidation Around the Urals"
+ URA_greenist_general_infrastructure_development:0 "Common Infrastructure Development"
+ URA_greenist_ensure_autarky:0 "Ensure Autarky"
+ URA_greenist_raise_ural_nation:0 "Raise the Ural Nation"
+ URA_greenist_cooperate_with_subordinates:0 "Cooperate with Our Dependents"
+ URA_greenist_people_in_formation:0 "The People in Formation"
+ URA_greenist_crisis_overcome:0 "The Crisis Can Be Overcome"
+ URA_greenist_adapt_to_recession:0 "Adapt to the Recession"
+ URA_greenist_markets_in_the_east:0 "Markets in the East"
+ URA_greenist_hope_for_the_best:0 "Hope for the Best..."
+ URA_greenist_prepare_for_the_worst:0 "...Prepare for the Worst"
+ URA_greenist_withdraw_into_oneself:0 "Withdraw into Ourselves"
+ 
+ URA_full_sovereignty_desc:0 "Autarky is our goal. The less we depend on outside supplies, the stronger we are. We encourage domestic production of everything, from food to microchips. We are gradually giving up imports, even if it costs more. We will feed ourselves, clothe ourselves and arm ourselves at any price."
+ 
+ URA_greenist_ensure_autarky_desc:0 "European goods have vanished from the shelves. Medicine, machinery, spare parts—everything that used to be shipped in from the EEC is now unavailable. It is time to get used to living without it. We are developing our own: pharmaceuticals, machine tools, electronics. Let it be worse, let it be pricier, but we will not depend on anyone. We will feed and clothe ourselves."
+ 
+ URA_greenist_consolidation_around_urals_desc:0 "The puppets in the post-Russian space—Zalesye, Povolzhye, Ingria—must be tied to the Urals. We are building roads, pipelines and communication lines. We are strengthening economic and political ties. They depend on us—and let that dependence be reinforced concrete. The Urals are becoming the center of a new empire."
+ 
+ URA_greenist_general_infrastructure_development_desc:0 "The Trans-Siberian is an old artery that tied together the Russian Empire itself. Now it is in decline: the rails are worn, the bridges decrepit, the stations ruined. Without it we can neither trade, nor supply the army, nor hold the new territories. We begin repairs—slowly, without enthusiasm, but thoroughly. Roads, ports, warehouses."
+ 
+ URA_greenist_raise_ural_nation_desc:0 "We are not Russians. We are Uralians. It is time to make that official. We will develop the Ural dialect of Russian—without breaking the language, but making it unique. We encourage Ural culture: shangi pastries, Mamin-Sibiryak, Bazhov's tales and so on. Everything that sets us apart from Moscow must become the foundation of a new identity."
+ 
+ URA_greenist_cooperate_with_subordinates_desc:0 "The puppets in the post-Russian space, in Siberia and in the Far East are allies in name. In fact, they are a resource base. We sign agreements, promise investment and protection. And in return we pump out everything: oil, gas, metal, timber, specialists. They do not notice how they are being hollowed out. And if they do notice, we have garrisons. They must work for the Urals. That is their role."
+ 
+ URA_greenist_people_in_formation_desc:0 "The economy demands hands. Free ones. We raise taxes, lengthen working hours and introduce 'voluntary-compulsory' subbotniks. Whoever fails to turn out loses ration coupons, benefits, residence permits. The people must work. Not for themselves—for the country. The newspapers write of labor heroism, the radio of a bright future. In the queues people whisper, but they stay silent."
+ 
+ URA_greenist_markets_in_the_east_desc:0 "Europe is closed—but there is Asia. Vladivostok is our key to China, Japan and Korea. We are restoring the port of Vladivostok, building terminals, signing contracts. We sell timber, coal, metal—anything that can be sold. Siberia and the Far East are our markets too: they pay there, they buy there. The East is not salvation, but at least it is a reprieve."
+ 
+ URA_greenist_adapt_to_recession_desc:0 "The crisis is not temporary. It is structural. The economy used to rest on new territories and the exploitation of colonies. But resources are being depleted and the colonies are growing poorer. It will get worse. We cut spending, close unprofitable production and slash social expenditure. To survive is not to prosper."
+ 
+ URA_greenist_crisis_overcome_desc:0 "But all is not lost. We are always looking for a way out: new technologies, new markets, a new organization of labor. Perhaps nationalize some enterprises and privatize others. Perhaps abandon gigantomania and build small-scale production. We try. We make mistakes. We try again. But where will constant mistakes lead us?"
+ 
+ URA_greenist_hope_for_the_best_desc:0 "What else is left to us? Only hope. Hope that oil will rise in price, that Europe will change its mind, that the people will put up with it a little longer. We do not know how to climb out of the pit, and at the same time we hope for the best. Although deep down we understand: this is not a plan, just words. We are finally stuck. All that remains is not to admit it out loud."
+ 
+ URA_greenist_prepare_for_the_worst_desc:0 "The people are at their limit. In the queues there is anger, at the factories exhaustion, in people's eyes emptiness. Something is coming soon. We strengthen the security services, enlarge the garrisons, impose curfews in problem districts... Though nothing will help anymore."
+ 
+ URA_greenist_withdraw_into_oneself_desc:0 "Depression is growing in the country. People are tired of wars, reforms, victories and defeats. Quiet discontent is eating away at society. We cannot suppress it forever—it is inefficient. So we withdraw into ourselves. We close the borders, restrict contact with the outside world, wind down foreign propaganda. The Urals become a closed country. We will open up when everything is sorted out. It will probably be sorted out. We will probably open up."
+ 
+ 
+ URA_crisis_dm:0 "Crisis in the Urals"
+ 
+ 
+ #tooltips
+ 
+ URA_greenist_consolidation_around_urals_effect_tip:0 "\n§YGreenist Rule§! will change, giving: \nConsumer goods: §Y-5.00%§!\nDaily subject autonomy gain: §Y-0.02§!."
+ ura_g_repair_old_dockyards:0 "\nA §Ydecision category§! for §grestoring ruined cities§! will be unlocked."
+ ura_g_delete_rus_language:0 "\n§YThe Russian language§! is no longer supported in the §YUral State§!."
+ ura_nabegi_on_kazakh_and_still_resources:0 "\n§gOur raids on the Kazakh markets are bearing fruit.§!"
+ URA_greenist_people_in_formation_effect_tip:0 "\n§YIndustry Under the Greenists§! will change, giving: \nConstruction speed: §G+3.00%§!\nBuilding slots: §G+5.00%§!\nLocal resources: §G+3.00%§!\nFactory starting efficiency: §G+5.00%§!\nMilitary factory output: §G+8.00%§!."
+ URA_greenist_crisis_overcome_effect_tip:0 "\n§YCrisis in the Urals§! will change, giving: \nConsumer goods: §Y-14.00%§!\nStability: §G+8.00%§!\nWar support: §G+4.00%§!."
+ ura_g_unlock_decisions_on_crisis:0 "\nA §Ydecision category§! for overcoming the §RCrisis...§! will be unlocked."
+ URA_greenist_adapt_to_recession_effect_tip:0 "\n§YCrisis in the Urals§! will change, giving: \nConsumer goods: §Y-3.00%§!\nStability: §G+5.00%§!\nWar support: §G+2.00%§!."
+ URA_greenist_markets_in_the_east_effect_tip:0 "\n§YCrisis in the Urals§! will change, giving: \nConsumer goods: §Y-12.00%§!\nStability: §G+8.00%§!\nWar support: §R-3.00%§!."
+ URA_greenist_hope_for_the_best_effect_tip:0 "\n§YCrisis in the Urals§! will change, giving: \nConsumer goods: §Y-8.00%§!."
+ URA_greenist_prepare_for_the_worst_effect_tip:0 "\n§YGuardians of Ural Independence§! will change, giving: \nAttack in national territory: §G+10.00%§!."
+ ura_g_close_russia:0 "\n§gThe Urals have taken Russia, and now they are deciding what to do with it...§!"
+ 
+ 
+ 
+ 
+ #decisions
+ 
+ URA_greenist_repair_dockyards_rusia:0 "Repairing What Will Never Be Finished"
+ URA_greenist_attack_crisis:0 "Overcoming the Crisis"
+ ura_g_at_cr_csf:0 "Help the People with Money"
+ ura_g_at_cr_st:0 "Help the People with Order"
+ ura_g_at_cr_ws:0 "Propaganda for the People"
+ PVL_g_repair_buildigs:0 "Help Povolzhye"
+ ZLS_g_repair_buildigs:0 "Help Zalesye"
+ FER_g_repair_buildigs:0 "Help the Far East"
+ SIB_g_repair_buildigs:0 "Help Siberia"
+ URA_g_repair_buildigs:0 "Help Ourselves"
+ ura_g_at_cr_ef_tip:0 "§YCrisis in the Urals§! will change, giving: \nConsumer goods: §Y-5.00%§!."
+ ura_g_at_st_ef_tip:0 "§YCrisis in the Urals§! will change, giving: \nStability: §G+5.00%§!."
+ ura_g_at_ws_ef_tip:0 "§YCrisis in the Urals§! will change, giving: \nWar support: §G+5.00%§!."

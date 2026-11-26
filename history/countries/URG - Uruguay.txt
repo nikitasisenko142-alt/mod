@@ -1,0 +1,146 @@
+capital = 300
+oob = URG_2032
+
+set_politics = {
+	ruling_party = socialism
+	last_election = "2034.10.27"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 52
+	progressivism = 8
+	social_liberalism = 4
+	liberalism = 1
+	liberal_conservatism = 4
+	conservatism = 0
+	authoritarianism = 18
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 8
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "URG_leader_santiago_pereira"
+	picture = "gfx/leaders/URG/portrait_santiago_pereira.png"
+	ideology = idg_democratic_socialism
+}
+
+create_country_leader = {
+	name = "URG_leader_mathias_silva"
+	picture = "gfx/leaders/URG/portrait_mathias_silva.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "URG_leader_rodrigo_lacalle"
+	picture = "gfx/leaders/URG/portrait_rodrigo_lacalle.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "URG_leader_anarchism"
+	picture = "gfx/leaders/URG/portrait_emilio_navarro.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "URG_leader_authoritarianism"
+	picture = "gfx/leaders/URG/portrait_hector_mendoza.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "URG_leader_progressivism"
+	picture = "gfx/leaders/URG/portrait_ricardo_herrera.png"
+	ideology = idg_progressivism_sub
+}
+
+create_country_leader = {
+	name = "URG_leader_social_liberalism"
+	picture = "gfx/leaders/URG/portrait_fernando_castillo.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "URG_leader_liberalism"
+	picture = "gfx/leaders/URG/portrait_ignacio_rojas.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "URG_leader_liberal_conservatism"
+	picture = "gfx/leaders/URG/portrait_eduardo_montoya.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "URG_leader_fascism"
+	picture = "gfx/leaders/URG/portrait_alejandro_cordero.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "URG_leader_despotism"
+	picture = "gfx/leaders/URG/portrait_santiago_salazar.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "URG_leader_fundamentalism"
+	picture = "gfx/leaders/URG/portrait_luis_rivas.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "URG_leader_santiago_pereira"
+	picture = "gfx/leaders/URG/portrait_santiago_pereira.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "URG_leader_national_socialism"
+	picture = "gfx/leaders/URG/portrait_carlos_ortega.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

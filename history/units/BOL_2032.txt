@@ -1,0 +1,96 @@
+division_template = {
+	name = "Brigada de Infanteria Boliviana" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Brigada Motorizada Boliviana" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Regimiento Escolta Presidencial 1 'Colorados de Bolivia'"
+		location = 5230
+		division_template = "Brigada de Infanteria Boliviana"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "1a Division de Ejercito (Oruro)"
+		location = 5230
+		division_template = "Brigada de Infanteria Boliviana"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "2a Division de Ejercito (Challapata)"
+		location = 5230
+		division_template = "Brigada de Infanteria Boliviana"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "3a Division de Ejercito (Villamontes)"
+		location = 5230
+		division_template = "Brigada de Infanteria Boliviana"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "4a Division de Ejercito (Camiri)"
+		location = 5230
+		division_template = "Brigada de Infanteria Boliviana"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.15
+	}
+
+	division = {
+		name = "5a Division de Ejercito (Robore)"
+		location = 5230
+		division_template = "Brigada de Infanteria Boliviana"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.15
+	}
+
+	division = {
+		name = "6a Division de Ejercito (Trinidad)"
+		location = 5230
+		division_template = "Brigada de Infanteria Boliviana"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.15
+	}
+
+	division = {
+		name = "Regimiento de Caballeria 8 'Braun' (Mecanizado)"
+		location = 5230
+		division_template = "Brigada Motorizada Boliviana"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+}

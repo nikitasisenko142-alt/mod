@@ -1,0 +1,203 @@
+division_template = {
+	name = "Armoured Brigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Mechanised Infantry Brigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Special Operations Brigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Workers' Militia Brigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "1st Mechanised Infantry Brigade"
+		division_template = "Mechanised Infantry Brigade"
+		location = 6384
+	}
+	division = {
+		name = "2nd Mechanised Infantry Brigade"
+		division_template = "Mechanised Infantry Brigade"
+		location = 9297
+	}
+	division = {
+		name = "1st Special Operations Brigade"
+		division_template = "Special Operations Brigade"
+		location = 7239
+	}
+	division = {
+		name = "2nd Special Operations Brigade"
+		division_template = "Special Operations Brigade"
+		location = 6270
+	}
+	division = {
+		name = "1st Workers' Militia Brigade"
+		division_template = "Workers' Militia Brigade"
+		location = 6335
+	}
+	division = {
+		name = "2nd Workers' Militia Brigade"
+		division_template = "Workers' Militia Brigade"
+		location = 6318
+	}
+	division = {
+		name = "3rd Mechanised Infantry Brigade"
+		division_template = "Mechanised Infantry Brigade"
+		location = 3241
+	}
+	division = {
+		name = "1st Armoured Brigade"
+		division_template = "Armoured Brigade"
+		location = 6301
+	}
+	division = {
+		name = "3rd Special Operations Brigade"
+		division_template = "Special Operations Brigade"
+		location = 7239
+	}
+}

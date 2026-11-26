@@ -1,0 +1,183 @@
+division_template = {
+	name = "Pantserbrigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Gemechaniseerde Brigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Luchtmobiele Brigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Reservebrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "13 Gemechaniseerde Brigade"
+		division_template = "Gemechaniseerde Brigade"
+		location = 391
+	}
+	division = {
+		name = "43 Gemechaniseerde Brigade"
+		division_template = "Gemechaniseerde Brigade"
+		location = 9335
+	}
+	division = {
+		name = "11 Luchtmobiele Brigade"
+		division_template = "Luchtmobiele Brigade"
+		location = 13068
+	}
+	division = {
+		name = "Brigade Speciale Troepen"
+		division_template = "Luchtmobiele Brigade"
+		location = 6598
+	}
+	division = {
+		name = "Korps Commandotroepen"
+		division_template = "Luchtmobiele Brigade"
+		location = 6496
+	}
+}

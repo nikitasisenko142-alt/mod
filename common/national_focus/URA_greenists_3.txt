@@ -1,0 +1,477 @@
+focus_tree = {
+	id = URA_greenists_3
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = URA
+		}
+	}
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = URA_full_sovereignty
+		icon = URA_full_sovereignty
+		x = 15
+		y = 0
+		cost = 3
+		completion_reward = {
+		country_event = { id = URA_greenist_flavor.15 days = 7 }
+			add_stability = 0.05
+			add_political_power = 100
+			hidden_effect = {
+				add_stability = -0.08
+				add_dynamic_modifier = {
+					modifier = URA_crisis_dm
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_consolidation_around_urals
+		icon = URA_greenist_consolidation_around_urals
+		x = 0
+		y = 1
+		relative_position_id = URA_full_sovereignty
+		prerequisite = {
+			focus = URA_full_sovereignty
+		}
+		cost = 5
+		completion_reward = {
+			add_to_variable = { URA_greenist_power_consumer_goods_factor = -0.05 }
+			add_to_variable = { URA_greenists_power_subjects_autonomy_gain = -0.02 }
+			custom_effect_tooltip = URA_greenist_consolidation_around_urals_effect_tip
+			URA = {
+				add_political_power = 50
+				add_command_power = 50
+			}
+			IGR = {
+				random_owned_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+					}
+				}
+			}
+			PVL = {
+				random_owned_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+					}
+				}
+			}
+			ZLS = {
+				random_owned_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_general_infrastructure_development
+		icon = URA_greenist_general_infrastructure_development
+		x = 2
+		y = 1
+		relative_position_id = URA_full_sovereignty
+		prerequisite = {
+			focus = URA_full_sovereignty
+		}
+		cost = 5
+		completion_reward = {
+			add_stability = 0.03
+			custom_effect_tooltip = ura_g_repair_old_dockyards
+		}
+	}
+	focus = {
+		id = URA_greenist_ensure_autarky
+		icon = URA_greenist_ensure_autarky
+		x = -2
+		y = 1
+		relative_position_id = URA_full_sovereignty
+		prerequisite = {
+			focus = URA_full_sovereignty
+		}
+		cost = 5
+		completion_reward = {
+			add_ideas = closed_economy
+			add_war_support = 0.05
+			random_core_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+				}
+			}
+			random_core_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+				}
+			}
+			random_core_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_raise_ural_nation
+		icon = URA_greenist_raise_ural_nation
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_general_infrastructure_development
+		prerequisite = {
+			focus = URA_greenist_general_infrastructure_development
+		}
+		prerequisite = {
+			focus = URA_greenist_consolidation_around_urals
+		}
+		prerequisite = {
+			focus = URA_greenist_ensure_autarky
+		}
+		cost = 5
+		completion_reward = {
+			hidden_effect = {
+				country_event = { id = URA_greenist_flavor.24 days = 28 }
+			}
+			custom_effect_tooltip = ura_g_delete_rus_language
+			custom_effect_tooltip = ura_g_unlock_decisions_on_crisis
+			URA = {
+				add_stability = -0.08
+			}
+			PVL = {
+				add_stability = -0.06
+			}
+			IGR = {
+				add_stability = -0.05
+			}
+			SIB = {
+				add_stability = -0.12
+			}
+			FER = {
+				add_stability = -0.15
+			}
+			ZLS = {
+				add_stability = -0.11
+			}
+			add_command_power  = 10
+			add_political_power = 100
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.1
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_cooperate_with_subordinates
+		icon = URA_greenist_cooperate_with_subordinates
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_raise_ural_nation
+		prerequisite = {
+			focus = URA_greenist_raise_ural_nation
+		}
+		cost = 5
+		completion_reward = {
+			URA = {
+				add_fuel = 50000
+				random_core_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = synthetic_refinery
+						level = 2
+					}
+				}
+				random_core_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = fuel_silo
+						level = 2
+					}
+				}
+			}
+			SIB = {
+					give_resource_rights = {
+        				receiver = URA
+						state = 566
+    				}
+					give_resource_rights = {
+        				receiver = URA 
+						state = 564
+    				}
+					give_resource_rights = {
+        				receiver = URA
+						state = 578
+					}
+			}
+			if = {
+				limit = {
+					controls_state = 1088
+				}
+				custom_effect_tooltip = ura_nabegi_on_kazakh_and_still_resources
+				KAZ = {
+					give_resource_rights = {
+        				receiver = URA
+						state = 586
+    				}
+					give_resource_rights = {
+        				receiver = URA 
+						state = 881
+    				}
+					give_resource_rights = {
+        				receiver = URA
+						state = 402
+					}
+			}
+			}
+			FER = {
+					give_resource_rights = {
+        				receiver = URA
+						state = 408
+    				}
+					give_resource_rights = {
+        				receiver = URA 
+						state = 655
+    				}
+					give_resource_rights = {
+        				receiver = URA
+						state = 563
+					}
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_people_in_formation
+		icon = URA_greenist_people_in_formation
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_raise_ural_nation
+		prerequisite = {
+			focus = URA_greenist_raise_ural_nation
+		}
+		cost = 5
+		completion_reward = {
+			add_stability = -0.12
+			add_manpower = -12500
+			add_to_variable = { URA_greenists_power_factories_production_speed_buildings_factor = 0.03 }
+			add_to_variable = { URA_greenists_power_factories_global_building_slots_factor = 0.05 }
+			add_to_variable = { URA_greenists_power_factories_local_resources_factor = 0.03 }
+			add_to_variable = { URA_greenists_power_factories_production_factory_efficiency_gain_factor = 0.05 }
+			add_to_variable = { URA_greenists_power_factories_industrial_capacity_factory = 0.08 }
+			custom_effect_tooltip = URA_greenist_people_in_formation_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_crisis_overcome
+		icon = URA_greenist_crisis_overcome
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_people_in_formation
+		prerequisite = {
+			focus = URA_greenist_people_in_formation
+		}
+		cost = 5
+		completion_reward = {
+			add_to_variable = { URA_greenists_crisis_consumer_goods_factor = -0.14 }
+            add_to_variable = { URA_greenists_crisis_stability_factor = 0.08 }
+            add_to_variable = { URA_greenists_crisis_war_support_factor = 0.04 }
+			custom_effect_tooltip = URA_greenist_crisis_overcome_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_adapt_to_recession
+		icon = URA_greenist_adapt_to_recession
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_people_in_formation
+		prerequisite = {
+			focus = URA_greenist_people_in_formation
+		}
+		prerequisite = {
+			focus = URA_greenist_cooperate_with_subordinates
+		}
+		cost = 5
+		completion_reward = {
+			add_to_variable = { URA_greenists_crisis_consumer_goods_factor = -0.03 }
+            add_to_variable = { URA_greenists_crisis_stability_factor = 0.05 }
+            add_to_variable = { URA_greenists_crisis_war_support_factor = 0.02 }
+			custom_effect_tooltip = URA_greenist_adapt_to_recession_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_markets_in_the_east
+		icon = URA_greenist_markets_in_the_east
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_cooperate_with_subordinates
+		prerequisite = {
+			focus = URA_greenist_cooperate_with_subordinates
+		}
+		cost = 5
+		completion_reward = {
+			FER = {
+				random_owned_state = {
+					if = {
+						limit = {
+							industrial_complex > 0
+						}
+						remove_building = {
+							type = industrial_complex
+							level = 1
+						}
+					}
+				}
+				random_owned_state = {
+					if = {
+						limit = {
+							industrial_complex > 0
+						}
+						remove_building = {
+							type = industrial_complex
+							level = 1
+						}
+					}
+				}
+			}
+			SIB = {
+				random_owned_state = {
+					if = {
+						limit = {
+							industrial_complex > 0
+						}
+						remove_building = {
+							type = industrial_complex
+							level = 1
+						}
+					}
+				}
+				random_owned_state = {
+					if = {
+						limit = {
+							industrial_complex > 0
+						}
+						remove_building = {
+							type = industrial_complex
+							level = 1
+						}
+					}
+				}
+			}
+			URA = {
+				random_owned_state = {
+					if = {
+						limit = {
+							industrial_complex < 0
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+						}
+					}
+				}
+				random_owned_state = {
+					if = {
+						limit = {
+							industrial_complex < 0
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+						}
+					}
+				}
+				add_to_variable = { URA_greenists_crisis_consumer_goods_factor = -0.12 }
+            	add_to_variable = { URA_greenists_crisis_stability_factor = 0.08 }
+            	add_to_variable = { URA_greenists_crisis_war_support_factor = -0.03 }
+				custom_effect_tooltip = URA_greenist_markets_in_the_east_effect_tip
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_hope_for_the_best
+		icon = URA_greenist_hope_for_the_best
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_adapt_to_recession
+		prerequisite = {
+			focus = URA_greenist_adapt_to_recession
+		}
+		prerequisite = {
+			focus = URA_greenist_markets_in_the_east
+		}
+		cost = 5
+		completion_reward = {
+			add_fuel = -98181
+			add_stability = 0.02
+			add_war_support = -0.04
+			add_to_variable = { URA_greenists_crisis_consumer_goods_factor = 0.08 }
+			custom_effect_tooltip = URA_greenist_hope_for_the_best_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_prepare_for_the_worst
+		icon = URA_greenist_prepare_for_the_worst
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_adapt_to_recession
+		prerequisite = {
+			focus = URA_greenist_adapt_to_recession
+		}
+		prerequisite = {
+			focus = URA_greenist_crisis_overcome
+		}
+		cost = 5
+		completion_reward = {
+			add_war_support = 0.05
+			add_to_variable = { URA_greenists_army_army_core_attack_factor = 0.1 }
+			hidden_effect = {
+				add_to_variable = { URA_greenists_army_army_core_attack_factor = -0.1 }
+			}
+			custom_effect_tooltip = URA_greenist_prepare_for_the_worst_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_withdraw_into_oneself
+		icon = URA_greenist_withdraw_into_oneself
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_prepare_for_the_worst
+		prerequisite = {
+			focus = URA_greenist_prepare_for_the_worst
+		}
+		prerequisite = {
+			focus = URA_greenist_hope_for_the_best
+		}
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = ura_g_close_russia
+			country_event = { id = URA_greenist_flavor.8 }
+			hidden_effect = {
+				set_country_flag = ura_g_close_russia_flag
+				set_country_flag = ura_g_start_revolution
+			}
+			every_country = {
+        limit = {
+            NOT = {
+                OR = {
+                    tag = URA
+                }
+            }
+        }
+        if = { limit = { country_exists = URA } send_embargo = URA }
+    }
+		}
+	}
+}

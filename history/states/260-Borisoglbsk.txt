@@ -1,0 +1,27 @@
+state = {
+	id = 260
+	name = "STATE_260"
+	manpower = 2305071
+	state_category = town
+	history = {
+		owner = MSK
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			synthetic_refinery = 1
+		}
+		victory_points = { 413 10 }
+		add_core_of = MSK
+		9999.1.1 = {
+			buildings = {
+				9448 = {
+					air_facility = 1
+				}
+			}
+		}
+	}
+	provinces={
+		413 437 510 3504 3527 3566 6428 6494 6553 6587 9448 9529 11540
+	}
+	local_supplies = 9.0
+}

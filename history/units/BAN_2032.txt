@@ -1,0 +1,205 @@
+division_template = {
+	name = "Sajja Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Yantrik Padatik Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Padatik Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Simanta Guard Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Sajja Brigade 'Bengal Lancers'"
+		location = 11929
+		division_template = "Sajja Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "19th Yantrik Padatik Brigade 'Ghatail'"
+		location = 11929
+		division_template = "Yantrik Padatik Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "55th Yantrik Padatik Brigade 'Jessore'"
+		location = 11929
+		division_template = "Yantrik Padatik Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "105th Yantrik Padatik Brigade 'Coxs Bazar'"
+		location = 11929
+		division_template = "Yantrik Padatik Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "7th Padatik Brigade 'Bir Sreshtho'"
+		location = 11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "9th Padatik Brigade 'Dhaka'"
+		location = 11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "11th Padatik Brigade 'Bogura'"
+		location = 11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "24th Padatik Brigade 'Chittagong'"
+		location = 11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "33rd Padatik Brigade 'Comilla'"
+		location = 11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "66th Padatik Brigade 'Rangpur'"
+		location = 11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "77th Padatik Brigade 'Sylhet'"
+		location = 11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "88th Padatik Brigade 'Savar'"
+		location =11929
+		division_template = "Padatik Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "1st Simanta Guard Brigade 'Meghna'"
+		location = 11929
+		division_template = "Simanta Guard Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "2nd Simanta Guard Brigade 'Jamuna'"
+		location = 11929
+		division_template = "Simanta Guard Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "3rd Simanta Guard Brigade 'Surma'"
+		location = 11929
+		division_template = "Simanta Guard Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "4th Simanta Guard Brigade 'Karnaphuli'"
+		location = 11929
+		division_template = "Simanta Guard Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.20
+	}
+}

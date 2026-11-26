@@ -1,0 +1,37 @@
+BRA_send_volunteers_to_BOL = {
+    allowed = {
+        original_tag = BRA
+    }
+    enable = {
+        country_exists = BOL
+        NOT = { has_war_with = BOL }
+    }
+    abort = {
+        has_war_with = BOL
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = BOL
+        value = 200
+    }
+}
+
+BRA_send_volunteers_to_ZPS = {
+    allowed = {
+        original_tag = BRA
+    }
+    enable = {
+        country_exists = ZPS
+        NOT = { has_war_with = ZPS }
+    }
+    abort = {
+        has_war_with = ZPS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = ZPS
+        value = 200
+    }
+}

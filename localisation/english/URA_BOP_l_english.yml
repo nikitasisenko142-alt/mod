@@ -1,0 +1,37 @@
+﻿l_english:
+ URA_balance_of_power_category:0 "Struggle for Influence in the Urals"
+
+ URA_greenists_bop:0 "Struggle for Influence in the Urals"
+
+ URA_bop_galtsev:0 "Government of the Ural Republic"
+ URA_bop_greenists:0 "Guardians of Ural Independence"
+
+ URA_bop_galtsev_win_range:0 "Galtsev's Complete Control"
+ URA_bop_galtsev_range_3:0 "Fragile Control of Power"
+ URA_bop_galtsev_range_2:0 "Moderate Government Dominance"
+
+ URA_bop_greenists_win_range:0 "Greenist Power Grab"
+ URA_bop_greenists_range_2:0 "Byk's Strong Position"
+ URA_bop_greenists_range_1:0 "Growing Influence of the Guardians"
+
+ URA_bop_greenists_growth:0 "§RGrowing Greenist Influence...§!"
+
+ URA_bop_greenists_neutral_range:0 "Parity of power..."
+ 
+ URA_bop_use_sskp_against_rallies:0 "Deploy SSKP Forces Against Rallies"
+ URA_bop_use_sskp_against_rallies_desc:0 "Deploy special services and police forces to disperse protests and maintain control over the streets."
+ URA_bop_galtsev_media_speech:0 "Galtsev's Media Address"
+ URA_bop_galtsev_media_speech_desc:0 "An address by the Head of State calling upon citizens for unity and support of the official course."
+ URA_bop_increase_police_budget:0 "Increase Police Budget"
+ URA_bop_increase_police_budget_desc:0 "Additional funding for law enforcement will boost their loyalty and effectiveness."
+ URA_bop_marginalize_greenists:0 "Marginalize the Greenists"
+ URA_bop_marginalize_greenists_desc:0 "Launch an information campaign to discredit Byk and his supporters."
+
+ URA_bop_use_strazhi_against_rallies:0 "Deploy Guardian Forces Against Rallies"
+ URA_bop_use_strazhi_against_rallies_desc:0 "Send Guardian militants to forcibly resolve street conflicts and exert pressure on the opposition."
+ URA_bop_increase_teroborona_squads:0 "Expand Territorial Defense Units"
+ URA_bop_increase_teroborona_squads_desc:0 "The formation and expansion of volunteer units under the control of far-right radicals."
+ URA_bop_popularize_right_views:0 "Promote Right-Wing Views"
+ URA_bop_popularize_right_views_desc:0 "Promote nationalist and independent Uralian ideology among the populace."
+ URA_bop_strazhi_oligarch_contracts:0 "Guardian Contracts with Oligarchs"
+ URA_bop_strazhi_oligarch_contracts_desc:0 "Enter into agreements with local oligarchs to provide protection services in exchange for funding."

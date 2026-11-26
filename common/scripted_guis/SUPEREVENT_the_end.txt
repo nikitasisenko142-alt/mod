@@ -1,0 +1,20 @@
+scripted_gui = {
+    superevent_the_end_gui = {
+        window_name = "superevent_the_end_window"
+        context_type = player_context
+
+        visible = {
+            has_country_flag = the_end_triggered
+            NOT = {
+                has_country_flag = the_end_flag_NOT_visible
+            }
+            is_ai = no
+        }
+
+        effects = {
+            button_text_exit_click = {
+                set_country_flag = the_end_flag_NOT_visible
+            }
+        }
+    }
+}

@@ -1,0 +1,160 @@
+capital = 590
+oob = KAZ_2032
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2029.11.25"
+	election_frequency = 60
+	elections_allowed = yes
+}
+set_popularities = {
+	anarchism = 1
+	communism = 6
+	socialism = 3
+	progressivism = 2
+	social_liberalism = 2
+	liberalism = 17
+	liberal_conservatism = 3
+	conservatism = 6
+	authoritarianism = 41
+	despotism = 5
+	fundamentalism = 3
+	ultra_statism = 0
+	fascism = 10
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+add_manpower = 30000
+
+create_country_leader = {
+	name = "KAZ_leader_maulen_ashimbayev"
+	picture = "gfx/leaders/KAZ/portrait_maulen_ashimbayev.png"
+	ideology = idg_guided_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_mukhtar_ablyazov"
+	picture = "gfx/leaders/KAZ/portrait_mukhtar_ablyazov.dds"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_aikyn_konurov"
+	picture = "gfx/leaders/KAZ/portrait_aikyn_konurov.dds"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_alikhan_askarov"
+	picture = "gfx/leaders/KAZ/portrait_alikhan_askarov.png"
+	ideology = idg_ultranationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_anarchism"
+	picture = "gfx/leaders/KAZ/portrait_ruslan_sadykov.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_socialism"
+	picture = "gfx/leaders/KAZ/portrait_kuanysh_mukhamedov.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_progressivism"
+	picture = "gfx/leaders/KAZ/portrait_rustam_tursunov.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_social_liberalism"
+	picture = "gfx/leaders/KAZ/portrait_rinat_ospanov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_liberal_conservatism"
+	picture = "gfx/leaders/KAZ/portrait_daniyar_ismailov.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_conservatism"
+	picture = "gfx/leaders/KAZ/portrait_askar_zhumabayev.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_despotism"
+	picture = "gfx/leaders/KAZ/portrait_azamat_salimov.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_fundamentalism"
+	picture = "gfx/leaders/KAZ/portrait_nurlan_kasymov.png"
+	ideology = idg_wahhabism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_fascism"
+	picture = "gfx/leaders/KAZ/portrait_farkhad_nazarov.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAZ_leader_national_socialism"
+	picture = "gfx/leaders/KAZ/portrait_bekzod_yusupov.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+set_convoys = 50

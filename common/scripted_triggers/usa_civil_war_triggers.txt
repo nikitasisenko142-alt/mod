@@ -1,0 +1,1297 @@
+usa_cw_group_south_core = {
+    OR = {
+        tag = LGS
+        tag = BLB
+    }
+}
+
+usa_cw_group_south_rest = {
+    OR = {
+        tag = SSC
+        tag = SNC
+        tag = BLW
+    }
+}
+
+usa_cw_group_florida = {
+    OR = {
+        tag = SFL
+    }
+}
+
+usa_cw_group_desert_core = {
+    OR = {
+        tag = WMC
+        tag = BAZ
+    }
+}
+
+usa_cw_group_desert_rest = {
+    OR = {
+        tag = DPG
+        tag = NRD
+        tag = SIY
+    }
+}
+
+usa_cw_group_nw = {
+    OR = {
+        tag = CSC
+        tag = ARB
+        tag = AOG
+        tag = SCM
+    }
+}
+
+usa_cw_group_nevada = {
+    OR = {
+        tag = NLM
+        tag = NEV
+        tag = SPT
+    }
+}
+
+usa_cw_group_cal = {
+    OR = {
+        tag = CAL
+        tag = SVD
+    }
+}
+
+usa_cw_group_ne = {
+    OR = {
+        tag = RGS
+        tag = NCE
+        tag = LCN
+    }
+}
+
+usa_cw_group_center = {
+    OR = {
+        tag = USA
+        tag = OKP
+    }
+}
+
+usa_cw_group_usa = {
+    OR = {
+        tag = USA
+    }
+}
+
+usa_cw_group_texas = {
+    OR = {
+        tag = TEX
+        tag = PBA
+        tag = STX
+    }
+}
+
+usa_cw_group_south = {
+    OR = {
+        tag = LGS
+        tag = BLB
+        tag = SSC
+        tag = SNC
+        tag = BLW
+    }
+}
+
+usa_cw_group_south_florida = {
+    OR = {
+        tag = LGS
+        tag = BLB
+        tag = SSC
+        tag = SNC
+        tag = BLW
+        tag = SFL
+    }
+}
+
+usa_cw_group_desert = {
+    OR = {
+        tag = WMC
+        tag = BAZ
+        tag = DPG
+        tag = NRD
+        tag = SIY
+    }
+}
+
+usa_cw_group_calnev = {
+    OR = {
+        tag = CAL
+        tag = SVD
+        tag = NLM
+        tag = NEV
+        tag = SPT
+    }
+}
+
+usa_cw_group_cnd = {
+    OR = {
+        tag = CAL
+        tag = SVD
+        tag = NLM
+        tag = NEV
+        tag = SPT
+        tag = WMC
+        tag = BAZ
+        tag = DPG
+        tag = NRD
+        tag = SIY
+    }
+}
+
+usa_cw_group_cndn = {
+    OR = {
+        tag = CAL
+        tag = SVD
+        tag = NLM
+        tag = NEV
+        tag = SPT
+        tag = WMC
+        tag = BAZ
+        tag = DPG
+        tag = NRD
+        tag = SIY
+        tag = CSC
+        tag = ARB
+        tag = AOG
+        tag = SCM
+    }
+}
+
+usa_cw_group_west = {
+    OR = {
+        tag = CAL
+        tag = SVD
+        tag = NLM
+        tag = NEV
+        tag = SPT
+        tag = WMC
+        tag = BAZ
+        tag = DPG
+        tag = NRD
+        tag = SIY
+        tag = CSC
+        tag = ARB
+        tag = AOG
+        tag = SCM
+        tag = TEX
+        tag = PBA
+        tag = STX
+    }
+}
+
+usa_cw_group_south_florida_ne = {
+    OR = {
+        tag = LGS
+        tag = BLB
+        tag = SSC
+        tag = SNC
+        tag = BLW
+        tag = SFL
+        tag = RGS
+        tag = NCE
+        tag = LCN
+    }
+}
+
+usa_cw_group_rest = {
+    OR = {
+        tag = USA
+        tag = OKP
+        tag = LGS
+        tag = BLB
+        tag = SSC
+        tag = SNC
+        tag = BLW
+        tag = SFL
+        tag = RGS
+        tag = NCE
+        tag = LCN
+    }
+}
+
+usa_cw_group_all = {
+    OR = {
+        tag = LGS
+        tag = BLB
+        tag = SSC
+        tag = SNC
+        tag = BLW
+        tag = SFL
+        tag = WMC
+        tag = BAZ
+        tag = DPG
+        tag = NRD
+        tag = SIY
+        tag = CSC
+        tag = ARB
+        tag = AOG
+        tag = SCM
+        tag = NLM
+        tag = NEV
+        tag = SPT
+        tag = CAL
+        tag = SVD
+        tag = RGS
+        tag = NCE
+        tag = LCN
+        tag = USA
+        tag = OKP
+        tag = TEX
+        tag = PBA
+        tag = STX
+    }
+}
+
+usa_cw_south_united = {
+    OR = {
+        AND = {
+            country_exists = LGS
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = BLW }
+        }
+        AND = {
+            country_exists = BLB
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = BLW }
+        }
+        AND = {
+            country_exists = SSC
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = BLW }
+        }
+        AND = {
+            country_exists = SNC
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = BLW }
+        }
+        AND = {
+            country_exists = BLW
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = SNC }
+        }
+    }
+}
+
+usa_cw_south_florida_united = {
+    OR = {
+        AND = {
+            country_exists = LGS
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = BLW }
+            NOT = { country_exists = SFL }
+        }
+        AND = {
+            country_exists = BLB
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = BLW }
+            NOT = { country_exists = SFL }
+        }
+        AND = {
+            country_exists = SSC
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = BLW }
+            NOT = { country_exists = SFL }
+        }
+        AND = {
+            country_exists = SNC
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = BLW }
+            NOT = { country_exists = SFL }
+        }
+        AND = {
+            country_exists = BLW
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = SFL }
+        }
+        AND = {
+            country_exists = SFL
+            NOT = { country_exists = LGS }
+            NOT = { country_exists = BLB }
+            NOT = { country_exists = SSC }
+            NOT = { country_exists = SNC }
+            NOT = { country_exists = BLW }
+        }
+    }
+}
+
+usa_cw_ne_united = {
+    OR = {
+        AND = {
+            country_exists = RGS
+            NOT = { country_exists = NCE }
+            NOT = { country_exists = LCN }
+        }
+        AND = {
+            country_exists = NCE
+            NOT = { country_exists = RGS }
+            NOT = { country_exists = LCN }
+        }
+        AND = {
+            country_exists = LCN
+            NOT = { country_exists = RGS }
+            NOT = { country_exists = NCE }
+        }
+    }
+}
+
+usa_cw_center_united = {
+    OR = {
+        AND = {
+            country_exists = USA
+            NOT = { country_exists = OKP }
+        }
+        AND = {
+            country_exists = OKP
+            NOT = { country_exists = USA }
+        }
+    }
+}
+
+usa_cw_cal_united = {
+    OR = {
+        AND = {
+            country_exists = CAL
+            NOT = { country_exists = SVD }
+        }
+        AND = {
+            country_exists = SVD
+            NOT = { country_exists = CAL }
+        }
+    }
+}
+
+usa_cw_calnev_united = {
+    OR = {
+        AND = {
+            country_exists = CAL
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+        }
+        AND = {
+            country_exists = SVD
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+        }
+        AND = {
+            country_exists = NLM
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+        }
+        AND = {
+            country_exists = NEV
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = SPT }
+        }
+        AND = {
+            country_exists = SPT
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+        }
+    }
+}
+
+usa_cw_cnd_united = {
+    OR = {
+        AND = {
+            country_exists = CAL
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = SVD
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = NLM
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = NEV
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = SPT
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = WMC
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = BAZ
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = DPG
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = NRD
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = SIY }
+        }
+        AND = {
+            country_exists = SIY
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+        }
+    }
+}
+
+usa_cw_cndn_united = {
+    OR = {
+        AND = {
+            country_exists = CAL
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = SVD
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = NLM
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = NEV
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = SPT
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = WMC
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = BAZ
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = DPG
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = NRD
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = SIY
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = CSC
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = ARB
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = AOG
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = SCM }
+        }
+        AND = {
+            country_exists = SCM
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+        }
+    }
+}
+
+usa_cw_west_united = {
+    OR = {
+        AND = {
+            country_exists = CAL
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = SVD
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = NLM
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = NEV
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = SPT
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = WMC
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = BAZ
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = DPG
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = NRD
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = SIY
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = CSC
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = ARB
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = AOG
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = SCM
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = TEX
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = PBA }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = PBA
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = STX }
+        }
+        AND = {
+            country_exists = STX
+            NOT = { country_exists = CAL }
+            NOT = { country_exists = SVD }
+            NOT = { country_exists = NLM }
+            NOT = { country_exists = NEV }
+            NOT = { country_exists = SPT }
+            NOT = { country_exists = WMC }
+            NOT = { country_exists = BAZ }
+            NOT = { country_exists = DPG }
+            NOT = { country_exists = NRD }
+            NOT = { country_exists = SIY }
+            NOT = { country_exists = CSC }
+            NOT = { country_exists = ARB }
+            NOT = { country_exists = AOG }
+            NOT = { country_exists = SCM }
+            NOT = { country_exists = TEX }
+            NOT = { country_exists = PBA }
+        }
+    }
+}
+
+usa_cw_south_core_united = {
+    OR = {
+        AND = {
+            country_exists = LGS
+            NOT = { country_exists = BLB }
+        }
+        AND = {
+            country_exists = BLB
+            NOT = { country_exists = LGS }
+        }
+    }
+}
+
+usa_cw_desert_core_united = {
+    OR = {
+        AND = {
+            country_exists = WMC
+            NOT = { country_exists = BAZ }
+        }
+        AND = {
+            country_exists = BAZ
+            NOT = { country_exists = WMC }
+        }
+    }
+}
+
+usa_cw_sole_survivor_CAL = {
+    country_exists = CAL
+    NOT = { country_exists = LGS }
+    NOT = { country_exists = BLB }
+    NOT = { country_exists = SSC }
+    NOT = { country_exists = SNC }
+    NOT = { country_exists = BLW }
+    NOT = { country_exists = SFL }
+    NOT = { country_exists = WMC }
+    NOT = { country_exists = BAZ }
+    NOT = { country_exists = DPG }
+    NOT = { country_exists = NRD }
+    NOT = { country_exists = SIY }
+    NOT = { country_exists = CSC }
+    NOT = { country_exists = ARB }
+    NOT = { country_exists = AOG }
+    NOT = { country_exists = SCM }
+    NOT = { country_exists = NLM }
+    NOT = { country_exists = NEV }
+    NOT = { country_exists = SPT }
+    NOT = { country_exists = SVD }
+    NOT = { country_exists = RGS }
+    NOT = { country_exists = NCE }
+    NOT = { country_exists = LCN }
+    NOT = { country_exists = USA }
+    NOT = { country_exists = OKP }
+    NOT = { country_exists = TEX }
+    NOT = { country_exists = PBA }
+    NOT = { country_exists = STX }
+}
+
+usa_cw_sole_survivor_USA = {
+    country_exists = USA
+    NOT = { country_exists = LGS }
+    NOT = { country_exists = BLB }
+    NOT = { country_exists = SSC }
+    NOT = { country_exists = SNC }
+    NOT = { country_exists = BLW }
+    NOT = { country_exists = SFL }
+    NOT = { country_exists = WMC }
+    NOT = { country_exists = BAZ }
+    NOT = { country_exists = DPG }
+    NOT = { country_exists = NRD }
+    NOT = { country_exists = SIY }
+    NOT = { country_exists = CSC }
+    NOT = { country_exists = ARB }
+    NOT = { country_exists = AOG }
+    NOT = { country_exists = SCM }
+    NOT = { country_exists = NLM }
+    NOT = { country_exists = NEV }
+    NOT = { country_exists = SPT }
+    NOT = { country_exists = CAL }
+    NOT = { country_exists = SVD }
+    NOT = { country_exists = RGS }
+    NOT = { country_exists = NCE }
+    NOT = { country_exists = LCN }
+    NOT = { country_exists = OKP }
+    NOT = { country_exists = TEX }
+    NOT = { country_exists = PBA }
+    NOT = { country_exists = STX }
+}
+
+usa_cw_sole_survivor_RGS = {
+    country_exists = RGS
+    NOT = { country_exists = LGS }
+    NOT = { country_exists = BLB }
+    NOT = { country_exists = SSC }
+    NOT = { country_exists = SNC }
+    NOT = { country_exists = BLW }
+    NOT = { country_exists = SFL }
+    NOT = { country_exists = WMC }
+    NOT = { country_exists = BAZ }
+    NOT = { country_exists = DPG }
+    NOT = { country_exists = NRD }
+    NOT = { country_exists = SIY }
+    NOT = { country_exists = CSC }
+    NOT = { country_exists = ARB }
+    NOT = { country_exists = AOG }
+    NOT = { country_exists = SCM }
+    NOT = { country_exists = NLM }
+    NOT = { country_exists = NEV }
+    NOT = { country_exists = SPT }
+    NOT = { country_exists = CAL }
+    NOT = { country_exists = SVD }
+    NOT = { country_exists = NCE }
+    NOT = { country_exists = LCN }
+    NOT = { country_exists = USA }
+    NOT = { country_exists = OKP }
+    NOT = { country_exists = TEX }
+    NOT = { country_exists = PBA }
+    NOT = { country_exists = STX }
+}
+
+usa_cw_sole_survivor_LGS = {
+    country_exists = LGS
+    NOT = { country_exists = BLB }
+    NOT = { country_exists = SSC }
+    NOT = { country_exists = SNC }
+    NOT = { country_exists = BLW }
+    NOT = { country_exists = SFL }
+    NOT = { country_exists = WMC }
+    NOT = { country_exists = BAZ }
+    NOT = { country_exists = DPG }
+    NOT = { country_exists = NRD }
+    NOT = { country_exists = SIY }
+    NOT = { country_exists = CSC }
+    NOT = { country_exists = ARB }
+    NOT = { country_exists = AOG }
+    NOT = { country_exists = SCM }
+    NOT = { country_exists = NLM }
+    NOT = { country_exists = NEV }
+    NOT = { country_exists = SPT }
+    NOT = { country_exists = CAL }
+    NOT = { country_exists = SVD }
+    NOT = { country_exists = RGS }
+    NOT = { country_exists = NCE }
+    NOT = { country_exists = LCN }
+    NOT = { country_exists = USA }
+    NOT = { country_exists = OKP }
+    NOT = { country_exists = TEX }
+    NOT = { country_exists = PBA }
+    NOT = { country_exists = STX }
+}
+
+usa_cw_sole_survivor_NLM = {
+    country_exists = NLM
+    NOT = { country_exists = LGS }
+    NOT = { country_exists = BLB }
+    NOT = { country_exists = SSC }
+    NOT = { country_exists = SNC }
+    NOT = { country_exists = BLW }
+    NOT = { country_exists = SFL }
+    NOT = { country_exists = WMC }
+    NOT = { country_exists = BAZ }
+    NOT = { country_exists = DPG }
+    NOT = { country_exists = NRD }
+    NOT = { country_exists = SIY }
+    NOT = { country_exists = CSC }
+    NOT = { country_exists = ARB }
+    NOT = { country_exists = AOG }
+    NOT = { country_exists = SCM }
+    NOT = { country_exists = NEV }
+    NOT = { country_exists = SPT }
+    NOT = { country_exists = CAL }
+    NOT = { country_exists = SVD }
+    NOT = { country_exists = RGS }
+    NOT = { country_exists = NCE }
+    NOT = { country_exists = LCN }
+    NOT = { country_exists = USA }
+    NOT = { country_exists = OKP }
+    NOT = { country_exists = TEX }
+    NOT = { country_exists = PBA }
+    NOT = { country_exists = STX }
+}
+
+usa_cw_total_war_ready = {
+    usa_cw_west_united = yes
+    usa_cw_center_united = yes
+    usa_cw_south_florida_united = yes
+    usa_cw_ne_united = yes
+}

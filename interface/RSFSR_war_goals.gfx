@@ -1,0 +1,63 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "RSFSR_thunder_from_the_east"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_thunder_from_the_east.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_not_one_step_back"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_not_one_step_back.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_factories_barbed_wire"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_factories_barbed_wire.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_grain_requisition"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_grain_requisition.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_scorched_earth"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_scorched_earth.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_humane_approach"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_humane_approach.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_no_mercy"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_no_mercy.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_lure_them_over"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_lure_them_over.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_confiscation_motor_pool"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_confiscation_motor_pool.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_fpv_drones"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_fpv_drones.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_last_stand"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_last_stand.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_begin_counteroffensive"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_begin_counteroffensive.dds"
+	}
+
+}

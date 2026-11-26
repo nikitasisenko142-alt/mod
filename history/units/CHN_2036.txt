@@ -1,0 +1,188 @@
+division_template = {
+	name = "Armoured Ranger Brigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Mechanised Ranger Brigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Special Ranger Group"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Territorial Ranger Brigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "1st Territorial Ranger Brigade"
+		division_template = "Territorial Ranger Brigade"
+		location = 444
+	}
+	division = {
+		name = "2nd Territorial Ranger Brigade"
+		division_template = "Territorial Ranger Brigade"
+		location = 9252
+	}
+	division = {
+		name = "3rd Territorial Ranger Brigade"
+		division_template = "Territorial Ranger Brigade"
+		location = 11260
+	}
+	division = {
+		name = "4th Territorial Ranger Brigade"
+		division_template = "Territorial Ranger Brigade"
+		location = 11372
+	}
+	division = {
+		name = "5th Territorial Ranger Brigade"
+		division_template = "Territorial Ranger Brigade"
+		location = 3473
+	}
+	division = {
+		name = "1st Mechanised Ranger Brigade"
+		division_template = "Mechanised Ranger Brigade"
+		location = 6282
+	}
+}

@@ -1,0 +1,18 @@
+FIN_send_volunteers_to_CAL = {
+    allowed = {
+        original_tag = FIN
+    }
+    enable = {
+        country_exists = CAL
+        NOT = { has_war_with = CAL }
+    }
+    abort = {
+        has_war_with = CAL
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = CAL
+        value = 200
+    }
+}

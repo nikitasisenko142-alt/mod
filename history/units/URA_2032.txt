@@ -1,0 +1,325 @@
+division_template = {
+	name = "Mekhanizirovannaya Brigada" 
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Tankovaya Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		armored_car = { x = 1 y = 0 }
+		armored_car = { x = 1 y = 1 }
+		armored_car = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		maintenance_company = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Usilennaya Tankovaya Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		medium_armor = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		maintenance_company = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Gorno-Strelkovaya Brigada" 
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Strelkovaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Brigada TRO" 
+	is_locked = yes
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+
+
+units = {
+	division = {
+		name = "1-ya Uralskaya Tankovaya Brigada"
+		location = 1821
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "2-ya Nizhnetagilskaya Usilennaya Tankovaya Brigada"
+		location = 9292
+		division_template = "Usilennaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "10-ya Uralskaya Dobrovolcheskaya Tankovaya Brigada"
+		location = 278
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "4-ya Chelyabinskaya Tankovaya Brigada"
+		location = 9292
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "5-ya Magnitogorskaya Tankovaya Brigada"
+		location = 10256
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "1-ya Uralgadskaya Mekhanizirovannaya Brigada"
+		location = 1771
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3-ya Permskaya Mekhanizirovannaya Brigada"
+		location = 10256
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "7-ya Kurganskaya Mekhanizirovannaya Brigada"
+		location = 1775
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "9-ya Tyumenskaya Mekhanizirovannaya Brigada"
+		location = 10133
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.1
+	}
+	division = {
+		name = "14-ya Ufimskaya Mekhanizirovannaya Brigada"
+		location = 10329
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.1
+	}
+	division = {
+		name = "1-ya Gorno-Strelkovaya Brigada 'Ural'"
+		location = 1771
+		division_template = "Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "2-ya Gorno-Strelkovaya Brigada 'Iset'"
+		location = 10716
+		division_template = "Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "3-ya Gorno-Strelkovaya Brigada 'Taganay'"
+		location = 237
+		division_template = "Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "4-ya Gorno-Strelkovaya Brigada"
+		location = 278
+		division_template = "Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "21-ya Uralgradskaya Strelkovaya Brigada" 
+		location = 3472
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "22-ya Nizhnetagilskaya Strelkovaya Brigada" 
+		location = 1775
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "23-ya Permskaya Strelkovaya Brigada" 
+		location = 7228
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.1
+	}
+	division = {
+		name = "24-ya Kurganskaya Strelkovaya Brigada" 
+		location = 4242
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.1
+	}
+	division = {
+		name = "25-ya Izhevskaya Strelkovaya Brigada" 
+		location = 4209
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "11-ya Otdelnaya Usilennaya Tankovaya Brigada"
+		location = 7228
+		division_template = "Usilennaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "21-ya Otdelnaya Usilennaya Tankovaya Brigada"
+		location = 10133
+		division_template = "Usilennaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "36-ya Otdelnaya Usilennaya Tankovaya Brigada"
+		location = 10329
+		division_template = "Usilennaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "29-ya Otdelnaya Shturmovaya Brigada" 
+		location = 10648
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "28-ya Otdelnaya Shturmovaya Brigada" 
+		location = 10216
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "27-ya Otdelnaya Shturmovaya Brigada" 
+		location = 12659
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "26-ya Otdelnaya Shturmovaya Brigada" 
+		location = 10716
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "62-ya Otdelnaya Mekhanizirovannaya Brigada"
+		location = 4242
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "32-ya Otdelnaya Mekhanizirovannaya Brigada"
+		location = 3472
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "21-ya Otdelnaya Mekhanizirovannaya Brigada"
+		location = 3472
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "44-ya Otdelnaya Mekhanizirovannaya Brigada"
+		location = 4209
+		division_template = "Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "1-ya otdel'naya brigada territorial'noy oborony"
+		location = 10216
+		division_template = "Brigada TRO"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "2-ya otdel'naya brigada territorial'noy oborony"
+		location = 10216
+		division_template = "Brigada TRO"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+}

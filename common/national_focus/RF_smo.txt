@@ -1,0 +1,75 @@
+ focus_tree = {
+	id = RF_smo
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = MSK
+		}
+	}
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = RF_union_resolve_2022
+		icon = RF_union_resolve_2022
+		x = 15
+		y = 0
+		cost = 2.6
+		completion_reward = {
+			air_experience = 25
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = RF_recognize_lnr_dnr
+		icon = RF_recognize_lnr_dnr
+		x = 0
+		y = 2
+		relative_position_id = RF_union_resolve_2022
+		prerequisite = {
+			focus = RF_union_resolve_2022
+		}
+		cost = 2.6
+		completion_reward = {
+			puppet = DPR
+			puppet = LPR
+		}
+	}
+	focus = {
+		id = RF_special_military_operation
+		icon = RF_smo
+		x = 0
+		y = 2
+		relative_position_id = RF_recognize_lnr_dnr
+		prerequisite = {
+			focus = RF_recognize_lnr_dnr
+		}
+		cost = 2.6
+		completion_reward = {
+			declare_war_on = {
+				target = UKR
+				type = annex_everything
+			}
+			DPR = {
+				declare_war_on = {
+					target = UKR
+					type = annex_everything
+				}
+			}
+			LPR = {
+				declare_war_on = {
+					target = UKR
+					type = annex_everything
+				}
+			}
+			UKR = {
+				add_ideas = { extensive_conscription }
+			}
+		}
+		will_lead_to_war_with = UKR
+	}
+}

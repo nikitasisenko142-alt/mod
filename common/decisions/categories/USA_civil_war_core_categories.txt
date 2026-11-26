@@ -1,0 +1,36 @@
+CORE_STATES_CATEGORY = {
+	icon = generic_political_actions
+
+	allowed = {
+		OR = {
+			tag = CAL
+			tag = SVD
+			tag = CSC
+			tag = AOG
+			tag = SCM
+			tag = ARB
+			tag = WMC
+			tag = DPG
+			tag = NRD
+			tag = SIY
+			tag = BAZ
+			tag = OKP
+			tag = USA
+			tag = TEX
+			tag = PBA
+			tag = STX
+			tag = BLB
+			tag = LGS
+			tag = SFL
+			tag = SSC
+			tag = SNC
+			tag = BLW
+			tag = RGS
+			tag = LCN
+			tag = NCE
+			tag = NEV
+			tag = SPT
+			tag = NLM
+		}
+	}
+}

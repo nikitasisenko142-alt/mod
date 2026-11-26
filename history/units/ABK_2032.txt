@@ -1,0 +1,27 @@
+division_template = {
+	name = "Motostrelkovaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+	}
+	support = {
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Otdelnaya Motostrelkovaya Brigada"
+		location = 11617
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0
+	}
+
+	division = {
+		name = "2-ya Otdelnaya Motostrelkovaya Brigada"
+		location = 11617
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0
+	}
+}

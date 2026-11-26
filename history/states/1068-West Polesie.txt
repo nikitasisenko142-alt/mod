@@ -1,0 +1,25 @@
+state={
+	id=1068
+	name="STATE_1068"
+	history={
+		owner = PLS
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 2
+		}
+		victory_points = {
+			3392 10
+		}
+		add_core_of = PLS
+		add_claim_by = BLR
+		add_claim_by = BPR
+	}
+	provinces={
+		3256 3392 3496 6415 6546 9520 11528 
+	}
+	manpower=740273
+	buildings_max_level_factor=1
+	state_category=rural
+	local_supplies=0
+}

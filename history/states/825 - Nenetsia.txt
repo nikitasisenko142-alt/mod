@@ -1,0 +1,36 @@
+state = {
+	id = 825
+	name = "STATE_825"
+	manpower = 31602
+	state_category = rural
+	resources = {
+		oil = 7
+	}
+	history = {
+		victory_points = { 105 1 }
+		owner = MSK
+		buildings = {
+			infrastructure = 1
+			12530 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = MSK
+	}
+	provinces = {
+		105
+		198
+		3147
+		6040
+		6192
+		9205
+		10207
+		11047
+		11119
+		12530
+		13491
+		13492
+		13495
+	}
+	local_supplies = 0.0
+}

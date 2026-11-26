@@ -1,0 +1,497 @@
+URA_election_decisions = {
+
+	URA_election_manifesto = {
+		icon = GFX_URA_election_manifesto_icon
+
+		allowed = {
+			tag = URA
+		}
+
+		available = {
+			has_completed_focus = URA_begin_selection
+			NOT = { has_country_flag = URA_manifesto_done }
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		visible = {
+			has_completed_focus = URA_begin_selection
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		cost = 25
+		days_remove = 14
+
+		modifier = {
+			political_power_gain = -0.10
+		}
+
+		complete_effect = {
+			set_country_flag = URA_manifesto_done
+		}
+
+		remove_effect = {
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.05
+			}
+			add_stability = 0.02
+			add_political_power = 10
+		}
+	}
+
+	URA_rally_in_ekaterinburg = {
+		icon = GFX_URA_rally_in_ekaterinburg_icon
+
+		allowed = {
+			tag = URA
+		}
+
+		available = {
+			has_completed_focus = URA_begin_selection
+			NOT = { has_country_flag = URA_rally_done }
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		visible = {
+			has_completed_focus = URA_begin_selection
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		cost = 35
+		days_remove = 7
+
+		modifier = {
+			stability_factor = -0.02
+		}
+
+		complete_effect = {
+			set_country_flag = URA_rally_done
+		}
+
+		remove_effect = {
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.06
+			}
+			add_war_support = -0.03
+			add_political_power = 5
+		}
+	}
+
+	URA_press_campaign = {
+		icon = GFX_URA_press_campaign_icon
+
+		allowed = {
+			tag = URA
+		}
+
+		available = {
+			has_completed_focus = URA_begin_selection
+			NOT = { has_country_flag = URA_press_done }
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		visible = {
+			has_completed_focus = URA_begin_selection
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		cost = 40
+		days_remove = 21
+
+		modifier = {
+			political_power_gain = -0.05
+		}
+
+		complete_effect = {
+			set_country_flag = URA_press_done
+		}
+
+		remove_effect = {
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.07
+			}
+			add_stability = 0.03
+		}
+	}
+
+	URA_candidate_selection = {
+		icon = GFX_URA_candidate_selection_icon
+
+		allowed = {
+			tag = URA
+		}
+
+		available = {
+			has_completed_focus = URA_begin_selection
+			has_country_flag = URA_manifesto_done
+			has_country_flag = URA_rally_done
+			has_country_flag = URA_press_done
+			NOT = { has_country_flag = URA_candidate_done }
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		visible = {
+			has_completed_focus = URA_begin_selection
+			NOT = { has_country_flag = URA_elections_done }
+		}
+
+		cost = 50
+		days_remove = 10
+
+		complete_effect = {
+			set_country_flag = URA_candidate_done
+		}
+
+		remove_effect = {
+			add_popularity = {
+				ideology = liberalism
+				popularity = 0.10
+			}
+			add_stability = 0.05
+			add_political_power = 25
+			add_war_support = 0.03
+		}
+	}
+
+}
+
+ 
+URA_army_reform_category = {
+ 
+    URA_reform_decision = {
+        icon = GFX_URA_reform_decision_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_completed_focus = URA_army_reform_start
+            has_dynamic_modifier = { modifier = URA_army_reform }
+        }
+ 
+        cost = 5
+        days_remove = 7
+ 
+        modifier = {
+            political_power_gain = -0.05
+        }
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_reform_decision_tt
+            hidden_effect = {
+                add_to_variable = { URA_army_reform_army_attack_factor = 0.06 }
+                add_to_variable = { URA_army_reform_army_defence_factor = 0.05 }
+                add_to_variable = { URA_army_reform_army_org_factor = 0.03 }
+                add_to_variable = { URA_army_reform_breakthrough_factor = 0.02 }
+                force_update_dynamic_modifier = yes
+            }
+            set_country_flag = URA_army_reform_basic_done
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+ 
+    URA_reform1_decision = {
+        icon = GFX_URA_reform1_decision_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_completed_focus = URA_borrow_eec_tech
+            has_dynamic_modifier = { modifier = URA_army_reform }
+        }
+ 
+        cost = 15
+        days_remove = 7
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_reform1_decision_tt
+            hidden_effect = {
+                add_to_variable = { URA_army_reform_army_attack_factor = 0.07 }
+                add_to_variable = { URA_army_reform_army_defence_factor = 0.07 }
+                add_to_variable = { URA_army_reform_breakthrough_factor = 0.04 }
+                force_update_dynamic_modifier = yes
+            }
+            set_country_flag = URA_army_reform_tech_done
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+ 
+    URA_reform2_decision = {
+        icon = GFX_URA_reform2_decision_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_completed_focus = URA_own_arms_industry
+            has_dynamic_modifier = { modifier = URA_army_reform }
+        }
+ 
+        cost = 15
+        days_remove = 7
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_reform2_decision_tt
+            hidden_effect = {
+                add_to_variable = { URA_army_reform_army_attack_factor = 0.07 }
+                add_to_variable = { URA_army_reform_army_defence_factor = 0.07 }
+                add_to_variable = { URA_army_reform_breakthrough_factor = 0.04 }
+                force_update_dynamic_modifier = yes
+            }
+            set_country_flag = URA_army_reform_tech_done
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+ 
+    URA_army_training_decision = {
+        icon = GFX_URA_army_training_decision_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_country_flag = URA_army_reform_basic_done
+            has_dynamic_modifier = { modifier = URA_army_reform }
+        }
+ 
+        cost = 20
+        days_remove = 7
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_army_training_decision_tt
+            hidden_effect = {
+                add_to_variable = { URA_army_reform_army_attack_factor = 0.05 }
+                add_to_variable = { URA_army_reform_army_defence_factor = 0.02 }
+                add_to_variable = { URA_army_reform_army_org_factor = 0.05 }
+                add_to_variable = { URA_army_reform_army_morale_factor = 0.06 }
+                force_update_dynamic_modifier = yes
+            }
+            set_country_flag = URA_army_reform_training_done
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+ 
+    URA_officer_corps_decision = {
+        icon = GFX_URA_officer_corps_decision_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_completed_focus = URA_command_review
+            has_country_flag = URA_army_reform_basic_done
+            has_dynamic_modifier = { modifier = URA_army_reform }
+            army_experience > 24
+        }
+ 
+        cost = 25
+        days_remove = 7
+ 
+        modifier = {
+            political_power_gain = -0.05
+        }
+ 
+        complete_effect = {
+            army_experience = -25
+        }
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_officer_corps_decision_tt
+            hidden_effect = {
+                add_to_variable = { URA_army_reform_army_attack_factor = 0.06 }
+                add_to_variable = { URA_army_reform_army_defence_factor = 0.03 }
+                add_to_variable = { URA_army_reform_army_org_factor = 0.04 }
+                add_to_variable = { URA_army_reform_breakthrough_factor = 0.05 }
+                add_to_variable = { URA_army_reform_army_morale_factor = 0.03 }
+                force_update_dynamic_modifier = yes
+            }
+            set_country_flag = URA_army_reform_officers_done
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+ 
+    URA_army_discipline_decision = {
+        icon = GFX_URA_army_discipline_decision_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_completed_focus = URA_command_review
+            has_country_flag = URA_army_reform_training_done
+            has_dynamic_modifier = { modifier = URA_army_reform }
+            has_stability > 0.4
+        }
+ 
+        cost = 20
+        days_remove = 7
+ 
+        complete_effect = {
+            add_stability = -0.02
+        }
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_army_discipline_decision_tt
+            hidden_effect = {
+                add_to_variable = { URA_army_reform_army_attack_factor = 0.02 }
+                add_to_variable = { URA_army_reform_army_defence_factor = 0.05 }
+                add_to_variable = { URA_army_reform_army_org_factor = 0.03 }
+                add_to_variable = { URA_army_reform_army_morale_factor = 0.06 }
+                force_update_dynamic_modifier = yes
+            }
+            set_country_flag = URA_army_reform_discipline_done
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+ 
+    URA_equipment_standardization_decision = {
+        icon = GFX_URA_equipment_standardization_decision_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_completed_focus = URA_armor_reform
+            has_country_flag = URA_army_reform_tech_done
+            has_dynamic_modifier = { modifier = URA_army_reform }
+            num_of_military_factories > 9
+        }
+ 
+        cost = 30
+        days_remove = 7
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_equipment_standardization_decision_tt
+            hidden_effect = {
+                add_to_variable = { URA_army_reform_army_attack_factor = 0.04 }
+                add_to_variable = { URA_army_reform_army_defence_factor = 0.03 }
+                add_to_variable = { URA_army_reform_army_org_factor = 0.02 }
+                add_to_variable = { URA_army_reform_breakthrough_factor = 0.02 }
+                add_to_variable = { URA_army_reform_armor_attack_factor = 0.08 }
+                add_to_variable = { URA_army_reform_armor_defence_factor = 0.06 }
+                force_update_dynamic_modifier = yes
+            }
+            set_country_flag = URA_army_reform_standard_done
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+ 
+    URA_army_reform_final_decision = {
+        icon =GFX_up_icon
+ 
+        fire_only_once = yes
+ 
+        allowed = {
+            tag = URA
+        }
+ 
+        visible = {
+            has_completed_focus = URA_army_reform_start
+        }
+ 
+        available = {
+            has_completed_focus = URA_we_are_ready
+            has_dynamic_modifier = { modifier = URA_army_reform }
+            has_country_flag = URA_army_reform_basic_done
+            has_country_flag = URA_army_reform_tech_done
+            has_country_flag = URA_army_reform_training_done
+            has_country_flag = URA_army_reform_officers_done
+            has_country_flag = URA_army_reform_discipline_done
+            has_country_flag = URA_army_reform_standard_done
+        }
+ 
+        cost = 50
+        days_remove = 12
+ 
+        modifier = {
+            political_power_gain = -0.10
+        }
+ 
+        remove_effect = {
+            custom_effect_tooltip = URA_army_reform_final_decision_tt
+            hidden_effect = {
+                URA_finish_army_reform = yes
+            }
+            add_war_support = 0.03
+            set_country_flag = URA_army_reform_complete
+        }
+ 
+        ai_will_do = {
+            factor = 200
+        }
+    }
+}
+ 

@@ -1,0 +1,21 @@
+state = {
+	id = 1089
+	name = "STATE_1089"
+	manpower = 96353
+	state_category = town
+	history = {
+		buildings = {
+			infrastructure = 3
+		}
+		owner = MSK
+		add_core_of = MSK
+	}
+	provinces = {
+		533
+		3489
+		3505
+		9540
+		11501
+		11527
+	}
+}

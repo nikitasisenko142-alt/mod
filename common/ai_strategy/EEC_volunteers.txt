@@ -1,0 +1,170 @@
+EEC_send_volunteers_to_INF = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = INF
+        NOT = { has_war_with = INF }
+    }
+    abort = {
+        has_war_with = INF
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = INF
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_HUN = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = HUN
+        NOT = { has_war_with = HUN }
+    }
+    abort = {
+        has_war_with = HUN
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = HUN
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_ISR = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = ISR
+        NOT = { has_war_with = ISR }
+    }
+    abort = {
+        has_war_with = ISR
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = ISR
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_USA = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = USA
+        NOT = { has_war_with = USA }
+    }
+    abort = {
+        has_war_with = USA
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = USA
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_BPR = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = BPR
+        NOT = { has_war_with = BPR }
+    }
+    abort = {
+        has_war_with = BPR
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = BPR
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_SML = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = SML
+        NOT = { has_war_with = SML }
+    }
+    abort = {
+        has_war_with = SML
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = SML
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_NGA = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = NGA
+        NOT = { has_war_with = NGA }
+    }
+    abort = {
+        has_war_with = NGA
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = NGA
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_ARG = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = ARG
+        NOT = { has_war_with = ARG }
+    }
+    abort = {
+        has_war_with = ARG
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = ARG
+        value = 200
+    }
+}
+
+EEC_send_volunteers_to_UEC = {
+    allowed = {
+        original_tag = EEC
+    }
+    enable = {
+        country_exists = UEC
+        NOT = { has_war_with = UEC }
+    }
+    abort = {
+        has_war_with = UEC
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = UEC
+        value = 200
+    }
+}

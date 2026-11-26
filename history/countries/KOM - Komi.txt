@@ -1,0 +1,158 @@
+capital = 397
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 16
+	socialism = 0
+	progressivism = 35
+	social_liberalism = 3
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 1
+	authoritarianism = 4
+	despotism = 1
+	fundamentalism = 0
+	ultra_statism = 7
+	fascism = 29
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "KOM_leader_nikolay_zyrin"
+	picture = "gfx/leaders/KOM/portrait_nikolay_zyrin.png"
+	ideology = idg_social_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_petr_permyakov"
+	picture = "gfx/leaders/KOM/portrait_petr_permyakov.png"
+	ideology = idg_left_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_ilya_pechorin"
+	picture = "gfx/leaders/KOM/portrait_ilya_pechorin.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_vladimir_taigov"
+	picture = "gfx/leaders/KOM/portrait_vladimir_taigov.png"
+	ideology = idg_fascism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_anarchism"
+	picture = "gfx/leaders/KOM/portrait_igor_orlov.png"
+	ideology = idg_anarcho_primitivism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_progressivism"
+	picture = "gfx/leaders/KOM/portrait_konstantin_maslov.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_social_liberalism"
+	picture = "gfx/leaders/KOM/portrait_vladimir_larin.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_liberalism"
+	picture = "gfx/leaders/KOM/portrait_dmitry_sokolov.png"
+	ideology = idg_oligarchic_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_liberal_conservatism"
+	picture = "gfx/leaders/KOM/portrait_yuri_belyaev.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_conservatism"
+	picture = "gfx/leaders/KOM/portrait_nikolay_yermolov.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_despotism"
+	picture = "gfx/leaders/KOM/portrait_mikhail_safonov.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_fundamentalism"
+	picture = "gfx/leaders/KOM/portrait_aleksandr_zhukovsky.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_ultranationalism"
+	picture = "gfx/leaders/KOM/portrait_boris_tikhonov.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOM_leader_national_socialism"
+	picture = "gfx/leaders/KOM/portrait_viktor_lukin.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+set_convoys = 50

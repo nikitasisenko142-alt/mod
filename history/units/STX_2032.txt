@@ -1,0 +1,178 @@
+division_template = {
+	name = "Texas National Guard Armored Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Texas National Guard Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Texas State Guard Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "36th Infantry Division 'Lone Star'"
+		location = 1927
+		division_template = "Texas National Guard Armored Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "56th Infantry Brigade Combat Team 'Arrowhead'"
+		location = 1927
+		division_template = "Texas National Guard Armored Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "36th Combat Aviation Brigade"
+		location = 1927
+		division_template = "Texas National Guard Armored Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "136th Maneuver Enhancement Brigade"
+		location = 1927
+		division_template = "Texas National Guard Armored Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "71st Theater Infantry Brigade"
+		location = 1927
+		division_template = "Texas National Guard Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "141st Infantry Regiment 'Alamo Guards'"
+		location = 1927
+		division_template = "Texas National Guard Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "143rd Infantry Regiment 'Airborne Infantry'"
+		location = 1927
+		division_template = "Texas National Guard Infantry Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "111th Engineer Battalion"
+		location = 1927
+		division_template = "Texas National Guard Infantry Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "471st Field Artillery Brigade"
+		location = 1927
+		division_template = "Texas National Guard Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "149th Fighter Wing Support"
+		location = 1927
+		division_template = "Texas National Guard Infantry Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1st Regiment Texas State Guard 'Austin'"
+		location = 1927
+		division_template = "Texas State Guard Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+		division = {
+		name = "2nd Regiment Texas State Guard 'Houston'"
+		location = 1927
+		division_template = "Texas State Guard Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "4th Regiment Texas State Guard 'Dallas'"
+		location = 1927
+		division_template = "Texas State Guard Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "8th Regiment Texas State Guard 'San Antonio'"
+		location = 1927
+		division_template = "Texas State Guard Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Texas State Guard Coastal Maritime Regiment"
+		location = 1927
+		division_template = "Texas State Guard Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.20
+	}
+}

@@ -1,0 +1,14 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_communes_icon"
+        texturefile = "gfx/interface/dynamic_modifiers/EEC/communes_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_cc_icon"
+        texturefile = "gfx/interface/dynamic_modifiers/EEC/eec_cc_icon.dds"
+    }
+	spriteType = {
+        name = "GFX_nuke_attack"
+        texturefile = "gfx/interface/dynamic_modifiers/general/nuke_attack.dds"
+    }
+}

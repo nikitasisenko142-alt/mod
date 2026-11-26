@@ -1,0 +1,45 @@
+state = {
+	id = 51
+	name = "STATE_51"
+	manpower = 7680928
+	resources = {
+		steel = 35  #was 18 #was 30 was: 54
+		coal = 60 # initial distribution / 660 total
+	}
+
+	state_category = megalopolis #was metropolis, 2 slots diff
+	
+	history = {
+	owner = EEC
+	add_core_of = EEC
+
+	victory_points = {
+		587 5 # Köln
+	}
+
+	buildings = {
+		infrastructure = 4
+		arms_factory = 3
+		industrial_complex = 4
+		air_base = 3
+	}
+
+	9999.1.1 = {
+		buildings = {
+			air_base = 6
+			radar_station = 1
+			3444 = { bunker = 2 }
+			9522 = { bunker = 2 }
+			3547 = { bunker = 2 }
+		}
+	}
+	add_dynamic_modifier = {
+			modifier = communes_one
+		}
+}
+
+provinces = {
+	587 3444 3547 9522 3488
+	}
+	local_supplies = 0.0
+}

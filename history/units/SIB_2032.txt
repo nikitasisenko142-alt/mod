@@ -1,0 +1,133 @@
+division_template = {
+	name = "Strelkovaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Krasnogvardeyskaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 } 
+	}
+}
+
+division_template = {
+	name = "Motostrelkovaya Brigada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Tankovaya Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		maintenance_company = { x = 0 y = 1 } 
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Sibirskaya Tankovaya Brigada"
+		location = 7274
+		division_template = "Tankovaya Brigada"
+		start_equipment_factor = 0.45 
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "2-ya Novosibirskaya Motostrelkovaya Brigada"
+		location = 7274
+		division_template = "Motostrelkovaya Brigada"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.2
+	}
+
+	# ЛИНЕЙНАЯ ПЕХОТА (5 бригад)
+	division = {
+		name = "3-ya Omskaya Strelkovaya Brigada"
+		location = 7274
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "4-ya Irkutskaya Strelkovaya Brigada"
+		location = 7274
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "5-ya Krasnoyarskaya Strelkovaya Brigada"
+		location = 7274
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.15
+	}
+	division = {
+		name = "6-ya Tomskaya Strelkovaya Brigada"
+		location = 7274
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.1
+	}
+	division = {
+		name = "7-ya Barnaulskaya Strelkovaya Brigada"
+		location = 7274
+		division_template = "Strelkovaya Brigada"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.1
+	}
+
+	division = {
+		name = "1-ya Kuzbasskaya Krasnogvardeyskaya Brigada"
+		location = 7274
+		division_template = "Krasnogvardeyskaya Brigada"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.15
+	}
+	division = {
+		name = "2-ya Cheremkhovskaya Krasnogvardeyskaya Brigada" 
+		location = 7274
+		division_template = "Krasnogvardeyskaya Brigada"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.1
+	}
+	division = {
+		name = "3-ya Anzhero-Sudzhenskaya Krasnogvardeyskaya Brigada"
+		location = 7274
+		division_template = "Krasnogvardeyskaya Brigada"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.1
+	}
+}

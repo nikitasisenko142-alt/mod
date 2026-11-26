@@ -1,0 +1,29 @@
+state = {
+	id = 1063
+	name = "STATE_1063" 
+	manpower = 4747700 
+
+	resources = {
+		steel = 4 
+	}
+	
+	state_category = metropolis
+
+	history = {
+
+		owner = EEC
+		add_core_of = EEC
+
+		buildings = {
+			infrastructure = 4
+		}
+
+	
+	}
+
+	provinces = {
+		516
+	}
+
+	local_supplies = 0.0 
+}

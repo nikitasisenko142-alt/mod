@@ -1,0 +1,24 @@
+state = {
+	id = 1049
+	name = "STATE_1049"
+	history = {
+		owner = URA
+		add_core_of = URA
+		victory_points = { 11307 1 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = {
+		278
+		10216
+		11307
+		12659
+		13467
+		13468
+	}
+	manpower = 328554
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.0
+}

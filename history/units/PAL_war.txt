@@ -1,0 +1,127 @@
+division_template = {
+	name = "Katibat al-Qassam" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+	}
+}
+
+division_template = {
+	name = "Saraya al-Quds" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+	}
+}
+
+division_template = {
+	name = "Tanzim al-Muqawama" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+	}
+}
+
+units = {
+
+	division = {
+		name = "Liwa'a Shamal Gaza"
+		location = 13395
+		division_template = "Katibat al-Qassam"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Liwa'a Ghazza"
+		location = 13395
+		division_template = "Katibat al-Qassam"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "Liwa'a al-Wusta"
+		location = 13395
+		division_template = "Katibat al-Qassam"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Liwa'a Khan Yunis"
+		location = 13395
+		division_template = "Katibat al-Qassam"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Liwa'a Rafah"
+		location = 13395
+		division_template = "Katibat al-Qassam"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Saraya al-Quds - Ghazza"
+		location = 13395
+		division_template = "Saraya al-Quds"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Saraya al-Quds - Shamal"
+		location = 13395
+		division_template = "Saraya al-Quds"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "Saraya al-Quds - Janoub"
+		location = 13395
+		division_template = "Saraya al-Quds"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Katibat Jenin"
+		location = 13406
+		division_template = "Tanzim al-Muqawama"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Katibat Nablus"
+		location = 13403
+		division_template = "Tanzim al-Muqawama"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Katibat Tulkarm"
+		location = 7107
+		division_template = "Tanzim al-Muqawama"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Katibat al-Khalil"
+		location = 13404
+		division_template = "Tanzim al-Muqawama"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.25
+	}
+}

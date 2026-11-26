@@ -1,0 +1,87 @@
+division_template = {
+	name = "State Police Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Tactical Response Group"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Operations Support Group"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "WAPOL Tactical Response Group (TRG)"
+		location = 1652
+		division_template = "Tactical Response Group"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "WAPOL Metropolitan Region Command 'Perth'"
+		location = 1652
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "WAPOL Regional Command 'Pilbara & Kimberley'"
+		location = 1652
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "WAPOL Regional Command 'Goldfields & Mid West'"
+		location = 1652
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "WAPOL Regional Command 'South West & Great Southern'"
+		location = 1652
+		division_template = "State Police Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "WAPOL Operations Support Group (OSG)"
+		location = 1652
+		division_template = "Operations Support Group"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+}

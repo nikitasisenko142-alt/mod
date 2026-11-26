@@ -1,0 +1,11 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			EEC = {
+				add_dynamic_modifier = {
+					modifier = eec_euro_nagruzka
+				}
+			}
+		}
+	}
+}

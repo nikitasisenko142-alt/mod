@@ -1,0 +1,145 @@
+capital = 276
+	
+set_politics = {
+	ruling_party = social_liberalism
+	last_election = "2035.10.15"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 7
+	socialism = 7
+	progressivism = 8
+	social_liberalism = 44
+	liberalism = 8
+	liberal_conservatism = 5
+	conservatism = 0
+	authoritarianism = 11
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 7
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "CAN_leader_jameson_trudeau"
+	picture = "gfx/leaders/CAN/portrait_jameson_trudeau.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "CAN_leader_robert_macneil"
+	picture = "gfx/leaders/CAN/portrait_robert_macneil.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "CAN_leader_alistair_vaughan"
+	picture = "gfx/leaders/CAN/portrait_alistair_vaughan.dds"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "CAN_leader_douglas_sterling"
+	picture = "gfx/leaders/CAN/portrait_douglas_sterling.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "CAN_leader_anarchism"
+	picture = "gfx/leaders/CAN/portrait_henry_garrison.png"
+	ideology = idg_anarcho_capitalism
+}
+
+create_country_leader = {
+	name = "CAN_leader_socialism"
+	picture = "gfx/leaders/CAN/portrait_samuel_ashford.png"
+	ideology = idg_democratic_socialism
+}
+
+create_country_leader = {
+	name = "CAN_leader_progressivism"
+	picture = "gfx/leaders/CAN/portrait_james_hale.png"
+	ideology = populism
+}
+
+create_country_leader = {
+	name = "CAN_leader_liberalism"
+	picture = "gfx/leaders/CAN/portrait_arthur_whitfield.png"
+	ideology = idg_libertarianism
+}
+
+create_country_leader = {
+	name = "CAN_leader_liberal_conservatism"
+	picture = "gfx/leaders/CAN/portrait_marcus_sterling.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "CAN_leader_authoritarianism"
+	picture = "gfx/leaders/CAN/portrait_daniel_calloway.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "CAN_leader_despotism"
+	picture = "gfx/leaders/CAN/portrait_thomas_carrington.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "CAN_leader_fundamentalism"
+	picture = "gfx/leaders/CAN/portrait_nathan_holloway.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "CAN_leader_fascism"
+	picture = "gfx/leaders/CAN/portrait_raymond_pearson.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "CAN_leader_national_socialism"
+	picture = "gfx/leaders/CAN/portrait_walter_radcliffe.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

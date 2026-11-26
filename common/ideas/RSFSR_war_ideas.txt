@@ -1,0 +1,120 @@
+ideas = {
+	country = {
+
+		RSFSR_emergency_measures = {
+			picture = RSFSR_emergency_measures
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				conscription = 0.02
+				industrial_capacity_factory = 0.05
+				stability_factor = -0.05
+			}
+		}
+
+		RSFSR1_emergency_measures = {
+			picture = RSFSR_emergency_measures
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				conscription = 0.02
+				industrial_capacity_factory = 0.10
+				stability_factor = -0.10
+			}
+		}
+
+		RSFSR2_emergency_measures = {
+			picture = RSFSR_emergency_measures
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				conscription = 0.05
+				industrial_capacity_factory = 0.10
+				stability_factor = -0.15
+			}
+		}
+		RSFSR3_emergency_measures = {
+			picture = RSFSR_emergency_measures
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				conscription = 0.05
+				industrial_capacity_factory = 0.10
+				stability_factor = -0.15
+				resistance_growth_on_our_occupied_states = 0.2
+			}
+		}
+		RSFSR_treacherous_attack = {
+			picture = RSFSR_treacherous_attack
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.20
+				stability_factor = -0.10
+				army_attack_factor = -0.35
+				army_defence_factor = -0.60
+				army_org_factor = -0.25
+				planning_speed = -0.15
+			}
+		}
+
+		RSFSR1_treacherous_attack = {
+			picture = RSFSR_treacherous_attack
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.25
+				stability_factor = -0.10
+				army_attack_factor = -0.20
+				army_defence_factor = -0.20
+				army_org_factor = -0.05
+			}
+		}
+
+		RSFSR_long_awaited_counterattack = {
+			picture = RSFSR_long_awaited_counterattack
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.80
+				army_defence_factor = 0.10
+				war_support_factor = 0.10
+			}
+		}
+
+		RSFSR_influx_volunteers = {
+			picture = RSFSR_emergency_measures
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				weekly_manpower = 1000
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+	}
+}

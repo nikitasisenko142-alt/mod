@@ -1,0 +1,24 @@
+state = {
+	id = 1110
+	name = "STATE_1110"
+	manpower = 390572
+	state_category = city
+	history = {
+		owner = BLW
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of = BLW
+		add_claim_by = LGS
+		add_claim_by = USA
+		victory_points = { 6943 5 }
+	}
+	provinces = {
+		1077
+		1163
+		4168
+		6943
+		9876
+		11783
+	}
+}

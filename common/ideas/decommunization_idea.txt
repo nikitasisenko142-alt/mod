@@ -1,0 +1,20 @@
+ideas = {
+	country = {
+
+		decommunization = {
+			picture = decommunization
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				land_speed_factor = 0.05
+				disabled_ideas = 1
+                                surrender_limit = 1.00
+			}
+		}
+	}
+}

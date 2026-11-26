@@ -1,0 +1,205 @@
+on_actions = {
+    on_capitulation = {
+        effect = {
+            if = {
+                limit = {
+                    tag = LEB
+                    FROM = { tag = ISR }
+                }
+                set_country_flag = lost_to_isr
+                FROM = {
+                    white_peace = LEB
+                    set_autonomy = {
+                        target = LEB
+                        autonomous_state = autonomy_puppet
+                    }
+                }
+                LEB = {
+                set_politics = {
+                    ruling_party = liberal_conservatism
+                    elections_allowed = yes
+                }
+                add_popularity = {
+                    ideology = liberal_conservatism
+                    popularity = 0.8
+                }
+                }
+            }
+
+            if = {
+                limit = {
+                    tag = SYR
+                    FROM = { tag = ISR }
+                }
+                set_country_flag = lost_to_isr
+                FROM = {
+                    white_peace = SYR
+                    set_autonomy = {
+                        target = SYR
+                        autonomous_state = autonomy_puppet
+                    }
+                }
+                764 = { transfer_state_to = ROJ }
+                1058 = { transfer_state_to = ISR }
+                SYR = {
+                set_politics = {
+                    ruling_party = liberalism
+                    elections_allowed = yes
+                }
+                add_popularity = {
+                    ideology = liberalism
+                    popularity = 0.8
+                }
+                }
+            }
+
+            if = {
+                limit = {
+                    NOT = {
+                        ROOT = {
+                            is_in_faction = yes
+                            any_other_country = {
+                                is_in_faction_with = PREV
+                                has_capitulated = no
+                            }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = URA }
+                            OR = {
+                                ROOT = { tag = DON }
+                                ROOT = { tag = KUB }
+                                ROOT = { tag = SIB }
+                                ROOT = { tag = FER }
+                                ROOT = { tag = CIN }
+                                ROOT = { tag = JGF }
+                                ROOT = { tag = KAL }
+                            }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = {
+                                tag = URA
+                                has_government = fascism
+                            }
+                            ROOT = { tag = KAZ }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = PER }
+                            ROOT = { tag = IRQ }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = ISR }
+                            ROOT = { tag = LEB }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = ISR }
+                            ROOT = { tag = SYR }
+                        }
+                    }
+                }
+                ROOT = {
+                    transfer_units_fraction = {
+                        target = FROM
+                        size = 0
+                        stockpile_ratio = 1
+                        army_ratio = 0
+                        navy_ratio = 0
+                        air_ratio = 0
+                    }
+                }
+                FROM = {
+                    white_peace = ROOT
+                    annex_country = {
+                        target = ROOT
+                        transfer_troops = no
+                    }
+                }
+                set_global_flag = skip_default_capitulation
+            }
+            clr_global_flag = skip_default_capitulation
+        }
+    }
+
+    on_capitulation_immediate = {
+        effect = {
+            if = {
+                limit = {
+                    NOT = {
+                        ROOT = {
+                            is_in_faction = yes
+                            any_other_country = {
+                                is_in_faction_with = PREV
+                                has_capitulated = no
+                            }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = URA }
+                            OR = {
+                                ROOT = { tag = DON }
+                                ROOT = { tag = KUB }
+                                ROOT = { tag = SIB }
+                                ROOT = { tag = FER }
+                                ROOT = { tag = CIN }
+                                ROOT = { tag = JGF }
+                                ROOT = { tag = KAL }
+                            }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = {
+                                tag = URA
+                                has_government = fascism
+                            }
+                            ROOT = { tag = KAZ }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = PER }
+                            ROOT = { tag = IRQ }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = ISR }
+                            ROOT = { tag = LEB }
+                        }
+                    }
+
+                    NOT = {
+                        AND = {
+                            FROM = { tag = ISR }
+                            ROOT = { tag = SYR }
+                        }
+                    }
+                }
+                ROOT = {
+                    transfer_navy = {
+                        target = FROM
+                    }
+                }
+            }
+        }
+    }
+}

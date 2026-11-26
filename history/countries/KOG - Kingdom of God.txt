@@ -1,0 +1,158 @@
+capital = 398
+
+set_politics = {
+	ruling_party = fundamentalism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 8
+	authoritarianism = 11
+	despotism = 8
+	fundamentalism = 66
+	ultra_statism = 7
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "KOG_leader_serafim_bogatyrev"
+	picture = "gfx/leaders/KOG/portrait_serafim_bogatyrev.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_yakov_krylov"
+	picture = "gfx/leaders/KOG/portrait_yakov_krylov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_fedor_zavyalov"
+	picture = "gfx/leaders/KOG/portrait_fedor_zavyalov.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_artemy_popov"
+	picture = "gfx/leaders/KOG/portrait_artemy_popov.png"
+	ideology = idg_clerical_fascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_anarchism"
+	picture = "gfx/leaders/KOG/portrait_victor_hale.png"
+	ideology = idg_anarcho_capitalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_socialism"
+	picture = "gfx/leaders/KOG/portrait_robert_whitmore.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_progressivism"
+	picture = "gfx/leaders/KOG/portrait_edward_whitfield.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_social_liberalism"
+	picture = "gfx/leaders/KOG/portrait_daniel_brooks.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_liberalism"
+	picture = "gfx/leaders/KOG/portrait_nathan_carrington.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_liberal_conservatism"
+	picture = "gfx/leaders/KOG/portrait_raymond_maddox.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_authoritarianism"
+	picture = "gfx/leaders/KOG/portrait_thomas_holloway.png"
+	ideology = idg_technocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_despotism"
+	picture = "gfx/leaders/KOG/portrait_walter_radcliffe.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_ultranationalism"
+	picture = "gfx/leaders/KOG/portrait_samuel_langley.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KOG_leader_national_socialism"
+	picture = "gfx/leaders/KOG/portrait_arthur_sterling.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+set_convoys = 50

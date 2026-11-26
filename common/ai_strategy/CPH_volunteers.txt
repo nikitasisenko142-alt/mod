@@ -1,0 +1,56 @@
+CPH_send_volunteers_to_SCH = {
+    allowed = {
+        original_tag = CPH
+    }
+    enable = {
+        country_exists = SCH
+        NOT = { has_war_with = SCH }
+    }
+    abort = {
+        has_war_with = SCH
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = SCH
+        value = 200
+    }
+}
+
+CPH_send_volunteers_to_TCH = {
+    allowed = {
+        original_tag = CPH
+    }
+    enable = {
+        country_exists = TCH
+        NOT = { has_war_with = TCH }
+    }
+    abort = {
+        has_war_with = TCH
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = TCH
+        value = 200
+    }
+}
+
+CPH_send_volunteers_to_SAH = {
+    allowed = {
+        original_tag = CPH
+    }
+    enable = {
+        country_exists = SAH
+        NOT = { has_war_with = SAH }
+    }
+    abort = {
+        has_war_with = SAH
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = SAH
+        value = 200
+    }
+}

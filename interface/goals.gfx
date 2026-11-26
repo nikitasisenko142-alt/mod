@@ -1,0 +1,926 @@
+spriteTypes = {	
+
+	#### Generic continuous goal icons
+
+	SpriteType = {
+	name = "GFX_goal_continuous_air_production"
+	texturefile = "gfx/interface/goals/goal_continuous_air_production.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_non_factory_construct"
+	texturefile = "gfx/interface/goals/goal_continuous_non_factory_construct.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_reduce_training_time"
+	texturefile = "gfx/interface/goals/goal_continuous_reduce_training_time.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_boost_freedom"
+	texturefile = "gfx/interface/goals/goal_continuous_boost_freedom.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_suppression"
+	texturefile = "gfx/interface/goals/goal_continuous_suppression.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_restrict_freedom"
+	texturefile = "gfx/interface/goals/goal_continuous_restrict_freedom.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_def_against_influence"
+	texturefile = "gfx/interface/goals/goal_continuous_def_against_influence.dds"			
+	}		
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_research"
+	texturefile = "gfx/interface/goals/goal_continuous_research.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_increase_nu"
+	texturefile = "gfx/interface/goals/goal_continuous_increase_nu.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_repairments"
+	texturefile = "gfx/interface/goals/goal_continuous_repairments.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_naval_production"
+	texturefile = "gfx/interface/goals/goal_continuous_naval_production.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_goal_continuous_armor_production"
+	texturefile = "gfx/interface/goals/goal_continuous_armor_production.dds"			
+	}	
+	
+	#### Generic goal icons
+
+	SpriteType = {
+	name = "GFX_focus_generic_steel"
+	texturefile = "gfx/interface/goals/focus_generic_steel.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_aluminum"
+	texturefile = "gfx/interface/goals/focus_generic_aluminum.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_tungsten"
+	texturefile = "gfx/interface/goals/focus_generic_tungsten.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_research2"
+	texturefile = "gfx/interface/goals/focus_research2.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_treaty"
+	texturefile = "gfx/interface/goals/focus_generic_treaty.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_military_academy"
+	texturefile = "gfx/interface/goals/focus_generic_military_academy.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_military_mission"
+	texturefile = "gfx/interface/goals/focus_generic_military_mission.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_concessions"
+	texturefile = "gfx/interface/goals/focus_generic_concessions.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_self_management"
+	texturefile = "gfx/interface/goals/focus_generic_self_management.dds"			
+	}
+	
+	SpriteType = {
+	name = "GFX_focus_generic_license_production"
+	texturefile = "gfx/interface/goals/focus_generic_license_production.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_smiling_buddha"
+	texturefile = "gfx/interface/goals/goal_tfv_smiling_buddha.dds"			
+	}		
+	
+	SpriteType = {
+	name = "GFX_focus_generic_join_comintern"
+	texturefile = "gfx/interface/goals/focus_generic_join_comintern.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_home_defense"
+	texturefile = "gfx/interface/goals/focus_generic_home_defense.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_the_giant_wakes"
+	texturefile = "gfx/interface/goals/focus_generic_the_giant_wakes.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_cryptologic_bomb"
+	texturefile = "gfx/interface/goals/focus_generic_cryptologic_bomb.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_socialist_science"
+	texturefile = "gfx/interface/goals/focus_generic_socialist_science.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_italy_first"
+	texturefile = "gfx/interface/goals/focus_generic_italy_first.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_little_entente"
+	texturefile = "gfx/interface/goals/focus_generic_little_entente.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_soviet_politics"
+	texturefile = "gfx/interface/goals/focus_generic_soviet_politics.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_strike_at_democracy3"
+	texturefile = "gfx/interface/goals/focus_generic_strike_at_democracy3.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_strike_at_democracy2"
+	texturefile = "gfx/interface/goals/focus_generic_strike_at_democracy2.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_strike_at_democracy1"
+	texturefile = "gfx/interface/goals/focus_generic_strike_at_democracy1.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_anti_fascist_diplomacy"
+	texturefile = "gfx/interface/goals/focus_generic_anti_fascist_diplomacy.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_japanese_imperial_glory"
+	texturefile = "gfx/interface/goals/focus_generic_japanese_imperial_glory.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_support_the_left_right"
+	texturefile = "gfx/interface/goals/focus_generic_support_the_left_right.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_polish_deal"
+	texturefile = "gfx/interface/goals/focus_generic_polish_deal.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_air_defense"
+	texturefile = "gfx/interface/goals/focus_generic_air_defense.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_coastal_fort"
+	texturefile = "gfx/interface/goals/focus_generic_coastal_fort.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_paratrooper"
+	texturefile = "gfx/interface/goals/focus_generic_paratrooper.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_generic_diplomatic_treaty"
+	texturefile = "gfx/interface/goals/focus_generic_diplomatic_treaty.dds"			
+	}	
+	
+	SpriteType = {
+	name = "GFX_focus_NZL_bob_semple_tank"
+	texturefile = "gfx/interface/goals/focus_NZL_bob_semple_tank.dds"			
+	}
+	
+	SpriteType = {
+		name = "GFX_goal_unknown"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+	name = "GFX_goal_generic_production"
+	texturefile = "gfx/interface/goals/goal_generic_production.dds"
+			
+	}		
+	
+	SpriteType = {
+		name = "GFX_goal_shine_test"
+		texturefile = "gfx/interface/goals/goal_generic_production.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/goal_generic_production.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 1.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/goal_generic_production.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 1.0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_country_selection_entry_shine"
+		texturefile = "gfx/interface/country_selection_entry.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		noOfFrames = 2
+		animation = {
+			animationmaskfile = "gfx/interface/country_selection_entry.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 3.0				# in seconds
+			animationdelay = 0.1			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "pulsing"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_mini_country_selector_shine"
+		texturefile = "gfx/interface/diplo_countrylist_flag_frame_mini.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		noOfFrames = 2
+		animation = {
+			animationmaskfile = "gfx/interface/diplo_countrylist_flag_frame_mini.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 2.0				# in seconds
+			animationdelay = 0.1			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "pulsing"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+	
+	SpriteType = {
+		name = "GFX_minor_country_selector_shine"
+		texturefile = "gfx/interface/country_selection_minor_entry.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+		noOfFrames = 2
+		animation = {
+			animationmaskfile = "gfx/interface/country_selection_minor_entry.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 0.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = yes			# yes or no ;)
+			animationtime = 2.0				# in seconds
+			animationdelay = 0.1			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "pulsing"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+
+
+	#### MSK
+
+    SpriteType = {
+		name = "GFX_focus_MSK_freedom_chaos"
+		texturefile = "gfx/interface/goals/MSK/MSK_freedom_chaos.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_edge_of_change"
+		texturefile = "gfx/interface/goals/MSK/MSK_edge_of_change.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_anti_crisis_therapy"
+		texturefile = "gfx/interface/goals/MSK/MSK_anti_crisis_therapy.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_restore_it"
+		texturefile = "gfx/interface/goals/MSK/MSK_restore_it.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_euro_banks"
+		texturefile = "gfx/interface/goals/MSK/MSK_euro_banks.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_economic_reforms"
+		texturefile = "gfx/interface/goals/MSK/MSK_economic_reforms.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_economic_consolidation"
+		texturefile = "gfx/interface/goals/MSK/MSK_economic_consolidation.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_rewrite_heroism"
+		texturefile = "gfx/interface/goals/MSK/MSK_rewrite_heroism.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_euro_standards"
+		texturefile = "gfx/interface/goals/MSK/MSK_euro_standards.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_buy_weapons"
+		texturefile = "gfx/interface/goals/MSK/MSK_buy_weapons.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_create_pmc"
+		texturefile = "gfx/interface/goals/MSK/MSK_create_pmc.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_strong_army"
+		texturefile = "gfx/interface/goals/MSK/MSK_strong_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_army_readiness"
+		texturefile = "gfx/interface/goals/MSK/MSK_army_readiness.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_destroy_corruption"
+		texturefile = "gfx/interface/goals/MSK/MSK_destroy_corruption.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_invest_security"
+		texturefile = "gfx/interface/goals/MSK/MSK_invest_security.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_reduce_duma"
+		texturefile = "gfx/interface/goals/MSK/MSK_reduce_duma.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_stop_bandits"
+		texturefile = "gfx/interface/goals/MSK/MSK_stop_bandits.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_bandits_state"
+		texturefile = "gfx/interface/goals/MSK/MSK_bandits_state.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_political_order"
+		texturefile = "gfx/interface/goals/MSK/MSK_political_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_MSK_what_we_have"
+		texturefile = "gfx/interface/goals/MSK/MSK_what_we_have.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_RSFSR_ashes_of_moskovia"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_ashes_of_moskovia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_RSFSR_edge_of_era"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_edge_of_era.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_RSFSR_inventory_heritage"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_inventory_heritage.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_RSFSR_centralize_planning"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_centralize_planning.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_RSFSR_contours_of_victory"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_contours_of_victory.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_RSFSR_bright_future"
+		texturefile = "gfx/interface/goals/RSFSR_prewar/RSFSR_bright_future.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_thunder_from_the_east"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_thunder_from_the_east.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_not_one_step_back"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_not_one_step_back.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_factories_barbed_wire"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_factories_barbed_wire.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_grain_requisition"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_grain_requisition.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_scorched_earth"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_scorched_earth.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_humane_approach"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_humane_approach.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_no_mercy"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_no_mercy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_lure_them_over"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_lure_them_over.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_confiscation_motor_pool"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_confiscation_motor_pool.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_fpv_drones"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_fpv_drones.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_last_stand"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_last_stand.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_begin_counteroffensive"
+		texturefile = "gfx/interface/goals/RSFSR_war/RSFSR_begin_counteroffensive.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_victory_ural"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_victory_ural.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_integrate_factories"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_integrate_factories.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_clear_rubble"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_clear_rubble.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_put_on_trial"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_put_on_trial.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_pacify_region"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_pacify_region.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_new_horizons"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_new_horizons.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_magnitka_rebirth"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_magnitka_rebirth.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_forge_republic"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_forge_republic.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_transsib_restore"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_transsib_restore.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_siberian_audit"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_siberian_audit.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_unified_gosplan"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_unified_gosplan.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_economic_autarky"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_economic_autarky.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_reclaim_chernozem"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_reclaim_chernozem.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_bryansk_conference"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_bryansk_conference.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_look_south"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_look_south.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_subdue_kalmyk"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_subdue_kalmyk.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_march_on_don"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_march_on_don.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_return_breadbasket"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_return_breadbasket.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_end_ichkeria"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_end_ichkeria.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_question_of_power"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_question_of_power.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_eradicate_defeatism"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_eradicate_defeatism.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_power_to_soviets"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_power_to_soviets.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_end_desertion"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_end_desertion.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_rally_around_party"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_rally_around_party.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_infiltrate_universities"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_infiltrate_universities.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_monolithic_state"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_monolithic_state.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_from_baltic_to_pacific"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_from_baltic_to_pacific.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_RSFSR_pw_russia_lives"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_russia_lives.dds"
+	}
+
+	#### URA
+
+
+	SpriteType = {
+		name = "GFX_focus_URA_election_era"
+		texturefile = "gfx/interface/goals/URA/URA_election_era.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_social_problems"
+		texturefile = "gfx/interface/goals/URA/URA_social_problems.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_youth_work"
+		texturefile = "gfx/interface/goals/URA/URA_youth_work.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_politicize_society"
+		texturefile = "gfx/interface/goals/URA/URA_politicize_society.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_agitation_campaign"
+		texturefile = "gfx/interface/goals/URA/URA_agitation_campaign.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_counter_abuse"
+		texturefile = "gfx/interface/goals/URA/URA_counter_abuse.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_cooperate_banks"
+		texturefile = "gfx/interface/goals/URA/URA_cooperate_banks.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_identify_criminals"
+		texturefile = "gfx/interface/goals/URA/URA_identify_criminals.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_use_criminal"
+		texturefile = "gfx/interface/goals/URA/URA_use_criminal.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_cooperate_eec"
+		texturefile = "gfx/interface/goals/URA/URA_cooperate_eec.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_workers_voice"
+		texturefile = "gfx/interface/goals/URA/URA_workers_voice.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_revive_uralmash"
+		texturefile = "gfx/interface/goals/URA/URA_revive_uralmash.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_revive_uralvagon"
+		texturefile = "gfx/interface/goals/URA/URA_revive_uralvagon.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_oil_gas_development"
+		texturefile = "gfx/interface/goals/URA/URA_oil_gas_development.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_workers_rights"
+		texturefile = "gfx/interface/goals/URA/URA_workers_rights.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_army_reform_start"
+		texturefile = "gfx/interface/goals/URA/URA_army_reform_start.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_borrow_eec_tech"
+		texturefile = "gfx/interface/goals/URA/URA_borrow_eec_tech.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_own_arms_industry"
+		texturefile = "gfx/interface/goals/URA/URA_own_arms_industry.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_armor_reform"
+		texturefile = "gfx/interface/goals/URA/URA_armor_reform.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_command_review"
+		texturefile = "gfx/interface/goals/URA/URA_command_review.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_we_are_ready"
+		texturefile = "gfx/interface/goals/URA/URA_we_are_ready.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_begin_selection"
+		texturefile = "gfx/interface/goals/URA/URA_begin_selection.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_URA_war_red_threat"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_red_threat.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_to_moscow"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_to_moscow.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_mobilize_industry"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_mobilize_industry.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_reclaim_ural"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_reclaim_ural.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_no_mercy"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_no_mercy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_economy"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_economy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_requisition"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_requisition.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_break_will"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_break_will.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_air_support"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_air_support.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_war_moscow_must_fall"
+		texturefile = "gfx/interface/goals/URA_war/URA_war_moscow_must_fall.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_URA_protest_what_now"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_what_now.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_protest_prepare_specnaz"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_prepare_specnaz.dds"
+	}
+
+	SpriteType = {
+		name = "URA_protest_patrol_cities"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_patrol_cities.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_protest_counter_rallies"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_counter_rallies.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_protest_rearm"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_rearm.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_protest_mobilize_army"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_mobilize_army.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_protest_unleash_greens"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_unleash_greens.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_protest_redeploy"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_redeploy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_URA_take_barricades"
+		texturefile = "gfx/interface/goals/URA_protest/URA_protest_take_barricades.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_our_freedom"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_our_freedom.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_URA_pw_liberal_solidarity"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_liberal_solidarity.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_indostan_corps"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_indostan_corps.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_help_uncle_sam"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_help_uncle_sam.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_side_by_side_europe"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_side_by_side_europe.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_contracts_china"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_contracts_china.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_boycott_china"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_boycott_china.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_bastion_of_democracy"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_bastion_of_democracy.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_keep_momentum"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_keep_momentum.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_eastern_gaze"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_eastern_gaze.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_pacific_gaze"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_pacific_gaze.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_secure_moscow"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_secure_moscow.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_southern_ambitions"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_southern_ambitions.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_second_caucasus"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_second_caucasus.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_URA_pw_different_situation"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_different_situation.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_develop_great_ural"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_develop_great_ural.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_use_moscow_resources"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_use_moscow_resources.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_ural_oil_gas"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_ural_oil_gas.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_praise_european_values"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_praise_european_values.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_ensure_conservatism"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_ensure_conservatism.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_URA_pw_ural_secure"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_ural_secure.dds"
+	}
+
+	spriteType = {
+		name = "URA_pw_lisbon_to_vladivostok"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_lisbon_to_vladivostok.dds"
+	}
+	spriteType = {
+		name = "URA_pw_join_civilization"
+		texturefile = "gfx/interface/goals/URA_postwar/URA_pw_join_civilization.dds"
+	}
+
+	################
+	##PLACEHOLDER###
+	################
+
+	
+	SpriteType = {
+		name = "GFX_focus_PLACEHOLDER"
+		texturefile = "gfx/interface/goals/focus_PLACEHOLDER.dds"
+	}
+
+
+
+}

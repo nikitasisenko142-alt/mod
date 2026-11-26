@@ -1,0 +1,634 @@
+add_namespace = ast_civil_war
+add_namespace = ast_civil_news
+add_namespace = ast_civil_victory_news
+add_namespace = ast_adf_war
+add_namespace = ast_adf_news
+add_namespace = ast_bombing
+
+country_event = {
+    id = ast_civil_war.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        517 = { set_demilitarized_zone = yes }
+        520 = { set_demilitarized_zone = yes }
+        522 = { set_demilitarized_zone = yes }
+
+        every_country = {
+            country_event = { id = ast_civil_news.1 }
+        }
+
+        AST = {
+            country_event = { id = ast_civil_war.2 days = 42 }
+        }
+    }
+
+    option = { name = ast_civil_war.1.a }
+}
+
+country_event = {
+    id = ast_civil_news.1
+    title = ast_civil_news.1.t
+    desc = ast_civil_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = ast_civil_news.1.a
+    }
+}
+
+country_event = {
+    id = ast_civil_war.2
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        518 = { set_demilitarized_zone = yes }
+        517 = { set_demilitarized_zone = yes }
+        519 = { set_demilitarized_zone = yes }
+        674 = { set_demilitarized_zone = yes }
+        873 = { set_demilitarized_zone = yes }
+        521 = { set_demilitarized_zone = yes }
+        872 = { set_demilitarized_zone = yes }
+        520 = { set_demilitarized_zone = yes }
+        870 = { set_demilitarized_zone = yes }
+        522 = { set_demilitarized_zone = yes }
+        871 = { set_demilitarized_zone = yes }
+
+        AST = {
+            country_event = { id = ast_civil_war.3 days = 3 }
+        }
+    }
+
+    option = { name = ast_civil_war.2.a }
+}
+
+country_event = {
+    id = ast_civil_war.3
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        set_global_flag = ast_civil_war_started
+
+        VCP = {
+            add_state_core = 517
+            transfer_state = 517
+            load_oob = "VCP_war"
+        }
+
+        SPL = {
+            add_state_core = 519
+            transfer_state = 519
+            load_oob = "SPL_war"
+        }
+
+        WPL = {
+            add_state_core = 871
+            add_state_core = 522
+            add_state_core = 870
+            transfer_state = 871
+            transfer_state = 522
+            transfer_state = 870
+            load_oob = "WPL_war"
+        }
+
+        ADF = {
+            add_state_core = 520
+            transfer_state = 520
+            load_oob = "ADF_war"
+        }
+
+        QPL = {
+            add_state_core = 872
+            add_state_core = 521
+            add_state_core = 873
+            transfer_state = 872
+            transfer_state = 521
+            transfer_state = 873
+            load_oob = "QPL_war"
+        }
+
+        NMA = {
+            add_state_core = 674
+            add_state_core = 518
+            transfer_state = 674
+            transfer_state = 518
+        }
+
+        517 = { set_demilitarized_zone = no }
+        518 = { set_demilitarized_zone = no }
+        519 = { set_demilitarized_zone = no }
+        520 = { set_demilitarized_zone = no }
+        521 = { set_demilitarized_zone = no }
+        522 = { set_demilitarized_zone = no }
+        674 = { set_demilitarized_zone = no }
+        870 = { set_demilitarized_zone = no }
+        871 = { set_demilitarized_zone = no }
+        872 = { set_demilitarized_zone = no }
+        873 = { set_demilitarized_zone = no }
+
+        AST = {
+            declare_war_on = { target = VCP type = annex_everything }
+            declare_war_on = { target = SPL type = annex_everything }
+            declare_war_on = { target = WPL type = annex_everything }
+            declare_war_on = { target = ADF type = annex_everything }
+            declare_war_on = { target = QPL type = annex_everything }
+        }
+
+        VCP = {
+            declare_war_on = { target = SPL type = annex_everything }
+            declare_war_on = { target = WPL type = annex_everything }
+            declare_war_on = { target = ADF type = annex_everything }
+            declare_war_on = { target = QPL type = annex_everything }
+        }
+
+        SPL = {
+            declare_war_on = { target = WPL type = annex_everything }
+            declare_war_on = { target = ADF type = annex_everything }
+            declare_war_on = { target = QPL type = annex_everything }
+        }
+
+        WPL = {
+            declare_war_on = { target = ADF type = annex_everything }
+            declare_war_on = { target = QPL type = annex_everything }
+        }
+
+        ADF = {
+            declare_war_on = { target = QPL type = annex_everything }
+        }
+
+        every_country = {
+            country_event = { id = ast_civil_news.2 }
+        }
+    }
+
+    option = { name = ast_civil_war.3.a }
+}
+
+country_event = {
+    id = ast_civil_news.2
+    title = ast_civil_news.2.t
+    desc = ast_civil_news.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = ast_civil_news.2.a
+    }
+}
+
+country_event = {
+    id = ast_civil_war.4
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = VCP
+        has_global_flag = ast_civil_war_started
+        NOT = { has_global_flag = ast_civil_war_ended }
+        NOT = { country_exists = AST }
+        NOT = { country_exists = SPL }
+        NOT = { country_exists = WPL }
+        NOT = { country_exists = ADF }
+        NOT = { country_exists = QPL }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = ast_civil_war_ended
+
+        VCP = {
+            set_cosmetic_tag = AST_POLICE
+            add_state_core = 518
+            add_state_core = 517
+            add_state_core = 285
+            add_state_core = 873
+            add_state_core = 521
+            add_state_core = 872
+            add_state_core = 519
+            add_state_core = 674
+            add_state_core = 520
+            add_state_core = 870
+            add_state_core = 522
+            add_state_core = 871
+            add_popularity = { ideology = communism popularity = 5 }
+            add_popularity = { ideology = fascism popularity = 10 }
+            add_popularity = { ideology = authoritarianism popularity = 20 }
+        }
+
+        if = {
+            limit = { country_exists = NMA }
+            VCP = { annex_country = { target = NMA transfer_troops = no } }
+        }
+
+        VCP = {
+            set_capital = { state = 285 }
+        }
+
+        every_country = {
+            country_event = { id = ast_civil_victory_news.1 }
+        }
+    }
+
+    option = { name = ast_civil_war.4.a }
+}
+
+country_event = {
+    id = ast_civil_war.5
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = SPL
+        has_global_flag = ast_civil_war_started
+        NOT = { has_global_flag = ast_civil_war_ended }
+        NOT = { country_exists = AST }
+        NOT = { country_exists = VCP }
+        NOT = { country_exists = WPL }
+        NOT = { country_exists = ADF }
+        NOT = { country_exists = QPL }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = ast_civil_war_ended
+
+        SPL = {
+            set_cosmetic_tag = AST_POLICE
+            add_state_core = 518
+            add_state_core = 517
+            add_state_core = 285
+            add_state_core = 873
+            add_state_core = 521
+            add_state_core = 872
+            add_state_core = 519
+            add_state_core = 674
+            add_state_core = 520
+            add_state_core = 870
+            add_state_core = 522
+            add_state_core = 871
+            add_popularity = { ideology = communism popularity = 5 }
+            add_popularity = { ideology = fascism popularity = 10 }
+            add_popularity = { ideology = neutrality popularity = 20 }
+        }
+
+        if = {
+            limit = { country_exists = NMA }
+            SPL = { annex_country = { target = NMA transfer_troops = no } }
+        }
+
+        SPL = {
+            set_capital = { state = 285 }
+        }
+
+        every_country = {
+            country_event = { id = ast_civil_victory_news.1 }
+        }
+    }
+
+    option = { name = ast_civil_war.5.a }
+}
+
+country_event = {
+    id = ast_civil_war.6
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = QPL
+        has_global_flag = ast_civil_war_started
+        NOT = { has_global_flag = ast_civil_war_ended }
+        NOT = { country_exists = AST }
+        NOT = { country_exists = VCP }
+        NOT = { country_exists = SPL }
+        NOT = { country_exists = WPL }
+        NOT = { country_exists = ADF }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = ast_civil_war_ended
+
+        QPL = {
+            set_cosmetic_tag = AST_POLICE
+            add_state_core = 518
+            add_state_core = 517
+            add_state_core = 285
+            add_state_core = 873
+            add_state_core = 521
+            add_state_core = 872
+            add_state_core = 519
+            add_state_core = 674
+            add_state_core = 520
+            add_state_core = 870
+            add_state_core = 522
+            add_state_core = 871
+            add_popularity = { ideology = communism popularity = 5 }
+            add_popularity = { ideology = fascism popularity = 10 }
+            add_popularity = { ideology = neutrality popularity = 20 }
+        }
+
+        if = {
+            limit = { country_exists = NMA }
+            QPL = { annex_country = { target = NMA transfer_troops = no } }
+        }
+
+        QPL = {
+            set_capital = { state = 285 }
+        }
+
+        every_country = {
+            country_event = { id = ast_civil_victory_news.1 }
+        }
+    }
+
+    option = { name = ast_civil_war.6.a }
+}
+
+country_event = {
+    id = ast_civil_war.7
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = WPL
+        has_global_flag = ast_civil_war_started
+        NOT = { has_global_flag = ast_civil_war_ended }
+        NOT = { country_exists = AST }
+        NOT = { country_exists = VCP }
+        NOT = { country_exists = SPL }
+        NOT = { country_exists = ADF }
+        NOT = { country_exists = QPL }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = ast_civil_war_ended
+
+        WPL = {
+            set_cosmetic_tag = AST_POLICE
+            add_state_core = 518
+            add_state_core = 517
+            add_state_core = 285
+            add_state_core = 873
+            add_state_core = 521
+            add_state_core = 872
+            add_state_core = 519
+            add_state_core = 674
+            add_state_core = 520
+            add_state_core = 870
+            add_state_core = 522
+            add_state_core = 871
+            add_popularity = { ideology = communism popularity = 5 }
+            add_popularity = { ideology = fascism popularity = 10 }
+            add_popularity = { ideology = neutrality popularity = 20 }
+        }
+
+        if = {
+            limit = { country_exists = NMA }
+            WPL = { annex_country = { target = NMA transfer_troops = no } }
+        }
+
+        WPL = {
+            set_capital = { state = 285 }
+        }
+
+        every_country = {
+            country_event = { id = ast_civil_victory_news.1 }
+        }
+    }
+
+    option = { name = ast_civil_war.7.a }
+}
+
+country_event = {
+    id = ast_civil_victory_news.1
+    title = ast_civil_victory_news.1.t
+    desc = ast_civil_victory_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = ast_civil_victory_news.1.a
+    }
+}
+
+country_event = {
+    id = ast_civil_war.8
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = AST
+        has_global_flag = ast_civil_war_started
+        NOT = { has_global_flag = ast_civil_war_ended }
+        NOT = { country_exists = VCP }
+        NOT = { country_exists = SPL }
+        NOT = { country_exists = WPL }
+        NOT = { country_exists = ADF }
+        NOT = { country_exists = QPL }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = ast_civil_war_ended
+
+        if = {
+            limit = { country_exists = NMA }
+            AST = { annex_country = { target = NMA transfer_troops = no } }
+        }
+
+        AST = {
+            set_capital = { state = 285 }
+        }
+
+        every_country = {
+            country_event = { id = ast_civil_victory_news.2 }
+        }
+    }
+
+    option = { name = ast_civil_war.8.a }
+}
+
+country_event = {
+    id = ast_civil_victory_news.2
+    title = ast_civil_victory_news.2.t
+    desc = ast_civil_victory_news.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = ast_civil_victory_news.2.a
+    }
+}
+
+country_event = {
+    id = ast_civil_war.9
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ADF
+        has_global_flag = ast_civil_war_started
+        NOT = { has_global_flag = ast_civil_war_ended }
+        NOT = { country_exists = AST }
+        NOT = { country_exists = VCP }
+        NOT = { country_exists = SPL }
+        NOT = { country_exists = WPL }
+        NOT = { country_exists = QPL }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = ast_civil_war_ended
+
+        ADF = {
+            set_cosmetic_tag = AST_ADF
+            add_state_core = 518
+            add_state_core = 517
+            add_state_core = 285
+            add_state_core = 873
+            add_state_core = 521
+            add_state_core = 872
+            add_state_core = 519
+            add_state_core = 674
+            add_state_core = 520
+            add_state_core = 870
+            add_state_core = 522
+            add_state_core = 871
+            add_popularity = { ideology = fascism popularity = 100 }
+        }
+
+        if = {
+            limit = { country_exists = NMA }
+            ADF = { annex_country = { target = NMA transfer_troops = no } }
+        }
+
+        ADF = {
+            set_capital = { state = 285 }
+        }
+
+        every_country = {
+            country_event = { id = ast_civil_victory_news.3 }
+        }
+
+        ADF = {
+            country_event = { id = ast_adf_war.1 days = 100 }
+        }
+    }
+
+    option = { name = ast_civil_war.9.a }
+}
+
+country_event = {
+    id = ast_civil_victory_news.3
+    title = ast_civil_victory_news.3.t
+    desc = ast_civil_victory_news.3.d
+    is_triggered_only = yes
+
+    option = {
+        name = ast_civil_victory_news.3.a
+    }
+}
+
+country_event = {
+    id = ast_adf_war.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        ADF = {
+            load_oob = "ADF_deploy"
+	    set_province_controller = 5195
+	    set_province_controller = 2197
+	    set_province_controller = 7839
+	    set_province_controller = 2211
+	    set_province_controller = 4615
+	    set_province_controller = 10373
+	    set_province_controller = 10334
+	    set_province_controller = 4543
+	    set_province_controller = 1814
+            declare_war_on = { target = NZL type = annex_everything }
+        }
+
+        every_country = {
+            country_event = { id = ast_adf_news.1 }
+        }
+    }
+
+    option = { name = ast_adf_war.1.a }
+}
+
+country_event = {
+    id = ast_adf_news.1
+    title = ast_adf_news.1.t
+    desc = ast_adf_news.1.d
+    is_triggered_only = yes
+
+    option = {
+        name = ast_adf_news.1.a
+    }
+}
+
+country_event = {
+    id = ast_adf_war.2
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ADF
+        has_global_flag = ast_civil_war_ended
+        NOT = { has_global_flag = ast_adf_nzl_war_ended }
+        NOT = { country_exists = NZL }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = ast_adf_nzl_war_ended
+
+        ADF = {
+            set_cosmetic_tag = AST_OCEANIA
+        }
+
+        ADF = {
+            country_event = { id = ast_bombing.1 days = 100 }
+        }
+    }
+
+    option = { name = ast_adf_war.2.a }
+}
+
+country_event = {
+    id = ast_bombing.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        launch_nuke = {
+            province = 7798
+        }
+
+        every_country = {
+            country_event = { id = ast_bombing.2 }
+        }
+    }
+
+    option = { name = ast_bombing.1.a }
+}
+
+country_event = {
+    id = ast_bombing.2
+    title = ast_bombing.2.t
+    desc = ast_bombing.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = ast_bombing.2.a
+    }
+}

@@ -1,0 +1,20 @@
+state = {
+	id = 1109
+	name = "STATE_1109"
+	manpower = 135909
+	state_category = rural
+	history = {
+		owner = SIY
+		add_core_of = WMC
+		add_core_of = SIY
+		buildings = {
+			infrastructure = 2
+		}
+		add_claim_by = USA
+		victory_points = { 13526 1 }
+	}
+	provinces = { 13526 13534 13535 }
+	resources = {
+		aluminium = 1
+	}
+}

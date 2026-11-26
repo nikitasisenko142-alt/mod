@@ -1,0 +1,423 @@
+focus_tree = {
+	id = URA_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = URA
+		}
+	}
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	default = no
+	focus = {
+		id = URA_election_era
+		icon = URA_election_era
+		x = 15
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = URA_social_problems
+		icon = URA_social_problems
+		x = 9
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = URA_election_era
+		}
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = -15
+			add_war_support = -0.03
+			country_event = URA_flavor.1
+		}
+	}
+	focus = {
+		id = URA_youth_work
+		icon = URA_youth_work
+		x = 7
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = URA_social_problems
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_manpower = 3000
+			add_political_power = 10
+		}
+	}
+	focus = {
+		id = URA_politicize_society
+		icon = URA_politicize_society
+		x = 7
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = URA_youth_work
+		}
+		completion_reward = {
+			add_stability = -0.03
+			add_political_power = 25
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = URA_agitation_campaign
+		icon = URA_agitation_campaign
+		x = 7
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = URA_politicize_society
+		}
+		completion_reward = {
+			add_political_power = 30
+			add_stability = -0.05
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.05
+			}
+		}
+	}
+	focus = {
+		id = URA_counter_abuse
+		icon = URA_counter_abuse
+		x = 10
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = URA_social_problems
+		}
+		mutually_exclusive = {
+			focus = URA_cooperate_banks
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = -20
+			add_ideas = URA_law_enforcement
+		}
+	}
+	focus = {
+		id = URA_cooperate_banks
+		icon = URA_cooperate_banks
+		x = 12
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = URA_social_problems
+		}
+		mutually_exclusive = {
+			focus = URA_counter_abuse
+		}
+		completion_reward = {
+			add_political_power = 30
+			add_stability = -0.03
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+		}
+	}
+	focus = {
+		id = URA_identify_criminals
+		icon = URA_identify_criminals
+		x = 10
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = URA_counter_abuse
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 15
+			remove_ideas = URA_law_enforcement
+			add_ideas = URA_clean_state
+		}
+	}
+	focus = {
+		id = URA_use_criminal
+		icon = URA_use_criminal
+		x = 12
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = URA_cooperate_banks
+		}
+		mutually_exclusive = {
+			focus = URA_identify_criminals
+		}
+		completion_reward = {
+			add_political_power = 40
+			add_stability = -0.08
+			add_war_support = 0.05
+			add_ideas = URA_shadow_network
+		}
+	}
+	focus = {
+		id = URA_cooperate_eec
+		icon = URA_cooperate_eec
+		x = 11
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = URA_identify_criminals
+			focus = URA_use_criminal
+		}
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.03
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+		}
+	}
+	focus = {
+		id = URA_workers_voice
+		icon = URA_workers_voice
+		x = 15
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = URA_election_era
+		}
+		completion_reward = {
+			add_ideas = URA_industry_recovery
+		}
+	}
+	focus = {
+		id = URA_revive_uralmash
+		icon = URA_revive_uralmash
+		x = 14
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = URA_workers_voice
+		}
+		completion_reward = {
+			add_political_power = -35
+			country_event = URA_flavor.3
+			add_offsite_building = {
+				type = industrial_complex
+				level = 3
+			}
+			remove_ideas = URA_industry_recovery
+			add_ideas = URA_industry_recovery_2
+		}
+	}
+	focus = {
+		id = URA_revive_uralvagon
+		icon = URA_revive_uralvagon
+		x = 16
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = URA_workers_voice
+		}
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 3
+			}
+		}
+	}
+	focus = {
+		id = URA_oil_gas_development
+		icon = URA_oil_gas_development
+		x = 15
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = URA_revive_uralmash
+		}
+		prerequisite = {
+			focus = URA_revive_uralvagon
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = URA_oil_bonus
+				bonus = 0.05
+				uses = 2
+				category = industry
+			}
+			add_political_power = 15
+			remove_ideas = URA_industry_recovery_2
+			add_ideas = URA_industry_recovery_3
+			random_owned_controlled_state = {
+				add_resource = {
+					type = oil
+					amount = 6
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_workers_rights
+		icon = URA_workers_rights
+		x = 15
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = URA_oil_gas_development
+		}
+		completion_reward = {
+			country_event = ura.1
+			remove_ideas = URA_crumbling_industry
+		}
+	}
+	focus = {
+		id = URA_army_reform_start
+		icon = URA_army_reform_start
+		x = 20
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = URA_election_era
+		}
+		completion_reward = {
+			country_event = { id = URA_flavor.15 days = 7 }
+			custom_effect_tooltip = URA_army_reform_start_modifier_tt
+			hidden_effect = {
+				URA_start_army_reform = yes
+			}
+			custom_effect_tooltip = URA_army_reform_start_unlock_tt
+			army_experience = 15
+			add_war_support = 0.05
+			add_political_power = 20
+		}
+	}
+	focus = {
+		id = URA_borrow_eec_tech
+		icon = URA_borrow_eec_tech
+		x = 19
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = URA_army_reform_start
+		}
+		mutually_exclusive = {
+			focus = URA_own_arms_industry
+		}
+		completion_reward = {
+			custom_effect_tooltip = URA_borrow_eec_tech_unlock_tt
+			army_experience = 20
+			add_tech_bonus = {
+				name = URA_eec_tech_bonus
+				bonus = 0.15
+				uses = 2
+				category = infantry_weapons
+			}
+			add_political_power = -15
+		}
+	}
+	focus = {
+		id = URA_own_arms_industry
+		icon = URA_own_arms_industry
+		x = 21
+		y = 2
+		cost = 5
+		prerequisite = {
+			focus = URA_army_reform_start
+		}
+		mutually_exclusive = {
+			focus = URA_borrow_eec_tech
+		}
+		completion_reward = {
+			custom_effect_tooltip = URA_own_arms_industry_unlock_tt
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+			add_tech_bonus = {
+				name = URA_arms_industry_bonus
+				bonus = 0.10
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+	focus = {
+		id = URA_armor_reform
+		icon = URA_armor_reform
+		x = 20
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = URA_borrow_eec_tech
+			focus = URA_own_arms_industry
+		}
+		completion_reward = {
+			custom_effect_tooltip = URA_armor_reform_unlock_tt
+			army_experience = 20
+			add_tech_bonus = {
+				name = URA_armor_bonus
+				bonus = 0.15
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	focus = {
+		id = URA_command_review
+		icon = URA_command_review
+		x = 20
+		y = 4
+		cost = 5
+		prerequisite = {
+			focus = URA_armor_reform
+		}
+		completion_reward = {
+			country_event = { id = URA_flavor.13 days = 7 }
+			custom_effect_tooltip = URA_command_review_unlock_tt
+			army_experience = 25
+			add_war_support = 0.05
+			add_stability = -0.03
+			add_political_power = -25
+		}
+	}
+	focus = {
+		id = URA_we_are_ready
+		icon = URA_we_are_ready
+		x = 20
+		y = 5
+		cost = 5
+		prerequisite = {
+			focus = URA_command_review
+		}
+		completion_reward = {
+			custom_effect_tooltip = URA_we_are_ready_unlock_tt
+			army_experience = 30
+			add_war_support = 0.10
+			add_manpower = 10000
+		}
+	}
+	focus = {
+		id = URA_begin_selection
+		icon = URA_begin_selection
+		x = 15
+		y = 6
+		cost = 5
+		prerequisite = {
+			focus = URA_agitation_campaign
+		}
+		prerequisite = {
+			focus = URA_cooperate_eec
+		}
+		prerequisite = {
+			focus = URA_workers_rights
+		}
+		prerequisite = {
+			focus = URA_we_are_ready
+		}
+		completion_reward = {
+			custom_effect_tooltip = URA_begin_selection_tt
+		}
+	}
+}

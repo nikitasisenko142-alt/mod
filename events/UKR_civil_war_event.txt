@@ -1,0 +1,1433 @@
+add_namespace = ukr_civil_war
+
+country_event = {
+    id = ukr_civil_war.1
+    title = ukr_civil_war.1.t
+    desc = ukr_civil_war.1.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = UKR
+        date > 2033.10.21
+        NOT = { has_global_flag = ukr_civil_war_started }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_civil_war_started
+
+        UKR = {
+            declare_war_on = { target = KDZ type = annex_everything }
+            declare_war_on = { target = AFU type = annex_everything }
+            declare_war_on = { target = VNT type = annex_everything }
+            declare_war_on = { target = USR type = annex_everything }
+            declare_war_on = { target = NVR type = annex_everything }
+            declare_war_on = { target = BSR type = annex_everything }
+            declare_war_on = { target = PPG type = annex_everything }
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        KDZ = {
+            declare_war_on = { target = AFU type = annex_everything }
+            declare_war_on = { target = VNT type = annex_everything }
+            declare_war_on = { target = USR type = annex_everything }
+            declare_war_on = { target = NVR type = annex_everything }
+            declare_war_on = { target = BSR type = annex_everything }
+            declare_war_on = { target = PPG type = annex_everything }
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        AFU = {
+            declare_war_on = { target = VNT type = annex_everything }
+            declare_war_on = { target = USR type = annex_everything }
+            declare_war_on = { target = NVR type = annex_everything }
+            declare_war_on = { target = BSR type = annex_everything }
+            declare_war_on = { target = PPG type = annex_everything }
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        VNT = {
+            declare_war_on = { target = USR type = annex_everything }
+            declare_war_on = { target = NVR type = annex_everything }
+            declare_war_on = { target = BSR type = annex_everything }
+            declare_war_on = { target = PPG type = annex_everything }
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        USR = {
+            declare_war_on = { target = NVR type = annex_everything }
+            declare_war_on = { target = BSR type = annex_everything }
+            declare_war_on = { target = PPG type = annex_everything }
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        NVR = {
+            declare_war_on = { target = BSR type = annex_everything }
+            declare_war_on = { target = PPG type = annex_everything }
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        BSR = {
+            declare_war_on = { target = PPG type = annex_everything }
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+        PPG = {
+            declare_war_on = { target = PLT type = annex_everything }
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        PLT = {
+            declare_war_on = { target = RIP type = annex_everything }
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        RIP = {
+            declare_war_on = { target = KHP type = annex_everything }
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.2 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.1.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.2
+    title = ukr_civil_war.2.t
+    desc = ukr_civil_war.2.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.2.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.3
+    title = ukr_civil_war.3.t
+    desc = ukr_civil_war.3.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BSR
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        BSR = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 766
+            add_state_core = 1081
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = BSR_ukraine
+            set_country_flag = BSR_ukraine
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.4 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.3.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.4
+    title = ukr_civil_war.4.t
+    desc = ukr_civil_war.4.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.4.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.5
+    title = ukr_civil_war.5.t
+    desc = ukr_civil_war.5.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = VNT
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        VNT = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.6 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.5.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.6
+    title = ukr_civil_war.6.t
+    desc = ukr_civil_war.6.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.6.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.7
+    title = ukr_civil_war.7.t
+    desc = ukr_civil_war.7.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = USR
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        USR = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.8 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.7.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.8
+    title = ukr_civil_war.8.t
+    desc = ukr_civil_war.8.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.8.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.9
+    title = ukr_civil_war.9.t
+    desc = ukr_civil_war.9.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = AFU
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        AFU = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = AFU_ukraine
+            set_country_flag = AFU_ukraine
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.10 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.9.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.10
+    title = ukr_civil_war.10.t
+    desc = ukr_civil_war.10.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.10.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.11
+    title = ukr_civil_war.11.t
+    desc = ukr_civil_war.11.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = UKR
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        UKR = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            remove_ideas = ukr_cw
+            set_cosmetic_tag = UKR_ukraine
+            set_capital = { state = 1062 }
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.12 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.11.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.12
+    title = ukr_civil_war.12.t
+    desc = ukr_civil_war.12.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.12.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.13
+    title = ukr_civil_war.13.t
+    desc = ukr_civil_war.13.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = NVR
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        NVR = {
+            add_state_core = 221
+            add_state_core = 226
+            add_state_core = 197
+            add_state_core = 192
+
+            add_state_core = 766
+            add_state_core = 1081
+            add_state_core = 200
+            add_state_core = 196
+            remove_ideas = ukr_cw
+        }
+
+        UKR = {
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 80
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 203
+            add_state_core = 202
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 259
+            add_state_core = 1062
+            add_state_core = 1090
+            add_state_core = 1091
+            transfer_state = 198
+            transfer_state = 201
+            transfer_state = 199
+            transfer_state = 93
+            transfer_state = 80
+            transfer_state = 91
+            transfer_state = 89
+            transfer_state = 73
+            transfer_state = 203
+            transfer_state = 202
+            transfer_state = 193
+            transfer_state = 225
+            transfer_state = 259
+	    transfer_state = 1062
+            transfer_state = 1090
+	    transfer_state = 1091
+            set_cosmetic_tag = UKR_ukraine
+            remove_ideas = ukr_cw
+	    set_capital = { state = 1062 }
+            country_event = { id = nvr_ukr_war.1 }
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.14 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.13.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.14
+    title = ukr_civil_war.14.t
+    desc = ukr_civil_war.14.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.14.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.15
+    title = ukr_civil_war.15.t
+    desc = ukr_civil_war.15.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = KDZ
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { has_country_flag = kdz_went_comm }
+        NOT = { has_country_flag = kdz_went_generalbezirk }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        KDZ = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = KDZ_ukraine
+            set_country_flag = KDZ_ukraine
+        }
+
+
+        every_country = {
+            country_event = { id = ukr_civil_war.16 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.15.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.16
+    title = ukr_civil_war.16.t
+    desc = ukr_civil_war.16.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.16.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.17
+    title = ukr_civil_war.17.t
+    desc = ukr_civil_war.17.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = KDZ
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        has_country_flag = kdz_went_comm
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        KDZ = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = KDZ_COMM_UNIFIED
+            set_country_flag = KDZ_COMM_UNIFIED
+        }
+
+
+
+        every_country = {
+            country_event = { id = ukr_civil_war.18 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.17.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.18
+    title = ukr_civil_war.18.t
+    desc = ukr_civil_war.18.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.18.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.19
+    title = ukr_civil_war.19.t
+    desc = ukr_civil_war.19.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = KDZ
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        has_country_flag = kdz_went_generalbezirk
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        KDZ = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = KDZ_RK
+            set_country_flag = KDZ_RK
+        }
+
+
+
+        every_country = {
+            country_event = { id = ukr_civil_war.20 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.19.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.20
+    title = ukr_civil_war.20.t
+    desc = ukr_civil_war.20.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.20.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.21
+    title = ukr_civil_war.21.t
+    desc = ukr_civil_war.21.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = PPG
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        PPG = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = PPG_ukraine
+            set_country_flag = PPG_ukraine
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.22 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.21.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.22
+    title = ukr_civil_war.22.t
+    desc = ukr_civil_war.22.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.22.a
+    }
+}
+country_event = {
+    id = ukr_civil_war.23
+    title = ukr_civil_war.23.t
+    desc = ukr_civil_war.23.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = PLT
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        PLT = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = PLT_ukraine
+            set_country_flag = PLT_ukraine
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.24 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.23.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.24
+    title = ukr_civil_war.24.t
+    desc = ukr_civil_war.24.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.24.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.25
+    title = ukr_civil_war.25.t
+    desc = ukr_civil_war.25.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = KHP
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        KHP = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            remove_ideas = ukr_cw
+            set_capital = { state = 1062 }
+            set_cosmetic_tag = KHP_ukraine
+            set_country_flag = KHP_ukraine
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.26 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.25.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.26
+    title = ukr_civil_war.26.t
+    desc = ukr_civil_war.26.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.26.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.27
+    title = ukr_civil_war.27.t
+    desc = ukr_civil_war.27.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = RIP
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = KHP }
+        NOT = { country_exists = UEC }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        RIP = {
+            add_state_core = 221
+            add_state_core = 226
+            add_state_core = 197
+            add_state_core = 192
+
+            add_state_core = 766
+            add_state_core = 1081
+            add_state_core = 196
+            add_state_core = 227
+            add_state_core = 228
+            add_state_core = 1094
+            add_state_core = 1095
+            puppet = CAP
+            puppet = WPO
+            remove_ideas = ukr_cw
+            set_capital = { state = 221 }
+            set_cosmetic_tag = RIP_RESEARCH_ZONE
+            set_country_flag = RIP_RESEARCH_ZONE
+        }
+
+        CAP = {
+            add_state_core = 199
+            add_state_core = 201
+            add_state_core = 198
+            add_state_core = 203
+            add_state_core = 202
+            add_state_core = 1062
+            add_state_core = 259
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 1090
+            add_state_core = 1091
+            transfer_state = 199
+            transfer_state = 201
+            transfer_state = 198
+            transfer_state = 203
+            transfer_state = 202
+            transfer_state = 1062
+            transfer_state = 259
+            transfer_state = 193
+            transfer_state = 225
+            transfer_state = 1090
+            transfer_state = 1091
+            remove_ideas = ukr_cw
+            add_popularity = {
+                ideology = despotism
+            	popularity = 1.0
+            }
+        }
+
+        WPO = {
+            add_state_core = 80
+            add_state_core = 73
+            add_state_core = 89
+            add_state_core = 91
+            add_state_core = 93
+            transfer_state = 80
+            transfer_state = 73
+            transfer_state = 89
+            transfer_state = 91
+            transfer_state = 93
+            remove_ideas = ukr_cw
+            add_popularity = {
+                ideology = despotism
+            	popularity = 1.0
+            }
+        }
+
+        every_country = {
+            country_event = { id = ukr_civil_war.28 }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.27.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.28
+    title = ukr_civil_war.28.t
+    desc = ukr_civil_war.28.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = ukr_civil_war.28.a
+    }
+}
+
+country_event = {
+    id = ukr_civil_war.29
+    title = ukr_civil_war.29.t
+    desc = ukr_civil_war.29.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = UEC
+        has_global_flag = ukr_civil_war_started
+        NOT = { has_global_flag = ukr_war_ended }
+        NOT = { country_exists = KDZ }
+        NOT = { country_exists = AFU }
+        NOT = { country_exists = BSR }
+        NOT = { country_exists = VNT }
+        NOT = { country_exists = USR }
+        NOT = { country_exists = NVR }
+        NOT = { country_exists = UKR }
+        NOT = { country_exists = PPG }
+        NOT = { country_exists = PLT }
+        NOT = { country_exists = RIP }
+        NOT = { country_exists = KHP }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = ukr_war_ended
+
+        UEC = {
+
+            add_state_core = 192
+            add_state_core = 197
+            add_state_core = 203
+            add_state_core = 198
+            add_state_core = 201
+            add_state_core = 202
+            add_state_core = 199
+            add_state_core = 93
+            add_state_core = 91
+            add_state_core = 89
+            add_state_core = 73
+            add_state_core = 80
+            add_state_core = 193
+            add_state_core = 225
+            add_state_core = 221
+            add_state_core = 259
+            add_state_core = 226
+            add_state_core = 228
+            add_state_core = 227
+            add_state_core = 200
+            add_state_core = 196
+            add_state_core = 1062
+            add_state_core = 1081
+            add_state_core = 766
+            add_state_core = 1090
+            add_state_core = 1091
+            add_state_core = 1094
+            add_state_core = 1095
+            set_capital = { state = 1062 }
+        EEC = {
+            set_autonomy = { target = UEC autonomous_state = autonomy_puppet }
+        }
+        UEC = {
+            set_politics = { ruling_party = despotism elections_allowed = no }
+            add_popularity = {
+                ideology = liberalism
+            	popularity = 0.50
+            }
+            add_popularity = {
+                ideology = despotism
+            	popularity = 0.70
+            }
+        }
+        }
+    }
+
+    option = {
+        name = ukr_civil_war.29.a
+    }
+}

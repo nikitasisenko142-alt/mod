@@ -1,0 +1,25 @@
+state = {
+	id = 140
+	name = "STATE_140" # Bohuslän
+	manpower = 153939
+	state_category = rural
+
+	history = {
+		victory_points = {
+			6310 1
+		}
+		owner = SWE
+		add_core_of = SWE
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+
+
+	provinces = {
+		171 295 383 3063 3286 3386 3375 6310 6331 6406 11070
+	}
+
+	local_supplies=0.000
+}

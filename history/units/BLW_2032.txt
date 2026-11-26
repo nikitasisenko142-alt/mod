@@ -1,0 +1,133 @@
+division_template = {
+	name = "Academi Tactical Strike Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Constellis Security Contractor Group"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Maritime Security Contingent"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Tactical Response Group 'Moyock'"
+		location = 6943
+		division_template = "Academi Tactical Strike Brigade"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.75
+	}
+
+	division = {
+		name = "2nd Tactical Response Group 'Avispa'"
+		location = 6943
+		division_template = "Academi Tactical Strike Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "3rd Special Site Protection Group 'Greystone'"
+		location = 6943
+		division_template = "Academi Tactical Strike Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "4th Security Operations Brigade 'Presidential Support'"
+		location = 6943
+		division_template = "Constellis Security Contractor Group"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "5th Rapid Reaction Force 'Kabul Detail'"
+		location = 6943
+		division_template = "Constellis Security Contractor Group"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "6th Field Logistics & Protection 'Baghdad Route'"
+		location = 6943
+		division_template = "Constellis Security Contractor Group"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "7th High-Threat Protection Detail 'Erbil'"
+		location = 6943
+		division_template = "Constellis Security Contractor Group"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "8th Maritime Interdiction Contingent 'Moyock Fleet'"
+		location = 6943
+		division_template = "Maritime Security Contingent"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "9th Critical Infrastructure Security 'Aegis Task Force'"
+		location = 6943
+		division_template = "Constellis Security Contractor Group"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "10th Training & Support Wing 'Blackwater West'"
+		location = 6943
+		division_template = "Constellis Security Contractor Group"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+}

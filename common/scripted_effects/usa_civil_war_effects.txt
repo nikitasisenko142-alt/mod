@@ -1,0 +1,6369 @@
+usa_cw_attack_south_core_south_rest = {
+    if = {
+        limit = { country_exists = LGS country_exists = SSC }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SNC }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = BLW }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SSC }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SNC }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = BLW }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_south_florida = {
+    if = {
+        limit = { country_exists = LGS country_exists = SFL }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SFL }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = SFL }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = SFL }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = SFL }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_desert_core_desert_rest = {
+    if = {
+        limit = { country_exists = WMC country_exists = DPG }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = NRD }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SIY }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = DPG }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = NRD }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SIY }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_cal_nevada = {
+    if = {
+        limit = { country_exists = CAL country_exists = NLM }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = NEV }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = SPT }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = NLM }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = NEV }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = SPT }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_calnev_desert = {
+    if = {
+        limit = { country_exists = CAL country_exists = WMC }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = BAZ }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = DPG }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = NRD }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = SIY }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = WMC }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = BAZ }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = DPG }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = NRD }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = SIY }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = WMC }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = BAZ }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = DPG }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = NRD }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = SIY }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = WMC }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = BAZ }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = DPG }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = NRD }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = SIY }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = WMC }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = BAZ }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = DPG }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = NRD }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = SIY }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_cnd_nw = {
+    if = {
+        limit = { country_exists = CAL country_exists = CSC }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = ARB }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = AOG }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = SCM }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = CSC }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = ARB }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = AOG }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = SCM }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = CSC }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = ARB }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = AOG }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = SCM }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = CSC }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = ARB }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = AOG }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = SCM }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = CSC }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = ARB }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = AOG }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = SCM }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = CSC }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = ARB }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = AOG }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SCM }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = CSC }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = ARB }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = AOG }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SCM }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = CSC }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = ARB }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = AOG }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SCM }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = CSC }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = ARB }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = AOG }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SCM }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = CSC }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = ARB }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = AOG }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = SCM }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_cndn_texas = {
+    if = {
+        limit = { country_exists = CAL country_exists = TEX }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = PBA }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = STX }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = TEX }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = PBA }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = STX }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = TEX }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = PBA }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = STX }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = TEX }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = PBA }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = STX }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = TEX }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = PBA }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = STX }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = TEX }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = PBA }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = STX }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = TEX }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = PBA }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = STX }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = TEX }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = PBA }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = STX }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = TEX }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = PBA }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = STX }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = TEX }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = PBA }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = STX }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = TEX }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = PBA }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = STX }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = TEX }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = PBA }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = STX }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = TEX }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = PBA }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = STX }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = TEX }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = PBA }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = STX }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_west_rest = {
+    if = {
+        limit = { country_exists = CAL country_exists = USA }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = OKP }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = LGS }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = BLB }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = SSC }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = SNC }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = BLW }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = SFL }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = RGS }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = NCE }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = LCN }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = USA }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = OKP }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = LGS }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = BLB }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = SSC }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = SNC }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = BLW }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = SFL }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = RGS }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = NCE }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = LCN }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = USA }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = OKP }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = LGS }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = BLB }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = SSC }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = SNC }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = BLW }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = SFL }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = RGS }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = NCE }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = LCN }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = USA }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = OKP }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = LGS }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = BLB }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = SSC }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = SNC }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = BLW }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = SFL }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = RGS }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = NCE }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = LCN }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = USA }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = OKP }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = LGS }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = BLB }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = SSC }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = SNC }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = BLW }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = SFL }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = RGS }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = NCE }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = LCN }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = USA }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = OKP }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = LGS }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = BLB }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SSC }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SNC }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = BLW }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SFL }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = RGS }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = NCE }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = LCN }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = USA }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = OKP }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = LGS }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = BLB }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SSC }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SNC }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = BLW }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SFL }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = RGS }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = NCE }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = LCN }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = USA }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = OKP }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = LGS }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = BLB }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SSC }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SNC }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = BLW }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SFL }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = RGS }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = NCE }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = LCN }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = USA }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = OKP }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = LGS }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = BLB }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SSC }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SNC }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = BLW }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SFL }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = RGS }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = NCE }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = LCN }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = USA }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = OKP }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = LGS }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = BLB }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = SSC }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = SNC }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = BLW }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = SFL }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = RGS }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = NCE }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = LCN }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = USA }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = OKP }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = LGS }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = BLB }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = SSC }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = SNC }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = BLW }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = SFL }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = RGS }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = NCE }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = LCN }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = USA }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = OKP }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = LGS }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = BLB }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = SSC }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = SNC }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = BLW }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = SFL }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = RGS }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = NCE }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = LCN }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = USA }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = OKP }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = LGS }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = BLB }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = SSC }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = SNC }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = BLW }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = SFL }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = RGS }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = NCE }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = LCN }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = USA }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = OKP }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = LGS }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = BLB }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = SSC }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = SNC }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = BLW }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = SFL }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = RGS }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = NCE }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = LCN }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = USA }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = OKP }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = LGS }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = BLB }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = SSC }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = SNC }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = BLW }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = SFL }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = RGS }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = NCE }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = LCN }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = USA }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = OKP }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = LGS }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = BLB }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = SSC }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = SNC }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = BLW }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = SFL }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = RGS }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = NCE }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = LCN }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = USA }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = OKP }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = LGS }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = BLB }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = SSC }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = SNC }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = BLW }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = SFL }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = RGS }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = NCE }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = STX country_exists = LCN }
+        STX = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_attack_usa_south_florida_ne = {
+    if = {
+        limit = { country_exists = USA country_exists = LGS }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = LGS } }
+                declare_war_on = { target = LGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = BLB }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = SSC }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = SNC }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = BLW }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = SFL }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = RGS }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = NCE }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = LCN }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+}
+
+usa_cw_total_war_effect = {
+    set_global_flag = usa_cw_total_war
+    set_global_flag = usa_cw_free_for_all
+    set_global_flag = usa_cw_stage_final
+
+    if = {
+        limit = { country_exists = LGS country_exists = BLB }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = BLB } }
+                declare_war_on = { target = BLB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SSC }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SNC }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = BLW }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SFL }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = WMC }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = BAZ }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = DPG }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = NRD }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SIY }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = CSC }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = ARB }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = AOG }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SCM }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = NLM }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = NEV }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SPT }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = CAL }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = SVD }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = RGS }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = NCE }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = LCN }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = USA }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = OKP }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = TEX }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = PBA }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LGS country_exists = STX }
+        LGS = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SSC }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SSC } }
+                declare_war_on = { target = SSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SNC }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = BLW }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SFL }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = WMC }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = BAZ }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = DPG }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = NRD }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SIY }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = CSC }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = ARB }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = AOG }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SCM }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = NLM }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = NEV }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SPT }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = CAL }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = SVD }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = RGS }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = NCE }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = LCN }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = USA }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = OKP }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = TEX }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = PBA }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLB country_exists = STX }
+        BLB = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = SNC }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = SNC } }
+                declare_war_on = { target = SNC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = BLW }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = SFL }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = WMC }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = BAZ }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = DPG }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = NRD }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = SIY }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = CSC }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = ARB }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = AOG }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = SCM }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = NLM }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = NEV }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = SPT }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = CAL }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = SVD }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = RGS }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = NCE }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = LCN }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = USA }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = OKP }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = TEX }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = PBA }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SSC country_exists = STX }
+        SSC = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = BLW }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = BLW } }
+                declare_war_on = { target = BLW type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = SFL }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = WMC }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = BAZ }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = DPG }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = NRD }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = SIY }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = CSC }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = ARB }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = AOG }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = SCM }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = NLM }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = NEV }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = SPT }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = CAL }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = SVD }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = RGS }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = NCE }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = LCN }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = USA }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = OKP }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = TEX }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = PBA }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SNC country_exists = STX }
+        SNC = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = SFL }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = SFL } }
+                declare_war_on = { target = SFL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = WMC }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = BAZ }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = DPG }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = NRD }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = SIY }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = CSC }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = ARB }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = AOG }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = SCM }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = NLM }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = NEV }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = SPT }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = CAL }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = SVD }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = RGS }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = NCE }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = LCN }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = USA }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = OKP }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = TEX }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = PBA }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BLW country_exists = STX }
+        BLW = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = WMC }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = WMC } }
+                declare_war_on = { target = WMC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = BAZ }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = DPG }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = NRD }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = SIY }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = CSC }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = ARB }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = AOG }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = SCM }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = NLM }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = NEV }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = SPT }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = CAL }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = SVD }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = RGS }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = NCE }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = LCN }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = USA }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = OKP }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = TEX }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = PBA }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SFL country_exists = STX }
+        SFL = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = BAZ }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = BAZ } }
+                declare_war_on = { target = BAZ type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = DPG }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = NRD }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SIY }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = CSC }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = ARB }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = AOG }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SCM }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = NLM }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = NEV }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SPT }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = CAL }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = SVD }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = RGS }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = NCE }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = LCN }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = USA }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = OKP }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = TEX }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = PBA }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = WMC country_exists = STX }
+        WMC = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = DPG }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = DPG } }
+                declare_war_on = { target = DPG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = NRD }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SIY }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = CSC }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = ARB }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = AOG }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SCM }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = NLM }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = NEV }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SPT }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = CAL }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = SVD }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = RGS }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = NCE }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = LCN }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = USA }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = OKP }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = TEX }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = PBA }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = BAZ country_exists = STX }
+        BAZ = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = NRD }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = NRD } }
+                declare_war_on = { target = NRD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SIY }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = CSC }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = ARB }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = AOG }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SCM }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = NLM }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = NEV }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SPT }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = CAL }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = SVD }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = RGS }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = NCE }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = LCN }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = USA }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = OKP }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = TEX }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = PBA }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = DPG country_exists = STX }
+        DPG = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SIY }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SIY } }
+                declare_war_on = { target = SIY type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = CSC }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = ARB }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = AOG }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SCM }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = NLM }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = NEV }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SPT }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = CAL }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = SVD }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = RGS }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = NCE }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = LCN }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = USA }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = OKP }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = TEX }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = PBA }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NRD country_exists = STX }
+        NRD = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = CSC }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = CSC } }
+                declare_war_on = { target = CSC type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = ARB }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = AOG }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = SCM }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = NLM }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = NEV }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = SPT }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = CAL }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = SVD }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = RGS }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = NCE }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = LCN }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = USA }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = OKP }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = TEX }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = PBA }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SIY country_exists = STX }
+        SIY = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = ARB }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = ARB } }
+                declare_war_on = { target = ARB type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = AOG }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = SCM }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = NLM }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = NEV }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = SPT }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = CAL }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = SVD }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = RGS }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = NCE }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = LCN }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = USA }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = OKP }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = TEX }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = PBA }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CSC country_exists = STX }
+        CSC = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = AOG }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = AOG } }
+                declare_war_on = { target = AOG type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = SCM }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = NLM }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = NEV }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = SPT }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = CAL }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = SVD }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = RGS }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = NCE }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = LCN }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = USA }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = OKP }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = TEX }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = PBA }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = ARB country_exists = STX }
+        ARB = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = SCM }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = SCM } }
+                declare_war_on = { target = SCM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = NLM }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = NEV }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = SPT }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = CAL }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = SVD }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = RGS }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = NCE }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = LCN }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = USA }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = OKP }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = TEX }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = PBA }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = AOG country_exists = STX }
+        AOG = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = NLM }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = NLM } }
+                declare_war_on = { target = NLM type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = NEV }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = SPT }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = CAL }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = SVD }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = RGS }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = NCE }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = LCN }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = USA }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = OKP }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = TEX }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = PBA }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SCM country_exists = STX }
+        SCM = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = NEV }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = NEV } }
+                declare_war_on = { target = NEV type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = SPT }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = CAL }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = SVD }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = RGS }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = NCE }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = LCN }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = USA }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = OKP }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = TEX }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = PBA }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NLM country_exists = STX }
+        NLM = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = SPT }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = SPT } }
+                declare_war_on = { target = SPT type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = CAL }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = SVD }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = RGS }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = NCE }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = LCN }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = USA }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = OKP }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = TEX }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = PBA }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NEV country_exists = STX }
+        NEV = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = CAL }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = CAL } }
+                declare_war_on = { target = CAL type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = SVD }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = RGS }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = NCE }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = LCN }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = USA }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = OKP }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = TEX }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = PBA }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SPT country_exists = STX }
+        SPT = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = SVD }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = SVD } }
+                declare_war_on = { target = SVD type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = RGS }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = NCE }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = LCN }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = USA }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = OKP }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = TEX }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = PBA }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = CAL country_exists = STX }
+        CAL = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = RGS }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = RGS } }
+                declare_war_on = { target = RGS type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = NCE }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = LCN }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = USA }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = OKP }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = TEX }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = PBA }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = SVD country_exists = STX }
+        SVD = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = RGS country_exists = NCE }
+        RGS = {
+            if = {
+                limit = { NOT = { has_war_with = NCE } }
+                declare_war_on = { target = NCE type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = RGS country_exists = LCN }
+        RGS = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = RGS country_exists = USA }
+        RGS = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = RGS country_exists = OKP }
+        RGS = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = RGS country_exists = TEX }
+        RGS = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = RGS country_exists = PBA }
+        RGS = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = RGS country_exists = STX }
+        RGS = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NCE country_exists = LCN }
+        NCE = {
+            if = {
+                limit = { NOT = { has_war_with = LCN } }
+                declare_war_on = { target = LCN type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NCE country_exists = USA }
+        NCE = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NCE country_exists = OKP }
+        NCE = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NCE country_exists = TEX }
+        NCE = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NCE country_exists = PBA }
+        NCE = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = NCE country_exists = STX }
+        NCE = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LCN country_exists = USA }
+        LCN = {
+            if = {
+                limit = { NOT = { has_war_with = USA } }
+                declare_war_on = { target = USA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LCN country_exists = OKP }
+        LCN = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LCN country_exists = TEX }
+        LCN = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LCN country_exists = PBA }
+        LCN = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = LCN country_exists = STX }
+        LCN = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = OKP }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = OKP } }
+                declare_war_on = { target = OKP type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = TEX }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = PBA }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = USA country_exists = STX }
+        USA = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = OKP country_exists = TEX }
+        OKP = {
+            if = {
+                limit = { NOT = { has_war_with = TEX } }
+                declare_war_on = { target = TEX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = OKP country_exists = PBA }
+        OKP = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = OKP country_exists = STX }
+        OKP = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = PBA }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = PBA } }
+                declare_war_on = { target = PBA type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = TEX country_exists = STX }
+        TEX = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+    if = {
+        limit = { country_exists = PBA country_exists = STX }
+        PBA = {
+            if = {
+                limit = { NOT = { has_war_with = STX } }
+                declare_war_on = { target = STX type = annex_everything }
+            }
+        }
+    }
+}

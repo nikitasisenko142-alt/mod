@@ -1,0 +1,49 @@
+state = {
+	id = 375
+	name = "STATE_375"
+	manpower = 9683978
+	state_category = metropolis
+	resources = {
+		oil = 59
+		aluminium = 10
+		coal = 3
+	}
+	history = {
+		owner = STX
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 4
+			air_base = 3
+			10337 = {
+				naval_base = 3
+			}
+			6785 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = STX
+		victory_points = { 1927 15 }
+		victory_points = { 12782 1 }
+		add_claim_by = TEX
+		add_claim_by = LGS
+		add_claim_by = USA
+	}
+	provinces = {
+		1927
+		2019
+		2042
+		4884
+		5061
+		6785
+		6987
+		12369
+		12782
+		13637
+		13638
+		13642
+		13643
+		13644
+	}
+	local_supplies = 9.0
+}

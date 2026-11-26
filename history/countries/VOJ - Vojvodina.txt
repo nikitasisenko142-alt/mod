@@ -1,0 +1,149 @@
+capital = 45
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2033.9.9"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 16
+	progressivism = 62
+	social_liberalism = 4
+	liberalism = 1
+	liberal_conservatism = 2
+	conservatism = 0
+	authoritarianism = 10
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 0
+	fascism = 1
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "VOJ_leader_luka_nikolic"
+	picture = "gfx/leaders/VOJ/portrait_luka_nikolic.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "VOJ_leader_stefan_petrovic"
+	picture = "gfx/leaders/VOJ/portrait_stefan_petrovic.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "VOJ_leader_nikola_jovanovic"
+	picture = "gfx/leaders/VOJ/portrait_nikola_jovanovic.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "VOJ_leader_marko_kovacevic"
+	picture = "gfx/leaders/VOJ/portrait_marko_kovacevic.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "VOJ_leader_anarchism"
+	picture = "gfx/leaders/VOJ/portrait_vladimir_kovacevic.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "VOJ_leader_progressivism"
+	picture = "gfx/leaders/VOJ/portrait_dragan_matic.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "VOJ_leader_social_liberalism"
+	picture = "gfx/leaders/VOJ/portrait_zoran_petrovic.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "VOJ_leader_liberalism"
+	picture = "gfx/leaders/VOJ/portrait_luka_bozic.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "VOJ_leader_liberal_conservatism"
+	picture = "gfx/leaders/VOJ/portrait_ivan_juric.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "VOJ_leader_authoritarianism"
+	picture = "gfx/leaders/VOJ/portrait_darko_pavlovic.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "VOJ_leader_despotism"
+	picture = "gfx/leaders/VOJ/portrait_branko_ilic.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "VOJ_leader_fundamentalism"
+	picture = "gfx/leaders/VOJ/portrait_stefan_babic.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "VOJ_leader_fascism"
+	picture = "gfx/leaders/VOJ/portrait_tomislav_nikolic.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "VOJ_leader_national_socialism"
+	picture = "gfx/leaders/VOJ/portrait_petar_radic.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50
+
+add_ideas = {
+    prion
+}

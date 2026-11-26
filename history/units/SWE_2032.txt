@@ -1,0 +1,142 @@
+division_template = {
+	name = "Mekaniserad Brigad"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Infanteribrigad"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Norrlands Jägarbrigad"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Amfibieregemente"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "4. Mekaniserade Brigaden 'Skaraborg'"
+		location = 6050
+		division_template = "Mekaniserad Brigad"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "7. Mekaniserade Brigaden 'Södra Skånska'"
+		location = 6050
+		division_template = "Mekaniserad Brigad"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "19. Mekaniserade Brigaden 'Norrbotten'"
+		location = 6050
+		division_template = "Mekaniserad Brigad"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Livgardet 'Stockholm'"
+		location = 6050
+		division_template = "Infanteribrigad"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "K 3 Livregementets Husarer 'Karlsborg'"
+		location = 6050
+		division_template = "Norrlands Jägarbrigad"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "K 4 Norrlands Jägarregemente 'Arvidsjaur'"
+		location = 6050
+		division_template = "Norrlands Jägarbrigad"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "Amf 1 Stockholms Amfibieregemente"
+		location = 6050
+		division_template = "Amfibieregemente"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Amf 4 Älvsborgs Amfibieregemente"
+		location = 6050
+		division_template = "Amfibieregemente"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "A 9 Artilleriregementet 'Boden'"
+		location = 6050
+		division_template = "Infanteribrigad"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+}

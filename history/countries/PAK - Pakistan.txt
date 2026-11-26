@@ -1,0 +1,172 @@
+capital = 440
+oob = PAK_2032
+
+set_politics = {
+	ruling_party = conservatism
+	last_election = "2034.02.08"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 10
+	progressivism = 1
+	social_liberalism = 0
+	liberalism = 1
+	liberal_conservatism = 6
+	conservatism = 34
+	authoritarianism = 26
+	despotism = 2
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 18
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+create_equipment_variant = {
+    name = "Al-Zarrar"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_country_leader = {
+	name = "PAK_leader_asim_khan"
+	picture = "gfx/leaders/PAK/portrait_asim_khan.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "PAK_leader_tariq_mahmood"
+	picture = "gfx/leaders/PAK/portrait_tariq_mahmood.dds"
+	ideology = idg_islamic_democracy
+}
+
+create_country_leader = {
+	name = "PAK_leader_shahzad_ahmed"
+	picture = "gfx/leaders/PAK/portrait_shahzad_ahmed.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "PAK_leader_kamran_malik"
+	picture = "gfx/leaders/PAK/portrait_kamran_malik.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "PAK_leader_anarchism"
+	picture = "gfx/leaders/PAK/portrait_kamran_khattak.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "PAK_leader_socialism"
+	picture = "gfx/leaders/PAK/portrait_shahid_baig.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "PAK_leader_progressivism"
+	picture = "gfx/leaders/PAK/portrait_hamid_malik.png"
+	ideology = populism
+}
+
+create_country_leader = {
+	name = "PAK_leader_social_liberalism"
+	picture = "gfx/leaders/PAK/portrait_farooq_bhatti.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "PAK_leader_liberalism"
+	picture = "gfx/leaders/PAK/portrait_asif_mirza.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "PAK_leader_liberal_conservatism"
+	picture = "gfx/leaders/PAK/portrait_naveed_gillani.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "PAK_leader_despotism"
+	picture = "gfx/leaders/PAK/portrait_tariq_ansari.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "PAK_leader_authoritarianism"
+	picture = "gfx/leaders/PAK/portrait_rizwan_qureshi.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "PAK_leader_fascism"
+	picture = "gfx/leaders/PAK/portrait_zahid_chaudhry.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "PAK_leader_national_socialism"
+	picture = "gfx/leaders/PAK/portrait_imran_javed.png"
+	ideology = idg_neonazism
+}
+set_convoys = 200

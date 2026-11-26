@@ -1,0 +1,27 @@
+on_action = {
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					tag = EEC
+					has_war_with = CPH
+					has_completed_focus = EEC_final_attack
+					NOT = {
+						EEC_is_controls_african_plasdarm = yes
+						has_country_flag = eec_africa_mission_running
+					}
+				 }
+				 set_country_flag = eec_africa_mission_running
+				 activate_mission = EEC_mission_holy_war_cate
+			}
+			if = {
+				limit = {
+					tag = EEC
+					has_country_flag = eec_africa_mission_running
+					EEC_is_controls_african_plasdarm = yes
+				}
+				clr_country_flag = eec_africa_mission_running
+			}
+		}
+	}
+}

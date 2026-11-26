@@ -1,0 +1,51 @@
+﻿l_english:
+
+ URA_election_decisions:0 "The Election Campaign"
+ URA_election_decisions_desc:0 "As the elections draw near, our party must mobilize every available resource to win the trust of the nation's citizens."
+
+ URA_election_manifesto:0 "Publish the Election Manifesto"
+ URA_election_manifesto_desc:0 "We must clearly articulate our key objectives, principles, and vision for the nation's future to sway undecided voters."
+
+ URA_rally_in_ekaterinburg:0 "Organize a Rally in Uralgrad"
+ URA_rally_in_ekaterinburg_desc:0 "A massive demonstration in the capital will capture the attention of the entire country, though it will stir temporary unrest."
+
+ URA_press_campaign:0 "Launch a Press Campaign"
+ URA_press_campaign_desc:0 "A series of carefully calibrated publications in the major independent newspapers will help convey our platform to the widest public audience."
+
+ URA_candidate_selection:0 "Approve the Final List of Candidates"
+ URA_candidate_selection_desc:0 "With our manifesto finalized and regional support secured, we are ready to present a strong, united team of leaders to the electorate."
+ 
+ URA_army_reform_category:0 "Army Reform"
+ URA_army_reform_category_desc:0 "The Ural army is in a deplorable state. A series of reforms will help turn scattered units into a capable fighting force."
+ 
+ URA_reform_decision:0 "Basic Reorganization"
+ URA_reform_decision_desc:0 "Put the staffing, supply and command structure in order."
+ URA_reform_decision_tt:0 "Army reform: attack §G+6%§!, defense §G+5%§!, organization §G+3%§!, breakthrough §G+2%§!"
+ 
+ URA_reform1_decision:0 "Borrowing EEC Technologies"
+ URA_reform1_decision_desc:0 "Adopt European regulations, training methods and tactics."
+ URA_reform1_decision_tt:0 "Army reform: attack §G+7%§!, defense §G+7%§!, breakthrough §G+4%§!"
+ 
+ URA_reform2_decision:0 "Development of a Domestic Arms Industry"
+ URA_reform2_decision_desc:0 "Convert the factories to produce original Ural weapon designs."
+ URA_reform2_decision_tt:0 "Army reform: attack §G+7%§!, defense §G+7%§!, breakthrough §G+4%§!"
+ 
+ URA_army_training_decision:0 "Combat Training Program"
+ URA_army_training_decision_desc:0 "Regular exercises and field training will improve unit cohesion."
+ URA_army_training_decision_tt:0 "Army reform: attack §G+5%§!, defense §G+2%§!, organization §G+5%§!, morale §G+6%§!"
+ 
+ URA_officer_corps_decision:0 "Officer Corps Reform"
+ URA_officer_corps_decision_desc:0 "Renew the command staff by promoting capable officers. Requires the “Review of the Officer Corps” focus and §Y25§! army experience."
+ URA_officer_corps_decision_tt:0 "Army reform: attack §G+6%§!, defense §G+3%§!, organization §G+4%§!, breakthrough §G+5%§!, morale §G+3%§!"
+ 
+ URA_army_discipline_decision:0 "Strengthening Discipline"
+ URA_army_discipline_decision_desc:0 "Harsh measures against desertion and insubordination. Requires the “Review of the Officer Corps” focus. Will reduce stability by §R2%§!."
+ URA_army_discipline_decision_tt:0 "Army reform: attack §G+2%§!, defense §G+5%§!, organization §G+3%§!, morale §G+6%§!"
+ 
+ URA_equipment_standardization_decision:0 "Equipment Standardization"
+ URA_equipment_standardization_decision_desc:0 "Consolidate mismatched equipment into unified standard models. Requires the “Armored Vehicle Reform” focus and at least §Y10§! military factories."
+ URA_equipment_standardization_decision_tt:0 "Army reform: attack §G+4%§!, defense §G+3%§!, organization §G+2%§!, breakthrough §G+2%§!\nArmored divisions: attack §G+8%§!, defense §G+6%§!"
+ 
+ URA_army_reform_final_decision:0 "Final Army Evaluation"
+ URA_army_reform_final_decision_desc:0 "Take stock of the reform and consolidate what has been achieved. The reform category will be closed permanently, and the army modifier will become §Y“Reformed Army”§!. Requires the “We Are Ready!” focus and completion of all stages of the reform."
+ URA_army_reform_final_decision_tt:0 "The §Y“Problems in Army”§! modifier is replaced by §Y“Reformed Army”§!:\n  Division attack §G+15%§!, division defense §G+10%§!, division organization §G+7%§!\n  Breakthrough §G+3%§!, morale §G+5%§!\n  Armored divisions: attack §G+8%§!, defense §G+6%§!\n  Conscriptable population §G+3%§!, training time §G-10%§!, replenishment rate §G+10%§!\nThe §Y“Army Reform”§! category is closed permanently."

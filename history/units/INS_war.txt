@@ -1,0 +1,191 @@
+division_template = {
+	name = "Mechanized Infantry Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Armoured Cavalry Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Raider / Airborne Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Kostrad Elite Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1st Kostrad Infantry Division 'Jakarta'"
+		location = 12209
+		division_template = "Kostrad Elite Infantry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "2nd Kostrad Infantry Division 'Malang'"
+		location = 1313
+		division_template = "Kostrad Elite Infantry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "3rd Kostrad Infantry Division 'Makassar'"
+		location = 4276
+		division_template = "Kostrad Elite Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Kopassus Special Forces Group"
+		location = 1246
+		division_template = "Raider / Airborne Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.75
+	}
+
+	division = {
+		name = "1st Mechanized Infantry Brigade 'Jaya/Jakarta'"
+		location = 4320
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "1st Cavalry Brigade 'Kostrad Armoured'"
+		location = 12165
+		division_template = "Armoured Cavalry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "Dam I / Bukit Barisan Brigade 'Medan'"
+		location = 4361
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Dam II / Sriwijaya Brigade 'Palembang'"
+		location = 1342
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Dam III / Siliwangi Brigade 'Bandung'"
+		location = 12822
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "Dam IV / Diponegoro Brigade 'Semarang'"
+		location = 10237
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Dam V / Brawijaya Brigade 'Surabaya'"
+		location = 10237
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "Dam IX / Udayana Brigade 'Bali & Nusa Tenggara'"
+		location = 10237
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Dam XIV / Hasanuddin Brigade 'Sulawesi'"
+		location = 10263
+		division_template = "Mechanized Infantry Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Dam XVII / Cenderawasih Brigade 'Papua'"
+		location = 10263
+		division_template = "Raider / Airborne Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Airborne Raider Infantry Brigade (Kostrad)"
+		location = 1574
+		division_template = "Raider / Airborne Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+}

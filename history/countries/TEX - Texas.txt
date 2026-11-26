@@ -1,0 +1,194 @@
+capital = 375
+oob = TEX_2032
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2033.11.4"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 4
+	liberal_conservatism = 14
+	conservatism = 7
+	authoritarianism = 64
+	despotism = 0
+	fundamentalism = 4
+	ultra_statism = 7
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_equipment_variant = {
+    name = "M1 Abrams"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_country_leader = {
+	name = "TEX_leader_dan_patrick"
+	picture = "gfx/leaders/TEX/portrait_dan_patrick.dds"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_travis_hollister"
+	picture = "gfx/leaders/TEX/portrait_travis_hollister.png"
+	ideology = idg_right_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_rick_levy"
+	picture = "gfx/leaders/TEX/portrait_rick_levy.dds"
+	ideology = idg_market_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_ken_paxton"
+	picture = "gfx/leaders/TEX/portrait_ken_paxton.dds"
+	ideology = idg_ultraconservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_anarchism"
+	picture = "gfx/leaders/TEX/portrait_gordon_garrison.png"
+	ideology = idg_anarchy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_communism"
+	picture = "gfx/leaders/TEX/portrait_edward_brooks.png"
+	ideology = leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_progressivism"
+	picture = "gfx/leaders/TEX/portrait_henry_radcliffe.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_social_liberalism"
+	picture = "gfx/leaders/TEX/portrait_victor_calloway.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_liberalism"
+	picture = "gfx/leaders/TEX/portrait_nathan_holloway.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_liberal_conservatism"
+	picture = "gfx/leaders/TEX/portrait_robert_langley.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_despotism"
+	picture = "gfx/leaders/TEX/portrait_james_maddox.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_fundamentalism"
+	picture = "gfx/leaders/TEX/portrait_walter_whitfield.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_ultranationalism"
+	picture = "gfx/leaders/TEX/portrait_raymond_pearson.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_fascism"
+	picture = "gfx/leaders/TEX/portrait_daniel_hale.png"
+	ideology = idg_fascism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "TEX_leader_national_socialism"
+	picture = "gfx/leaders/TEX/portrait_marcus_sterling.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+add_manpower = 125000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+    remember_the_alamo
+}
+
+set_convoys = 50

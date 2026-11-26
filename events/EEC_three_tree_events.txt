@@ -1,0 +1,878 @@
+add_namespace = eec_t_event
+
+country_event = {
+	id = eec_t_event.1
+	title = eec_t_event.1.t
+	desc = eec_t_event.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.1.a
+		add_stability = 0.05
+		add_ideas = destroyed
+	}
+}
+country_event = {
+	id = eec_t_event.2
+	title = eec_t_event.2.t
+	desc = eec_t_event.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.2.a
+		add_political_power = 15
+	}
+}
+country_event = {
+	id = eec_t_event.3
+	title = eec_t_event.3.t
+	desc = eec_t_event.3.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.3.a
+		add_command_power = 25
+		army_experience = 0.25
+	}
+}
+country_event = {
+	id = eec_t_event.4
+	title = eec_t_event.4.t
+	desc = eec_t_event.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.3.a
+		add_stability = 0.03
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_1
+			amount = 500
+		}
+		add_manpower = 500
+	}
+}
+country_event = {
+	id = eec_t_event.5
+	title = eec_t_event.5.t
+	desc = eec_t_event.5.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.5.a
+		add_stability = 0.03
+		swap_ideas = {
+			remove_idea = destroyed
+			add_idea = destroyed_2
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.6
+	title = eec_t_event.6.t
+	desc = eec_t_event.6.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.6.a
+		1061 = {
+			add_compliance = 0.1
+		}
+		41 = {
+			add_compliance = 0.1
+		} 
+		2 = {
+			add_compliance = 0.1
+		}
+		51 = {
+			add_compliance = 0.1
+		}
+		126 = {
+			add_compliance = 0.1
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.7
+	title = eec_t_event.7.t
+	desc = eec_t_event.7.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.7.a
+		add_manpower = 2500
+	}
+}
+country_event = {
+	id = eec_t_event.8
+	title = eec_t_event.8.t
+	desc = eec_t_event.8.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.8.a
+		add_manpower = 1000
+	}
+}
+country_event = {
+	id = eec_t_event.9
+	title = eec_t_event.9.t
+	desc = eec_t_event.9.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.9.a
+		swap_ideas = {
+			remove_idea = destroyed_2
+			add_idea = destroyed_3
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.10
+	title = eec_t_event.10.t
+	desc = eec_t_event.10.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.10.a
+		add_stability = 0.05
+	}
+}
+country_event = {
+	id = eec_t_event.11
+	title = eec_t_event.11.t
+	desc = eec_t_event.11.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.11.a
+		swap_ideas = {
+			remove_idea = destroyed_3
+			add_idea = destroyed_4
+		}
+	}
+}
+
+
+
+country_event = {
+	id = eec_t_event.12
+	title = eec_t_event.12.t
+	desc = eec_t_event.12.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.12.a
+		add_war_support = 0.03
+	}
+}
+country_event = {
+	id = eec_t_event.13
+	title = eec_t_event.13.t
+	desc = eec_t_event.13.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.13.a
+		add_stability = 0.03
+		hidden_effect = {
+		EEC = {
+			annex_country = {
+				target = LIT
+			}
+			188 = { add_core_of = EEC }
+			189 = { add_core_of = EEC }
+			815 = { add_core_of = EEC }
+			814 = { add_core_of = EEC }
+			11 = { add_core_of = EEC }
+			784 = { add_core_of = EEC }
+		}
+	}
+	}
+}
+country_event = {
+	id = eec_t_event.14
+	title = eec_t_event.14.t
+	desc = eec_t_event.14.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.14.a
+	}
+}
+country_event = {
+	id = eec_t_event.15
+	title = eec_t_event.15.t
+	desc = eec_t_event.15.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.15.a
+	}
+}
+
+
+
+country_event = {
+	id = eec_t_event.16
+	title = eec_t_event.16.t
+	desc = eec_t_event.16.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.16.a
+		add_ideas = corporations
+	}
+}
+country_event = {
+	id = eec_t_event.17
+	title = eec_t_event.17.t
+	desc = eec_t_event.17.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.17.a
+		swap_ideas = {
+			remove_idea = corporations
+			add_idea = corporations_2_1
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.18
+	title = eec_t_event.18.t
+	desc = eec_t_event.18.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.18.a
+		swap_ideas = {
+			remove_idea = corporations
+			add_idea = corporations_2_2
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.19
+	title = eec_t_event.19.t
+	desc = eec_t_event.19.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.19.a
+		swap_ideas = {
+			remove_idea = corporations_2_1
+			add_idea = corporations_2_1_2
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.20
+	title = eec_t_event.20.t
+	desc = eec_t_event.20.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.20.a
+		swap_ideas = {
+			remove_idea = corporations_2_2
+			add_idea = corporations_2_2_2
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.21
+	title = eec_t_event.21.t
+	desc = eec_t_event.21.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.21.a
+		if = {
+			limit = {
+				has_idea = corporations_2_1_2
+			}
+			hidden_effect = {
+				remove_ideas = corporations_2_2_2
+			}
+			swap_ideas = {
+				remove_idea = corporations_2_1_2
+				add_idea = corporations_3
+			}
+		}
+		if = {
+			limit = {
+				has_idea = corporations_2_2_2
+			}
+			hidden_effect = {
+				remove_ideas = corporations_2_1_2
+			}
+			swap_ideas = {
+				remove_idea = corporations_2_2_2
+				add_idea = corporations_3
+			}
+		}
+	}
+}
+country_event = {
+	id = eec_t_event.22
+	title = eec_t_event.22.t
+	desc = eec_t_event.22.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.22.a
+	}
+}
+country_event = {
+	id = eec_t_event.23
+	title = eec_t_event.23.t
+	desc = eec_t_event.23.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.23.a
+	}
+}
+country_event = {
+	id = eec_t_event.24
+	title = eec_t_event.24.t
+	desc = eec_t_event.24.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.24.a
+	}
+}
+country_event = {
+	id = eec_t_event.25
+	title = eec_t_event.25.t
+	desc = eec_t_event.25.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.25.a
+	}
+}
+country_event = {
+	id = eec_t_event.26
+	title = eec_t_event.26.t
+	desc = eec_t_event.26.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.26.a
+		if = {
+			limit = {
+				has_idea = destroyed_4
+			}
+			swap_ideas = {
+				remove_idea = destroyed_4
+				add_idea = destroyed_5
+			}
+		}
+		if = {
+			limit = {
+				has_idea = destroyed_4_sc
+			}
+			swap_ideas = {
+				remove_idea = destroyed_4_sc
+				add_idea = destroyed_5
+			}
+		}
+		if = {
+			limit = {
+				has_idea = destroyed_4_sc1
+			}
+			swap_ideas = {
+				remove_idea = destroyed_4_sc1
+				add_idea = destroyed_5
+			}
+		}
+		if = {
+			limit = {
+				has_idea = destroyed_4_sc2
+			}
+			swap_ideas = {
+				remove_idea = destroyed_4_sc2
+				add_idea = destroyed_5
+			}
+		}
+	}
+}
+
+country_event = {
+	id = eec_t_event.27
+	title = eec_t_event.27.t
+	desc = eec_t_event.27.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.27.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.28
+	title = eec_t_event.28.t
+	desc = eec_t_event.28.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.28.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.29
+	title = eec_t_event.29.t
+	desc = eec_t_event.29.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.29.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.30
+	title = eec_t_event.30.t
+	desc = eec_t_event.30.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.30.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.31
+	title = eec_t_event.31.t
+	desc = eec_t_event.31.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.31.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.32
+	title = eec_t_event.32.t
+	desc = eec_t_event.32.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.32.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.33
+	title = eec_t_event.33.t
+	desc = eec_t_event.33.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.33.a
+		swap_ideas = {
+			remove_idea = destroyed_5
+			add_idea = destroyed_6 days = 365
+		}
+	}
+}
+
+
+
+
+country_event = {
+	id = eec_t_event.34
+	title = eec_t_event.34.t
+	desc = eec_t_event.34.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.34.a
+		add_war_support = 0.1
+
+	}
+}
+
+country_event = {
+	id = eec_t_event.35
+	title = eec_t_event.35.t
+	desc = eec_t_event.35.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.35.a
+		CPH = {
+			add_war_support = -0.1
+			add_manpower = -25000
+		}
+	}
+}
+
+country_event = {
+	id = eec_t_event.36
+	title = eec_t_event.36.t
+	desc = eec_t_event.36.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.36.a
+		CPH = {
+			add_stability = -0.1
+			hidden_effect = {
+			459 = { remove_core_of = CPH }
+			461 = { remove_core_of = CPH }
+			458 = { remove_core_of = CPH }
+			448 = { remove_core_of = CPH }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = eec_t_event.37
+	title = eec_t_event.37.t
+	desc = eec_t_event.37.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.37.a
+		add_ideas = vs_islam
+	}
+}
+
+country_event = {
+	id = eec_t_event.38
+	title = eec_t_event.38.t
+	desc = eec_t_event.38.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.38.a
+		hidden_effect = {
+			set_country_flag = cph_holy_war_eec
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+}
+
+
+
+
+country_event = {
+	id = eec_t_event.39
+	title = eec_t_event.39.t
+	desc = eec_t_event.39.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.39.a
+		country_lock_all_division_template = no
+	}
+}
+
+country_event = {
+	id = eec_t_event.40
+	title = eec_t_event.40.t
+	desc = eec_t_event.40.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.40.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.41
+	title = eec_t_event.41.t
+	desc = eec_t_event.41.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.41.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.42
+	title = eec_t_event.42.t
+	desc = eec_t_event.42.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.42.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.43
+	title = eec_t_event.43.t
+	desc = eec_t_event.43.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.43.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.44
+	title = eec_t_event.44.t
+	desc = eec_t_event.44.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.44.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.45
+	title = eec_t_event.45.t
+	desc = eec_t_event.45.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.45.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.46
+	title = eec_t_event.46.t
+	desc = eec_t_event.46.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.46.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.47
+	title = eec_t_event.47.t
+	desc = eec_t_event.47.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.47.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.48
+	title = eec_t_event.48.t
+	desc = eec_t_event.48.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.48.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.49
+	title = eec_t_event.49.t
+	desc = eec_t_event.49.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.49.a
+		
+	}
+}
+
+country_event = {
+	id = eec_t_event.50
+	title = eec_t_event.50.t
+	desc = eec_t_event.50.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.50.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.51
+	title = eec_t_event.51.t
+	desc = eec_t_event.51.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.51.a
+		set_country_flag = corporations_cf
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+country_event = {
+	id = eec_t_event.52
+	title = eec_t_event.52.t
+	desc = eec_t_event.52.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.52.a
+	}
+}
+
+
+
+
+country_event = {
+	id = eec_t_event.53
+	title = eec_t_event.53.t
+	desc = eec_t_event.53.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.53.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.54
+	title = eec_t_event.54.t
+	desc = eec_t_event.54.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.54.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.55
+	title = eec_t_event.55.t
+	desc = eec_t_event.55.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.55.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.56
+	title = eec_t_event.56.t
+	desc = eec_t_event.56.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.56.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.57
+	title = eec_t_event.57.t
+	desc = eec_t_event.57.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.57.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.58
+	title = eec_t_event.58.t
+	desc = eec_t_event.58.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.58.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.59
+	title = eec_t_event.59.t
+	desc = eec_t_event.59.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.59.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.60
+	title = eec_t_event.60.t
+	desc = eec_t_event.60.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.60.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.61
+	title = eec_t_event.61.t
+	desc = eec_t_event.61.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.61.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.62
+	title = eec_t_event.62.t
+	desc = eec_t_event.62.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.62.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.63
+	title = eec_t_event.63.t
+	desc = eec_t_event.63.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.63.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.64
+	title = eec_t_event.64.t
+	desc = eec_t_event.64.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.64.a
+	}
+}
+
+country_event = {
+	id = eec_t_event.65
+	title = eec_t_event.65.t
+	desc = eec_t_event.65.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.65.a
+	}
+}
+country_event = {
+	id = eec_t_event.66
+	title = eec_t_event.66.t
+	desc = eec_t_event.66.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_t_event.66.a
+	}
+}

@@ -1,0 +1,21 @@
+﻿l_russian:
+
+ SE_RSFSR_QUOTE:0 "«Отечество славлю, которое есть, но трижды — которое будет.»"
+ SE_RSFSR_AUTHOR:0 "- В. В. Маяковский"
+ SE_RSFSR_BUTTON:0 "Вперед, к светлому будущему!"
+ SE_RSFSR_TITLE:0 "ОБЪЕДИНЕНИЕ РОССИИ"
+
+ SE_URAL_EEC_QUOTE:0 "«Настанет день, когда единственным полем битвы станут рынки, открытые для торговли, и умы, открытые для идей.»"
+ SE_URAL_EEC_AUTHOR:0 "- Виктор Гюго"
+ SE_URAL_EEC_BUTTON:0 "Свобода!"
+ SE_URAL_EEC_TITLE:0 "УРАЛ ВСТУПАЕТ В АДС"
+ 
+ SE_EEC_CALIPHATE_TITLE:0 "ТЬМА В ЕВРОПЕ"
+ SE_EEC_CALIPHATE_QUOTE:0 "«Мрак поверх мрака»."
+ SE_EEC_CALIPHATE_AUTHOR:0 "— Коран (24:40)"
+ SE_EEC_CALIPHATE_BUTTON:0 "Европа падает на колени."   
+
+ SE_THE_END_TITLE:0 "КОНЕЦ"
+ SE_THE_END_QUOTE:0 "«Мир начался без человека, и он закончится без него»."
+ SE_THE_END_AUTHOR:0 "— Клод Леви-Стросс"
+ SE_THE_END_BUTTON:0 "..."

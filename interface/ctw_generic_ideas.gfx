@@ -1,0 +1,26 @@
+spriteTypes = {
+    spriteType = {
+		name = "GFX_idea_anti_china_icon"
+		texturefile = "gfx/interface/ideas/ctw_generic/anti_china_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_anti_eec_icon"
+		texturefile = "gfx/interface/ideas/ctw_generic/anti_eec_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_anti_usa_icon"
+		texturefile = "gfx/interface/ideas/ctw_generic/anti_usa_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_anti_japan_icon"
+		texturefile = "gfx/interface/ideas/ctw_generic/anti_japan_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_anti_scand_icon"
+		texturefile = "gfx/interface/ideas/ctw_generic/anti_scand_icon.dds"
+	}
+    spriteType = {
+		name = "GFX_idea_anti_islam_icon"
+		texturefile = "gfx/interface/ideas/ctw_generic/anti_islam_icon.dds"
+	}
+}

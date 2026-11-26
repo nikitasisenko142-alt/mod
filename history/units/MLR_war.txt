@@ -1,0 +1,130 @@
+﻿division_template = {
+	name = "Gvardeyskaya Brigada MOA" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Mekhanizovana Brigada MOA" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Shturmova Brigada MOA" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Dobrovolcheskaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Gvardeyskaya Brigada MOA 'Svyatoy Vladimir'"
+		location = 11504
+		division_template = "Gvardeyskaya Brigada MOA"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2-ya Mekhanizovana Brigada 'Kharkovskaya'"
+		location = 6507
+		division_template = "Mekhanizovana Brigada MOA"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "3-ya Mekhanizovana Brigada 'Donbasskaya'"
+		location = 6507
+		division_template = "Mekhanizovana Brigada MOA"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "4-ya Mekhanizovana Brigada 'Odesskaya'"
+		location = 511
+		division_template = "Mekhanizovana Brigada MOA"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "5-ya Shturmova Brigada 'Slobozhanskaya'"
+		location = 511
+		division_template = "Shturmova Brigada MOA"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "6-ya Shturmova Brigada 'Poltavskaya'"
+		location = 511
+		division_template = "Shturmova Brigada MOA"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "1-ya Kazachya Dobrovolcheskaya Brigada"
+		location = 6578
+		division_template = "Dobrovolcheskaya Brigada"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "2-ya Kazachya Dobrovolcheskaya Brigada"
+		location = 6578
+		division_template = "Dobrovolcheskaya Brigada"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.25
+	}
+}

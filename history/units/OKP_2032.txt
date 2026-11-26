@@ -1,0 +1,136 @@
+division_template = {
+	name = "Constitutional Defense Brigade"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Oath Keepers Militia Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Veteran Mechanized Task Force"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Oath Keepers Brigade 'Minutemen'"
+		location = 10798
+		division_template = "Constitutional Defense Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "2nd Oath Keepers Brigade 'Lexington'"
+		location = 10798
+		division_template = "Constitutional Defense Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "3rd Oath Keepers Brigade 'Concord'"
+		location = 10798
+		division_template = "Constitutional Defense Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "4th Rapid Reaction Group 'Sons of Liberty'"
+		location = 10798
+		division_template = "Constitutional Defense Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "1st Veteran Armored Cadre 'Founders Guard'"
+		location = 10798
+		division_template = "Veteran Mechanized Task Force"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2nd Heavy Mechanized Unit 'Old Defenders'"
+		location = 10798
+		division_template = "Veteran Mechanized Task Force"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1st Citizen Militia 'Sheriff Support Force'"
+		location = 10798
+		division_template = "Oath Keepers Militia Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "2nd Citizen Militia 'Valley Volunteers'"
+		location = 10798
+		division_template = "Oath Keepers Militia Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "3rd Citizen Militia 'Highland Patrol'"
+		location = 10798
+		division_template = "Oath Keepers Militia Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "4th Territorial Guard 'Free State Cadre'"
+		location = 10798
+		division_template = "Oath Keepers Militia Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.30
+	}
+}

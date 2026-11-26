@@ -1,0 +1,64 @@
+division_template = {
+	name = "Site Y Defense Force"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Special Security Group 'Omega'"
+		location = 13526
+		division_template = "Site Y Defense Force"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "2nd Perimeter Security Battalion 'Technical Area'"
+		location = 13526
+		division_template = "Site Y Defense Force"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "3rd Special Weapons Guard 'Project Manhattan'"
+		location = 13526
+		division_template = "Site Y Defense Force"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "4th Critical Infrastructure Task Force 'Pajarito'"
+		location = 13526
+		division_template = "Site Y Defense Force"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "5th Rapid Intervention Contingent 'Los Alamos'"
+		location = 13526
+		division_template = "Site Y Defense Force"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+}

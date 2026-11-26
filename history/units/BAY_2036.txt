@@ -1,0 +1,198 @@
+division_template = {
+	name = "Panzerbrigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Panzergrenadierbrigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Gebirgsjagerbrigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Landwehrbrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "Panzerbrigade 12 Oberpfalz"
+		division_template = "Panzerbrigade"
+		location = 692
+	}
+	division = {
+		name = "Gebirgsjagerbrigade 23"
+		division_template = "Gebirgsjagerbrigade"
+		location = 9557
+	}
+	division = {
+		name = "Gebirgsjagerbrigade 24"
+		division_template = "Gebirgsjagerbrigade"
+		location = 11544
+	}
+	division = {
+		name = "Landwehrbrigade Oberbayern"
+		division_template = "Landwehrbrigade"
+		location = 6421
+	}
+	division = {
+		name = "Landwehrbrigade Niederbayern"
+		division_template = "Landwehrbrigade"
+		location = 9515
+	}
+	division = {
+		name = "Landwehrbrigade Schwaben"
+		division_template = "Landwehrbrigade"
+		location = 708
+	}
+	division = {
+		name = "Landwehrbrigade Franken"
+		division_template = "Landwehrbrigade"
+		location = 6594
+	}
+	division = {
+		name = "Landwehrbrigade Oberpfalz"
+		division_template = "Landwehrbrigade"
+		location = 11404
+	}
+}

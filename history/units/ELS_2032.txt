@@ -1,0 +1,189 @@
+division_template = {
+	name = "Guardia Nacional Centroamericana"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada de Montaña del Istmo"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada Motorizada Panamericana"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		armored_car = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Voluntarios de la Union"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1a Brigada de la Guardia 'Guatemala'"
+		location = 12823
+		division_template = "Guardia Nacional Centroamericana"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "2a Brigada de Montaña 'Los Altos'"
+		location = 12823
+		division_template = "Brigada de Montaña del Istmo"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "3a Brigada Voluntaria 'Quetzaltenango'"
+		location = 12823
+		division_template = "Voluntarios de la Unión"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "4a Brigada de la Guardia 'San Salvador'"
+		location = 12823
+		division_template = "Guardia Nacional Centroamericana"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "5a Brigada Motorizada 'Cuscatlán'"
+		location = 12823
+		division_template = "Brigada Motorizada Panamericana"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "6a Brigada de la Guardia 'Tegucigalpa'"
+		location = 12823
+		division_template = "Guardia Nacional Centroamericana"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "7a Brigada de Montaña 'Copán'"
+		location = 12823
+		division_template = "Brigada de Montaña del Istmo"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "8a Brigada Voluntaria 'San Pedro Sula'"
+		location = 12823
+		division_template = "Voluntarios de la Unión"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "9a Brigada de la Guardia 'Managua'"
+		location = 12823
+		division_template = "Guardia Nacional Centroamericana"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "10a Brigada Motorizada 'León y Granada'"
+		location = 12823
+		division_template = "Brigada Motorizada Panamericana"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "11a Brigada Voluntaria 'Las Segovias'"
+		location = 12823
+		division_template = "Voluntarios de la Unión"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "12a Brigada de la Guardia 'San Jose'"
+		location = 12823
+		division_template = "Guardia Nacional Centroamericana"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "13a Brigada Voluntaria 'Valle Central'"
+		location = 12823
+		division_template = "Voluntarios de la Unión"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "14a Brigada Motorizada 'Panama'"
+		location = 12823
+		division_template = "Brigada Motorizada Panamericana"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "15a Brigada de Montaña 'Chiriqui'"
+		location = 12823
+		division_template = "Brigada de Montaña del Istmo"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.35
+	}
+}

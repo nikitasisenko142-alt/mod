@@ -1,0 +1,168 @@
+# Dynamic modifiers for the URA Greenists super-project.
+# Values are read from country variables and refreshed by the game daily.
+# All variable values are rolled once when the project decisions are unlocked.
+
+URA_super_project_1 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    political_power_factor = URA_greenists_super_project_1_political_power_factor
+    production_speed_buildings_factor = URA_greenists_super_project_1_production_speed_buildings_factor
+    production_factory_efficiency_gain_factor = URA_greenists_super_project_1_production_factory_efficiency_gain_factor
+    consumer_goods_factor = URA_greenists_super_project_1_consumer_goods_factor
+    industry_repair_factor = URA_greenists_super_project_1_industry_repair_factor
+}
+
+URA_super_project_2 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    army_org_factor = URA_greenists_super_project_2_army_org_factor
+    army_attack_factor = URA_greenists_super_project_2_army_attack_factor
+    army_defence_factor = URA_greenists_super_project_2_army_defence_factor
+    command_power_gain_mult = URA_greenists_super_project_2_command_power_gain_mult
+    planning_speed = URA_greenists_super_project_2_planning_speed
+}
+
+URA_super_project_3 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    research_speed_factor = URA_greenists_super_project_3_research_speed_factor
+    industrial_capacity_factory = URA_greenists_super_project_3_industrial_capacity_factory
+    production_factory_max_efficiency_factor = URA_greenists_super_project_3_production_factory_max_efficiency_factor
+    production_lack_of_resource_penalty_factor = URA_greenists_super_project_3_production_lack_of_resource_penalty_factor
+    local_resources_factor = URA_greenists_super_project_3_local_resources_factor
+}
+
+URA_super_project_4 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    political_power_factor = URA_greenists_super_project_4_political_power_factor
+    stability_weekly_factor = URA_greenists_super_project_4_stability_weekly_factor
+    war_support_weekly_factor = URA_greenists_super_project_4_war_support_weekly_factor
+    drift_defence_factor = URA_greenists_super_project_4_drift_defence_factor
+    improve_relations_maintain_cost_factor = URA_greenists_super_project_4_improve_relations_maintain_cost_factor
+}
+
+URA_super_project_5 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    max_fuel_factor = URA_greenists_super_project_5_max_fuel_factor
+    fuel_gain_factor = URA_greenists_super_project_5_fuel_gain_factor
+    army_fuel_consumption_factor = URA_greenists_super_project_5_army_fuel_consumption_factor
+    production_lack_of_resource_penalty_factor = URA_greenists_super_project_5_production_lack_of_resource_penalty_factor
+    supply_consumption_factor = URA_greenists_super_project_5_supply_consumption_factor
+}
+
+URA_super_project_6 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    local_resources_factor = URA_greenists_super_project_6_local_resources_factor
+    production_oil_factor = URA_greenists_super_project_6_production_oil_factor
+    fuel_gain_factor = URA_greenists_super_project_6_fuel_gain_factor
+    production_speed_buildings_factor = URA_greenists_super_project_6_production_speed_buildings_factor
+    production_factory_efficiency_gain_factor = URA_greenists_super_project_6_production_factory_efficiency_gain_factor
+}
+
+URA_super_project_7 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    global_building_slots_factor = URA_greenists_super_project_7_global_building_slots_factor
+    production_speed_buildings_factor = URA_greenists_super_project_7_production_speed_buildings_factor
+    cic_construction_boost_factor = URA_greenists_super_project_7_cic_construction_boost_factor
+    industry_repair_factor = URA_greenists_super_project_7_industry_repair_factor
+    conversion_cost_civ_to_mil_factor = URA_greenists_super_project_7_conversion_cost_civ_to_mil_factor
+}
+
+URA_super_project_8 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    supply_factor = URA_greenists_super_project_8_supply_factor
+    supply_consumption_factor = URA_greenists_super_project_8_supply_consumption_factor
+    out_of_supply_factor = URA_greenists_super_project_8_out_of_supply_factor
+    truck_attrition_factor = URA_greenists_super_project_8_truck_attrition_factor
+    supply_combat_penalties_on_core_factor = URA_greenists_super_project_8_supply_combat_penalties_on_core_factor
+}
+
+URA_super_project_9 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    industrial_capacity_factory = URA_greenists_super_project_9_industrial_capacity_factory
+    production_factory_start_efficiency_factor = URA_greenists_super_project_9_production_factory_start_efficiency_factor
+    production_factory_efficiency_gain_factor = URA_greenists_super_project_9_production_factory_efficiency_gain_factor
+    production_factory_max_efficiency_factor = URA_greenists_super_project_9_production_factory_max_efficiency_factor
+    line_change_production_efficiency_factor = URA_greenists_super_project_9_line_change_production_efficiency_factor
+}
+
+URA_super_project_10 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    research_speed_factor = URA_greenists_super_project_10_research_speed_factor
+    special_project_speed_factor = URA_greenists_super_project_10_special_project_speed_factor
+    military_industrial_organization_research_bonus = URA_greenists_super_project_10_military_industrial_organization_research_bonus
+    production_factory_efficiency_gain_factor = URA_greenists_super_project_10_production_factory_efficiency_gain_factor
+    production_factory_max_efficiency_factor = URA_greenists_super_project_10_production_factory_max_efficiency_factor
+}
+
+URA_super_project_11 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    production_factory_start_efficiency_factor = URA_greenists_super_project_11_production_factory_start_efficiency_factor
+    industrial_capacity_factory = URA_greenists_super_project_11_industrial_capacity_factory
+    production_lack_of_resource_penalty_factor = URA_greenists_super_project_11_production_lack_of_resource_penalty_factor
+    encryption_factor = URA_greenists_super_project_11_encryption_factor
+    enemy_operative_detection_chance_factor = URA_greenists_super_project_11_enemy_operative_detection_chance_factor
+}
+
+URA_super_project_12 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    stability_weekly_factor = URA_greenists_super_project_12_stability_weekly_factor
+    war_support_weekly_factor = URA_greenists_super_project_12_war_support_weekly_factor
+    drift_defence_factor = URA_greenists_super_project_12_drift_defence_factor
+    encryption_factor = URA_greenists_super_project_12_encryption_factor
+    enemy_operative_detection_chance_factor = URA_greenists_super_project_12_enemy_operative_detection_chance_factor
+}
+
+URA_super_project_13 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    research_speed_factor = URA_greenists_super_project_13_research_speed_factor
+    special_project_speed_factor = URA_greenists_super_project_13_special_project_speed_factor
+    production_factory_efficiency_gain_factor = URA_greenists_super_project_13_production_factory_efficiency_gain_factor
+    equipment_conversion_speed = URA_greenists_super_project_13_equipment_conversion_speed
+    military_industrial_organization_research_bonus = URA_greenists_super_project_13_military_industrial_organization_research_bonus
+}
+
+URA_super_project_14 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    encryption_factor = URA_greenists_super_project_14_encryption_factor
+    decryption_factor = URA_greenists_super_project_14_decryption_factor
+    enemy_operative_detection_chance_factor = URA_greenists_super_project_14_enemy_operative_detection_chance_factor
+    enemy_operative_capture_chance_factor = URA_greenists_super_project_14_enemy_operative_capture_chance_factor
+    intel_network_gain_factor = URA_greenists_super_project_14_intel_network_gain_factor
+}
+
+URA_super_project_15 = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    remove_trigger = { always = no }
+    industrial_capacity_factory = URA_greenists_super_project_15_industrial_capacity_factory
+    production_speed_buildings_factor = URA_greenists_super_project_15_production_speed_buildings_factor
+    research_speed_factor = URA_greenists_super_project_15_research_speed_factor
+    production_factory_efficiency_gain_factor = URA_greenists_super_project_15_production_factory_efficiency_gain_factor
+    equipment_conversion_speed = URA_greenists_super_project_15_equipment_conversion_speed
+}

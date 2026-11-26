@@ -1,0 +1,406 @@
+division_template = {
+	name = "Brigade Blindee"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		motorized = {
+			x = 2
+			y = 0
+		}
+		motorized = {
+			x = 2
+			y = 1
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		mot_recon = {
+			x = 0
+			y = 1
+		}
+		artillery = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Brigade d'Infanterie Mecanisee"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		motorized = {
+			x = 1
+			y = 0
+		}
+		motorized = {
+			x = 1
+			y = 1
+		}
+		motorized = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		mot_recon = {
+			x = 0
+			y = 1
+		}
+		artillery = {
+			x = 0
+			y = 2
+		}
+	}
+}
+division_template = {
+	name = "Brigade d'Infanterie Motorisee"
+	regiments = {
+		motorized = {
+			x = 0
+			y = 0
+		}
+		motorized = {
+			x = 0
+			y = 1
+		}
+		motorized = {
+			x = 0
+			y = 2
+		}
+		motorized = {
+			x = 1
+			y = 0
+		}
+		motorized = {
+			x = 1
+			y = 1
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		mot_recon = {
+			x = 0
+			y = 1
+		}
+		artillery = {
+			x = 0
+			y = 2
+		}
+	}
+}
+division_template = {
+	name = "Commandement des Operations Speciales"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		recon = {
+			x = 0
+			y = 1
+		}
+		artillery = {
+			x = 0
+			y = 2
+		}
+	}
+}
+division_template = {
+	name = "Brigade d'Infanterie de Reserve"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 1
+			y = 0
+		}
+		infantry = {
+			x = 1
+			y = 1
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		recon = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Brigade Cuirassee"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Brigade de Chasseurs Mecanises"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Brigade de Forces Speciales"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Brigade de la Garde Territoriale"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "1re Brigade Cuirassee"
+		division_template = "Brigade Cuirassee"
+		location = 11548
+	}
+	division = {
+		name = "2e Brigade Cuirassee"
+		division_template = "Brigade Cuirassee"
+		location = 11483
+	}
+	division = {
+		name = "3e Brigade de Chasseurs Mecanises"
+		division_template = "Brigade de Chasseurs Mecanises"
+		location = 13011
+	}
+	division = {
+		name = "4e Brigade de Chasseurs Mecanises"
+		division_template = "Brigade de Chasseurs Mecanises"
+		location = 11420
+	}
+	division = {
+		name = "5e Brigade de Chasseurs Mecanises"
+		division_template = "Brigade de Chasseurs Mecanises"
+		location = 9559
+	}
+	division = {
+		name = "1re Brigade de Forces Speciales"
+		division_template = "Brigade de Forces Speciales"
+		location = 9503
+	}
+	division = {
+		name = "2e Brigade de Forces Speciales"
+		division_template = "Brigade de Forces Speciales"
+		location = 11516
+	}
+	division = {
+		name = "1re Brigade de la Garde Territoriale"
+		division_template = "Brigade de la Garde Territoriale"
+		location = 11606
+	}
+	division = {
+		name = "2e Brigade de la Garde Territoriale"
+		division_template = "Brigade de la Garde Territoriale"
+		location = 3560
+	}
+}

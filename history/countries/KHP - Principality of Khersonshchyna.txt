@@ -1,0 +1,165 @@
+capital = 196
+oob = KHP_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 1
+	liberal_conservatism = 5
+	conservatism = 20
+	authoritarianism = 13
+	despotism = 34
+	fundamentalism = 3
+	ultra_statism = 0
+	fascism = 22
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "KHP_leader_ostap_doroshenko"
+	picture = "gfx/leaders/KHP/portrait_ostap_doroshenko.dds"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_yaroslav_voronetskiy"
+	picture = "gfx/leaders/KHP/portrait_yaroslav_voronetskiy.png"
+	ideology = idg_absolute_monarchy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_mykola_klymenko"
+	picture = "gfx/leaders/KHP/portrait_mykola_klymenko.dds"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_bohdan_yavorskyi"
+	picture = "gfx/leaders/KHP/portrait_bohdan_yavorskyi.dds"
+	ideology = idg_ethnonationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_anarchism"
+	picture = "gfx/leaders/KHP/portrait_oleh_melnyk.png"
+	ideology = anarchism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_socialism"
+	picture = "gfx/leaders/KHP/portrait_taras_moroz.png"
+	ideology = socialism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_progressivism"
+	picture = "gfx/leaders/KHP/portrait_petro_marchenko.png"
+	ideology = populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_social_liberalism"
+	picture = "gfx/leaders/KHP/portrait_stepan_bondarenko.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_liberalism"
+	picture = "gfx/leaders/KHP/portrait_bohdan_rudenko.png"
+	ideology = idg_oligarchic_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_liberal_conservatism"
+	picture = "gfx/leaders/KHP/portrait_ihor_honchar.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_authoritarianism"
+	picture = "gfx/leaders/KHP/portrait_oleksandr_kovalenko.png"
+	ideology = idg_putinism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_fundamentalism"
+	picture = "gfx/leaders/KHP/portrait_mykola_kravets.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_fascism"
+	picture = "gfx/leaders/KHP/portrait_roman_zinchenko.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KHP_leader_national_socialism"
+	picture = "gfx/leaders/KHP/portrait_yaroslav_palamarchuk.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+
+add_ideas = {
+    ukr_cw
+}
+
+set_convoys = 50

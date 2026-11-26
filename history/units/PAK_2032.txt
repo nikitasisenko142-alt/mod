@@ -1,0 +1,365 @@
+division_template = {
+	name = "Bukhtar Band Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+		anti_tank = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Piyada Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Pahari Brigade"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Mujahid Force Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+
+	division = {
+		name = "1st Bukhtar Band Brigade 'Zarb-e-Momin'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "3rd Bukhtar Band Brigade 'Al-Khalid'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "6th Bukhtar Band Brigade 'Tariq'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "8th Bukhtar Band Brigade 'Ghaznavi'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "14th Bukhtar Band Brigade 'Karrar'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "15th Bukhtar Band Brigade 'Haider'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "17th Bukhtar Band Brigade 'Tipu Sultan'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "25th Bukhtar Band Brigade 'Babur'"
+		location = 10173
+		division_template = "Bukhtar Band Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "2nd Piyada Brigade 'Golden Arrow'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "4th Piyada Brigade 'Chhamb'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "5th Piyada Brigade 'Lahore'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "7th Piyada Brigade 'Rann of Kutch'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "9th Piyada Brigade 'Peshawar'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "10th Piyada Brigade 'Quetta'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "11th Piyada Brigade 'Multan'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "16th Piyada Brigade 'Sargodha'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "18th Piyada Brigade 'Hyderabad'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "20th Piyada Brigade 'Sialkot'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "21st Piyada Brigade 'Bahawalpur'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "22nd Piyada Brigade 'Okara'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "23rd Piyada Brigade 'Gujranwala'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "24th Piyada Brigade 'Jhelum'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "26th Piyada Brigade 'Mangla'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "27th Piyada Brigade 'Pano Aqil'"
+		location = 10173
+		division_template = "Piyada Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "12th Pahari Brigade 'Kashmir'"
+		location = 10173
+		division_template = "Pahari Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "19th Pahari Brigade 'Siachen'"
+		location = 10173
+		division_template = "Pahari Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "28th Pahari Brigade 'Gilgit'"
+		location = 10173
+		division_template = "Pahari Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "29th Pahari Brigade 'Baltistan'"
+		location = 10173
+		division_template = "Pahari Brigade"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "30th Pahari Brigade 'Skardu'"
+		location = 10173
+		division_template = "Pahari Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "31st Pahari Brigade 'Chitral'"
+		location = 10173
+		division_template = "Pahari Brigade"
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.75
+	}
+
+
+	division = {
+		name = "1st Mujahid Brigade 'Khyber'"
+		location = 10173
+		division_template = "Mujahid Force Brigade"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "2nd Mujahid Brigade 'Mehran'"
+		location = 10173
+		division_template = "Mujahid Force Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "3rd Mujahid Brigade 'Punjab'"
+		location = 10173
+		division_template = "Mujahid Force Brigade"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "4th Mujahid Brigade 'Balochistan'"
+		location = 10173
+		division_template = "Mujahid Force Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "5th Mujahid Brigade 'Sindh'"
+		location = 10173
+		division_template = "Mujahid Force Brigade"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "6th Mujahid Brigade 'Pashtunkhwa'"
+		location = 10173
+		division_template = "Mujahid Force Brigade"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.20
+	}
+}

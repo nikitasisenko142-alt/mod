@@ -1,0 +1,110 @@
+spriteTypes = {
+     spriteType = {
+        name = "GFX_communist_global_support_category"
+        texturefile = "gfx/interface/decisions/ctw_generic/communist_global_support_category.dds"
+    }
+    spriteType = {
+        name = "GFX_democratic_global_support_category"
+        texturefile = "gfx/interface/decisions/ctw_generic/democratic_global_support_category.dds"
+    }
+    spriteType = {
+        name = "GFX_fascism_global_support_category"
+        texturefile = "gfx/interface/decisions/ctw_generic/fascism_global_support_category.dds"
+    }
+    spriteType = {
+        name = "GFX_neutrality_global_support_category"
+        texturefile = "gfx/interface/decisions/ctw_generic/neutrality_global_support_category.dds"
+    }
+    spriteType = {
+        name = "GFX_fight_with_communist_generic_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/fight_with_communist_generic_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_fight_with_democratic_generic_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/fight_with_democratic_generic_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_fight_with_fascism_generic_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/fight_with_fascism_generic_icon.dds"
+    }
+     spriteType = {
+        name = "GFX_fight_with_neutrality_generic_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/fight_with_neutrality_generic_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_fascism_people_support_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/fascism_people_support_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_neutrality_people_support_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/neutrality_people_support_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_democratic_people_support_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/democratic_people_support_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_communist_people_support_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/communist_people_support_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_conscription_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/conscription_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_consumer_goods_factor_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/consumer_goods_factor_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eco_laws_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/eco_laws_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_factories_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/factories_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_mobil_laws_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/mobil_laws_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_polit_power_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/polit_power_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_stability_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/stability_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_timer_decision_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/timer_decision_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_trade_laws_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/trade_laws_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_question_finalise_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/question_finalise_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_projects_anomaly_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/projects_anomaly_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_super_project_ctw_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/super_project_ctw_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_up_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/up_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_down_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/down_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_repair_icon"
+        texturefile = "gfx/interface/decisions/ctw_generic/repair_icon.dds"
+    }
+}

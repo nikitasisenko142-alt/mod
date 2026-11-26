@@ -1,0 +1,218 @@
+division_template = {
+	name = "Panzerbrigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Mechanisierte Brigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Sonderkraftebrigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Landesschutzbrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "Panzerbrigade 1"
+		division_template = "Panzerbrigade"
+		location = 9517
+	}
+	division = {
+		name = "Panzerbrigade 2"
+		division_template = "Panzerbrigade"
+		location = 11499
+	}
+	division = {
+		name = "Mechanisierte Brigade 3"
+		division_template = "Mechanisierte Brigade"
+		location = 3530
+	}
+	division = {
+		name = "Mechanisierte Brigade 4"
+		division_template = "Mechanisierte Brigade"
+		location = 6712
+	}
+	division = {
+		name = "Mechanisierte Brigade 5"
+		division_template = "Mechanisierte Brigade"
+		location = 11640
+	}
+	division = {
+		name = "Sonderkraftebrigade 1"
+		division_template = "Sonderkraftebrigade"
+		location = 6555
+	}
+	division = {
+		name = "Sonderkraftebrigade 2"
+		division_template = "Sonderkraftebrigade"
+		location = 6581
+	}
+	division = {
+		name = "Sonderkraftebrigade 3"
+		division_template = "Sonderkraftebrigade"
+		location = 9545
+	}
+	division = {
+		name = "Landesschutzbrigade 1"
+		division_template = "Landesschutzbrigade"
+		location = 3690
+	}
+	division = {
+		name = "Landesschutzbrigade 2"
+		division_template = "Landesschutzbrigade"
+		location = 9655
+	}
+	division = {
+		name = "Landesschutzbrigade 3"
+		division_template = "Landesschutzbrigade"
+		location = 6568
+	}
+	division = {
+		name = "Landesschutzbrigade 4"
+		division_template = "Landesschutzbrigade"
+		location = 6542
+	}
+}

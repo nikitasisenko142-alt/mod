@@ -1,0 +1,114 @@
+division_template = {
+	name = "Liwa'a al-Tandhim" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Liwa'a al-Taqni" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		armored_car = { x = 1 y = 0 }
+		armored_car = { x = 1 y = 1 }
+		armored_car = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		rocket_artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Quwat al-Inghimasi" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		anti_tank = { x = 0 y = 1 }
+		rocket_artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Jaysh al-Khilafah" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = { name = "1. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 7069 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "2. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 1145 start_equipment_factor = 0.55 start_experience_factor = 0.45 }
+	division = { name = "3. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 11969 start_equipment_factor = 0.70 start_experience_factor = 0.80 }
+	division = { name = "4. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 1149 start_equipment_factor = 0.55 start_experience_factor = 0.30 }
+	division = { name = "5. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 1130 start_equipment_factor = 0.45 start_experience_factor = 0.45 }
+	division = { name = "6. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 7069 start_equipment_factor = 0.70 start_experience_factor = 0.80 }
+	division = { name = "7. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 1145 start_equipment_factor = 0.55 start_experience_factor = 0.30 }
+	division = { name = "8. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 1149 start_equipment_factor = 0.45 start_experience_factor = 0.80 }
+	division = { name = "9. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 1130 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "10. Liwa'a al-Tandhim" division_template = "Liwa'a al-Tandhim" location = 11969 start_equipment_factor = 0.55 start_experience_factor = 0.30 }
+	division = { name = "1. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 7069 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "2. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 1145 start_equipment_factor = 0.45 start_experience_factor = 0.80 }
+	division = { name = "3. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 11969 start_equipment_factor = 0.55 start_experience_factor = 0.30 }
+	division = { name = "4. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 1149 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "5. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 1130 start_equipment_factor = 0.45 start_experience_factor = 0.80 }
+	division = { name = "6. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 7069 start_equipment_factor = 0.55 start_experience_factor = 0.30 }
+	division = { name = "7. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 1145 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "8. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 11969 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "9. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 1149 start_equipment_factor = 0.55 start_experience_factor = 0.80 }
+	division = { name = "10. Liwa'a al-Taqni" division_template = "Liwa'a al-Taqni" location = 1130 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "1. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 7069 start_equipment_factor = 0.55 start_experience_factor = 0.80 }
+	division = { name = "2. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 1145 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "3. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 11969 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "4. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 1149 start_equipment_factor = 0.45 start_experience_factor = 0.80 }
+	division = { name = "5. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 1130 start_equipment_factor = 0.55 start_experience_factor = 0.30 }
+	division = { name = "6. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 7069 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "7. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 1145 start_equipment_factor = 0.55 start_experience_factor = 0.80 }
+	division = { name = "8. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 1149 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "9. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 1130 start_equipment_factor = 0.70 start_experience_factor = 0.45 }
+	division = { name = "10. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 11969 start_equipment_factor = 0.55 start_experience_factor = 0.80 }
+	division = { name = "11. Quwat al-Inghimasi" division_template = "Quwat al-Inghimasi" location = 1130 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "1. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 7069 start_equipment_factor = 0.70 start_experience_factor = 0.80 }
+	division = { name = "2. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1145 start_equipment_factor = 0.55 start_experience_factor = 0.45 }
+	division = { name = "3. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 11969 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "4. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1149 start_equipment_factor = 0.70 start_experience_factor = 0.80 }
+	division = { name = "5. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1130 start_equipment_factor = 0.55 start_experience_factor = 0.45 }
+	division = { name = "6. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 7069 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "7. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1145 start_equipment_factor = 0.70 start_experience_factor = 0.80 }
+	division = { name = "8. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 11969 start_equipment_factor = 0.55 start_experience_factor = 0.45 }
+	division = { name = "9. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1149 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "10. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1130 start_equipment_factor = 0.70 start_experience_factor = 0.80 }
+	division = { name = "11. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 7069 start_equipment_factor = 0.55 start_experience_factor = 0.45 }
+	division = { name = "12. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1145 start_equipment_factor = 0.45 start_experience_factor = 0.30 }
+	division = { name = "13. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 11969 start_equipment_factor = 0.70 start_experience_factor = 0.80 }
+	division = { name = "14. Jaysh al-Khilafah" division_template = "Jaysh al-Khilafah" location = 1149 start_equipment_factor = 0.55 start_experience_factor = 0.45 }
+}

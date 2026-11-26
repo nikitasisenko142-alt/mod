@@ -1,0 +1,158 @@
+capital = 216
+
+set_politics = {
+	ruling_party = liberal_conservatism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 6
+	socialism = 3
+	progressivism = 0
+	social_liberalism = 2
+	liberalism = 6
+	liberal_conservatism = 22
+	conservatism = 9
+	authoritarianism = 28
+	despotism = 5
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 17
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "KAR_leader_sergey_kirov"
+	picture = "gfx/leaders/KAR/portrait_sergey_kirov.png"
+	ideology = idg_liberal_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_sergey_kirov"
+	picture = "gfx/leaders/KAR/portrait_sergey_kirov.png"
+	ideology = idg_anocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_eino_karjalainen"
+	picture = "gfx/leaders/KAR/portrait_eino_karjalainen.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_vainio_koskinen"
+	picture = "gfx/leaders/KAR/portrait_vainio_koskinen.png"
+	ideology = idg_ethnonationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_anarchism"
+	picture = "gfx/leaders/KAR/portrait_vladimir_zhukovsky.png"
+	ideology = idg_anarcho_primitivism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_socialism"
+	picture = "gfx/leaders/KAR/portrait_mikhail_kirillov.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_progressivism"
+	picture = "gfx/leaders/KAR/portrait_pavel_yermolov.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_social_liberalism"
+	picture = "gfx/leaders/KAR/portrait_konstantin_rybakov.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_liberalism"
+	picture = "gfx/leaders/KAR/portrait_aleksandr_maslov.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_conservatism"
+	picture = "gfx/leaders/KAR/portrait_oleg_orlov.png"
+	ideology = idg_traditionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_despotism"
+	picture = "gfx/leaders/KAR/portrait_sergey_tikhonov.png"
+	ideology = idg_mafia_state
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_fundamentalism"
+	picture = "gfx/leaders/KAR/portrait_andrey_safonov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_fascism"
+	picture = "gfx/leaders/KAR/portrait_nikolay_sokolov.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "KAR_leader_national_socialism"
+	picture = "gfx/leaders/KAR/portrait_boris_voronov.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+set_convoys = 50

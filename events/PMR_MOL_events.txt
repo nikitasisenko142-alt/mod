@@ -1,0 +1,288 @@
+add_namespace = pmr_chain
+
+country_event = {
+    id = pmr_chain.1
+    title = pmr_chain.1.t
+    desc = pmr_chain.1.d
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = PMR
+        date > 2035.6.24
+        NOT = { has_country_flag = pmr_path_chosen }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = pmr_path_chosen
+    }
+
+    option = {
+        name = pmr_chain.1.a
+        ai_chance = { factor = 60 }
+
+        set_country_flag = pmr_path_normal
+    }
+
+    option = {
+        name = pmr_chain.1.b
+        ai_chance = { factor = 40 }
+
+        set_country_flag = pmr_path_zelenkov
+
+        set_cosmetic_tag = PMR_MS
+
+        set_politics = {
+            ruling_party = despotism
+            elections_allowed = no
+            ideology = idg_military_junta
+        }
+
+        create_country_leader = {
+            name = "PMR_leader_dmitry_zelenkov"
+            picture = "gfx/leaders/PMR/portrait_dmitry_zelenkov.png"
+            ideology = idg_military_junta
+            traits = {}
+        }
+
+	set_party_name = {
+		ideology = despotism
+		long_name = PMR_ms_party_long
+		name = PMR_ms_party
+	}
+
+        add_popularity = {
+            ideology = despotism
+            popularity = 1.0
+        }
+
+        every_country = {
+            limit = { NOT = { tag = PMR } }
+            country_event = { id = pmr_chain.10 }
+        }
+    }
+}
+
+country_event = {
+    id = pmr_chain.2
+    title = pmr_chain.2.t
+    desc = pmr_chain.2.d
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = PMR
+        has_country_flag = pmr_path_chosen
+        date > 2035.10.20
+        NOT = { has_country_flag = pmr_fate_chosen }
+    }
+
+    mean_time_to_happen = {
+        days = 3
+    }
+
+    immediate = {
+        set_country_flag = pmr_fate_chosen
+    }
+
+    option = {
+        name = pmr_chain.2.a
+        ai_chance = { factor = 40 }
+
+        set_country_flag = pmr_fate_peace
+    }
+
+    option = {
+        name = pmr_chain.2.b
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = pmr_path_normal }
+
+        set_country_flag = pmr_fate_moldova_attacks
+
+        MOL = {
+            country_event = { id = pmr_chain.3 }
+        }
+
+        every_country = {
+            limit = {
+                NOT = { tag = PMR }
+                NOT = { tag = MOL }
+            }
+            country_event = { id = pmr_chain.11 }
+        }
+    }
+
+    option = {
+        name = pmr_chain.2.c
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = pmr_path_zelenkov }
+
+        set_country_flag = pmr_fate_pmr_attacks
+
+        every_country = {
+            limit = {
+                NOT = { tag = PMR }
+                NOT = { tag = MOL }
+            }
+            country_event = { id = pmr_chain.12 }
+        }
+
+        declare_war_on = {
+            target = MOL
+            type = annex_everything
+        }
+    }
+}
+
+country_event = {
+    id = pmr_chain.3
+    title = pmr_chain.3.t
+    desc = pmr_chain.3.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = pmr_chain.3.a
+
+        declare_war_on = {
+            target = PMR
+            type = annex_everything
+        }
+    }
+}
+
+country_event = {
+    id = pmr_chain.4
+    title = pmr_chain.4.t
+    desc = pmr_chain.4.d
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = PMR
+        has_country_flag = pmr_path_zelenkov
+        has_country_flag = pmr_fate_pmr_attacks
+        NOT = { country_exists = MOL }
+        NOT = { has_country_flag = pmr_conquered_moldova }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = pmr_conquered_moldova
+    }
+
+    option = {
+        name = pmr_chain.4.a
+
+        set_cosmetic_tag = PMR_MR
+
+        every_country = {
+            limit = { NOT = { tag = PMR } }
+            country_event = { id = pmr_chain.13 }
+        }
+    }
+}
+
+country_event = {
+    id = pmr_chain.5
+    title = pmr_chain.5.t
+    desc = pmr_chain.5.d
+
+    fire_only_once = yes
+
+    trigger = {
+        tag = PMR
+        has_country_flag = pmr_path_normal
+        has_country_flag = pmr_fate_moldova_attacks
+        NOT = { country_exists = MOL }
+        NOT = { has_country_flag = pmr_defeated_moldova }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = pmr_defeated_moldova
+    }
+
+    option = {
+        name = pmr_chain.5.a
+
+        release = MOL
+        MOL = {
+            transfer_state = 78
+        set_politics = {
+            ruling_party = socialism
+            elections_allowed = yes
+            ideology = idg_democratic_socialism
+        }
+	    create_country_leader = {
+            	name = "MOL_leader_igor_dodon"
+            	picture = "gfx/leaders/MOL/portrait_igor_dodon.png"
+            	ideology = idg_democratic_socialism
+            	traits = {}
+            }
+	    set_party_name = {
+		ideology = socialism
+		long_name = MOL_psrm_party_long
+		name = MOL_psrm_party
+	   }
+        }
+    }
+}
+
+country_event = {
+    id = pmr_chain.10
+    title = pmr_chain.10.t
+    desc = pmr_chain.10.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = pmr_chain.10.a
+    }
+}
+
+country_event = {
+    id = pmr_chain.11
+    title = pmr_chain.11.t
+    desc = pmr_chain.11.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = pmr_chain.11.a
+    }
+}
+
+country_event = {
+    id = pmr_chain.12
+    title = pmr_chain.12.t
+    desc = pmr_chain.12.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = pmr_chain.12.a
+    }
+}
+
+country_event = {
+    id = pmr_chain.13
+    title = pmr_chain.13.t
+    desc = pmr_chain.13.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = pmr_chain.13.a
+    }
+}

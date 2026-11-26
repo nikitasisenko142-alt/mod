@@ -1,0 +1,30 @@
+units = {
+	division = {
+		name = "Brigada TRO"
+		location = 1821
+		division_template = "Brigada TRO"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Brigada TRO"
+		location = 1821
+		division_template = "Brigada TRO"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Brigada TRO"
+		location = 1821
+		division_template = "Brigada TRO"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Brigada TRO"
+		location = 1821
+		division_template = "Brigada TRO"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.2
+	}
+}	

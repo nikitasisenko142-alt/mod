@@ -1,0 +1,68 @@
+division_template = {
+	name = "Brigada Infanterie Motorizata" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Brigada Infanterie Usoara" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+	}
+}
+
+units = {
+
+	division = {
+		name = "Brigada 1 Infanterie Motorizata 'Moldova'"
+		location = 3707
+		division_template = "Brigada Infanterie Motorizata"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "Brigada 2 Infanterie Motorizata 'Stefan cel Mare'"
+		location = 3707
+		division_template = "Brigada Infanterie Motorizata"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "Brigada 3 Infanterie Motorizata 'Dacia'"
+		location = 3707
+		division_template = "Brigada Infanterie Motorizata"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.15
+	}
+
+	division = {
+		name = "Brigada de Paza si Protocol"
+		location = 3707
+		division_template = "Brigada Infanterie Usoara"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Brigada 4 Infanterie 'Mentinere a Pacii'"
+		location = 3707
+		division_template = "Brigada Infanterie Usoara"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.3
+	}
+}

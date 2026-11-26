@@ -1,0 +1,51 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_URA_industry_recovery"
+		texturefile = "gfx/interface/ideas/URA/URA_industry_recovery.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_law_enforcement"
+		texturefile = "gfx/interface/ideas/URA/URA_law_enforcement.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_clean_state"
+		texturefile = "gfx/interface/ideas/URA/URA_clean_state.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_shadow_network"
+		texturefile = "gfx/interface/ideas/URA/URA_shadow_network.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_mass_poverty"
+		texturefile = "gfx/interface/ideas/URA/URA_mass_poverty.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_guardians_of_independence"
+		texturefile = "gfx/interface/ideas/URA/URA_guardians_of_independence.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_active_authoritarianism"
+		texturefile = "gfx/interface/ideas/URA/URA_active_authoritarianism.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_crumbling_industry"
+		texturefile = "gfx/interface/ideas/URA/URA_crumbling_industry.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_URA_battle_ready"
+		texturefile = "gfx/interface/ideas/URA/URA_battle_ready.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_URA_army_reform"
+		texturefile = "gfx/interface/ideas/URA/URA_army_reform.dds"
+	}
+}

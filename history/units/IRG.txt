@@ -1,0 +1,223 @@
+division_template = {
+	name = "Panzerbrigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Mechanisierte Brigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Islamische Gardebrigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Islamische Freiwilligenbrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "1. Mechanisierte Brigade"
+		division_template = "Mechanisierte Brigade"
+		location = 495
+	}
+	division = {
+		name = "2. Mechanisierte Brigade"
+		division_template = "Mechanisierte Brigade"
+		location = 6488
+	}
+	division = {
+		name = "1. Islamische Freiwilligenbrigade"
+		division_template = "Islamische Freiwilligenbrigade"
+		location = 6488
+	}
+	division = {
+		name = "2. Islamische Freiwilligenbrigade"
+		division_template = "Islamische Freiwilligenbrigade"
+		location = 6488
+	}
+	division = {
+		name = "1. Islamische Gardebrigade"
+		division_template = "Islamische Gardebrigade"
+		location = 564
+	}
+	division = {
+		name = "2. Islamische Gardebrigade"
+		division_template = "Islamische Gardebrigade"
+		location = 6469
+	}
+	division = {
+		name = "3. Islamische Gardebrigade"
+		division_template = "Islamische Gardebrigade"
+		location = 6444
+	}
+	division = {
+		name = "3. Islamische Freiwilligenbrigade"
+		division_template = "Islamische Freiwilligenbrigade"
+		location = 589
+	}
+	division = {
+		name = "4. Islamische Gardebrigade"
+		division_template = "Islamische Gardebrigade"
+		location = 3574
+	}
+	division = {
+		name = "3. Mechanisierte Brigade"
+		division_template = "Mechanisierte Brigade"
+		location = 405
+	}
+	division = {
+		name = "4. Islamische Freiwilligenbrigade"
+		division_template = "Islamische Freiwilligenbrigade"
+		location = 9524
+	}
+	division = {
+		name = "5. Islamische Freiwilligenbrigade"
+		division_template = "Islamische Freiwilligenbrigade"
+		location = 11445
+	}
+	division = {
+		name = "6. Islamische Freiwilligenbrigade"
+		division_template = "Islamische Freiwilligenbrigade"
+		location = 3397
+	}
+}

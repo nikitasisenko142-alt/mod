@@ -1,0 +1,63 @@
+characters = {
+	URA_viktor_altunin = {
+		name = URA_viktor_altunin_loc
+		portraits = { army = { large = "GFX_portrait_viktor_altunin" } }
+		field_marshal = { skill = 4 attack_skill = 3 defense_skill = 5 planning_skill = 2 logistics_skill = 4 }
+	}
+	URA_boris_sukhov = {
+		name = URA_boris_sukhov_loc
+		portraits = { army = { large = "GFX_portrait_boris_sukhov" } }
+		field_marshal = { skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2 }
+	}
+	URA_leonid_kuznetsov = {
+		name = URA_leonid_kuznetsov_loc
+		portraits = { army = { large = "GFX_portrait_leonid_kuznetsov" } }
+		field_marshal = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
+	}
+
+	URA_andrey_braginsky = {
+		name = URA_andrey_braginsky_loc
+		portraits = { army = { large = "GFX_portrait_andrey_braginsky" } }
+		corps_commander = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 2 logistics_skill = 3 }
+	}
+	URA_vitaly_balashin = {
+		name = URA_vitaly_balashin_loc
+		portraits = { army = { large = "GFX_portrait_vitaly_balashin" } }
+		corps_commander = { skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 2 }
+	}
+	URA_ruslan_yudin = {
+		name = URA_ruslan_yudin_loc
+		portraits = { army = { large = "GFX_portrait_ruslan_yudin" } }
+		corps_commander = { skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
+	}
+	URA_maxim_shestakov = {
+		name = URA_maxim_shestakov_loc
+		portraits = { army = { large = "GFX_portrait_maxim_shestakov" } }
+		corps_commander = { skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
+	}
+	URA_oleg_popov = {
+		name = URA_oleg_popov_loc
+		portraits = { army = { large = "GFX_portrait_oleg_popov" } }
+		corps_commander = { skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 1 logistics_skill = 3 }
+	}
+	URA_roman_chernykh = {
+		name = URA_roman_chernykh_loc
+		portraits = { army = { large = "GFX_portrait_roman_chernykh" } }
+		corps_commander = { skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 2 logistics_skill = 2 }
+	}
+	URA_evgeny_rozhkov = {
+		name = URA_evgeny_rozhkov_loc
+		portraits = { army = { large = "GFX_portrait_evgeny_rozhkov" } }
+		corps_commander = { skill = 2 attack_skill = 1 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+	}
+	URA_denis_kravtsov = {
+		name = URA_denis_kravtsov_loc
+		portraits = { army = { large = "GFX_portrait_denis_kravtsov" } }
+		corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 2 }
+	}
+	URA_anton_bazhov = {
+		name = URA_anton_bazhov_loc
+		portraits = { army = { large = "GFX_portrait_anton_bazhov" } }
+		corps_commander = { skill = 1 attack_skill = 1 defense_skill = 2 planning_skill = 1 logistics_skill = 1 }
+	}
+}

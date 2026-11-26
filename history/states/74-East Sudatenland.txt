@@ -1,0 +1,25 @@
+state = {
+	id = 74
+	name = "STATE_74"
+	manpower = 1025000
+	resources = {
+		coal = 12
+	}
+	state_category = rural
+	history = {
+		owner = EEC
+		add_core_of = EEC
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 3583 5 }
+		victory_points = { 3414 2 }
+		9999.1.1 = {
+			owner = EEC
+			controller = GER
+			add_core_of = EEC
+		}
+	}
+	provinces = { 421 3414 3583 6485 }
+	local_supplies = 2.0
+}

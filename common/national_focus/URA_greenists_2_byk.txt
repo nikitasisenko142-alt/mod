@@ -1,0 +1,906 @@
+focus_tree = {
+	id = URA_greenists_2_byk
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = URA
+		}
+	}
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = URA_greenist_streltsov_autocracy
+		icon = URA_greenist_streltsov_autocracy
+		x = 15
+		y = 0
+		cost = 3
+		completion_reward = {
+			URA = {
+	every_core_state = {
+		add_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_bad
+		}
+	}
+}
+
+			hidden_effect = {
+			651 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_korennie_narodi
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+			399 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_korennie_narodi
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+			579 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_korennie_narodi
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+			1053 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_korennie_narodi
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+			1054 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_korennie_narodi
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+			582 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_korennie_narodi
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+		}
+			add_stability = 0.03
+			add_war_support = 0.07
+			add_political_power = 100
+			custom_effect_tooltip = URA_greenist_streltsov_autocracy_effect_tip
+			add_to_variable = { URA_greenist_power_fascism_acceptance = 75 }
+			add_to_variable = { URA_greenist_power_opinion_gain_monthly_factor = -0.15 }
+			set_country_flag = URA_has_goal_war_againts_rus_countries
+			
+		}
+	}
+	focus = {
+	id = URA_greenist_urals_outside_byk
+	icon = URA_greenist_urals_outside_byk
+	x = -4
+	y = 1
+	relative_position_id = URA_greenist_streltsov_autocracy
+	prerequisite = {
+		focus = URA_greenist_streltsov_autocracy
+	}
+	cost = 5
+	completion_reward = {
+		custom_effect_tooltip = URA_open_decisions_cate_on_war_in_rus
+		custom_effect_tooltip = ura_have_sgbu_dm
+		URA = {
+			add_dynamic_modifier = { modifier = URA_sgbu_greenists }
+		}
+		gain_random_agency_upgrade = yes
+		gain_random_agency_upgrade = yes
+		if = {
+			limit = {
+				URA = {
+					has_intel_agency = yes
+				}
+			}
+			if = {
+				limit = {
+					URA = {
+						NOT = {
+							has_done_agency_upgrade = intel_crypto_1
+						}
+					}
+				}
+				upgrade_intel_agency_upgrade = intel_crypto_1
+			}
+			if = {
+				limit = {
+					URA = {
+						NOT = {
+							has_done_agency_upgrade = intel_defense_1
+						}
+					}
+				}
+				upgrade_intel_agency_upgrade = intel_defense_1
+			}
+		}
+		custom_effect_tooltip = ura_if_have_sgbu
+		set_country_flag = URA_has_goal_war_againts_rus_countries
+	}
+}
+	focus = {
+		id = URA_greenist_urals_inside_byk
+		icon = URA_greenist_urals_inside_byk
+		x = 4
+		y = 1
+		relative_position_id = URA_greenist_streltsov_autocracy
+		prerequisite = {
+			focus = URA_greenist_streltsov_autocracy
+		}
+		cost = 5
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.4 days = 7 }
+			URA_set_greenists_factories_defaults_byk = yes
+			URA_set_greenists_army_defaults_byk = yes
+			custom_effect_tooltip = ura_have_factory_and_army_dm
+			URA = {
+				add_dynamic_modifier = { modifier = URA_greenists_factories }
+				add_dynamic_modifier = { modifier = URA_greenists_army }
+			}
+			add_stability = -0.03
+			add_war_support = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = URA_greenist_right_solidarity_byk
+		icon = URA_greenist_right_solidarity_byk
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_urals_outside_byk
+		prerequisite = {
+			focus = URA_greenist_urals_outside_byk
+		}
+		cost = 5
+		completion_reward = {
+		URA = {
+			if = {
+				limit = {
+					LGS = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = LGS
+					modifier = large_increase
+				}
+			}
+			if = {
+				limit = {
+					BLA = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = BLA
+					modifier = large_increase
+				}
+			}
+			if = {
+				limit = {
+					UKR = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = UKR
+					modifier = large_increase
+				}
+			}
+			if = {
+				limit = {
+					HNR = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = HNR
+					modifier = large_increase
+				}
+			}
+		}
+		custom_effect_tooltip = URA_greenist_right_solidarity_byk_effect_tip
+		add_to_variable = { URA_greenist_power_fascism_acceptance = 75 }
+		add_to_variable = { URA_greenists_power_neutrality_acceptance = 100 }
+		}
+	}
+
+
+	focus = {
+		id = URA_greenist_indigenous_peoples_question_byk
+		icon = URA_greenist_indigenous_peoples_question_byk
+		x = 2
+		y = 1
+		relative_position_id = URA_greenist_urals_outside_byk
+		prerequisite = {
+			focus = URA_greenist_urals_outside_byk
+		}
+		cost = 5
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.11 days = 7 }
+			set_variable = { indigenous_question_progress = 0 }
+			custom_effect_tooltip = URA_greenist_open_decisions_for_question
+		}
+	}
+	focus = {
+		id = URA_greenist_lessons_of_duce
+		icon = URA_greenist_lessons_of_duce
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_urals_inside_byk
+		prerequisite = {
+			focus = URA_greenist_urals_inside_byk
+		}
+		cost = 5
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.13 days = 1 }
+			custom_effect_tooltip = URA_greenist_open_decisions_for_lessons
+			add_to_variable = { URA_greenists_army_experience_gain_army_factor = 0.1 }
+			add_to_variable = { URA_greenists_army_recon_factor = -0.05 }
+			custom_effect_tooltip = URA_greenist_lessons_of_duce_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_state_above_all
+		icon = URA_greenist_state_above_all
+		x = 2
+		y = 1
+		relative_position_id = URA_greenist_urals_inside_byk
+		prerequisite = {
+			focus = URA_greenist_urals_inside_byk
+		}
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = URA_open_decisions_cate_on_ura_factory
+			add_to_variable = { URA_greenists_power_factories_production_speed_buildings_factor = 0.1 }
+			add_to_variable = { URA_greenists_power_factories_min_export = -0.15 }
+			add_to_variable = { URA_greenists_power_factories_local_resources_factor = 0.05 }
+			custom_effect_tooltip = URA_greenist_state_above_all_effect_tip
+			URA = {
+				random_owned_state = {
+					add_resource = {
+						type = coal
+						amount = 4
+					}
+				}
+				random_owned_state = {
+					add_resource = {
+						type = steel
+						amount = 4
+					}
+				}
+				random_owned_state = {
+					add_resource = {
+						type = aluminium
+						amount = 4
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_siberian_gaze_byk
+		icon = URA_greenist_siberian_gaze_byk
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_indigenous_peoples_question_byk
+		prerequisite = {
+			focus = URA_greenist_indigenous_peoples_question_byk
+		}
+		prerequisite = {
+			focus = URA_greenist_right_solidarity_byk
+		}
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = URA_open_decisions_on_war_in_rus
+			if = {
+				limit = {
+					country_exists = SIB
+				}
+				declare_war_on = {
+					target = SIB
+					type = annex_everything
+				}
+			}
+			add_to_variable = { URA_greenists_army_winter_attrition_factor = 0.05 }
+			add_to_variable = { URA_greenists_army_out_of_supply_factor = -0.12 }
+			add_to_variable = { URA_greenists_army_attrition = -0.03 }
+
+			custom_effect_tooltip = URA_greenist_siberian_gaze_byk_effect_tip
+			hidden_effect = {
+				set_country_flag = URA_attack_siberia_cf
+				every_country = {
+					country_event = { id = ctw_news.5 }
+				}
+			}
+		}
+		will_lead_to_war_with = SIB
+	}
+	focus = {
+		id = URA_greenist_far_eastern_gaze_byk
+		icon = URA_greenist_far_eastern_gaze_byk
+		x = 0
+		y = 1
+		relative_position_id = URA_greenist_siberian_gaze_byk
+		prerequisite = {
+			focus = URA_greenist_siberian_gaze_byk
+		}
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = URA_open_decisions_on_war_in_rus
+			if = {
+				limit = {
+					country_exists = FER
+				}
+				declare_war_on = {
+					target = FER
+					type = annex_everything
+				}
+			}
+			add_to_variable = { URA_greenists_army_army_speed_factor = 0.02 }
+			add_to_variable = { URA_greenists_army_recon_factor = 0.05 }
+			add_to_variable = { URA_greenists_army_attrition = -0.05 }
+			custom_effect_tooltip = URA_greenist_far_eastern_gaze_byk_effect_tip
+			hidden_effect = {
+				set_country_flag = URA_attack_fer_cf
+				every_country = {
+					country_event = { id = ctw_news.6 }
+				}
+			}
+		}
+		will_lead_to_war_with = FER
+		available = {
+			if = {
+				limit = {
+					country_exists = SIB
+				}
+				SIB = {
+					is_subject_of = URA
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_southern_gaze_byk
+		icon = URA_greenist_southern_gaze_byk
+		x = 0
+		y = 1
+		relative_position_id = URA_greenist_far_eastern_gaze_byk
+		prerequisite = {
+			focus = URA_greenist_far_eastern_gaze_byk
+		}
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = URA_open_decisions_on_war_in_rus
+			if = {
+				limit = {
+					country_exists = KAZ
+				}
+				declare_war_on = {
+					target = KAZ
+					type = annex_everything
+				}
+			}
+			add_to_variable = { URA_greenists_army_heat_attrition_factor = -0.15 }
+			add_to_variable = { URA_greenists_army_army_core_attack_factor = 0.05 }
+			custom_effect_tooltip = URA_greenist_southern_gaze_byk_effect_tip
+			hidden_effect = {
+				set_country_flag = URA_attack_kazakh_cf
+			}
+		}
+		will_lead_to_war_with = KAZ
+		available = {
+			if = {
+				limit = {
+					country_exists = FER
+				}
+				FER = {
+					is_subject_of = URA
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_greenist_integrate_kazakh
+		icon = URA_greenist_integrate_kazakh
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_southern_gaze_byk
+		prerequisite = {
+			focus = URA_greenist_southern_gaze_byk
+		}
+		cost = 5
+		completion_reward = {
+			set_variable = { ura_g_integrate_kaz_reg_var = 4 }
+			custom_effect_tooltip = URA_open_decisions_on_integrate_kazakh
+			add_to_variable = { URA_greenists_power_subjects_autonomy_gain = -0.02 }
+			custom_effect_tooltip = URA_greenist_integrate_kazakh_effect_tip
+		}
+		mutually_exclusive = {
+			focus = URA_greenist_kazakhs_to_the_north
+		}
+		available = {
+			owns_state = 1088
+			owns_state = 1087
+			owns_state = 1086
+			owns_state = 407
+		}
+	}
+	focus = {
+		id = URA_greenist_kazakhs_to_the_north
+		icon = URA_greenist_kazakhs_to_the_north
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_southern_gaze_byk
+		prerequisite = {
+			focus = URA_greenist_southern_gaze_byk
+		}
+		cost = 5
+		completion_reward = {
+			set_variable = { ura_g_integrate_kaz_reg_var = 4 }
+			custom_effect_tooltip = URA_open_decisions_on_peresel_kazakh
+			add_to_variable = { URA_greenists_power_factories_local_resources_factor = 0.02 }
+			custom_effect_tooltip = URA_greenist_kazakhs_to_the_north_effect_tip
+			URA = {
+				add_opinion_modifier = {
+					target = KAZ
+					modifier = large_decrease
+				}
+			}
+		}
+		mutually_exclusive = {
+			focus = URA_greenist_integrate_kazakh
+		}
+		available = {
+			owns_state = 1088
+			owns_state = 1087
+			owns_state = 1086
+			owns_state = 407
+		}
+	}
+	focus = {
+		id = URA_greenist_divide_and_rule_byk
+		icon = URA_greenist_divide_and_rule_byk
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_kazakhs_to_the_north
+		cost = 5
+		completion_reward = {
+			country_event = msk_collapse.2
+			add_to_variable = { URA_greenists_power_subjects_autonomy_gain = -0.02 }
+			add_to_variable = { URA_greenists_power_factories_production_factory_start_efficiency_factor = 0.05 }
+			custom_effect_tooltip = URA_greenist_divide_and_rule_byk_effect_tip
+			MSK = {
+				any_owned_state = {
+					limit = {
+						industrial_complex > 2
+						arms_factory > 2
+					}
+					remove_building = {
+						type = industrial_complex
+						level = 3
+					}
+					remove_building = {
+						type = arms_factory
+						level = 3
+					}
+				}
+			}
+			URA = {
+				random_core_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+					}
+				}
+				random_core_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 3
+					}
+				}
+			}
+		}
+		prerequisite = {
+			focus = URA_greenist_integrate_kazakh
+			focus = URA_greenist_kazakhs_to_the_north
+		}
+	}
+	focus = {
+		id = URA_greenist_consolidate_the_bureaucracy
+		icon = URA_greenist_consolidate_the_bureaucracy
+		x = 0
+		y = 3
+		relative_position_id = URA_greenist_streltsov_autocracy
+		prerequisite = {
+			focus = URA_greenist_streltsov_autocracy
+		}
+		prerequisite = {
+			focus = URA_greenist_lessons_of_duce
+		}
+		prerequisite = {
+			focus = URA_greenist_indigenous_peoples_question_byk
+		}
+		cost = 5
+		completion_reward = {
+			#URA = {
+			#	add_dynamic_modifier = {
+			#		modifier = bureaucrat_flask_modifier
+			#	}
+			#}
+			set_variable = { power_influence = 0 }
+			set_variable = { bureaucrat_loyalty = 0 }
+			set_variable = { oligarch_support = 0 }
+			add_command_power = 35
+			hidden_effect = {
+			403 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			572 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			573 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			577 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			579 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			580 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			653 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			824 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			1048 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			1049 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			1077 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			1078 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+			1079 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_bad
+				}
+			}
+		}
+		custom_effect_tooltip = give_for_ura_states_dm_of_greenists_bad_opinion
+			custom_effect_tooltip = URA_open_decisions_on_bureaucracy
+			add_to_variable = { URA_greenists_power_factories_global_building_slots_factor = 0.03 }
+			add_to_variable = { URA_greenist_power_trade_laws_cost_factor = -0.15 }
+			add_to_variable = { URA_greenist_power_mobilization_laws_cost_factor = -0.15 }
+			add_to_variable = { URA_greenist_power_economy_cost_factor = -0.15 }
+			custom_effect_tooltip = URA_greenist_consolidate_the_bureaucracy_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_tighten_the_screws
+		icon = URA_greenist_tighten_the_screws
+		x = 0
+		y = 1
+		relative_position_id = URA_greenist_consolidate_the_bureaucracy
+		cost = 5
+		completion_reward = {
+				add_to_variable = { URA_greenist_power_stability_factor = -0.1 }
+				add_to_variable = { URA_greenist_power_political_power_factor = -0.15 }
+				add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.15 }
+			
+			custom_effect_tooltip = URA_greenist_tighten_the_screws_effect_tip
+			add_stability = -0.05
+			add_war_support = -0.05
+		}
+		prerequisite = {
+			focus = URA_greenist_consolidate_the_bureaucracy
+		}
+	}
+	focus = {
+		id = URA_greenist_isolate_the_nation
+		icon = URA_greenist_isolate_the_nation
+		x = 0
+		y = 2
+		relative_position_id = URA_greenist_tighten_the_screws
+		prerequisite = {
+			focus = URA_greenist_tighten_the_screws
+		}
+		prerequisite = {
+			focus = URA_greenist_southern_gaze_byk
+		}
+		prerequisite = {
+			focus = URA_greenist_corporatised_politics
+		}
+		cost = 5
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.1 days = 7 }
+			add_dynamic_modifier = {
+				modifier = URA_isolation_dm
+			}
+			ural_isolation_se = yes
+			set_variable = { ura_china_isolation_var = 0 }
+			set_variable = { ura_eec_isolation_var = 0 }
+			set_variable = { ura_usa_isolation_var = 0 }
+			set_variable = { ura_isr_isolation_var = 0 }
+			set_variable = { ura_jap_isolation_var = 0 }
+			set_variable = { ura_centr_asia_isolation_var = 0 }
+			set_variable = { ura_n_a_isolation_var = 0 }
+			set_variable = { ura_east_eu_isolation_var = 0 }
+			set_variable = { ura_caucas_isolation_var = 0 }
+			set_variable = { ura_scand_isolation_var = 0 }
+			add_ideas = closed_economy
+			custom_effect_tooltip = URA_open_decisions_on_final_isolate
+			add_to_variable = { URA_greenists_power_factories_min_export = -0.25 }
+			add_to_variable = { URA_greenists_power_factories_industrial_capacity_factory = -0.08 }
+			add_to_variable = { URA_greenists_power_factories_production_speed_buildings_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.1 }
+			custom_effect_tooltip = URA_greenist_isolate_the_nation_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_white_uncompromisingness
+		icon = URA_greenist_white_uncompromisingness
+		x = 19
+		y = 3
+		cost = 5
+		completion_reward = {
+			add_manpower = -12837
+			add_to_variable = { URA_greenists_power_non_core_manpower = -0.25 }
+			add_to_variable = { URA_greenist_power_drift_defence_factor = 0.40 }
+			custom_effect_tooltip = URA_greenist_white_uncompromisingness_effect_tip
+		}
+		prerequisite = {
+			focus = URA_greenist_lessons_of_duce
+		}
+		prerequisite = {
+			focus = URA_greenist_state_above_all
+		}
+	}
+	focus = {
+		id = URA_byk_is_always_right
+		icon = URA_byk_is_always_right
+		x = 0
+		y = 4
+		relative_position_id = URA_greenist_white_uncompromisingness
+		cost = 5
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.08
+			add_command_power = 10
+			add_political_power = 150
+			1078 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+				}
+			}
+			add_to_variable = { URA_greenist_power_stability_factor = -0.03 }
+			add_to_variable = { URA_greenists_power_subjects_autonomy_gain = -0.02 }
+			custom_effect_tooltip = URA_byk_is_always_right_effect_tip
+		}
+		prerequisite = {
+			focus = URA_greenist_guardians_of_the_all_sovereign
+		}
+	}
+	focus = {
+		id = URA_greenist_pax_uralica
+		icon = URA_greenist_pax_uralica
+		x = 0
+		y = 3
+		relative_position_id = URA_greenist_isolate_the_nation
+		prerequisite = {
+			focus = URA_greenist_isolate_the_nation
+		}
+		prerequisite = {
+			focus = URA_greenist_divide_and_rule_byk
+		}
+		prerequisite = {
+			focus = URA_byk_is_always_right
+		}
+		cost = 5
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.23 }
+			add_stability = 0.05
+			add_war_support = 0.05
+			hidden_effect = {
+				add_stability = -0.05
+				add_war_support = -0.05
+			}
+			add_ideas = URA_pax_uralica
+			URA = {
+			if = {
+				limit = {
+					UGR = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = UGR
+					modifier = large_increase
+				}
+			}
+			if = {
+				limit = {
+					ZLS = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = ZLS
+					modifier = large_increase
+				}
+			}
+			if = {
+				limit = {
+					POM = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = POM
+					modifier = large_increase
+				}
+			}
+			if = {
+				limit = {
+					PVL = {
+						exists = yes
+					}
+				}
+				add_opinion_modifier = {
+					target = PVL
+					modifier = large_increase
+				}
+			}
+		}
+		custom_effect_tooltip = URA_triumph_on_russia
+		}
+	}
+	focus = {
+		id = URA_greenist_corporatised_politics
+		icon = URA_greenist_corporatised_politics
+		x = 19
+		y = 5
+		cost = 5
+		completion_reward = {
+			remove_ideas = URA_mass_poverty
+			add_stability = 0.03
+			add_to_variable = { URA_greenists_factories_research_time_factor = 0.03 }
+			add_to_variable = { URA_greenists_power_factories_production_speed_arms_factory_factor = 0.05 }
+			add_to_variable = { URA_greenists_power_factories_production_speed_buildings_factor = -0.04 }
+			add_to_variable = { URA_greenists_power_factories_production_factory_start_efficiency_factor = 0.08 }
+			add_to_variable = { URA_greenists_power_factories_global_building_slots_factor = 0.05 }
+			custom_effect_tooltip = URA_greenist_corporatised_politics_effect_tip
+		}
+		prerequisite = {
+			focus = URA_greenist_futurism_in_logistics_byk
+		}
+		prerequisite = {
+			focus = URA_greenist_industrial_dirigisme_byk
+		}
+	}
+	focus = {
+		id = URA_greenist_guardians_of_the_all_sovereign
+		icon = URA_greenist_guardians_of_the_all_sovereign
+		x = 0
+		y = 1
+		relative_position_id = URA_greenist_corporatised_politics
+		prerequisite = {
+			focus = URA_greenist_corporatised_politics
+		}
+		cost = 5
+		completion_reward = {
+		country_event = { id = URA_greenist_flavor.17 days = 7 }
+			add_war_support = 0.1
+			add_command_power = 50
+			add_to_variable = { URA_greenists_army_army_core_defence_factor = 0.05 }
+			add_to_variable = { URA_greenists_army_conscription = 0.1 }
+			add_to_variable = { URA_greenists_army_army_core_attack_factor = 0.05 }
+			add_to_variable = { URA_greenists_army_training_time_army_factor = -0.15 }
+			custom_effect_tooltip = URA_greenist_guardians_of_the_all_sovereign_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_industrial_dirigisme_byk
+		icon = URA_greenist_industrial_dirigisme_byk
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_white_uncompromisingness
+		prerequisite = {
+			focus = URA_greenist_white_uncompromisingness
+		}
+		cost = 5
+		completion_reward = {
+			add_to_variable = { URA_greenists_power_factories_production_speed_buildings_factor = 0.03 }
+			add_to_variable = { URA_greenists_power_factories_production_factory_start_efficiency_factor = 0.05 }
+			add_to_variable = { URA_greenists_power_factories_industrial_capacity_factory = 0.08 }
+			custom_effect_tooltip = URA_greenist_industrial_dirigisme_byk_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_futurism_in_logistics_byk
+		icon = URA_greenist_futurism_in_logistics_byk
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_white_uncompromisingness
+		prerequisite = {
+			focus = URA_greenist_white_uncompromisingness
+		}
+		cost = 5
+		completion_reward = {
+			URA_super_project_roll_random_values = yes
+			add_to_variable = { URA_greenists_factories_research_time_factor = 0.05 }
+			add_to_variable = { URA_greenists_power_factories_local_resources_factor = 0.08 }
+			custom_effect_tooltip = URA_greenist_futurism_in_logistics_byk_effect_tip
+			custom_effect_tooltip = URA_open_decisions_on_super_project
+		}
+	}
+}

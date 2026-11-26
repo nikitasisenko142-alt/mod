@@ -1,0 +1,51 @@
+state = {
+	id = 1101
+	name = "STATE_1101"
+	manpower = 6869180
+	state_category = town
+	history = {
+		owner = SVD
+		buildings = {
+			industrial_complex = 4
+			arms_factory = 2
+			infrastructure = 4
+		}
+		victory_points = { 9713 1 }
+		add_core_of = SVD
+		add_claim_by = CAL
+		add_claim_by = USA
+	}
+	provinces = {
+		610
+		677
+		710
+		766
+		768
+		781
+		1601
+		3588
+		3644
+		4331
+		6482
+		6665
+		6681
+		6699
+		6745
+		6757
+		6772
+		9697
+		9713
+		9730
+		10159
+		11658
+		11698
+		13565
+		13566
+		13567
+		13568
+	}
+	resources = {
+		oil = 60
+		aluminium = 3
+	}
+}

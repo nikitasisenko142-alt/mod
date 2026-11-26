@@ -1,0 +1,45 @@
+﻿l_english:
+ URA_greenist_right_cause:0 "The Right Cause"
+ URA_greenist_create_powers_that_be:0 "Convene the Powers That Be"
+ URA_greenist_everywhere:0 "Greenists Everywhere"
+ URA_greenist_internal_split:0 "The Split Within"
+ URA_greenist_integrate_greater_urals:0 "Integrate Greater Urals"
+ URA_greenist_rollback_of_liberal_processes:0 "Roll Back Liberal Processes"
+ URA_greenist_cooperate_with_moscow:0 "Cooperate with Moscow"
+ URA_greenist_exploit_moscow:0 "Exploit Moscow"
+ URA_greenist_own_path:0 "Our Own Path"
+ URA_greenist_struggle_continues:0 "The Struggle Continues"
+ URA_greenist_dot_the_is:0 "Dot the I's"
+
+ URA_greenist_right_cause_desc:0 "The coup is behind us. Now the real changes begin. The Guardians of Ural Independence are the only legitimate force in the country. The deed is done, and done right. We must begin reforms: purge the old structures and put our own people in key posts. A strong hand, a clear goal, iron order. The right cause goes on."
+ URA_greenist_create_powers_that_be_desc:0 "The old organs of power are useless. We will create new ones, from those who are devoted to the cause and not afraid of responsibility. Nor will we forget the Ural elite who supported us. Everyone must know his place and his task. No democratic chatter. We know who is worthy and who is not."
+ URA_greenist_everywhere_desc:0 "The Guardians must be everywhere. In the government, in the army, in the schools, at the factories. They are given full freedom in matters of justice: to judge without trial and punish without investigation. The security of the state matters more than the rights of individuals. We will see and hear everything that happens in the country."
+ URA_greenist_internal_split_desc:0 "The Council of Guardians was never monolithic. Now the contradictions are coming out into the open. Byk and Feniks are two poles. One stands for autocracy, the other for a 'third way.' For now these are merely arguments at meetings, but soon they will turn into open conflict. Everyone is pulling the blanket toward himself. The field commanders are dividing into supporters. This is the beginning of the end of unity. And it can no longer be stopped."
+ URA_greenist_integrate_greater_urals_desc:0 "The newly acquired territories—Perm, Bashkortostan, Udmurtia, Orenburg—are formally ours, but in practice they still live by the old ways. The former elites sit in their old seats, national movements are raising their heads, and the population does not feel itself part of the Urals. It is time to fix that. We begin assimilation: Russian is compulsory, Ural history goes into the schools, and local customs belong only in museums."
+ URA_greenist_rollback_of_liberal_processes_desc:0 "Galtsev and his clique left us a legacy of democratic archaisms: gubernatorial elections, independent courts, the remnants of a free press. All of it must go. We are abolishing gubernatorial elections—now governors will be appointed by the Council of Guardians. We place the judges under control: the disloyal are removed, the loyal promoted. The police, or rather what is left of them, are purged of those who still remember the old ways. Freedom without order is chaos. And we have no need of chaos."
+ URA_greenist_cooperate_with_moscow_desc:0 "Moscow is conquered but not destroyed. Factories, specialists and resources remain there. Instead of plundering, we cooperate. Trade agreements, joint ventures, cultural exchange. Let Moscow see us as a partner, not an occupier. This is Feniks's option—he believes that this way we will strengthen our influence without needless bloodshed. Maybe he is right. Or maybe he is simply soft."
+ URA_greenist_exploit_moscow_desc:0 "Why stand on ceremony? Moscow lost—let it pay. We take out the equipment, the resources, the specialists. We sign contracts through front companies and rake the money into our pockets. Let the local elites think they are partners while we simply pump out of them everything we can. This is Byk's option—he has no taste for sentimentality. Moscow is a resource. Resources are there to be used."
+ URA_greenist_own_path_desc:0 "The Urals must be neither a copy of Europe nor a shadow of Moscow. We have our own path: nationalism, tradition, strong government. We will always encourage Ural culture: language, customs, history. Outwardly, openness toward those who respect our sovereignty. Inwardly, strict discipline and unity. We follow no one. We walk our own path."
+ URA_greenist_struggle_continues_desc:0 "The dispute over Moscow only added fuel to the fire. Byk and Feniks now openly hate each other. At meetings there is shouting, behind the scenes there are intrigues. Europe is gradually ending its cooperation. Inside the Council there are two camps. Some are for the iron hand, others for the people's way. The struggle goes on—and it is no longer about ideas. It is about power."
+ URA_greenist_dot_the_is_desc:0 "The Council of Guardians convenes for its final session. Byk and Feniks look at one another. The vote will decide everything. Either Byk's autocracy—harsh, merciless, but predictable. Or Feniks's third way—gentler, more of the people, but risky. And whoever wins, the Urals will never be the same again."
+
+ #tooltip
+ 
+ choise_your_ura_g_power:0 "The §Hpath§! you choose will determine changes to §GGreenist Rule§!."
+ integrate_new_regions_tip:0 "§GAll new regions will undergo integration.§!"
+ start_ura_g_split:0 "A §HStruggle for Influence§! between §GByk§! and §GFeniks§! will begin."
+ start_events_ura_g_split:0 "As you complete the focuses, you will go through a §gchain of events§! that will determine your further §gpath§!."
+ ura_great_right_cause_tip:0 "§gWe have successfully carried out a coup against the liberal government in the Urals, which means we can now determine the fate of Greenist Rule!§!"
+ ura_g_power_dm_give:0 "We will receive a §Ynational spirit§!: §GGreenist Rule§!."
+ 
+ URA_greenist_create_powers_that_be_effect_tip:0 "§YGreenist Rule§! will change, giving: \nConsumer goods: §Y-15.00%§!\nEconomy law cost: §G-40.00%§!\nConscription law cost: §G-40.00%§!\nTrade law cost: §G-40.00%§!."
+ URA_greenist_everywhere_effect_tip:0 "§YGreenist Rule§! will change, giving: \nMaximum organization: §G+5.00%§!\nRecruitable population: §G+7.00%§!."
+ URA_greenist_rollback_of_liberal_processes_effect_tip:0 "§YGreenist Rule§! will change, giving: \nWeekly Radicalism support: §G+0.02§!\nPolitical power gain: §G+15.00%§!\nStability: §G+10.00%§!."
+ URA_greenist_cooperate_with_moscow_effect_tip:0 "§YGreenist Rule§! will change, giving: \nPolitical power gain: §G+5.00%§!\nStability: §G+5.00%§!\nConsumer goods: §Y-5.00%§!."
+ URA_greenist_struggle_continues_effect_tip:0 "§YGreenist Rule§! will change, giving: \nStability: §G+5.00%§!\nConsumer goods: §Y-5.00%§!\nConstruction speed: §G+20.00%§!\nEconomy law cost: §G-25.00%§!\nConscription law cost: §G-25.00%§!\nTrade law cost: §G-25.00%§!."
+ URA_greenist_dot_the_is_effect_tip:0 "\n\nIf you chose §GFeniks§!:\n\n§YGreenist Rule§! will change, giving: \nPolitical power gain: §G+5.00%§!\nStability: §G+5.00%§!\nConsumer goods: §Y+5.00%§!\nConstruction speed: §G+5.00%§!\nEconomy law cost: §G-25.00%§!\nConscription law cost: §G-25.00%§!\nTrade law cost: §G-25.00%§!\nWeekly Radicalism support: §R-0.03§!.\n\nIf you chose §GByk§!:\n\n§YGreenist Rule§! will change, giving: \nPolitical power gain: §R-10.00%§!\nStability: §R-5.00%§!\nConsumer goods: §Y+10.00%§!\nConstruction speed: §G+15.00%§!\nEconomy law cost: §G-10.00%§!\nConscription law cost: §G-10.00%§!\nTrade law cost: §R+15.00%§!\nWeekly Radicalism support: §G+0.03§!."
+ URA_greenist_power:0 "Greenist Rule"
+ 
+ #event
+ 
+ ura_g.5.t:0 "Dot the I's"

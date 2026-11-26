@@ -1,0 +1,484 @@
+add_namespace = india_civil_war
+
+country_event = {
+    id = india_civil_war.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = HNR
+        NOT = { has_global_flag = india_cw_ended }
+        NOT = { country_exists = MPU }
+        NOT = { country_exists = RAJ }
+        NOT = { country_exists = PLG }
+        NOT = { country_exists = NSC }
+        NOT = { country_exists = INF }
+        NOT = { country_exists = HPU }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_cw_ended
+
+
+        HNR = {
+            set_cosmetic_tag = HNR_india
+            set_capital = { state = 439 }
+            remove_ideas = raj_cw
+            add_state_core = 982
+            add_state_core = 423
+            add_state_core = 425
+            add_state_core = 424
+            add_state_core = 983
+            add_state_core = 321
+            add_state_core = 427
+            add_state_core = 429
+            add_state_core = 426
+            add_state_core = 984
+            add_state_core = 436
+            add_state_core = 437
+            add_state_core = 428
+            add_state_core = 433
+            add_state_core = 439
+            add_state_core = 986
+            add_state_core = 438
+            add_state_core = 435
+            add_state_core = 431
+            add_state_core = 985
+            add_state_core = 432
+            add_state_core = 990
+            add_state_core = 320
+            add_state_core = 991
+        }
+
+        every_country = {
+            country_event = { id = india_civil_war.2 }
+        }
+    }
+
+    option = { name = india_civil_war.1.a }
+}
+
+country_event = {
+    id = india_civil_war.2
+    title = india_civil_war.2.t
+    desc = india_civil_war.2.d
+    is_triggered_only = yes
+
+    option = { name = india_civil_war.2.a }
+}
+
+country_event = {
+    id = india_civil_war.3
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = RAJ
+        NOT = { has_global_flag = india_cw_ended }
+        NOT = { country_exists = MPU }
+        NOT = { country_exists = HNR }
+        NOT = { country_exists = PLG }
+        NOT = { country_exists = NSC }
+        NOT = { country_exists = INF }
+        NOT = { country_exists = HPU }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_cw_ended
+
+
+        RAJ = {
+            set_cosmetic_tag = RAJ_india
+            set_capital = { state = 439 }
+            remove_ideas = raj_cw
+            add_state_core = 982
+            add_state_core = 423
+            add_state_core = 425
+            add_state_core = 424
+            add_state_core = 983
+            add_state_core = 321
+            add_state_core = 427
+            add_state_core = 429
+            add_state_core = 426
+            add_state_core = 984
+            add_state_core = 436
+            add_state_core = 437
+            add_state_core = 428
+            add_state_core = 433
+            add_state_core = 439
+            add_state_core = 986
+            add_state_core = 438
+            add_state_core = 435
+            add_state_core = 431
+            add_state_core = 985
+            add_state_core = 432
+            add_state_core = 990
+            add_state_core = 320
+            add_state_core = 991
+        }
+
+        every_country = {
+            country_event = { id = india_civil_war.4 }
+        }
+    }
+
+    option = { name = india_civil_war.3.a }
+}
+
+country_event = {
+    id = india_civil_war.4
+    title = india_civil_war.4.t
+    desc = india_civil_war.4.d
+    is_triggered_only = yes
+
+    option = { name = india_civil_war.4.a }
+}
+
+country_event = {
+    id = india_civil_war.5
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = PLG
+        NOT = { has_global_flag = india_cw_ended }
+        NOT = { country_exists = MPU }
+        NOT = { country_exists = HNR }
+        NOT = { country_exists = RAJ }
+        NOT = { country_exists = NSC }
+        NOT = { country_exists = INF }
+        NOT = { country_exists = HPU }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_cw_ended
+
+
+        PLG = {
+            set_cosmetic_tag = PLG_india
+            set_capital = { state = 439 }
+            remove_ideas = raj_cw
+            add_state_core = 982
+            add_state_core = 423
+            add_state_core = 425
+            add_state_core = 424
+            add_state_core = 983
+            add_state_core = 321
+            add_state_core = 427
+            add_state_core = 429
+            add_state_core = 426
+            add_state_core = 984
+            add_state_core = 436
+            add_state_core = 437
+            add_state_core = 428
+            add_state_core = 433
+            add_state_core = 439
+            add_state_core = 986
+            add_state_core = 438
+            add_state_core = 435
+            add_state_core = 431
+            add_state_core = 985
+            add_state_core = 432
+            add_state_core = 990
+            add_state_core = 320
+            add_state_core = 991
+        }
+
+        every_country = {
+            country_event = { id = india_civil_war.6 }
+        }
+    }
+
+    option = { name = india_civil_war.5.a }
+}
+
+country_event = {
+    id = india_civil_war.6
+    title = india_civil_war.6.t
+    desc = india_civil_war.6.d
+    is_triggered_only = yes
+
+    option = { name = india_civil_war.6.a }
+}
+
+country_event = {
+    id = india_civil_war.7
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = NSC
+        NOT = { has_global_flag = india_cw_ended }
+        NOT = { country_exists = MPU }
+        NOT = { country_exists = HNR }
+        NOT = { country_exists = RAJ }
+        NOT = { country_exists = PLG }
+        NOT = { country_exists = INF }
+        NOT = { country_exists = HPU }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_cw_ended
+
+
+        NSC = {
+            set_cosmetic_tag = NSC_india
+            set_capital = { state = 439 }
+            remove_ideas = raj_cw
+            add_state_core = 982
+            add_state_core = 423
+            add_state_core = 425
+            add_state_core = 424
+            add_state_core = 983
+            add_state_core = 321
+            add_state_core = 427
+            add_state_core = 429
+            add_state_core = 426
+            add_state_core = 984
+            add_state_core = 436
+            add_state_core = 437
+            add_state_core = 428
+            add_state_core = 433
+            add_state_core = 439
+            add_state_core = 986
+            add_state_core = 438
+            add_state_core = 435
+            add_state_core = 431
+            add_state_core = 985
+            add_state_core = 432
+            add_state_core = 990
+            add_state_core = 320
+            add_state_core = 991
+        }
+
+        every_country = {
+            country_event = { id = india_civil_war.8 }
+        }
+    }
+
+    option = { name = india_civil_war.7.a }
+}
+
+country_event = {
+    id = india_civil_war.8
+    title = india_civil_war.8.t
+    desc = india_civil_war.8.d
+    is_triggered_only = yes
+
+    option = { name = india_civil_war.8.a }
+}
+
+country_event = {
+    id = india_civil_war.9
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = INF
+        NOT = { has_global_flag = india_cw_ended }
+        NOT = { country_exists = MPU }
+        NOT = { country_exists = HNR }
+        NOT = { country_exists = RAJ }
+        NOT = { country_exists = PLG }
+        NOT = { country_exists = NSC }
+        NOT = { country_exists = HPU }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_cw_ended
+
+
+        INF = {
+            set_cosmetic_tag = INF_india
+            set_capital = { state = 439 }
+            remove_ideas = raj_cw
+            add_state_core = 982
+            add_state_core = 423
+            add_state_core = 425
+            add_state_core = 424
+            add_state_core = 983
+            add_state_core = 321
+            add_state_core = 427
+            add_state_core = 429
+            add_state_core = 426
+            add_state_core = 984
+            add_state_core = 436
+            add_state_core = 437
+            add_state_core = 428
+            add_state_core = 433
+            add_state_core = 439
+            add_state_core = 986
+            add_state_core = 438
+            add_state_core = 435
+            add_state_core = 431
+            add_state_core = 985
+            add_state_core = 432
+            add_state_core = 990
+            add_state_core = 320
+            add_state_core = 991
+        }
+
+        every_country = {
+            country_event = { id = india_civil_war.10 }
+        }
+    }
+
+    option = { name = india_civil_war.9.a }
+}
+
+country_event = {
+    id = india_civil_war.10
+    title = india_civil_war.10.t
+    desc = india_civil_war.10.d
+    is_triggered_only = yes
+
+    option = { name = india_civil_war.10.a }
+}
+
+country_event = {
+    id = india_civil_war.11
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = HPU
+        NOT = { has_global_flag = india_cw_ended }
+        NOT = { country_exists = MPU }
+        NOT = { country_exists = HNR }
+        NOT = { country_exists = RAJ }
+        NOT = { country_exists = PLG }
+        NOT = { country_exists = NSC }
+        NOT = { country_exists = INF }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_cw_ended
+
+
+        HPU = {
+            set_cosmetic_tag = HPU_india
+            set_capital = { state = 439 }
+            remove_ideas = raj_cw
+            add_state_core = 982
+            add_state_core = 423
+            add_state_core = 425
+            add_state_core = 424
+            add_state_core = 983
+            add_state_core = 321
+            add_state_core = 427
+            add_state_core = 429
+            add_state_core = 426
+            add_state_core = 984
+            add_state_core = 436
+            add_state_core = 437
+            add_state_core = 428
+            add_state_core = 433
+            add_state_core = 439
+            add_state_core = 986
+            add_state_core = 438
+            add_state_core = 435
+            add_state_core = 431
+            add_state_core = 985
+            add_state_core = 432
+            add_state_core = 990
+            add_state_core = 320
+            add_state_core = 991
+        }
+
+        every_country = {
+            country_event = { id = india_civil_war.12 }
+        }
+    }
+
+    option = { name = india_civil_war.11.a }
+}
+
+country_event = {
+    id = india_civil_war.12
+    title = india_civil_war.12.t
+    desc = india_civil_war.12.d
+    is_triggered_only = yes
+
+    option = { name = india_civil_war.12.a }
+}
+
+country_event = {
+    id = india_civil_war.13
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = MPU
+        NOT = { has_global_flag = india_cw_ended }
+        NOT = { country_exists = HNR }
+        NOT = { country_exists = RAJ }
+        NOT = { country_exists = PLG }
+        NOT = { country_exists = NSC }
+        NOT = { country_exists = INF }
+        NOT = { country_exists = HPU }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = india_cw_ended
+
+
+        MPU = {
+            set_cosmetic_tag = MPU_india
+            set_capital = { state = 439 }
+            remove_ideas = raj_cw
+            add_state_core = 982
+            add_state_core = 423
+            add_state_core = 425
+            add_state_core = 424
+            add_state_core = 983
+            add_state_core = 321
+            add_state_core = 427
+            add_state_core = 429
+            add_state_core = 426
+            add_state_core = 984
+            add_state_core = 436
+            add_state_core = 437
+            add_state_core = 428
+            add_state_core = 433
+            add_state_core = 439
+            add_state_core = 986
+            add_state_core = 438
+            add_state_core = 435
+            add_state_core = 431
+            add_state_core = 985
+            add_state_core = 432
+            add_state_core = 990
+            add_state_core = 320
+            add_state_core = 991
+        }
+
+        every_country = {
+            country_event = { id = india_civil_war.14 }
+        }
+    }
+
+    option = { name = india_civil_war.13.a }
+}
+
+country_event = {
+    id = india_civil_war.14
+    title = india_civil_war.14.t
+    desc = india_civil_war.14.d
+    is_triggered_only = yes
+
+    option = { name = india_civil_war.14.a }
+}

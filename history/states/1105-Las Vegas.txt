@@ -1,0 +1,33 @@
+state = {
+	id = 1105
+	name = "STATE_1105"
+	manpower = 2840861
+	state_category = rural
+	history = {
+		owner = NLM
+		add_core_of = NLM
+		buildings = {
+			industrial_complex = 2
+			arms_factory = 2
+			infrastructure = 2
+		}
+		victory_points = { 4799 15 }
+		add_claim_by = NEV
+		add_claim_by = USA
+	}
+	provinces = {
+		4799
+		4816
+		7879
+		12425
+		13559
+		13560
+		13561
+		13562
+	}
+	resources = {
+		steel = 20
+		tungsten = 9
+		aluminium = 7
+	}
+}

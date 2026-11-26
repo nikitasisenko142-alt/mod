@@ -1,0 +1,145 @@
+division_template = {
+	name = "Fuerzas Especiales CJNG"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Grupo Blindado de Monstruos"
+	regiments = {
+		armored_car = { x = 0 y = 0 }
+		armored_car = { x = 0 y = 1 }
+		armored_car = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Columna Motorizada de Trokas"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		armored_car = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Sicarios de Plaza"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Grupo Élite CJNG 'El Mencho'"
+		location = 13089
+		division_template = "Fuerzas Especiales CJNG"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.75
+	}
+
+	division = {
+		name = "Fuerzas Especiales del Alto Mando (FEAM)"
+		location = 13089
+		division_template = "Fuerzas Especiales CJNG"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "1er Batallón Blindado 'Monstruos del Jalisco'"
+		location = 13089
+		division_template = "Grupo Blindado de Monstruos"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "2o Batallón Blindado 'Operativo Delta'"
+		location = 13089
+		division_template = "Grupo Blindado de Monstruos"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1a Columna Motorizada 'Guadalajara'"
+		location = 13089
+		division_template = "Columna Motorizada de Trokas"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2a Columna Motorizada 'Zapopan'"
+		location = 13089
+		division_template = "Columna Motorizada de Trokas"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3a Columna Motorizada 'Puerto Vallarta'"
+		location = 13089
+		division_template = "Columna Motorizada de Trokas"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Guardia de Plaza 'Tepatitlán'"
+		location = 13089
+		division_template = "Sicarios de Plaza"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Guardia de Plaza 'Ocotlán'"
+		location = 13089
+		division_template = "Sicarios de Plaza"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "Célula Уникального Перехвата 'Los Cuinis'"
+		location = 13089
+		division_template = "Fuerzas Especiales CJNG"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.65
+	}
+}

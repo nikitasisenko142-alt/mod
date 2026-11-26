@@ -1,0 +1,16 @@
+state = {
+	id = 909
+	name = "STATE_909"
+	manpower = 190650
+	state_category = rural
+	history = {
+		owner = EEC
+		add_core_of = EEC
+		victory_points = { 317 3 }
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	provinces = { 317 3231 11366 }
+	local_supplies = 0.0
+}

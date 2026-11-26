@@ -1,0 +1,300 @@
+add_namespace = msk_collapse
+
+country_event = {
+	id = msk_collapse.1
+	title = msk_collapse.1.t
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = msk_collapse.1.a
+        	every_country = {
+            	   country_event = { id = ctw_news.3 }
+        	}
+		722 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		213 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		147 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		215 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		216 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		146 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+
+		208 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = MSK }
+		195 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = MSK }
+		244 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = MSK }
+
+		214 = { transfer_state_to = POM add_core_of = POM remove_core_of = MSK }
+		879 = { transfer_state_to = POM add_core_of = POM remove_core_of = MSK }
+		880 = { transfer_state_to = POM add_core_of = POM remove_core_of = MSK }
+
+		825 = { transfer_state_to = KOM add_core_of = KOM remove_core_of = MSK }
+		262 = { transfer_state_to = KOM add_core_of = KOM remove_core_of = MSK }
+		397 = { transfer_state_to = KOM add_core_of = KOM remove_core_of = MSK }
+
+		400 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+		252 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+		351 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+		248 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+		253 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+
+		1084 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+		256 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+		833 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+		249 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+		1085 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+
+		251 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		250 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		255 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		239 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		401 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		829 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		265 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		217 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		1089 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+
+		260 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		257 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		258 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+
+		260 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		257 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		258 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+
+		264 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		263 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		209 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		210 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		246 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		247 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		242 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		1080 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		219 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		243 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		205 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		223 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		254 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+
+        	URA = {
+            	    puppet = IDL
+            	    puppet = UGR
+            	    puppet = KOM
+        	}
+        	UGR = {
+        	    set_politics = {
+            		    ruling_party = authoritarianism
+            		    elections_allowed = yes
+        	    }
+            	    add_popularity = {
+                        ideology = authoritarianism
+            	        popularity = 0.40
+                     }
+            	    add_popularity = {
+                        ideology = liberalism
+            	        popularity = 0.15
+                     }
+            	    add_popularity = {
+                        ideology = socialism
+            	        popularity = 0.15
+                    }
+            	    add_popularity = {
+                        ideology = fascism
+            	        popularity = 0.30
+                    }
+                }
+        	IDL = {
+        	    set_politics = {
+            		    ruling_party = fascism
+            		    elections_allowed = no
+        	    }
+            	    add_popularity = {
+                        ideology = authoritarianism
+            	        popularity = 0.20
+                     }
+            	    add_popularity = {
+                        ideology = liberalism
+            	        popularity = 0.25
+                     }
+            	    add_popularity = {
+                        ideology = socialism
+            	        popularity = 0.10
+                    }
+            	    add_popularity = {
+                        ideology = fascism
+            	        popularity = 0.45
+                    }
+                }
+        	KOM = {
+        	    set_politics = {
+            		    ruling_party = fascism
+            		    elections_allowed = no
+        	    }
+            	    add_popularity = {
+                        ideology = authoritarianism
+            	        popularity = 0.10
+                     }
+            	    add_popularity = {
+                        ideology = liberalism
+            	        popularity = 0.30
+                     }
+            	    add_popularity = {
+                        ideology = socialism
+            	        popularity = 0.20
+                    }
+            	    add_popularity = {
+                        ideology = fascism
+            	        popularity = 0.40
+                    }
+                }
+	}
+}
+
+country_event = {
+	id = msk_collapse.2
+	title = msk_collapse.2.t
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = msk_collapse.2.a
+        	every_country = {
+            	   country_event = { id = ctw_news.3 }
+        	}
+		722 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		213 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		147 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		215 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		216 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+		146 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = MSK }
+
+		208 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = MSK }
+		195 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = MSK }
+		244 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = MSK }
+
+		214 = { transfer_state_to = POM add_core_of = POM remove_core_of = MSK }
+		879 = { transfer_state_to = POM add_core_of = POM remove_core_of = MSK }
+		880 = { transfer_state_to = POM add_core_of = POM remove_core_of = MSK }
+
+		825 = { transfer_state_to = URA add_core_of = URA remove_core_of = MSK }
+		262 = { transfer_state_to = URA add_core_of = URA remove_core_of = MSK }
+		397 = { transfer_state_to = URA add_core_of = URA remove_core_of = MSK }
+		400 = { transfer_state_to = URA add_core_of = URA remove_core_of = MSK }
+		1085 = { transfer_state_to = URA add_core_of = URA remove_core_of = MSK }
+		251 = { transfer_state_to = URA add_core_of = URA remove_core_of = MSK }
+		401 = { transfer_state_to = URA add_core_of = URA remove_core_of = MSK }
+
+		252 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+		351 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+		248 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+		253 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = MSK }
+
+		1084 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+		256 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+		833 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+		249 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = MSK }
+
+		250 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		255 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		239 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		829 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		265 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		217 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+		1089 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = MSK }
+
+		260 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		257 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		258 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+
+		260 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		257 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+		258 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = MSK }
+
+		264 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		263 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		209 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		210 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		246 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		247 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		242 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		1080 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		219 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		243 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		205 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		223 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+		254 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = MSK }
+        	URA = {
+            	    puppet = IDL
+            	    puppet = UGR
+            	    puppet = KOM
+        	}
+        	UGR = {
+        	    set_politics = {
+            		    ruling_party = authoritarianism
+            		    elections_allowed = yes
+        	    }
+            	    add_popularity = {
+                        ideology = authoritarianism
+            	        popularity = 0.40
+                     }
+            	    add_popularity = {
+                        ideology = liberalism
+            	        popularity = 0.15
+                     }
+            	    add_popularity = {
+                        ideology = socialism
+            	        popularity = 0.15
+                    }
+            	    add_popularity = {
+                        ideology = fascism
+            	        popularity = 0.30
+                    }
+                }
+        	IDL = {
+        	    set_politics = {
+            		    ruling_party = fascism
+            		    elections_allowed = no
+        	    }
+            	    add_popularity = {
+                        ideology = authoritarianism
+            	        popularity = 0.20
+                     }
+            	    add_popularity = {
+                        ideology = liberalism
+            	        popularity = 0.25
+                     }
+            	    add_popularity = {
+                        ideology = socialism
+            	        popularity = 0.10
+                    }
+            	    add_popularity = {
+                        ideology = fascism
+            	        popularity = 0.45
+                    }
+                }
+        	KOM = {
+        	    set_politics = {
+            		    ruling_party = fascism
+            		    elections_allowed = no
+        	    }
+            	    add_popularity = {
+                        ideology = authoritarianism
+            	        popularity = 0.10
+                     }
+            	    add_popularity = {
+                        ideology = liberalism
+            	        popularity = 0.30
+                     }
+            	    add_popularity = {
+                        ideology = socialism
+            	        popularity = 0.20
+                    }
+            	    add_popularity = {
+                        ideology = fascism
+            	        popularity = 0.40
+                    }
+                }
+	}
+}

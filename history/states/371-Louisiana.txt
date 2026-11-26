@@ -1,0 +1,26 @@
+state = {
+	id = 371
+	name = "STATE_371"
+	manpower = 610701
+	state_category = city
+	resources = {
+		oil = 13
+	}
+	history = {
+		owner = LGS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 5
+			arms_factory = 2
+			7552 = {
+				naval_base = 5
+			}
+		}
+		victory_points = { 1559 5 }
+		add_core_of = LGS
+		add_claim_by = USA
+	}
+	provinces = { 1559 4522 7555 7599 }
+	local_supplies = 0.0
+}

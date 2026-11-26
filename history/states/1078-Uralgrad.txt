@@ -1,0 +1,46 @@
+state = {
+	id = 1078
+	name = "STATE_1078"
+	history = {
+		owner = URA
+		buildings = {
+			infrastructure = 5
+			arms_factory = 4
+			industrial_complex = 4
+			air_base = 1
+		}
+		victory_points = { 1821 25 }
+		victory_points = { 13412 1 }
+		victory_points = { 13415 1 }
+		victory_points = { 13410 1 }
+		victory_points = { 13409 1 }
+		victory_points = { 13411 1 }
+		victory_points = { 13416 1 }
+		victory_points = { 13413 1 }
+		victory_points = { 13646 1 }
+		victory_points = { 10133 1 }
+		add_core_of = URA
+		9999.1.1 = {
+			buildings = {
+				arms_factory = 3
+			}
+		}
+	}
+	provinces = {
+		1821
+		13409
+		13410
+		13411
+		13412
+		13413
+		13414
+		13415
+		13416
+		13646
+		10133
+	}
+	manpower = 1548187
+	state_category = city
+	buildings_max_level_factor = 1
+	local_supplies = 6.0
+}

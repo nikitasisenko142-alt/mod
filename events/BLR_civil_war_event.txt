@@ -1,0 +1,383 @@
+add_namespace = blr_civil_war
+
+country_event = {
+    id = blr_civil_war.1
+    title = blr_civil_war.1.t
+    desc = blr_civil_war.1.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BLR
+        date > 2033.4.23
+        NOT = { has_global_flag = blr_civil_war_started }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_global_flag = blr_civil_war_started
+
+        BLR = {
+            declare_war_on = { target = BPR type = annex_everything }
+            declare_war_on = { target = GOM type = annex_everything }
+            declare_war_on = { target = PLS type = annex_everything }
+            declare_war_on = { target = BLA type = annex_everything }
+        }
+
+        BPR = {
+            declare_war_on = { target = GOM type = annex_everything }
+            declare_war_on = { target = PLS type = annex_everything }
+            declare_war_on = { target = BLA type = annex_everything }
+        }
+
+        GOM = {
+            declare_war_on = { target = PLS type = annex_everything }
+            declare_war_on = { target = BLA type = annex_everything }
+        }
+
+        PLS = {
+            declare_war_on = { target = BLA type = annex_everything }
+        }
+
+        every_country = {
+            country_event = { id = blr_civil_war.2 }
+        }
+    }
+
+    option = {
+        name = blr_civil_war.1.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.2
+    title = blr_civil_war.2.t
+    desc = blr_civil_war.2.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = blr_civil_war.2.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.3
+    title = blr_civil_war.3.t
+    desc = blr_civil_war.3.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BPR
+        NOT = { country_exists = BLR }
+        NOT = { country_exists = GOM }
+        NOT = { country_exists = PLS }
+        NOT = { country_exists = BLA }
+        NOT = { has_country_flag = blr_bpr_won }
+        has_global_flag = blr_civil_war_started
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = blr_bpr_won
+
+        BPR = {
+            add_state_core = 194
+            add_state_core = 241
+            add_state_core = 204
+            add_state_core = 206
+            add_state_core = 207
+            add_state_core = 94
+            add_state_core = 1082
+            add_state_core = 95
+            add_state_core = 96
+            add_state_core = 1047
+            add_state_core = 1068
+            set_capital = { state = 1047 }
+	    remove_ideas = blr_cw
+        }
+
+        every_country = {
+            country_event = { id = blr_civil_war.4 }
+        }
+    }
+
+    option = {
+        name = blr_civil_war.3.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.4
+    title = blr_civil_war.4.t
+    desc = blr_civil_war.4.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = blr_civil_war.4.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.5
+    title = blr_civil_war.5.t
+    desc = blr_civil_war.5.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BLR
+        NOT = { country_exists = BPR }
+        NOT = { country_exists = GOM }
+        NOT = { country_exists = PLS }
+        NOT = { country_exists = BLA }
+        NOT = { has_country_flag = blr_blr_won }
+        has_global_flag = blr_civil_war_started
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = blr_blr_won
+
+        BLR = {
+            add_state_core = 194
+            add_state_core = 241
+            add_state_core = 204
+            add_state_core = 206
+            add_state_core = 207
+            add_state_core = 94
+            add_state_core = 1082
+            add_state_core = 95
+            add_state_core = 96
+            add_state_core = 1047
+            add_state_core = 1068
+            set_capital = { state = 1047 }
+	    remove_ideas = blr_cw
+        }
+
+        every_country = {
+            country_event = { id = blr_civil_war.6 }
+        }
+    }
+
+    option = {
+        name = blr_civil_war.5.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.6
+    title = blr_civil_war.6.t
+    desc = blr_civil_war.6.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = blr_civil_war.6.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.7
+    title = blr_civil_war.7.t
+    desc = blr_civil_war.7.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = GOM
+        NOT = { country_exists = BLR }
+        NOT = { country_exists = BPR }
+        NOT = { country_exists = PLS }
+        NOT = { country_exists = BLA }
+        NOT = { has_country_flag = blr_gom_won }
+        has_global_flag = blr_civil_war_started
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = blr_gom_won
+
+        GOM = {
+            add_state_core = 194
+            add_state_core = 241
+            add_state_core = 204
+            add_state_core = 206
+            add_state_core = 207
+            add_state_core = 94
+            add_state_core = 1082
+            add_state_core = 95
+            add_state_core = 96
+            add_state_core = 1047
+            add_state_core = 1068
+            set_capital = { state = 1047 }
+	    remove_ideas = blr_cw
+            set_cosmetic_tag = GOM_BELARUS
+        }
+
+        every_country = {
+            country_event = { id = blr_civil_war.8 }
+        }
+    }
+
+    option = {
+        name = blr_civil_war.7.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.8
+    title = blr_civil_war.8.t
+    desc = blr_civil_war.8.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = blr_civil_war.8.a
+    }
+}
+country_event = {
+    id = blr_civil_war.9
+    title = blr_civil_war.9.t
+    desc = blr_civil_war.9.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = PLS
+        NOT = { country_exists = BLR }
+        NOT = { country_exists = BPR }
+        NOT = { country_exists = GOM }
+        NOT = { country_exists = BLA }
+        NOT = { has_country_flag = blr_pls_won }
+        has_global_flag = blr_civil_war_started
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = blr_pls_won
+
+        PLS = {
+            add_state_core = 194
+            add_state_core = 241
+            add_state_core = 204
+            add_state_core = 206
+            add_state_core = 207
+            add_state_core = 94
+            add_state_core = 1082
+            add_state_core = 95
+            add_state_core = 96
+            add_state_core = 1047
+            add_state_core = 1068
+            set_capital = { state = 1047 }
+            remove_ideas = blr_cw
+            set_cosmetic_tag = PLS_BELARUS
+        }
+
+        every_country = {
+            country_event = { id = blr_civil_war.10 }
+        }
+    }
+
+    option = {
+        name = blr_civil_war.9.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.10
+    title = blr_civil_war.10.t
+    desc = blr_civil_war.10.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = blr_civil_war.10.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.11
+    title = blr_civil_war.11.t
+    desc = blr_civil_war.11.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BLA
+        NOT = { country_exists = BLR }
+        NOT = { country_exists = BPR }
+        NOT = { country_exists = GOM }
+        NOT = { country_exists = PLS }
+        NOT = { has_country_flag = blr_bla_won }
+        has_global_flag = blr_civil_war_started
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    immediate = {
+        set_country_flag = blr_bla_won
+
+        BLA = {
+            add_state_core = 194
+            add_state_core = 241
+            add_state_core = 204
+            add_state_core = 206
+            add_state_core = 207
+            add_state_core = 94
+            add_state_core = 1082
+            add_state_core = 95
+            add_state_core = 96
+            add_state_core = 1047
+            add_state_core = 1068
+            set_capital = { state = 1047 }
+            remove_ideas = blr_cw
+            set_cosmetic_tag = BLA_BELARUS
+        }
+
+        every_country = {
+            country_event = { id = blr_civil_war.12 }
+        }
+    }
+
+    option = {
+        name = blr_civil_war.11.a
+    }
+}
+
+country_event = {
+    id = blr_civil_war.12
+    title = blr_civil_war.12.t
+    desc = blr_civil_war.12.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = blr_civil_war.12.a
+    }
+}

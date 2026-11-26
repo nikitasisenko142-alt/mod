@@ -1,0 +1,15 @@
+RSFSR_soviet_army = {
+    enable = { always = yes }
+    icon = GFX_eec_africa_enemy_cate_icon
+
+
+    army_attack_factor = RSFSR_soviet_army_attack_factor
+    army_defence_factor = RSFSR_soviet_army_defence_factor
+    army_org_factor = RSFSR_soviet_army_org_factor
+    breakthrough_factor = RSFSR_soviet_army_breakthrough_factor
+    army_morale_factor = RSFSR_soviet_army_morale_factor
+    army_speed_factor = RSFSR_soviet_army_army_speed_factor
+    attrition = RSFSR_soviet_army_attrition
+    army_armor_attack_factor = RSFSR_soviet_army_army_armor_attack_factor
+    army_armor_defence_factor = RSFSR_soviet_army_army_armor_defence_factor
+}

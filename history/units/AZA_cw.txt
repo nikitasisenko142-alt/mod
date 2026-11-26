@@ -1,0 +1,107 @@
+division_template = {
+	name = "Brigade Mobile de l'Azawad"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Bataillon de Chasseurs du Desert"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Milice Tribale Tuareg"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1er Brigade Mobile 'Kidal'"
+		location = 2068
+		division_template = "Brigade Mobile de l'Azawad"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "2e Brigade Mobile 'Adrar des Ifoghas'"
+		location = 2068
+		division_template = "Brigade Mobile de l'Azawad"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "1er Bataillon 'Kel Adagh'"
+		location = 2068
+		division_template = "Bataillon de Chasseurs du Desert"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "2e Bataillon 'Tessalit'"
+		location = 10868
+		division_template = "Bataillon de Chasseurs du Desert"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "3e Bataillon 'Menaka'"
+		location = 10868
+		division_template = "Bataillon de Chasseurs du Desert"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Milice Tribale 'Ifoghas'"
+		location = 10868
+		division_template = "Milice Tribale Tuareg"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Milice Tribale 'Chamanamass'"
+		location = 10725
+		division_template = "Milice Tribale Tuareg"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Milice Tribale 'Imghad'"
+		location = 10725
+		division_template = "Milice Tribale Tuareg"
+		start_equipment_factor = 0.35
+		start_experience_factor = 0.25
+	}
+}

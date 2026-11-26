@@ -1,0 +1,68 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_portrait_jean_dupont"
+		texturefile = "gfx/leaders/EEC/portrait_jean_dupont.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_pierre_martin"
+		texturefile = "gfx/leaders/EEC/portrait_pierre_martin.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_luc_bernard"
+		texturefile = "gfx/leaders/EEC/portrait_luc_bernard.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_marcel_thomas"
+		texturefile = "gfx/leaders/EEC/portrait_marcel_thomas.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_francois_richard"
+		texturefile = "gfx/leaders/EEC/portrait_francois_richard.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_louis_petit"
+		texturefile = "gfx/leaders/EEC/portrait_louis_petit.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_alain_robert"
+		texturefile = "gfx/leaders/EEC/portrait_alain_robert.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_michel_dubois"
+		texturefile = "gfx/leaders/EEC/portrait_michel_dubois.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_rene_moreau"
+		texturefile = "gfx/leaders/EEC/portrait_rene_moreau.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_claude_laurent"
+		texturefile = "gfx/leaders/EEC/portrait_claude_laurent.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_henri_simon"
+		texturefile = "gfx/leaders/EEC/portrait_henri_simon.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_jacques_michel"
+		texturefile = "gfx/leaders/EEC/portrait_jacques_michel.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_thierry_lefevre"
+		texturefile = "gfx/leaders/EEC/portrait_thierry_lefevre.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_paul_leroy"
+		texturefile = "gfx/leaders/EEC/portrait_paul_leroy.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_charles_roux"
+		texturefile = "gfx/leaders/EEC/portrait_charles_roux.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_guy_david"
+		texturefile = "gfx/leaders/EEC/portrait_guy_david.png"
+	}
+}

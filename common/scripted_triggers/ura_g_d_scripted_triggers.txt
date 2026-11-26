@@ -1,0 +1,6 @@
+ura_isolation_active = {
+    OR = {
+        has_completed_focus = URA_greenist_isolate_the_urals
+        has_completed_focus = URA_greenist_isolate_the_nation
+    }
+}

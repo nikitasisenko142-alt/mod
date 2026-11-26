@@ -1,0 +1,28 @@
+state={
+	id=804
+	name="STATE_804"
+	manpower = 2656640
+	
+	state_category = town
+	
+	resources={
+		aluminium = 7
+	}
+
+	history={
+		owner = BOS
+		victory_points = {
+			9894 3
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = BOS
+	}
+
+	provinces={
+		3985 6614 6799 9586 9922 11872 11899 13393 9894 6942
+	}
+
+	local_supplies = 0.0
+}

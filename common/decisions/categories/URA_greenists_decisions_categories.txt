@@ -1,0 +1,337 @@
+URA_greenist_decisions_againts_rus_countries = {
+     
+        icon = GFX_URA_greenist_decisions_againts_rus_countries_icon
+    allowed = {
+        tag = URA
+    }
+    visible = {
+
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {    
+        has_completed_focus = URA_greenist_urals_inside_feniks
+       has_completed_focus = URA_greenist_urals_inside_byk
+        }
+       has_government = fascism
+       URA = {
+            has_country_flag = URA_has_goal_war_againts_rus_countries
+        }
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        URA = {
+            has_country_flag = URA_has_goal_war_againts_rus_countries
+        }
+    }
+}
+URA_greenist_decisions_question_on_narod = {
+        icon = GFX_URA_greenist_decisions_question_on_narod_icon
+    scripted_gui = ura_indigenous_question_window
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_indigenous_peoples_question_byk
+            has_completed_focus = URA_greenist_indigenous_peoples_question_feniks
+        }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_indigenous_peoples_question_byk
+            has_completed_focus = URA_greenist_indigenous_peoples_question_feniks
+        }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+    }
+}
+URA_greenist_decisions_upgrade_g_power_dm = {
+    icon = GFX_URA_greenist_decisions_upgrade_g_power_dm_icon
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_lessons_of_duce
+            has_completed_focus = URA_greenist_peron_lessons
+        }
+      
+      
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_lessons_of_duce
+            has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+}
+URA_greenist_integrate_new_kaz_regions_to_ural = {
+    icon = GFX_URA_greenist_integrate_new_kaz_regions_to_ural_icon
+    scripted_gui = ura_kazakh_regions_integrate_window
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+      has_completed_focus = URA_greenist_integrate_kazakh
+      NOT = { has_country_flag = URA_greenist_integrate_kazakh_final_decision_flag }
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        has_completed_focus = URA_greenist_integrate_kazakh
+        NOT = { has_country_flag = URA_greenist_integrate_kazakh_final_decision_flag }
+    }
+}
+URA_greenist_integrate_new_kaz_narod_to_ural = {
+    icon = GFX_URA_greenist_integrate_new_kaz_narod_to_ural_icon
+    scripted_gui = ura_kazakh_regions_integrate_window
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+      has_completed_focus = URA_greenist_kazakhs_to_the_north
+      NOT = { has_country_flag = URA_greenist_kazakh_to_the_north_final_decision_flag }
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        has_completed_focus = URA_greenist_kazakhs_to_the_north
+        NOT = { has_country_flag = URA_greenist_kazakh_to_the_north_final_decision_flag }
+    }
+}
+URA_greenist_bureacracy_reform_decisions = {
+    icon = GFX_URA_greenist_bureacracy_reform_decisions_icon
+    visible_when_empty = yes
+    scripted_gui = ural_regions_script_gui
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+            has_completed_focus = URA_greenist_taxes_to_the_capital
+            has_completed_focus = URA_greenist_oblastnik_economy
+        }
+      
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+            has_completed_focus = URA_greenist_taxes_to_the_capital
+            has_completed_focus = URA_greenist_oblastnik_economy
+        }
+    }
+}
+#URA_greenist_bureacracy_reform_decisions_2 = {
+#    visible_when_empty = yes
+#    scripted_gui = flask_gui
+   # allowed = {
+ #       tag = URA
+ #   }
+ #   visible = {
+ #     has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+ #   }
+ #   available = {
+ #       has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+ #   }
+#}
+URA_greenist_final_isolation_decisions = {
+    icon = GFX_URA_greenist_final_isolation_decisions_icon
+    scripted_gui = isolation_ura_g_script_gui
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+      OR = {
+            has_completed_focus = URA_greenist_isolate_the_urals
+            has_completed_focus = URA_greenist_isolate_the_nation
+        }
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+       OR = {
+            has_completed_focus = URA_greenist_isolate_the_urals
+            has_completed_focus = URA_greenist_isolate_the_nation
+        }
+    }
+}
+URA_greenist_decisions_upgrade_g_factories_dm = {
+    icon = GFX_URA_greenist_decisions_upgrade_g_factories_dm_icon
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+}
+URA_greenist_create_a_super_project_for_000 = {
+    icon = GFX_URA_greenist_create_a_super_project_for_000
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_futurism_in_logistics_byk
+            has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+        }
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        OR = {
+            has_completed_focus = URA_greenist_futurism_in_logistics_byk
+            has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+        }
+    }
+}
+#URA_greenist_create_a_super_project_for_000_2 = {
+#
+#    allowed = {
+#        tag = URA
+#    }
+  #  visible = {
+ #     has_completed_focus = URA_greenist_futurism_in_logistics_byk
+ #   }
+  #  available = {
+ #       has_completed_focus = URA_greenist_futurism_in_logistics_byk
+#    }
+#}
+URA_greenist_repair_dockyards_rusia = {
+    icon = GFX_URA_greenist_repair_dockyards_rusia
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        has_completed_focus = URA_greenist_general_infrastructure_development
+
+        
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+    }
+}
+URA_greenist_attack_crisis = {
+    icon = GFX_URA_greenist_attack_crisis
+    allowed = {
+        tag = URA
+    }
+    visible = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+        has_completed_focus = URA_greenist_raise_ural_nation
+
+        
+    }
+    available = {
+        hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+        }
+    }
+}

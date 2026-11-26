@@ -1,0 +1,182 @@
+division_template = {
+	name = "Heavy Armoured Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Heavy Mechanized Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		medium_armor = { x = 2 y = 0 }
+		medium_armor = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Combined Arms Brigade"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		medium_armor = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Special Strike Command"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Heavy Armoured Brigade 'Darwin'"
+		location = 7669
+		division_template = "Heavy Armoured Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2nd Heavy Armoured Brigade 'Puckapunyal'"
+		location = 7669
+		division_template = "Heavy Armoured Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "3rd Heavy Mechanised Brigade 'Townsville'"
+		location = 7669
+		division_template = "Heavy Mechanized Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "4th Heavy Mechanised Brigade 'Melbourne'"
+		location = 7669
+		division_template = "Heavy Mechanized Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "5th Heavy Mechanised Brigade 'Sydney'"
+		location = 7669
+		division_template = "Heavy Mechanized Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "6th Combined Arms Brigade 'Adelaide'"
+		location = 7669
+		division_template = "Combined Arms Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "7th Combined Arms Brigade 'Brisbane'"
+		location = 7669
+		division_template = "Combined Arms Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "8th Combined Arms Brigade 'Perth'"
+		location = 7669
+		division_template = "Combined Arms Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "2nd Amphibious Strike Brigade 'Townsville'"
+		location = 7669
+		division_template = "Heavy Mechanized Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "16th Air Assault & Strike Brigade"
+		location = 7669
+		division_template = "Combined Arms Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "Special Operations Command 'SASR'"
+		location = 7669
+		division_template = "Special Strike Command"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.75
+	}
+
+	division = {
+		name = "2nd Commando Strike Regiment"
+		location = 7669
+		division_template = "Special Strike Command"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.7
+	}
+
+	division = {
+		name = "1st Heavy Fire Strike Brigade 'Holsworthy'"
+		location = 7669
+		division_template = "Combined Arms Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.6
+	}
+}

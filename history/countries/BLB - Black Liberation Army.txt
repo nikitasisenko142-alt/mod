@@ -1,0 +1,172 @@
+capital = 365
+oob = "BLB_2032"
+
+set_politics = {
+	ruling_party = despotism
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 6
+	socialism = 29
+	progressivism = 7
+	social_liberalism = 3
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 3
+	authoritarianism = 4
+	despotism = 34
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 8
+	national_socialism = 4
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "BLB_leader_malik_abdul_rahman"
+	picture = "gfx/leaders/BLB/portrait_malik_abdul_rahman.png"
+	ideology = idg_black_nationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_denise_whitfield"
+	picture = "gfx/leaders/BLB/portrait_denise_whitfield.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_kwame_okafor"
+	picture = "gfx/leaders/BLB/portrait_kwame_okafor.png"
+	ideology = idg_revolutionary_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_rashad_carver"
+	picture = "gfx/leaders/BLB/portrait_rashad_carver.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_anarchism"
+	picture = "gfx/leaders/BLB/portrait_marcus_radcliffe.png"
+	ideology = idg_anarcho_capitalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_communism"
+	picture = "gfx/leaders/BLB/portrait_victor_calloway.png"
+	ideology = leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_progressivism"
+	picture = "gfx/leaders/BLB/portrait_gordon_garrison.png"
+	ideology = idg_green_politics
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_social_liberalism"
+	picture = "gfx/leaders/BLB/portrait_henry_langley.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_liberalism"
+	picture = "gfx/leaders/BLB/portrait_nathan_ashford.png"
+	ideology = idg_neoliberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_liberal_conservatism"
+	picture = "gfx/leaders/BLB/portrait_raymond_whitmore.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_conservatism"
+	picture = "gfx/leaders/BLB/portrait_james_holloway.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_authoritarianism"
+	picture = "gfx/leaders/BLB/portrait_robert_hale.png"
+	ideology = oligarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_fundamentalism"
+	picture = "gfx/leaders/BLB/portrait_arthur_whitfield.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_fascism"
+	picture = "gfx/leaders/BLB/portrait_walter_maddox.png"
+	ideology = idg_ecofascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BLB_leader_national_socialism"
+	picture = "gfx/leaders/BLB/portrait_thomas_carrington.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+add_manpower = 50000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+    black_vanguard
+}
+
+set_convoys = 50

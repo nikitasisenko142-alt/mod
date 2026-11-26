@@ -1,0 +1,511 @@
+add_namespace = eec_event
+
+country_event = {
+	id = eec_event.1
+	title = eec_event.1.t
+	desc = eec_event.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.1.a
+		add_stability = 0.05
+		add_political_power = 15
+		
+	}
+}
+country_event = {
+	id = eec_event.2
+	title = eec_event.2.t
+	desc = eec_event.2.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.2.a
+		173 = {
+			add_resistance = 0.1
+			add_compliance = -0.1
+		}
+		169 = {
+			add_resistance = 0.1
+			add_compliance = -0.1
+		}
+		2 = {
+			add_resistance = 0.1
+			add_compliance = -0.1
+		}
+		127 = {
+			add_resistance = 0.1
+			add_compliance = -0.1
+		}
+		16 = {
+			add_resistance = 0.1
+			add_compliance = -0.1
+		}
+		22 = {
+			add_resistance = 0.1
+			add_compliance = -0.1
+		}
+		14 = {
+			add_resistance = 0.1
+			add_compliance = -0.1
+		}
+		add_manpower = -372
+		add_manpower = -158
+		add_war_support = 0.05
+		add_stability = -0.05
+		add_ideas = khalifat
+		
+	}
+	option = {
+		name = eec_event.2.b
+		173 = {
+			add_resistance = 0.05
+			add_compliance = -0.05
+		}
+		169 = {
+			add_resistance = 0.05
+			add_compliance = -0.05
+		}
+		2 = {
+			add_resistance = 0.05
+			add_compliance = -0.05
+		}
+		127 = {
+			add_resistance = 0.05
+			add_compliance = -0.05
+		}
+		16 = {
+			add_resistance = 0.05
+			add_compliance = -0.05
+		}
+		22 = {
+			add_resistance = 0.05
+			add_compliance = -0.05
+		}
+		14 = {
+			add_resistance = 0.05
+			add_compliance = -0.05
+		}
+		add_manpower = -413
+		add_manpower = -98
+		add_war_support = -0.05
+		add_stability = 0.05
+		add_ideas = khalifat
+		
+		}
+		
+
+	}
+
+country_event = {
+	id = eec_event.3
+	title = eec_event.3.t
+	desc = eec_event.3.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.3.a
+		add_manpower = 5000
+		add_war_support = 0.02
+		add_stability = 0.05
+		add_popularity = {
+			ideology = liberalism
+			popularity = -0.02
+		}
+
+		
+	}
+	option = {
+		name = eec_event.3.b
+		add_manpower = 7500
+		add_war_support = -0.05
+		add_stability = -0.05
+		add_popularity = {
+			ideology = liberalism
+			popularity = 0.05
+		}
+	}
+}
+country_event = {
+	id = eec_event.4
+	title = eec_event.4.t
+	desc = eec_event.4.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.4.a
+		news_event = n_event.1
+		add_stability = 0.1
+		add_political_power = 50
+		add_popularity = {
+			ideology = liberalism
+			popularity = 0.05
+		}
+		add_popularity = {
+			ideology = socialism
+			popularity = 0.02
+		}
+		add_popularity = {
+			ideology = authoritarianism
+			popularity = 0.01
+		}
+		
+	}
+}
+country_event = {
+	id = eec_event.5
+	title = eec_event.5.t
+	desc = eec_event.5.d
+	 
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.5.a
+		add_stability = 0.03
+		diplomatic_relation = {
+			country = MSK
+			relation = embargo
+		}
+		
+	}
+}
+country_event = {
+	id = eec_event.6
+	title = eec_event.6.t
+	desc = eec_event.6.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.6.a
+		173 = {
+			add_resistance = -0.05
+			add_compliance = 0.05
+		}
+		169 = {
+			add_resistance = -0.05
+			add_compliance = 0.05
+		}
+		2 = {
+			add_resistance = -0.05
+			add_compliance = 0.05
+		}
+		127 = {
+			add_resistance = -0.05
+			add_compliance = 0.05
+		}
+		16 = {
+			add_resistance = -0.05
+			add_compliance = 0.05
+		}
+		22 = {
+			add_resistance = -0.05
+			add_compliance = 0.05
+		}
+		14 = {
+			add_resistance = -0.05
+			add_compliance = 0.05
+		}
+		add_manpower = 2000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_0
+			amount = 500
+		}
+		add_stability = 0.05
+		
+	}
+}
+country_event = {
+	id = eec_event.7
+	title = eec_event.7.t
+	desc = eec_event.7.d
+	 
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.7.a
+		add_war_support = 0.15
+		add_command_power = 80
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_0
+			amount = 2000
+		}
+		add_equipment_to_stockpile = {
+			type = medium_tank_equipment_1
+			amount = 100
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 500
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment_1
+			amount = 150
+		}
+		add_equipment_to_stockpile = {
+			type = mechanized_equipment_1
+			amount = 200
+		}
+		add_equipment_to_stockpile = {
+			type = armored_car_equipment_1
+			amount = 150
+		}
+		
+	}
+}
+country_event = {
+	id = eec_event.8
+	title = eec_event.8.t
+	desc = eec_event.8.d
+	 
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.8.a
+		add_political_power = 25
+		add_stability = 0.15
+		add_popularity = {
+			ideology = liberalism
+			popularity = 0.05
+		}
+		add_research_slot = 1
+		
+	}
+}
+country_event = {
+	id = eec_event.9
+	title = eec_event.9.t
+	desc = eec_event.9.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.9.a
+		country_event = { id = eec_event.11 days = 7}
+		add_popularity = {
+			ideology = liberalism
+			popularity = 0.05
+		}
+		add_stability = 0.05
+		add_political_power = 100
+		add_command_power = 10
+		
+	}
+}
+country_event = {
+	id = eec_event.10
+	title = eec_event.10.t
+	desc = eec_event.10.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.10.a
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.03
+		}
+		add_popularity = {
+			ideology = authoritarianism
+			popularity = 0.03
+		}
+		add_popularity = {
+			ideology = liberalism
+			popularity = 0.01
+		}
+		add_stability = 0.03
+		
+	}
+	option = {
+		name = eec_event.10.b
+		add_popularity = {
+			ideology = authoritarianism
+			popularity = 0.03
+		}
+		add_popularity = {
+			ideology = authoritarianism
+			popularity = 0.04
+		}
+		add_stability = 0.03
+	}
+}
+country_event = {
+	id = eec_event.11
+	title = eec_event.11.t
+	desc = eec_event.11.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.11.a
+		country_event = { id = eec_event.12 days = 7 }
+	
+	}
+}
+country_event = {
+	id = eec_event.12
+	title = eec_event.12.t
+	desc = eec_event.12.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.12.a
+		country_event = { id = eec_event.13 days = 7 } 
+	}
+}
+country_event = {
+	id = eec_event.13
+	title = eec_event.13.t
+	desc = eec_event.13.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.13.a
+		country_event = { id = eec_event.14 days = 7 }
+	
+	}
+}
+country_event = {
+	id = eec_event.14
+	title = eec_event.14.t
+	desc = eec_event.14.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.14.a
+		country_event = { id = eec_event.15 days = 5 }
+	}
+}
+country_event = {
+	id = eec_event.15
+	title = eec_event.15.t
+	desc = eec_event.15.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+		name = eec_event.15.a
+		country_event = { id = eec_event.16 days = 7 }
+	}
+}
+country_event = {
+	id = eec_event.16
+	title = eec_event.16.t
+	desc = eec_event.16.d
+	
+
+	is_triggered_only = yes
+
+	option = {
+    name = eec_event.16.a
+
+	hidden_effect = {
+			every_country = {
+       			limit = {
+            		    is_ai = no
+        		}
+				country_event = { id = superevent_eec_caliphate.1 }
+			}
+		load_focus_tree = eec_focus_tree_two
+		complete_national_focus = EEC_dark_in_eec
+		}
+
+		CPH = {
+			declare_war_on = {
+				target = EEC
+				type = annex_everything
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 6500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 850
+			}
+			add_equipment_to_stockpile = {
+				type = motorbike_equipment
+				amount = 500
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 350
+			}
+			load_oob = CPH_eec
+
+			add_manpower = 1450000
+
+			add_stability = -0.1
+			add_war_support = 0.3
+			add_command_power = 50
+		}
+		EEC = {
+			declare_war_on = {
+				target = CPH
+				type = annex_everything
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -6500
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = -850
+			}
+			add_equipment_to_stockpile = {
+				type = motorbike_equipment
+				amount = -500
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = -350
+			}
+
+			add_manpower = -250000
+
+			add_stability = -0.1
+			add_war_support = 0.3
+			add_political_power = 100
+			add_command_power = -30
+
+			add_ideas = dark_in_europe
+			swap_ideas = {
+				remove_idea = euroarmy_6
+				add_idea = euroarmy_7
+			}
+			swap_ideas = {
+				remove_idea = eurobank_2
+				add_idea = euro_bank_3
+			}
+		}
+			24 = { transfer_state_to = CPH }
+			15 = { transfer_state_to = CPH }
+			851 = { transfer_state_to = CPH }
+			173 = { transfer_state_to = CPH }
+			169 = { transfer_state_to = CPH }
+			179 = { transfer_state_to = CPH }
+			849 = { transfer_state_to = CPH }
+			19 = { transfer_state_to = CPH }
+	}
+	}
+}

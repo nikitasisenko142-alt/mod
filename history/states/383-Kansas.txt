@@ -1,0 +1,39 @@
+state = {
+	id = 383
+	name = "STATE_383"
+	manpower = 1444796
+	resources = {
+		oil = 20
+		coal = 3
+	}
+	state_category = city
+	history = {
+		owner = OKP
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 3
+		}
+		add_core_of = OKP
+		9999.1.1 = {
+			buildings = {
+				arms_factory = 2
+			}
+		}
+		victory_points = { 4740 3 }
+		add_claim_by = USA
+	}
+	provinces = {
+		1753
+		4586
+		4740
+		4811
+		4814
+		4871
+		7892
+		10340
+		10532
+		12024
+	}
+	local_supplies = 0.0
+}

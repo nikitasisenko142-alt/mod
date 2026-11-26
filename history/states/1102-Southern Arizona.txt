@@ -1,0 +1,40 @@
+state = {
+	id = 1102
+	name = "STATE_1102"
+	manpower = 7391986
+	state_category = rural
+	history = {
+		owner = BAZ
+		add_core_of = BAZ
+		buildings = {
+			industrial_complex = 5
+			arms_factory = 1
+			infrastructure = 2
+		}
+		victory_points = { 853 15 }
+		add_claim_by = WMC
+		add_claim_by = USA
+	}
+	provinces = {
+		853
+		1793
+		3834
+		7747
+		7920
+		8115
+		10783
+		11814
+		13607
+		13608
+		13609
+		13610
+		13612
+		13613
+		13614
+	}
+	resources = {
+		steel = 11
+		oil = 2
+		aluminium = 4
+	}
+}

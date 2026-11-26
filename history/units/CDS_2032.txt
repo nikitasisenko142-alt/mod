@@ -1,0 +1,145 @@
+division_template = {
+	name = "Fuerzas Especiales CDS"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Grupo Blindado de Los Chapitos"
+	regiments = {
+		armored_car = { x = 0 y = 0 }
+		armored_car = { x = 0 y = 1 }
+		armored_car = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Columna Motorizada del Pacífico"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		armored_car = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Guardia de Plaza y Sierra"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1a Columna Élite 'Los Chapitos'"
+		location = 10765
+		division_template = "Fuerzas Especiales CDS"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.75
+	}
+
+	division = {
+		name = "2a Columna Élite 'Los Mayos'"
+		location = 10765
+		division_template = "Fuerzas Especiales CDS"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "Fuerzas Especiales 'Gente Nueva'"
+		location = 10765
+		division_template = "Fuerzas Especiales CDS"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "1er Batallón Blindado 'Monstruos del Pacífico'"
+		location = 10765
+		division_template = "Grupo Blindado de Los Chapitos"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1a Columna Motorizada 'Culiacán'"
+		location = 10765
+		division_template = "Columna Motorizada del Pacífico"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2a Columna Motorizada 'Mazatlán'"
+		location = 10765
+		division_template = "Columna Motorizada del Pacífico"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3a Columna Motorizada 'Los Mochis'"
+		location = 10765
+		division_template = "Columna Motorizada del Pacífico"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Guardia Guerrillera 'Triángulo Dorado'"
+		location = 10765
+		division_template = "Guardia de Plaza y Sierra"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Guardia de Plaza 'Guamúchil'"
+		location = 10765
+		division_template = "Guardia de Plaza y Sierra"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Milicia Territorial 'Badiraguato'"
+		location = 10765
+		division_template = "Guardia de Plaza y Sierra"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.30
+	}
+}

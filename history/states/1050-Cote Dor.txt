@@ -1,0 +1,23 @@
+state={
+	id=1050
+	name="STATE_1050"
+	
+	history={
+		owner = EEC
+		add_core_of = EEC
+		buildings = {
+			infrastructure = 2
+		}
+		
+	}
+
+	provinces={
+		 551 3533 6531 11732 9505 6545
+	}
+
+	manpower = 980000
+	buildings_max_level_factor = 1.000
+	state_category = city
+
+	local_supplies=0.0 
+}

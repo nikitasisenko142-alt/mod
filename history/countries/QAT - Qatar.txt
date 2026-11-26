@@ -1,0 +1,145 @@
+capital = 656
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2033.11.05"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 5
+	progressivism = 14
+	social_liberalism = 1
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 1
+	authoritarianism = 10
+	despotism = 46
+	fundamentalism = 7
+	ultra_statism = 0
+	fascism = 14
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "QAT_leader_hamad_al_thani"
+	picture = "gfx/leaders/QAT/portrait_hamad_al_thani.png"
+	ideology = idg_absolute_monarchy
+}
+
+create_country_leader = {
+	name = "QAT_leader_khalid_al_kuwari"
+	picture = "gfx/leaders/QAT/portrait_khalid_al_kuwari.dds"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "QAT_leader_fahad_al_marri"
+	picture = "gfx/leaders/QAT/portrait_fahad_al_marri.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "QAT_leader_tariq_al_attiyah"
+	picture = "gfx/leaders/QAT/portrait_tariq_al_attiyah.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "QAT_leader_anarchism"
+	picture = "gfx/leaders/QAT/portrait_tariq_al_sayyed.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "QAT_leader_progressivism"
+	picture = "gfx/leaders/QAT/portrait_hassan_al_zahrani.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "QAT_leader_social_liberalism"
+	picture = "gfx/leaders/QAT/portrait_idris_al_farouq.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "QAT_leader_liberalism"
+	picture = "gfx/leaders/QAT/portrait_karim_al_hashimi.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "QAT_leader_liberal_conservatism"
+	picture = "gfx/leaders/QAT/portrait_rashid_al_rahman.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "QAT_leader_conservatism"
+	picture = "gfx/leaders/QAT/portrait_ahmad_al_najjar.png"
+	ideology = idg_traditionalism
+}
+
+create_country_leader = {
+	name = "QAT_leader_authoritarianism"
+	picture = "gfx/leaders/QAT/portrait_khalid_barakat.png"
+	ideology = idg_technocracy
+}
+
+create_country_leader = {
+	name = "QAT_leader_fundamentalism"
+	picture = "gfx/leaders/QAT/portrait_samir_haddad.png"
+	ideology = idg_jihadism
+}
+
+create_country_leader = {
+	name = "QAT_leader_fascism"
+	picture = "gfx/leaders/QAT/portrait_omar_mahdi.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "QAT_leader_national_socialism"
+	picture = "gfx/leaders/QAT/portrait_nabil_qasim.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

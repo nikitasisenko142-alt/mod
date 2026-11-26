@@ -1,0 +1,144 @@
+spriteTypes = { 
+ 
+    spriteType = {
+        name = "GFX_eec_africa_enemy_cate_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_africa_enemy_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_ai_use_army_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_ai_use_army_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_cities_cropor_cate_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_cities_cropor_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_comback_to_europa_cate_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_comback_to_europa_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_exped_corpus_cate_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_exped_corpus_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_global_support_cate_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_global_support_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_seek_scrap_cate_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_seek_scrap_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_static_cate_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_static_cate_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_static_resh_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_static_resh_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_static_resh_icon_2"
+        texturefile = "gfx/interface/decisions/EEC/eec_static_resh_icon_2.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_static_resh_icon_3"
+        texturefile = "gfx/interface/decisions/EEC/eec_static_resh_icon_3.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_static_resh_icon_0"
+        texturefile = "gfx/interface/decisions/EEC/eec_static_resh_icon_3.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_build_cc_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_build_cc_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_eco_zones_balkan_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_eco_zones_balkan_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_eco_zones_baltic_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_eco_zones_baltic_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_eurotank_use_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_eurotank_use_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_holy_war_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_holy_war_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_razvedka"
+        texturefile = "gfx/interface/decisions/EEC/eec_razvedka.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_razvedka_ukr_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_razvedka_ukr_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_seek_resources_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_seek_resources_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_send_volonts_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_send_volonts_icon.dds"
+    }
+    
+    spriteType = {
+        name = "GFX_eec_ukr_comback_europa_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_ukr_comback_europa_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_baltic_attack_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_baltic_attack_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_balkan_attack_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_balkan_attack_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_air_base_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_air_base_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_bunkers_africa_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_bunkers_africa_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_desert_corpus_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_desert_corpus_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_logistic_np_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_logistic_np_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_mobilization_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_mobilization_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_prepair_aa_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_prepair_aa_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_prepair_na_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_prepair_na_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_r_a_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_r_a_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_support_separ_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_support_separ_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_exped_corpus_4_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_exped_corpus_4_icon.dds"
+    }
+    spriteType = {
+        name = "GFX_eec_exped_corpus_3_icon"
+        texturefile = "gfx/interface/decisions/EEC/eec_exped_corpus_3_icon.dds"
+    }
+}

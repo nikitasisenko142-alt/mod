@@ -1,0 +1,149 @@
+capital = 47
+
+set_politics = {
+	ruling_party = liberal_conservatism
+	last_election = "2035.06.17"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 10
+	progressivism = 1
+	social_liberalism = 3
+	liberalism = 7
+	liberal_conservatism = 29
+	conservatism = 8
+	authoritarianism = 16
+	despotism = 4
+	fundamentalism = 0
+	ultra_statism = 6
+	fascism = 4
+	national_socialism = 11
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "GRE_leader_nikolaos_papadopoulos"
+	picture = "gfx/leaders/GRE/portrait_nikolaos_papadopoulos.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "GRE_leader_ioannis_karamanlis"
+	picture = "gfx/leaders/GRE/portrait_ioannis_karamanlis.dds"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "GRE_leader_dimitrios_venizelos"
+	picture = "gfx/leaders/GRE/portrait_dimitrios_venizelos.dds"
+	ideology = idg_national_socialism
+}
+
+create_country_leader = {
+	name = "GRE_leader_konstantinos_markezinis"
+	picture = "gfx/leaders/GRE/portrait_konstantinos_markezinis.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "GRE_leader_anarchism"
+	picture = "gfx/leaders/GRE/portrait_nikos_karras.png"
+	ideology = idg_anarcho_syndicalism
+}
+
+create_country_leader = {
+	name = "GRE_leader_socialism"
+	picture = "gfx/leaders/GRE/portrait_theodoros_vlachos.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "GRE_leader_progressivism"
+	picture = "gfx/leaders/GRE/portrait_panagiotis_vardas.png"
+	ideology = idg_green_politics
+}
+
+create_country_leader = {
+	name = "GRE_leader_social_liberalism"
+	picture = "gfx/leaders/GRE/portrait_stavros_antoniou.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "GRE_leader_liberalism"
+	picture = "gfx/leaders/GRE/portrait_spyros_raptis.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "GRE_leader_conservatism"
+	picture = "gfx/leaders/GRE/portrait_christos_zafeiris.png"
+	ideology = conservatism_ideology
+}
+
+create_country_leader = {
+	name = "GRE_leader_despotism"
+	picture = "gfx/leaders/GRE/portrait_alexandros_kalogeras.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "GRE_leader_fundamentalism"
+	picture = "gfx/leaders/GRE/portrait_georgios_papadakis.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "GRE_leader_ultranationalism"
+	picture = "gfx/leaders/GRE/portrait_vasilis_stavrou.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "GRE_leader_fascism"
+	picture = "gfx/leaders/GRE/portrait_yannis_tsoukalas.png"
+	ideology = idg_fascism_sub
+}
+add_ideas = {
+    prion
+}
+
+set_convoys = 200

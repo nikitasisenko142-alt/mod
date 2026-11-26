@@ -1,0 +1,234 @@
+capital = 378
+oob = CAL_2032
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2034.11.4"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 2
+	socialism = 14
+	progressivism = 58
+	social_liberalism = 11
+	liberalism = 5
+	liberal_conservatism = 0
+	conservatism = 1
+	authoritarianism = 3
+	despotism = 1
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 3
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+	gwtank = 1
+	early_fighter = 1
+	early_bomber = 1
+	tactical_bomber1 = 1
+	heavy_fighter1 = 1
+	fighter1 = 1
+	CAS1 = 1
+}
+
+
+create_country_leader = {
+	name = "CAL_leader_david_newsom"
+	picture = "gfx/leaders/CAL/portrait_gavin_newsom.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_john_norton"
+	picture = "gfx/leaders/CAL/portrait_john_norton.dds"
+	ideology = idg_anocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_ro_khanna"
+	picture = "gfx/leaders/CAL/portrait_ro_khanna.dds"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_peter_thiel"
+	picture = "gfx/leaders/CAL/portrait_peter_thiel.dds"
+	ideology = idg_national_populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_anarchism"
+	picture = "gfx/leaders/CAL/portrait_marcus_calloway.png"
+	ideology = anarchism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_communism"
+	picture = "gfx/leaders/CAL/portrait_nathan_sterling.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_social_liberalism"
+	picture = "gfx/leaders/CAL/portrait_robert_ashford.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_liberalism"
+	picture = "gfx/leaders/CAL/portrait_raymond_maddox.png"
+	ideology = idg_corporatocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_liberal_conservatism"
+	picture = "gfx/leaders/CAL/portrait_thomas_pearson.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_conservatism"
+	picture = "gfx/leaders/CAL/portrait_walter_langley.png"
+	ideology = idg_american_conservatism_t
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_despotism"
+	picture = "gfx/leaders/CAL/portrait_gordon_garrison.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_fundamentalism"
+	picture = "gfx/leaders/CAL/portrait_edward_brooks.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_fascism"
+	picture = "gfx/leaders/CAL/portrait_henry_radcliffe.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "CAL_leader_national_socialism"
+	picture = "gfx/leaders/CAL/portrait_samuel_whitmore.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+create_equipment_variant = {
+    name = "M1 Abrams"
+    type = medium_tank_chassis_0
+    
+    modules = {
+        main_armament_slot = tank_medium_cannon
+        turret_slot = tank_medium_two_man_turret
+        suspension_slot = christie_suspension
+        armor_slot = welded_armor
+        engine_slot = gasoline_engine
+        special_slot_1 = wet_ammo_storage
+        special_slot_2 = radio_1
+    }
+    
+    upgrades = {
+        tank_medium_chassis_engine_upgrade = 1
+        tank_medium_chassis_armor_upgrade = 1
+    }
+}
+
+create_equipment_variant = {
+	name = "F-16 Fighting Falcon"
+	type = small_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = light_mg_4x
+		fixed_auxiliary_weapon_slot_1 = empty
+		fixed_auxiliary_weapon_slot_2 = empty
+		engine_slot = engine_1_1x
+		special_slot_1 = non_strategic_materials_small
+	}
+}
+create_equipment_variant = {
+	name = "F-15E Strike Eagle"
+	type = medium_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = medium_bomb_bay
+		fixed_auxiliary_weapon_slot_1 = empty
+		turret_weapon_slot_1 = lmg_defense_turret
+		engine_slot = engine_1_2x
+		special_slot_1 = non_strategic_materials_medium
+	}
+}
+create_equipment_variant = {
+	name = "B-52H Stratofortress"
+	type = large_plane_airframe_0
+	modules = {
+		fixed_main_weapon_slot = large_bomb_bay
+		turret_weapon_slot_1 = lmg_defense_turret_2x
+		turret_weapon_slot_2 = lmg_defense_turret_2x
+		engine_slot = engine_1_4x
+		special_slot_1 = non_strategic_materials_large
+	}
+}
+
+add_manpower = 320000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+    california_dreamin
+}
+
+declare_war_on = {
+    target = SVD
+    type = annex_everything 
+}
+
+set_convoys = 200

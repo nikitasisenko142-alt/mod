@@ -1,0 +1,31 @@
+on_actions = {
+    on_capitulation = {
+        effect = {
+            if = {
+                limit = {
+                    tag = IRQ
+                    FROM = { tag = PER }
+                }
+
+                FROM = {
+                    white_peace = IRQ
+                    set_autonomy = {
+                        target = IRQ
+                        autonomous_state = autonomy_puppet
+                    }
+                }
+
+                IRQ = {
+                    915 = { transfer_state_to = KUR }
+                    656 = { transfer_state_to = KUW }
+		    remove_ideas = saddamsghosts
+                }
+
+                every_country = {
+                    limit = { NOT = { tag = IRQ } }
+                    country_event = { id = per_victory.1 }
+                }
+            }
+        }
+    }
+}

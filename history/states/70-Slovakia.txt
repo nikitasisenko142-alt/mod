@@ -1,0 +1,43 @@
+state = {
+	id = 70
+	name = "STATE_70"
+	manpower = 1538125
+	state_category = city
+	resources = {
+		tungsten = 1
+	}
+	history = {
+		owner = EEC
+		buildings = {
+			3484 = {
+				landmark_bojnice_castle = {
+					level = 1
+					allowed = {
+						has_dlc = "Peace For Our Time"
+					}
+				}
+			}
+		}
+		victory_points = { 9692 10 }
+		victory_points = { 11539 5 }
+		victory_points = { 541 2 }
+		add_core_of = EEC
+		9999.1.1 = {
+			owner = SLO
+			controller = SLO
+		}
+		add_dynamic_modifier = {
+			modifier = nuke_attack
+		}
+	}
+	provinces = {
+		541
+		3484
+		3537
+		9539
+		9692
+		11522
+		11539
+	}
+	local_supplies = 3.0
+}

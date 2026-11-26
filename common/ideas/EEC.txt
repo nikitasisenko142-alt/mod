@@ -1,0 +1,2497 @@
+ideas = {
+    country = {
+		eurobank = {
+			picture = EEC_eurobank
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				line_change_production_efficiency_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.05
+				industrial_capacity_output = -0.05
+				industry_free_repaired_factor = -0.25 
+				local_resources_factor = -0.1
+				research_speed_factor = 0.1
+			}
+		}
+    }
+     country = {
+		euroarmy = {
+			picture = EEC_euroarmy
+
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+
+			modifier = {
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
+				supply_consumption_factor = 0.2
+				experience_gain_army_factor = -0.1
+				conscription_factor = -0.1
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+				air_detection = 0.03
+				air_mission_efficiency_factor = -0.03 
+				air_mission_xp_gain_factor = -0.03
+				surrender_limit = 0.05
+			}
+		}
+    }
+    country = {
+
+        industry_1 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_speed_buildings_factor = -0.20
+				consumer_goods_factor = 0.30
+				production_factory_max_efficiency_factor = -0.15
+				industry_repair_factor = -0.30
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_start_efficiency_factor = -0.15
+				global_building_slots_factor = -0.05
+            }
+        }
+    }
+    
+    country = {
+
+        industry_2 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_speed_buildings_factor = -0.15
+				consumer_goods_factor = 0.15
+				production_factory_max_efficiency_factor = -0.08
+				industry_repair_factor = -0.30
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_start_efficiency_factor = -0.15
+            }
+        }
+    }
+    country = {
+
+        industry_3 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_speed_buildings_factor = -0.15
+				consumer_goods_factor = 0.15
+				production_factory_max_efficiency_factor = -0.08
+				industry_repair_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = -0.08
+            }
+        }
+    }
+    country = {
+
+        industry_4 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_speed_buildings_factor = -0.05
+				consumer_goods_factor = 0.05
+				production_factory_max_efficiency_factor = -0.05
+				industry_repair_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = -0.05
+            }
+        }
+    }
+    country = {
+
+        industry_5 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.05
+				industry_repair_factor = -0.05
+				production_factory_start_efficiency_factor = -0.05
+            }
+        }
+    }
+    country = {
+
+        eurobank_2 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                local_resources_factor = 0.10
+                line_change_production_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.10
+                production_factory_max_efficiency_factor = 0.15
+                production_factory_efficiency_gain_factor = 0.05
+                research_speed_factor = 0.10
+                industrial_capacity_factory = 0.10
+                consumer_goods_factor = -0.1
+                industry_repair_factor = 0.2
+                production_factory_start_efficiency_factor = 0.05
+            }
+        }
+    }
+    country = {
+
+        euroarmy_2 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+               enemy_air_detection_factor = 0.03
+        experience_gain_army_factor = -0.10
+        army_org_factor = 0.1
+        conscription_factor = -0.10
+        supply_consumption_factor = 0.15
+        air_attack_factor = 0.05
+        static_anti_air_damage_factor = 0.05
+        land_reinforce_rate = 0.05
+        surrender_limit = 0.1
+            }
+        }
+    }
+    country = {
+
+        euroarmy_3 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+             enemy_air_detection_factor = 0.05
+        experience_gain_army_factor = -0.05
+        army_org_factor = 0.1
+        conscription_factor = -0.05
+        supply_consumption_factor = 0.15
+        air_attack_factor = 0.05
+        static_anti_air_damage_factor = 0.05
+        land_reinforce_rate = 0.05
+        surrender_limit = 0.1
+            }
+        }
+    }
+    country = {
+
+        euroarmy_4 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+              enemy_air_detection_factor = 0.05
+        experience_gain_army_factor = -0.05
+        army_org_factor = 0.1
+        conscription_factor = -0.05
+        supply_consumption_factor = 0.15
+        air_attack_factor = 0.05
+        static_anti_air_damage_factor = 0.1
+        land_reinforce_rate = 0.05
+        surrender_limit = 0.1
+        coordination_bonus = 0.05
+            }
+        }
+    }
+    country = {
+
+        euroarmy_5 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+             enemy_air_detection_factor = 0.05
+        army_org_factor = 0.1
+        conscription_factor = -0.05
+        supply_consumption_factor = 0.05
+        air_attack_factor = 0.1
+        static_anti_air_damage_factor = 0.1
+        land_reinforce_rate = 0.05
+        surrender_limit = 0.1
+        coordination_bonus = 0.1
+        attrition = 0.1
+            }
+        }
+    }
+    country = {
+
+        euroarmy_6 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                enemy_air_detection_factor = 0.1
+        army_org_factor = 0.15
+        conscription_factor = 0.005
+        air_attack_factor = 0.1
+        static_anti_air_damage_factor = 0.1
+        land_reinforce_rate = 0.1
+        surrender_limit = 0.15
+        coordination_bonus = 0.15
+        attrition = 0.15
+        army_attack_factor = 0.05
+            }
+        }
+    }
+    country = {
+
+        ros_actives = {
+            picture = EEC_ros_actives
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+                consumer_goods_factor = -0.2
+            }
+        }
+    }
+     country = {
+
+        patrule = {
+            picture = EEC_patrule
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+                resistance_growth = -0.1
+                resistance_target = -0.15
+                compliance_growth_factor = 0.05
+                compliance_gain = 0.05
+            }
+        }
+    }
+    country = {
+        
+        khalifat = {
+            picture = EEC_resistance_khalifat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                resistance_growth = 0.15
+                resistance_activity = 0.05
+                resistance_target = 0.10
+                compliance_gain = -0.05
+                compliance_growth = -0.10
+                compliance_growth_on_our_occupied_states = 0.15
+            }
+        }
+    }
+    country = {
+        
+        specnaz = {
+            picture = EEC_specnaz
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+                army_infantry_attack_factor = 0.05
+                army_infantry_defence_factor = 0.05
+                coordination_bonus = 0.03
+                attrition = 0.03 
+            }
+        }
+    }
+    country = {
+        
+        united_factories = {
+            picture = EEC_united_factories
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+                production_factory_max_efficiency_factor = 0.15
+                production_factory_efficiency_gain_factor = 0.10
+                production_speed_buildings_factor = 0.05
+                consumer_goods_factor = 0.15
+            }
+        }
+    }
+     country = {
+        
+        project_god_1 = {
+            picture = s_p
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+               attrition = -0.02
+               special_forces_attack_factor = 0.02
+               special_forces_defence_factor = 0.03
+               initiative_factor = 0.02
+               enemy_army_speed_factor = -0.02
+            }
+        }
+    }
+    country = {
+        
+        dark_in_europe = {
+            picture = EEC_dark_in_europe
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+            army_core_attack_factor = -0.10
+            army_core_defence_factor = -0.05
+            initiative_factor = -0.05
+            army_org_factor = -0.1
+            army_morale_factor  = -0.1
+            production_factory_max_efficiency_factor = -0.08
+            production_factory_efficiency_gain_factor = -0.04
+            consumer_goods_factor = 0.5
+            fuel_gain_factor = -0.25
+            fascism_drift = 0.03
+        }
+    }
+}
+country = {
+
+        euro_bank_3 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_speed_buildings_factor = -0.08
+				consumer_goods_factor = 0.1
+				production_factory_max_efficiency_factor = -0.08
+				industry_repair_factor = -0.08
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_start_efficiency_factor = -0.01
+                fuel_gain_from_states = -0.1
+                fuel_gain_factor = -0.05
+                local_resources_factor = -0.1
+            }
+        }
+    }
+    country = {
+
+        euroarmy_7 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                enemy_air_detection_factor = -0.05
+        army_org_factor = -0.05
+        conscription_factor = -0.05
+        air_attack_factor = -0.05
+        static_anti_air_damage_factor = -0.1
+        land_reinforce_rate = -0.1
+        surrender_limit = -0.15
+        coordination_bonus = 0.03
+        attrition = 0.1
+        army_attack_factor = -0.05
+        weekly_manpower = -500
+        resistance_activity = 0.05
+        resistance_growth = 0.05
+        resistance_target = 0.1
+            }
+        }
+    }
+    country = {
+
+        euroarmy_8_1 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                enemy_air_detection_factor = -0.05
+        army_org_factor = -0.05
+        conscription_factor = -0.05
+        air_attack_factor = -0.05
+        static_anti_air_damage_factor = -0.1
+        surrender_limit = -0.05
+        coordination_bonus = 0.03
+        attrition = 0.15
+        army_attack_factor = 0.03
+            }
+        }
+    }
+    country = {
+
+        euroarmy_8_2 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                enemy_air_detection_factor = -0.05
+        conscription_factor = -0.05
+        static_anti_air_damage_factor = -0.1
+        land_reinforce_rate = -0.1
+        surrender_limit = -0.15
+        coordination_bonus = 0.05
+        attrition = 0.1
+        weekly_manpower = -500
+        resistance_activity = 0.05
+        resistance_growth = 0.05
+        resistance_target = 0.1
+            }
+        }
+    }
+    country = {
+
+        euroarmy_9 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                enemy_air_detection_factor = 0.05
+        army_org_factor = 0.05
+        army_morale_factor = 0.05
+        conscription_factor = 0.2
+        air_attack_factor = 0.1
+        coordination_bonus = 0.05
+        attrition = 0.05
+        army_attack_factor = 0.05
+        initiative_factor = 0.08
+        surrender_limit = 0.05
+        army_core_defence_factor = 0.08
+            }
+        }
+    }
+    country = {
+
+        colonna = {
+            picture = EEC_colonna
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                attack_bonus_against = 0.07
+                defense_bonus_against = 0.03
+                attrition = -0.05
+            }
+        }
+    }
+    country = {
+
+        eurobank_4 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_speed_buildings_factor = -0.05
+				consumer_goods_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				industry_repair_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = 0.03
+                local_resources_factor = 0.03
+            }
+        }
+    }
+    country = {
+        
+        dark_in_europe_2 = {
+            picture = EEC_dark_in_europe
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+            army_core_defence_factor = 0.2
+            army_org_factor = 0.05
+            army_morale_factor  = 0.05
+            consumer_goods_factor = 0.5
+            fuel_gain_factor = -0.1
+            war_support_weekly = 0.05
+        }
+    }
+}
+country = {
+        
+        total_war = {
+            picture = EEC_dark_in_europe
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            modifier = {
+            army_core_attack_factor = -0.3
+            army_defence_factor = -0.3
+            stability_factor = -0.5
+            war_support_factor = -0.5
+            army_morale_factor = -0.2
+            army_org_factor = -0.2
+            attrition = 0.3
+            coordination_bonus = -0.3
+            initiative_factor = -0.3
+            consumer_goods_factor = 0.8
+            fuel_gain_factor = -1
+            production_factory_max_efficiency_factor = -0.3
+            production_factory_efficiency_gain_factor = -0.2
+            production_factory_start_efficiency_factor = -0.3
+            production_speed_buildings_factor = -0.2
+        }
+    }
+}
+country = {
+
+        euroarmy_10 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                enemy_air_detection_factor = 0.05
+        army_org_factor = 0.05
+        coordination_bonus = 0.05
+        attrition = 0.05
+        consumer_goods_factor = 0.2
+            }
+        }
+    }
+    country = {
+
+        eurobank_5 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.5
+				industry_repair_factor = -0.25
+				production_factory_start_efficiency_factor = -0.05
+                local_resources_factor = -0.25
+                fuel_gain_factor = -0.2
+                
+            }
+        }
+    }
+    country = {
+
+        euroarmy_11 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                resistance_activity = -0.05
+                resistance_growth = -0.03
+                enemy_air_detection_factor = 0.05
+        army_org_factor = 0.05
+        coordination_bonus = 0.05
+        attrition = 0.05
+        consumer_goods_factor = 0.25
+            }
+        }
+    }
+    country = {
+
+        euroarmy_12 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.05
+        army_org_factor = 0.05
+        coordination_bonus = 0.05
+        attrition = 0.05
+        consumer_goods_factor = 0.25
+            }
+        }
+    }
+    country = {
+
+        euroarmy_13 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                winter_attrition_factor = -0.15
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.05
+        army_org_factor = 0.05
+        coordination_bonus = 0.05
+        attrition = 0.05
+        consumer_goods_factor = 0.25
+            }
+        }
+    }
+    country = {
+
+        euroarmy_14 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.15
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.05
+        army_org_factor = 0.05
+        coordination_bonus = 0.05
+        attrition = 0.05
+        consumer_goods_factor = 0.25
+            }
+        }
+    }
+    country = {
+
+        euroarmy_15 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                initiative_factor = 0.03
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.15
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.05
+                army_morale_factor = 0.05
+        army_org_factor = 0.05
+        coordination_bonus = 0.05
+        attrition = 0.05
+        consumer_goods_factor = 0.25
+            }
+        }
+    }
+    country = {
+
+        euroarmy_16 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_armor_attack_factor = 0.03
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.03
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.15
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.05
+                army_morale_factor = 0.05
+        army_org_factor = 0.05
+        coordination_bonus = 0.05
+        attrition = 0.05
+        consumer_goods_factor = 0.25
+            }
+        }
+    }
+    country = {
+
+        euroarmy_17 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.03
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.05
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.20
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.05
+                army_morale_factor = 0.05
+        army_org_factor = 0.08
+        coordination_bonus = 0.08
+        attrition = 0.05
+        consumer_goods_factor = 0.25
+            }
+        }
+    }
+    country = {
+
+        euroarmy_18 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.03
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.05
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.20
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.1
+                army_morale_factor = 0.1
+        army_org_factor = 0.08
+        coordination_bonus = 0.08
+        attrition = -0.05
+        consumer_goods_factor = 0.15
+            }
+        }
+    }
+    country = {
+
+        euroarmy_19 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_armor_defence_factor = 0.03
+                army_attack_factor = 0.03
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.05
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.05
+                coordination_bonus = 0.05
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.20
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.1
+                army_morale_factor = 0.1
+        army_org_factor = 0.08
+        attrition = -0.05
+        consumer_goods_factor = 0.15
+            }
+        }
+    }
+    country = {
+
+        euroarmy_20 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_armor_defence_factor = 0.08
+                army_attack_factor = 0.03
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.1
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.05
+                coordination_bonus = 0.05
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.20
+                recon_factor = 0.05
+                compliance_growth = 0.03
+                compliance_gain = 0.03
+                resistance_activity = -0.05
+                resistance_growth = -0.05
+                enemy_air_detection_factor = 0.1
+                army_morale_factor = 0.1
+                initiative_factor = 0.05
+        army_org_factor = 0.08
+        attrition = -0.05
+        consumer_goods_factor = 0.15
+            }
+        }
+    }
+    country = {
+
+        euroarmy_21 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_armor_defence_factor = 0.08
+                army_attack_factor = 0.05
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.15
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.05
+                coordination_bonus = 0.07
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.20
+                recon_factor = 0.08
+                compliance_growth = 0.05
+                compliance_gain = 0.05
+                resistance_activity = -0.08
+                resistance_growth = -0.08
+                enemy_air_detection_factor = 0.1
+                army_morale_factor = 0.1
+                initiative_factor = 0.05
+        army_org_factor = 0.08
+        attrition = -0.05
+        consumer_goods_factor = 0.15
+            }
+        }
+    }
+    country = {
+
+        euroarmy_22 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                air_attack_factor = 0.05
+                air_ace_bonuses_factor = 0.1
+                army_armor_defence_factor = 0.08
+                army_attack_factor = 0.05
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.15
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.05
+                coordination_bonus = 0.07
+                air_bombing_targetting = 0.05
+                winter_attrition_factor = -0.20
+                recon_factor = 0.08
+                compliance_growth = 0.05
+                compliance_gain = 0.05
+                resistance_activity = -0.08
+                resistance_growth = -0.08
+                enemy_air_detection_factor = 0.1
+                army_morale_factor = 0.1
+                initiative_factor = 0.05
+        army_org_factor = 0.08
+        attrition = -0.05
+        consumer_goods_factor = 0.15
+            }
+        }
+    }
+    country = {
+
+        euroarmy_23 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                air_attack_factor = 0.05
+                air_ace_bonuses_factor = 0.1
+                army_armor_defence_factor = 0.08
+                army_attack_factor = 0.05
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.15
+                army_artillery_attack_factor = 0.03
+                initiative_factor = 0.05
+                coordination_bonus = 0.1
+                air_bombing_targetting = 0.15
+                winter_attrition_factor = -0.20
+                recon_factor = 0.08
+                compliance_growth = 0.05
+                compliance_gain = 0.05
+                resistance_activity = -0.08
+                resistance_growth = -0.08
+                enemy_air_detection_factor = 0.1
+                army_morale_factor = 0.1
+                initiative_factor = 0.05
+        army_org_factor = 0.08
+        attrition = -0.05
+        consumer_goods_factor = 0.15
+            }
+        }
+    }
+    country = {
+
+        euroarmy_24 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                air_attack_factor = 0.1
+                air_ace_bonuses_factor = 0.15
+                army_armor_defence_factor = 0.1
+                army_attack_factor = 0.08
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.15
+                army_artillery_attack_factor = 0.05
+                initiative_factor = 0.05
+                coordination_bonus = 0.1
+                air_bombing_targetting = 0.15
+                winter_attrition_factor = -0.20
+                recon_factor = 0.08
+                compliance_growth = 0.05
+                compliance_gain = 0.05
+                resistance_activity = -0.08
+                resistance_growth = -0.08
+                enemy_air_detection_factor = 0.15
+                army_morale_factor = 0.15
+                initiative_factor = 0.08
+        army_org_factor = 0.1
+        attrition = -0.1
+        consumer_goods_factor = 0.10
+            }
+        }
+    }
+    country = {
+
+        euroarmy_25 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_cost_arms_factory_factor = -0.1
+                air_attack_factor = 0.1
+                air_ace_bonuses_factor = 0.15
+                army_armor_defence_factor = 0.1
+                army_attack_factor = 0.08
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.15
+                army_artillery_attack_factor = 0.05
+                initiative_factor = 0.05
+                coordination_bonus = 0.1
+                air_bombing_targetting = 0.15
+                winter_attrition_factor = -0.20
+                recon_factor = 0.08
+                compliance_growth = 0.05
+                compliance_gain = 0.05
+                resistance_activity = -0.08
+                resistance_growth = -0.08
+                enemy_air_detection_factor = 0.15
+                army_morale_factor = 0.15
+                initiative_factor = 0.08
+        army_org_factor = 0.1
+        attrition = -0.1
+        consumer_goods_factor = 0.10
+            }
+        }
+    }
+    country = {
+
+        euroarmy_26 = {
+            picture = EEC_euroarmy
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                production_cost_arms_factory_factor = -0.1
+                air_attack_factor = 0.1
+                air_ace_bonuses_factor = 0.15
+                army_armor_defence_factor = 0.1
+                army_attack_factor = 0.08
+                army_infantry_attack_factor = 0.05
+                army_armor_attack_factor = 0.15
+                army_artillery_attack_factor = 0.05
+                initiative_factor = 0.05
+                coordination_bonus = 0.15
+                air_bombing_targetting = 0.15
+                winter_attrition_factor = -0.20
+                recon_factor = 0.08
+                compliance_growth = 0.05
+                compliance_gain = 0.05
+                resistance_activity = -0.08
+                resistance_growth = -0.08
+                enemy_air_detection_factor = 0.15
+                army_morale_factor = 0.15
+                initiative_factor = 0.15
+        army_org_factor = 0.1
+        attrition = -0.1
+        consumer_goods_factor = 0.10
+            }
+        }
+    }
+    
+    country = {
+        eurobank_6 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.45
+				industry_repair_factor = -0.20
+				production_factory_start_efficiency_factor = -0.05
+                local_resources_factor = -0.25
+                fuel_gain_factor = -0.15
+                political_power_factor = 0.05
+                
+            }
+        }
+    }
+    country = {
+        eurobank_7 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.45
+				industry_repair_factor = -0.20
+				production_factory_start_efficiency_factor = -0.05
+                local_resources_factor = -0.25
+                fuel_gain_factor = -0.15
+                production_factory_efficiency_gain_factor = 0.05
+                production_factory_max_efficiency_factor = 0.03
+                production_speed_buildings_factor = 0.03
+                stability_factor = -0.03
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+            }
+        }
+    }
+    country = {
+        eurobank_8 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.40
+				industry_repair_factor = -0.15
+				production_factory_start_efficiency_factor = 0.03
+                local_resources_factor = -0.15
+                fuel_gain_factor = -0.15
+                production_factory_efficiency_gain_factor = 0.05
+                production_factory_max_efficiency_factor = 0.03
+                production_speed_buildings_factor = 0.03
+                stability_factor = -0.03
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+            }
+        }
+    }
+    country = {
+        eurobank_9 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.40
+				industry_repair_factor = -0.15
+				production_factory_start_efficiency_factor = 0.03
+                local_resources_factor = -0.15
+                fuel_gain_factor = -0.15
+                production_factory_efficiency_gain_factor = 0.05
+                production_factory_max_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.03
+                stability_factor = -0.03
+                static_anti_air_damage_factor = -0.03
+                compliance_gain = 0.03
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+            }
+        }
+    }
+    country = {
+        eurobank_10 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.35
+				industry_repair_factor = -0.10
+				production_factory_start_efficiency_factor = 0.05
+                local_resources_factor = -0.1
+                fuel_gain_factor = -0.1
+                production_factory_efficiency_gain_factor = 0.05
+                production_factory_max_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.05
+                stability_factor = -0.03
+                static_anti_air_damage_factor = -0.03
+                compliance_gain = 0.03
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+                research_speed_factor = 0.08
+            }
+        }
+    }
+    country = {
+        eurobank_11 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.35
+				industry_repair_factor = -0.10
+				production_factory_start_efficiency_factor = 0.05
+                local_resources_factor = -0.1
+                fuel_gain_factor = -0.1
+                production_factory_efficiency_gain_factor = 0.05
+                production_factory_max_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.05
+                stability_factor = -0.03
+                static_anti_air_damage_factor = -0.03
+                compliance_gain = 0.03
+                special_project_speed_factor = 0.03
+                special_project_facility_supply_consumption_factor = 0.03
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+                research_speed_factor = 0.08
+                ahead_of_time_research_factor = -0.10
+            }
+        }
+    }
+    country = {
+        eurobank_12 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.35
+				industry_repair_factor = -0.10
+				production_factory_start_efficiency_factor = 0.05
+                local_resources_factor = -0.1
+                fuel_gain_factor = -0.1
+                production_factory_efficiency_gain_factor = 0.05
+                production_factory_max_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.05
+                stability_factor = -0.03
+                static_anti_air_damage_factor = -0.03
+                compliance_gain = 0.03
+                special_project_speed_factor = 0.1
+                special_project_facility_supply_consumption_factor = 0.1
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+                research_speed_factor = 0.08
+                ahead_of_time_research_factor = -0.10
+                synthetic_resources_cost_factor = -0.15
+            }
+        }
+    }
+    country = {
+        eurobank_13 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.30
+				industry_repair_factor = -0.10
+				production_factory_start_efficiency_factor = 0.1
+                local_resources_factor = -0.1
+                fuel_gain_factor = -0.1
+                production_factory_efficiency_gain_factor = 0.08
+                production_factory_max_efficiency_factor = 0.08
+                production_speed_buildings_factor = 0.1
+                stability_factor = -0.08
+                static_anti_air_damage_factor = -0.05
+                compliance_gain = 0.05
+                special_project_speed_factor = 0.1
+                special_project_facility_supply_consumption_factor = 0.1
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+                research_speed_factor = 0.08
+                ahead_of_time_research_factor = -0.10
+                synthetic_resources_cost_factor = -0.15
+                operation_cost_factor = -0.15
+                out_of_supply_factor = -0.06
+            }
+        }
+    }
+    country = {
+        eurobank_14 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.30
+				industry_repair_factor = -0.10
+				production_factory_start_efficiency_factor = 0.1
+                local_resources_factor = -0.1
+                fuel_gain_factor = -0.1
+                production_factory_efficiency_gain_factor = 0.08
+                production_factory_max_efficiency_factor = 0.08
+                production_speed_buildings_factor = 0.1
+                stability_factor = -0.08
+                static_anti_air_damage_factor = -0.05
+                compliance_gain = 0.05
+                special_project_speed_factor = 0.1
+                special_project_facility_supply_consumption_factor = 0.1
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+                research_speed_factor = 0.12
+                ahead_of_time_research_factor = -0.10
+                synthetic_resources_cost_factor = -0.15
+                operation_cost_factor = -0.15
+                out_of_supply_factor = -0.06
+                max_planning = 0.05
+            }
+        }
+    }
+    country = {
+        eurobank_15 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.20
+				industry_repair_factor = -0.05
+				production_factory_start_efficiency_factor = 0.12
+                local_resources_factor = -0.05
+                fuel_gain_factor = -0.05
+                production_factory_efficiency_gain_factor = 0.12
+                production_factory_max_efficiency_factor = 0.12
+                production_speed_buildings_factor = 0.12
+                stability_factor = -0.1
+                static_anti_air_damage_factor = -0.08
+                compliance_gain = -0.05
+                special_project_speed_factor = 0.1
+                special_project_facility_supply_consumption_factor = 0.1
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+                research_speed_factor = 0.12
+                ahead_of_time_research_factor = -0.10
+                synthetic_resources_cost_factor = -0.15
+                operation_cost_factor = -0.15
+                out_of_supply_factor = -0.1
+                max_planning = 0.05
+                infrastructure_construction_factor = 0.08
+            }
+        }
+    }
+    country = {
+        eurobank_16 = {
+            picture = EEC_eurobank
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_start_efficiency_factor = 0.12
+                production_factory_efficiency_gain_factor = 0.12
+                production_factory_max_efficiency_factor = 0.12
+                production_speed_buildings_factor = 0.15
+                stability_factor = -0.08
+                compliance_gain = 0.06
+                special_project_speed_factor = 0.15
+                special_project_facility_supply_consumption_factor = 0.08
+                political_power_factor = 0.05
+                agency_upgrade_time = -0.08
+                command_power_gain = 0.05
+                license_tech_difference_speed = 0.04
+                research_speed_factor = 0.12
+                ahead_of_time_research_factor = -0.10
+                synthetic_resources_cost_factor = -0.15
+                operation_cost_factor = -0.15
+                out_of_supply_factor = -0.15
+                max_planning = 0.05
+                infrastructure_construction_factor = 0.1
+            }
+        }
+    }
+    country = {
+        destroyed = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.5
+                coordination_bonus = -0.15
+                planning_speed = -0.1
+                max_planning_factor = -0.25
+                conscription_factor = -0.8
+                stability_factor = -0.25
+                war_support_factor = -0.2
+                political_power_factor = -0.3
+            }
+        }
+    }
+    country = {
+        supply_eec_popul = {
+            picture = EEC_supply_eec_popul
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				stability_factor = 0.15
+                war_support_factor = 0.1
+            }
+        }
+    }
+    country = {
+        supply_eec_army = {
+            picture = EEC_supply_eec_army
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				conscription_factor = 0.25
+                conscription = 0.05
+                weekly_manpower = 1000
+            }
+        }
+    }
+    country = {
+        supply_eec_eco = {
+            picture = EEC_supply_eec_eco
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = -0.15
+                stability_factor = 0.05
+            }
+        }
+    }
+    
+    country = {
+        destroyed_2 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.45
+                coordination_bonus = -0.1
+                planning_speed = -0.1
+                max_planning_factor = -0.25
+                conscription_factor = -0.8
+                stability_factor = -0.25
+                war_support_factor = -0.15
+                political_power_factor = -0.2
+            }
+        }
+    }
+    
+    country = {
+        destroyed_3 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.40
+                coordination_bonus = -0.1
+                planning_speed = -0.1
+                max_planning_factor = -0.20
+                conscription_factor = -0.75
+                stability_factor = -0.20
+                war_support_factor = -0.15
+                political_power_factor = -0.2
+            }
+        }
+    }
+    
+    country = {
+        destroyed_4 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.3
+                coordination_bonus = -0.05
+                planning_speed = -0.05
+                max_planning_factor = -0.15
+                conscription_factor = -0.50
+                stability_factor = -0.15
+                war_support_factor = -0.1
+                political_power_factor = -0.15
+            }
+        }
+    }
+    
+    country = {
+        destroyed_5 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.25
+                max_planning_factor = -0.10
+                conscription_factor = -0.35
+                stability_factor = -0.1
+                war_support_factor = -0.05
+                political_power_factor = -0.1
+            }
+        }
+    }
+    country = {
+        destroyed_6 = {
+            picture = EEC_euroindustry
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				consumer_goods_factor = 0.2
+                max_planning_factor = -0.10
+                conscription_factor = -0.25
+                stability_factor = 0.05
+                war_support_factor = -0.05
+                political_power_factor = 0.05
+            }
+        }
+    }
+    country = {
+        corporations = {
+            picture = EEC_corporations
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+				production_factory_efficiency_gain_factor = 0.03
+                production_factory_max_efficiency_factor = 0.03
+                production_factory_start_efficiency_factor = 0.02
+                production_speed_buildings_factor = 0.02
+            }
+        }
+    }
+    country = {
+        corporations_2_1 = {
+            picture = EEC_corporations
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.03
+                production_factory_max_efficiency_factor = 0.03
+                production_factory_start_efficiency_factor = 0.02
+                production_speed_buildings_factor = 0.02
+                compliance_growth = -0.05
+            }
+        }
+    }
+    country = {
+        corporations_2_2 = {
+            picture = EEC_corporations
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.03
+                production_factory_max_efficiency_factor = 0.03
+                production_factory_start_efficiency_factor = 0.02
+                production_speed_buildings_factor = 0.02
+                war_support_factor = -0.03
+            }
+        }
+    }
+    country = {
+        corporations_2_1_2 = {
+            picture = EEC_corporations
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.08
+				production_factory_efficiency_gain_factor = 0.03
+                production_factory_max_efficiency_factor = 0.03
+                production_factory_start_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.05
+                compliance_growth = -0.08
+            }
+        }
+    }
+    country = {
+        corporations_2_2_2 = {
+            picture = EEC_corporations
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.08
+				production_factory_efficiency_gain_factor = 0.06
+                production_factory_max_efficiency_factor = 0.06
+                production_factory_start_efficiency_factor = 0.02
+                production_speed_buildings_factor = 0.02
+                war_support_factor = -0.05
+            }
+        }
+    }
+    country = {
+        corporations_3 = {
+            picture = EEC_corporations
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.08
+				production_factory_efficiency_gain_factor = 0.05
+                production_factory_max_efficiency_factor = 0.05
+                production_factory_start_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.05
+                war_support_factor = -0.08
+                compliance_growth = -0.08
+            }
+        }
+    }
+    country = {
+        vs_islam = {
+            picture = EEC_vs_islam
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_attack_factor = 0.05
+            }
+        }
+    }
+    country = {
+        vs_islam_2 = {
+            picture = EEC_vs_islam
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                army_attack_factor = 0.1
+            }
+        }
+    }
+    country = {
+        central_apparat = {
+            picture = EEC_central_apparat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.1
+                stability_weekly = -0.02
+                surrender_limit = -0.12
+                weekly_manpower = -150
+            }
+        }
+    }
+    country = {
+        central_apparat_2_1 = {
+            picture = EEC_central_apparat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.1
+                stability_weekly = -0.02
+                surrender_limit = -0.08
+                weekly_manpower = -100
+            }
+        }
+    }
+    country = {
+        central_apparat_2_2 = {
+            picture = EEC_central_apparat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.05
+                stability_weekly = -0.01
+                surrender_limit = -0.10
+                weekly_manpower = -150
+            }
+        }
+    }
+    country = {
+        central_apparat_2_1_2 = {
+            picture = EEC_central_apparat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.1
+                stability_weekly = -0.02
+                surrender_limit = -0.03
+                weekly_manpower = -50
+            }
+        }
+    }
+    country = {
+        central_apparat_2_2_2 = {
+            picture = EEC_central_apparat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.03
+                surrender_limit = -0.05
+                weekly_manpower = -150
+            }
+        }
+    }
+    country = {
+        central_apparat_3 = {
+            picture = EEC_central_apparat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                stability_factor = -0.03
+                surrender_limit = -0.05
+            }
+        }
+    }
+    country = {
+        direktorat = {
+            picture = EEC_direktorat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                conscription_factor = -0.1
+                conscription = -0.05
+                compliance_gain = -0.03
+                compliance_growth = -0.03
+                army_infantry_attack_factor = -0.05
+                army_infantry_defence_factor = -0.05
+            }
+        }
+    }
+     country = {
+        direktorat_2_1 = {
+            picture = EEC_direktorat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                conscription_factor = -0.06
+                conscription = -0.05
+                compliance_gain = -0.01
+                compliance_growth = -0.01
+                army_infantry_attack_factor = -0.05
+                army_infantry_defence_factor = -0.05
+            }
+        }
+    }
+     country = {
+        direktorat_2_2 = {
+            picture = EEC_direktorat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                conscription_factor = -0.1
+                conscription = -0.02
+                compliance_gain = -0.03
+                compliance_growth = -0.03
+                army_infantry_attack_factor = -0.03
+                army_infantry_defence_factor = -0.02
+            }
+        }
+    }
+    country = {
+        direktorat_2_1_2 = {
+            picture = EEC_direktorat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                conscription_factor = -0.03
+                conscription = -0.05
+                compliance_gain = -0.01
+                compliance_growth = -0.01
+                army_infantry_attack_factor = -0.04
+                army_infantry_defence_factor = -0.04
+            }
+        }
+    }
+    country = {
+        direktorat_2_2_2 = {
+            picture = EEC_direktorat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                conscription_factor = -0.07
+                compliance_gain = -0.02
+                compliance_growth = -0.02
+                army_infantry_attack_factor = 0.03
+                army_infantry_defence_factor = 0.05
+            }
+        }
+    }
+    country = {
+        direktorat_3 = {
+            picture = EEC_direktorat
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                conscription_factor = 0.08
+                army_infantry_attack_factor = 0.05
+                army_infantry_defence_factor = 0.05
+            }
+        }
+    }
+    country = {
+        eec_euronation = {
+            picture = EEC_create_euronation
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.1
+                stability_factor = 0.08
+                subjects_autonomy_gain = -0.05
+                autonomy_manpower_share_from_subjects = 0.1
+            }
+        }
+    }
+    country = {
+        eec_euronation_2 = {
+            picture = EEC_create_euronation
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.15
+                stability_factor = 0.1
+                subjects_autonomy_gain = -0.08
+                autonomy_manpower_share_from_subjects = 0.12
+            }
+        }
+    }
+    country = {
+        eec_euronation_3 = {
+            picture = EEC_create_euronation
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.2
+                stability_factor = 0.1
+                subjects_autonomy_gain = -0.08
+                autonomy_manpower_share_from_subjects = 0.15
+            }
+        }
+    }
+    country = {
+        eec_euronation_4 = {
+            picture = EEC_create_euronation
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.25
+                stability_factor = 0.1
+                subjects_autonomy_gain = -0.1
+                autonomy_manpower_share_from_subjects = 0.15
+            }
+        }
+    }
+    country = {
+        eec_investes = {
+            picture = EEC_investes
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.05
+                stability_factor = 0.03
+                consumer_goods_factor = -0.05
+                consumer_goods_expected_value = 0.03
+            }
+        }
+    }
+    country = {
+        eec_investes_2 = {
+            picture = EEC_investes
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.07
+                stability_factor = 0.03
+                consumer_goods_factor = -0.07
+                consumer_goods_expected_value = 0.05
+            }
+        }
+    }
+    country = {
+        eec_investes_3 = {
+            picture = EEC_investes
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.08
+                stability_factor = 0.05
+                consumer_goods_factor = -0.08
+                consumer_goods_expected_value = 0.07
+            }
+        }
+    }
+    country = {
+        eec_investes_4 = {
+            picture = EEC_investes
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                political_power_factor = 0.1
+                stability_factor = 0.05
+                consumer_goods_factor = -0.1
+                consumer_goods_expected_value = 0.08
+            }
+        }
+    }
+    country = {
+        eec_mig_pol = {
+            picture = EEC_mig_pol
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                non_core_manpower = 0.05
+                local_manpower = 0.03
+            }
+        }
+    }
+    country = {
+        eec_mig_pol_2 = {
+            picture = EEC_mig_pol
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                non_core_manpower = 0.08
+                local_manpower = 0.05
+            }
+        }
+    }
+    country = {
+        eec_mig_pol_3 = {
+            picture = EEC_mig_pol
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                non_core_manpower = 0.12
+                local_manpower = 0.08
+            }
+        }
+    }
+    country = {
+        eec_mig_pol_4 = {
+            picture = EEC_mig_pol
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                non_core_manpower = 0.15
+                local_manpower = 0.1
+            }
+        }
+    }
+    country = {
+        eec_send_volont = {
+            picture = EEC_send_volonts
+
+            allowed = { always = no }
+            allowed_civil_war = { always = yes }
+            removal_cost = -1
+
+            cancel = {
+                NOT = { has_government = liberalism }
+            }
+
+            modifier = {
+                send_volunteer_size = 3
+                send_volunteer_factor = 0.15
+                send_volunteers_tension = -0.2
+                air_volunteer_cap = 0.25
+            }
+        }
+    }
+}

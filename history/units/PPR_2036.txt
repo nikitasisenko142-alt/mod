@@ -1,0 +1,208 @@
+division_template = {
+	name = "Brygada Pancerna Ludowa"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Brygada Zmotoryzowana"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Brygada Szturmowa"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Brygada Milicji Ludowej"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "1 Brygada Pancerna Ludowa"
+		division_template = "Brygada Pancerna Ludowa"
+		location = 9427
+	}
+	division = {
+		name = "2 Brygada Zmotoryzowana"
+		division_template = "Brygada Zmotoryzowana"
+		location = 3458
+	}
+	division = {
+		name = "4 Brygada Zmotoryzowana"
+		division_template = "Brygada Zmotoryzowana"
+		location = 11301
+	}
+	division = {
+		name = "1 Brygada Szturmowa"
+		division_template = "Brygada Szturmowa"
+		location = 11399
+	}
+	division = {
+		name = "2 Brygada Szturmowa"
+		division_template = "Brygada Szturmowa"
+		location = 9494
+	}
+	division = {
+		name = "1 Brygada Milicji Ludowej"
+		division_template = "Brygada Milicji Ludowej"
+		location = 11430
+	}
+	division = {
+		name = "2 Brygada Milicji Ludowej"
+		division_template = "Brygada Milicji Ludowej"
+		location = 442
+	}
+	division = {
+		name = "3 Brygada Milicji Ludowej"
+		division_template = "Brygada Milicji Ludowej"
+		location = 13205
+	}
+	division = {
+		name = "3 Brygada Szturmowa"
+		division_template = "Brygada Szturmowa"
+		location = 11532
+	}
+	division = {
+		name = "4 Brygada Milicji Ludowej"
+		division_template = "Brygada Milicji Ludowej"
+		location = 3521
+	}
+}

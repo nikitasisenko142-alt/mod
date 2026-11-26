@@ -1,0 +1,159 @@
+capital = 1062
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 3
+	liberal_conservatism = 0
+	conservatism = 7
+	authoritarianism = 0
+	despotism = 80
+	fundamentalism = 0
+	ultra_statism = 7
+	fascism = 3
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "WPO_leader_uchyoniy_sovet"
+	picture = "gfx/leaders/WPO/portrait_uchyoniy_sovet.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_uchyoniy_sovet"
+	picture = "gfx/leaders/WPO/portrait_uchyoniy_sovet.png"
+	ideology = idg_meritocratic_scientism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_uchyoniy_sovet"
+	picture = "gfx/leaders/WPO/portrait_uchyoniy_sovet.png"
+	ideology = idg_neosocialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_uchyoniy_sovet"
+	picture = "gfx/leaders/WPO/portrait_uchyoniy_sovet.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_anarchism"
+	picture = "gfx/leaders/WPO/portrait_yuri_safonov.png"
+	ideology = idg_anarcho_primitivism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_communism"
+	picture = "gfx/leaders/WPO/portrait_sergey_voronov.png"
+	ideology = idg_national_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_progressivism"
+	picture = "gfx/leaders/WPO/portrait_konstantin_maslov.png"
+	ideology = idg_progressivism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_liberalism"
+	picture = "gfx/leaders/WPO/portrait_boris_kirillov.png"
+	ideology = idg_oligarchic_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_liberal_conservatism"
+	picture = "gfx/leaders/WPO/portrait_pavel_tikhonov.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_conservatism"
+	picture = "gfx/leaders/WPO/portrait_viktor_zhukovsky.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_despotism"
+	picture = "gfx/leaders/WPO/portrait_nikolay_rybakov.png"
+	ideology = idg_technocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_fundamentalism"
+	picture = "gfx/leaders/WPO/portrait_dmitry_yermolov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_fascism"
+	picture = "gfx/leaders/WPO/portrait_oleg_orlov.png"
+	ideology = idg_national_bolshevism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "WPO_leader_national_socialism"
+	picture = "gfx/leaders/WPO/portrait_mikhail_gromov.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+set_convoys = 50

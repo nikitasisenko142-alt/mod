@@ -1,0 +1,175 @@
+division_template = {
+	name = "Hvardzeyskaya Mekhanizavanaya Bryhada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+		artillery = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Matastralkovaya Bryhada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Tankavaya Bryhada"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Bryhada Unutranykh Voysk" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "120-ya Hvardzeyskaya Mekhanizavanaya Bryhada"
+		location = 11370
+		division_template = "Hvardzeyskaya Mekhanizavanaya Bryhada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "103-ya Hvardzeyskaya Asobnaya Bryhada" 
+		location = 11370
+		division_template = "Hvardzeyskaya Mekhanizavanaya Bryhada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.7
+	}
+	division = {
+		name = "6-ya Hvardzeyskaya Mekhanizavanaya Bryhada"
+		location = 11370
+		division_template = "Hvardzeyskaya Mekhanizavanaya Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "19-ya Asobnaya Matastralkovaya Bryhada"
+		location = 11370
+		division_template = "Matastralkovaya Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "74-ya Asobnaya Matastralkovaya Bryhada"
+		location = 11370
+		division_template = "Matastralkovaya Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "50-ya Asobnaya Matastralkovaya Bryhada"
+		location = 11370
+		division_template = "Matastralkovaya Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "7-ya Hvardzeyskaya Tankavaya Bryhada"
+		location = 11370
+		division_template = "Tankavaya Bryhada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "11-ya Tankavaya Bryhada"
+		location = 11370
+		division_template = "Tankavaya Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "1-ya Minskaya Bryhada Unutranykh Voysk"
+		location = 11370
+		division_template = "Bryhada Unutranykh Voysk"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "3-ya Vicebskaya Bryhada Unutranykh Voysk"
+		location = 11370
+		division_template = "Bryhada Unutranykh Voysk"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "5-ya Homelskaya Bryhada Unutranykh Voysk" 
+		location = 11370
+		division_template = "Bryhada Unutranykh Voysk"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "4-ya Mahilyowskaya Bryhada Unutranykh Voysk"
+		location = 11370
+		division_template = "Bryhada Unutranykh Voysk"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "6-ya Bresckaya Bryhada Unutranykh Voysk"
+		location = 11370
+		division_template = "Bryhada Unutranykh Voysk"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "7-ya Hrodzenskaya Bryhada Unutranykh Voysk"
+		location = 11370
+		division_template = "Bryhada Unutranykh Voysk"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+}

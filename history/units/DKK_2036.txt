@@ -1,0 +1,208 @@
+division_template = {
+	name = "Panzerbrigade der Donaukommunen"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Motorisierte Schutzenbrigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Sonderaufgabenbrigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Volksmilizbrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "1. Motorisierte Schutzenbrigade"
+		division_template = "Motorisierte Schutzenbrigade"
+		location = 11542
+	}
+	division = {
+		name = "2. Motorisierte Schutzenbrigade"
+		division_template = "Motorisierte Schutzenbrigade"
+		location = 3569
+	}
+	division = {
+		name = "3. Motorisierte Schutzenbrigade"
+		division_template = "Motorisierte Schutzenbrigade"
+		location = 9692
+	}
+	division = {
+		name = "4. Motorisierte Schutzenbrigade"
+		division_template = "Motorisierte Schutzenbrigade"
+		location = 6562
+	}
+	division = {
+		name = "1. Panzerbrigade der Donaukommunen"
+		division_template = "Panzerbrigade der Donaukommunen"
+		location = 11666
+	}
+	division = {
+		name = "Volksmilizbrigade Wien"
+		division_template = "Volksmilizbrigade"
+		location = 732
+	}
+	division = {
+		name = "Volksmilizbrigade Linz"
+		division_template = "Volksmilizbrigade"
+		location = 6562
+	}
+	division = {
+		name = "Volksmilizbrigade Bratislava"
+		division_template = "Volksmilizbrigade"
+		location = 3414
+	}
+	division = {
+		name = "1. Sonderaufgabenbrigade"
+		division_template = "Sonderaufgabenbrigade"
+		location = 541
+	}
+	division = {
+		name = "Volksmilizbrigade Budapest"
+		division_template = "Volksmilizbrigade"
+		location = 6690
+	}
+}

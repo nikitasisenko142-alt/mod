@@ -1,0 +1,15 @@
+state = {
+	id = 1116
+	name = "STATE_1116"
+	manpower = 11703393
+	state_category = megalopolis
+	history = {
+		owner = RGS
+		add_core_of = RGS
+		add_claim_by = USA
+		buildings = {
+			infrastructure = 4
+		}
+	}
+	provinces = { 859 3878 13628 13629 }
+}

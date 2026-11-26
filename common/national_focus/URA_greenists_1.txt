@@ -1,0 +1,413 @@
+focus_tree = {
+	id = URA_greenists_1
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = URA
+		}
+	}
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	default = no
+	reset_on_civilwar = no
+	focus = {
+		id = URA_greenist_right_cause
+		icon = URA_greenist_right_cause
+		x = 15
+		y = 0
+		cost = 2
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.6 days = 1 }
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.20
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.08
+			}
+			add_stability = -0.05
+			URA = {
+				add_dynamic_modifier = { modifier = URA_greenist_power }
+			}
+			custom_effect_tooltip = ura_great_right_cause_tip
+			custom_effect_tooltip = ura_g_power_dm_give
+		}
+	}
+	focus = {
+		id = URA_greenist_create_powers_that_be
+		icon = URA_greenist_create_powers_that_be
+		x = 0
+		y = 1
+		relative_position_id = URA_greenist_right_cause
+		prerequisite = {
+			focus = URA_greenist_right_cause
+		}
+		cost = 3
+		completion_reward = {
+		country_event = { id = URA_greenist_flavor.5 days = 1 }
+		add_stability = 0.03
+			custom_effect_tooltip = URA_greenist_create_powers_that_be_effect_tip
+			add_to_variable = { URA_greenist_power_consumer_goods_factor = -0.15 }
+			add_to_variable = { URA_greenist_power_economy_cost_factor = -0.4 }
+			add_to_variable = { URA_greenist_power_mobilization_laws_cost_factor = -0.4 }
+			add_to_variable = { URA_greenist_power_trade_laws_cost_factor = -0.4 }
+		}
+	}
+	focus = {
+		id = URA_greenist_everywhere
+		icon = URA_greenist_everywhere
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_create_powers_that_be
+		prerequisite = {
+			focus = URA_greenist_create_powers_that_be
+		}
+		available = {
+			has_completed_focus = URA_greenist_internal_split
+		}
+		cost = 3
+		completion_reward = {
+			custom_effect_tooltip = URA_greenist_everywhere_effect_tip
+			add_to_variable = { URA_greenist_power_army_org_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_conscription_factor= 0.07 }
+			country_event = ura_g.2
+		}
+	}
+	focus = {
+		id = URA_greenist_internal_split
+		icon = URA_greenist_internal_split
+		x = 2
+		y = 1
+		relative_position_id = URA_greenist_create_powers_that_be
+		prerequisite = {
+			focus = URA_greenist_create_powers_that_be
+		}
+		cost = 3
+		completion_reward = {
+
+			custom_effect_tooltip = start_ura_g_split
+            custom_effect_tooltip = start_events_ura_g_split
+
+			hidden_effect = {
+            	set_variable = { URA_byk_points = 0 }
+            	set_variable = { URA_feniks_points = 0 }
+	    	}
+			country_event = ura_g.7
+		}
+	}
+	focus = {
+		id = URA_greenist_integrate_greater_urals
+		icon = URA_greenist_integrate_greater_urals
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_everywhere
+		prerequisite = {
+			focus = URA_greenist_everywhere
+		}
+		cost = 3
+		completion_reward = {
+			country_event = { id = URA_greenist_flavor.16 days = 7 }
+			custom_effect_tooltip = integrate_new_regions_tip
+				652 = { add_core_of = URA 	remove_core_of = MSK }
+				651 = { add_core_of = URA 	remove_core_of = MSK  }
+				582 = { add_core_of = URA 	remove_core_of = MSK  }
+				398 = { add_core_of = URA 	remove_core_of = MSK  }
+				399 = { add_core_of = URA 	remove_core_of = MSK  }
+				1054 = { add_core_of = URA 	remove_core_of = MSK  }
+				1053 = { add_core_of = URA 	remove_core_of = MSK  }
+				581 = { add_core_of = URA 	remove_core_of = MSK  }
+				652 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+					}
+				}
+				582 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+					}
+				}
+				581 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+					}
+				}
+			
+		}
+	}
+	focus = {
+		id = URA_greenist_rollback_of_liberal_processes
+		icon = URA_greenist_rollback_of_liberal_processes
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_everywhere
+		prerequisite = {
+			focus = URA_greenist_everywhere
+		}
+		cost = 3
+		completion_reward = {
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.1
+			}
+			country_event = { id = URA_greenist_flavor.18 days = 7 }
+			add_to_variable = { URA_greenist_power_fascism_drift = 0.02 }
+			add_to_variable = { URA_greenist_power_political_power_factor = 0.15 }
+			add_to_variable = { URA_greenist_power_stability_factor = 0.1 }
+			custom_effect_tooltip = URA_greenist_rollback_of_liberal_processes_effect_tip
+		}
+	}
+	focus = {
+		id = URA_greenist_cooperate_with_moscow
+		icon = URA_greenist_cooperate_with_moscow
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_internal_split
+		prerequisite = {
+			focus = URA_greenist_internal_split
+		}
+		cost = 3
+		completion_reward = {
+			MSK = {
+				country_event = {
+					id = msk_coup.4
+				}
+				add_opinion_modifier = {
+					target = URA
+					modifier = large_increase
+				}
+				random_owned_state = {
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+					}
+					add_extra_state_shared_building_slots = 1
+				}
+				random_owned_state = {
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+					}
+					add_extra_state_shared_building_slots = 1
+				}
+			}
+			URA = {
+				add_opinion_modifier = {
+					target = MSK
+					modifier = large_increase
+				}
+				random_owned_state = {
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+					}
+					add_extra_state_shared_building_slots = 1
+				}
+				random_owned_state = {
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+					}
+					add_extra_state_shared_building_slots = 1
+				}
+			}
+			add_to_variable = { URA_greenist_power_political_power_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_stability_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_consumer_goods_factor = -0.05 }
+			custom_effect_tooltip = URA_greenist_cooperate_with_moscow_effect_tip
+		}
+		mutually_exclusive = {
+			focus = URA_greenist_exploit_moscow
+		}
+	}
+	focus = {
+		id = URA_greenist_exploit_moscow
+		icon = URA_greenist_exploit_moscow
+		x = 1
+		y = 1
+		relative_position_id = URA_greenist_internal_split
+		prerequisite = {
+			focus = URA_greenist_internal_split
+		}
+		cost = 3
+		completion_reward = {
+			MSK = {
+				country_event = {
+					id = msk_coup.4
+				}
+				add_stability = -0.08
+				add_opinion_modifier = {
+					target = URA
+					modifier = large_decrease
+				}
+				random_owned_state = {
+					remove_building = {
+						type = industrial_complex
+						level = 2
+					}
+				}
+				random_owned_state = {
+					remove_building = {
+						type = arms_factory
+						level = 2
+					}
+				}
+			}
+			URA = {
+				add_stability = 0.08
+				add_opinion_modifier = {
+					target = MSK
+					modifier = large_decrease
+				}
+				random_owned_state = {
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+					}
+					add_extra_state_shared_building_slots = 1
+				}
+				random_owned_state = {
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+					}
+					add_extra_state_shared_building_slots = 1
+				}
+			}
+		}
+		mutually_exclusive = {
+			focus = URA_greenist_cooperate_with_moscow
+		}
+	}
+	focus = {
+		id = URA_greenist_own_path
+		icon = URA_greenist_own_path
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_rollback_of_liberal_processes
+		prerequisite = {
+			focus = URA_greenist_rollback_of_liberal_processes
+		}
+		prerequisite = {
+			focus = URA_greenist_integrate_greater_urals
+		}
+		cost = 3
+		completion_reward = {
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.15
+			}
+			add_war_support = 0.1
+			country_event = ura_g.4
+		}
+	}
+	focus = {
+		id = URA_greenist_struggle_continues
+		icon = URA_greenist_struggle_continues
+		x = -1
+		y = 1
+		relative_position_id = URA_greenist_exploit_moscow
+		prerequisite = {
+			focus = URA_greenist_exploit_moscow
+			focus = URA_greenist_cooperate_with_moscow
+		}
+		cost = 3
+		completion_reward = {
+			add_stability = -0.05
+			country_event = ura_g.3
+			custom_effect_tooltip = URA_greenist_struggle_continues_effect_tip
+			add_to_variable = { URA_greenist_power_stability_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_consumer_goods_factor = -0.05 }
+			add_to_variable = { URA_greenist_power_production_speed_buildings_factor = 0.20 }
+			add_to_variable = { URA_greenist_power_economy_cost_factor = -0.25 }
+			add_to_variable = { URA_greenist_power_mobilization_laws_cost_factor = -0.25 }
+			add_to_variable = { URA_greenist_power_trade_laws_cost_factor = -0.25 }
+		}
+	}
+	focus = {
+		id = URA_greenist_dot_the_is
+		icon = URA_greenist_dot_the_is
+		x = -2
+		y = 1
+		relative_position_id = URA_greenist_struggle_continues
+		prerequisite = {
+			focus = URA_greenist_struggle_continues
+		}
+		prerequisite = {
+			focus = URA_greenist_own_path
+		}
+		cost = 4
+		completion_reward = {
+			if = {
+				limit = {
+					check_variable = {
+						URA_feniks_points > URA_byk_points
+			}
+				}
+				create_country_leader = {
+                			name = "Alexei 'Feniks' Sinitsyn"
+                			picture = "gfx/leaders/URA/portrait_feniks.png"
+                			ideology = idg_reformist_fascism
+                			traits = {}
+            			}
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+				}
+			add_to_variable = { URA_greenist_power_political_power_factor = -0.05 }
+			add_to_variable = { URA_greenist_power_stability_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_production_speed_buildings_factor = 0.05 }
+			add_to_variable = { URA_greenist_power_economy_cost_factor = -0.25 }
+			add_to_variable = { URA_greenist_power_mobilization_laws_cost_factor = -0.25 }
+			add_to_variable = { URA_greenist_power_trade_laws_cost_factor = -0.25 }
+			add_to_variable = { URA_greenist_power_fascism_drift = -0.03 }
+			}
+			if = {
+				limit = {
+					check_variable = {
+						URA_feniks_points < URA_byk_points
+			}
+				}
+				create_country_leader = {
+                			name = "Oleg 'Byk' Streltsov"
+                			picture = "gfx/leaders/URA/portrait_byk.png"
+                			ideology = idg_ural_fascism
+                			traits = {}
+            			}
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+				}
+			add_to_variable = { URA_greenist_power_political_power_factor = -0.1 }
+			add_to_variable = { URA_greenist_power_stability_factor = -0.05 }
+			add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.1 }
+			add_to_variable = { URA_greenist_power_production_speed_buildings_factor = 0.15 }
+			add_to_variable = { URA_greenist_power_economy_cost_factor = -0.1 }
+			add_to_variable = { URA_greenist_power_mobilization_laws_cost_factor = -0.1 }
+			add_to_variable = { URA_greenist_power_trade_laws_cost_factor = 0.15 }
+			add_to_variable = { URA_greenist_power_fascism_drift = 0.03 }
+			}
+			country_event = ura_g.5
+			custom_effect_tooltip = choise_your_ura_g_power
+			if = {
+				limit = {
+					URA = {
+						has_completed_focus = URA_greenist_struggle_continues
+						has_completed_focus = URA_greenist_own_path
+					}
+				}
+				custom_effect_tooltip = URA_greenist_dot_the_is_effect_tip
+			}
+		}
+	}
+}

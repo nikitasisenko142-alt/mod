@@ -1,0 +1,54 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_URA_full_sovereignty"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_full_sovereignty.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_consolidation_around_urals"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_consolidation_around_urals.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_general_infrastructure_development"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_general_infrastructure_development.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_ensure_autarky"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_ensure_autarky.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_raise_ural_nation"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_raise_ural_nation.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_cooperate_with_subordinates"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_cooperate_with_subordinates.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_people_in_formation"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_people_in_formation.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_crisis_overcome"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_crisis_overcome.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_adapt_to_recession"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_adapt_to_recession.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_markets_in_the_east"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_markets_in_the_east.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_hope_for_the_best"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_hope_for_the_best.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_prepare_for_the_worst"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_prepare_for_the_worst.dds"
+	}
+	spriteType = {
+		name = "GFX_URA_greenist_withdraw_into_oneself"
+		texturefile = "gfx/interface/goals/URA_greenist_3/URA_greenist_withdraw_into_oneself.dds"
+	}
+}

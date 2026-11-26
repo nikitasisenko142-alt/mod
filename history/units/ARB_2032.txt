@@ -1,0 +1,138 @@
+division_template = {
+	name = "National Guard Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Strategic Garrison Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Mountain Rangers"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Wyoming Ranchers Militia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "115th Field Artillery Brigade 'Cowboy'"
+		location = 4723
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "90th Security Forces Brigade 'Warren AFB'"
+		location = 4723
+		division_template = "Strategic Garrison Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1st Wyoming National Guard Brigade 'Cheyenne'"
+		location = 4723
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd Wyoming Infantry Brigade 'Casper'"
+		location = 4723
+		division_template = "National Guard Brigade"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "1st Yellowstone Ranger Brigade"
+		location = 4723
+		division_template = "Mountain Rangers"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2nd Grand Teton Mountain Guard"
+		location = 4723
+		division_template = "Mountain Rangers"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "3rd Laramie Plains Volunteer Brigade"
+		location = 4723
+		division_template = "Wyoming Ranchers Militia"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "4th Wind River Militia"
+		location = 4723
+		division_template = "Wyoming Ranchers Militia"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "5th Bighorn Mountain Defense Force"
+		location = 4723
+		division_template = "Wyoming Ranchers Militia"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.30
+	}
+}

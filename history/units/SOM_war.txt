@@ -1,0 +1,131 @@
+﻿division_template = {
+	name = "Guuto Kumaandooska"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Guuto Gorgor"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Guuto Lugta Regular"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Milshiyaadka Macawisley"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Guuto Kumaandooska 'Danab'"
+		location = 2063
+		division_template = "Guuto Kumaandooska"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+
+	division = {
+		name = "1-ra Guuto 'Gorgor'"
+		location = 12991
+		division_template = "Guuto Gorgor"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.5
+	}
+
+	division = {
+		name = "2-ra Guuto 'Gorgor'"
+		location = 12991
+		division_template = "Guuto Gorgor"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Guuto 12-ka Abriil"
+		location = 4909
+		division_template = "Guuto Lugta Regular"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "Guuto 21-aad"
+		location = 4909
+		division_template = "Guuto Lugta Regular"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Guuto 27-aad"
+		location = 10891
+		division_template = "Guuto Lugta Regular"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "Guuto 43-aad"
+		location = 10891
+		division_template = "Guuto Lugta Regular"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "Guuto 60-aad"
+		location = 10891
+		division_template = "Guuto Lugta Regular"
+		start_equipment_factor = 0.5
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "Milshiyaadka Macawisley 'Hiran'"
+		location = 12991
+		division_template = "Milshiyaadka Macawisley"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.15
+	}
+}

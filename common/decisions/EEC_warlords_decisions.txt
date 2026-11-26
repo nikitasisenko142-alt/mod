@@ -1,0 +1,473 @@
+EEC_warlords_war_GER = {
+    german_state_declare_war = {
+		icon = generic_prepare_civil_war
+
+		allowed = {
+			OR = {
+				original_tag = GER
+				original_tag = DDW
+				original_tag = DDR
+				original_tag = HMR
+				original_tag = BAY
+				original_tag = IRG
+				original_tag = VLK
+			}
+		}
+
+		targets = { GER DDW DDR HMR BAY IRG VLK }
+
+		target_trigger = {
+			FROM = {
+				NOT = { tag = ROOT }              
+				NOT = { has_war_with = ROOT }    
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+				NOT = { is_subject_of = FROM }
+			}
+		}
+
+		available = {
+			has_political_power > 100
+			NOT = { has_country_flag = german_infighting_cooldown }
+		}
+
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 90
+
+		complete_effect = {
+			set_country_flag = {
+				flag = german_infighting_cooldown
+				days = 90
+			}
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+	}
+    EEC_unification_ger_states = {
+        icon = decision_category_generic
+
+		allowed = {
+			OR = {
+				original_tag = GER
+				original_tag = DDW
+				original_tag = DDR
+				original_tag = HMR
+				original_tag = BAY
+				original_tag = IRG
+				original_tag = VLK
+			}
+		}
+
+
+		available = {
+			OR = { original_tag = GER  NOT = { country_exists = GER } }
+			OR = { original_tag = DDW  NOT = { country_exists = DDW } }
+			OR = { original_tag = DDR  NOT = { country_exists = DDR } }
+			OR = { original_tag = HMR  NOT = { country_exists = HMR } }
+			OR = { original_tag = BAY  NOT = { country_exists = BAY } }
+			OR = { original_tag = IRG  NOT = { country_exists = IRG } }
+			OR = { original_tag = VLK  NOT = { country_exists = VLK } }
+		}
+
+		cost = 100
+		fire_only_once = yes
+
+		complete_effect = {
+    			every_owned_state = {
+					if = {
+						limit = {
+            				NOT = { is_core_of = ROOT }
+        				}
+        				add_core_of = ROOT
+					}
+    			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+    }
+}
+
+
+
+
+
+
+EEC_warlords_war_POL = {
+    polish_state_declare_war = {
+		icon = generic_prepare_civil_war
+
+		allowed = {
+			OR = {
+				original_tag = POL
+			    original_tag = CHN
+			    original_tag = PPR
+			    original_tag = SIL
+			}
+		}
+
+		targets = { POL PPR SIL CHN }
+
+		
+		target_trigger = {
+			FROM = {
+				NOT = { tag = ROOT }              
+				NOT = { has_war_with = ROOT }     
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+				NOT = { is_subject_of = FROM }
+			}
+		}
+
+		available = {
+			has_political_power > 100
+			NOT = { has_country_flag = poland_infighting_cooldown }
+		}
+
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 90
+
+		complete_effect = {
+			set_country_flag = {
+				flag = poland_infighting_cooldown
+				days = 90
+			}
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+	}
+    EEC_unification_pol_states = {
+        icon = decision_category_generic
+
+		allowed = {
+			OR = {
+				original_tag = POL
+			    original_tag = CHN
+			    original_tag = PPR
+			    original_tag = SIL
+			}
+		}
+
+		available = {
+			OR = { original_tag = POL  NOT = { country_exists = POL } }
+			OR = { original_tag = PPR  NOT = { country_exists = PPR } }
+			OR = { original_tag = CHN  NOT = { country_exists = CHN } }
+			OR = { original_tag = SIL  NOT = { country_exists = SIL } }
+		}
+
+		cost = 100
+		fire_only_once = yes
+
+		complete_effect = {
+    			every_owned_state = {
+					if = {
+						limit = {
+            				NOT = { is_core_of = ROOT }
+        				}
+        				add_core_of = ROOT
+					}
+    			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+    }
+}
+
+
+
+
+
+
+
+
+
+EEC_warlords_war_AUS = {
+    dunai_state_declare_war = {
+		icon = generic_prepare_civil_war
+
+		allowed = {
+			OR = {
+				original_tag = AUS
+			    original_tag = DKK
+			}
+		}
+
+		targets = { AUS DKK }
+
+		
+		target_trigger = {
+			FROM = {
+				NOT = { tag = ROOT }              
+				NOT = { has_war_with = ROOT }     
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+				NOT = { is_subject_of = FROM }
+			}
+		}
+
+		available = {
+			has_political_power > 100
+			NOT = { has_country_flag = dunai_infighting_cooldown }
+		}
+
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 90
+
+		complete_effect = {
+			set_country_flag = {
+				flag = dunai_infighting_cooldown
+				days = 90
+			}
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+	}
+    EEC_unification_aus_states = {
+        icon = decision_category_generic
+
+		allowed = {
+			OR = {
+				original_tag = AUS
+			    original_tag = DKK
+			}
+		}
+
+		available = {
+			OR = { original_tag = AUS  NOT = { country_exists = AUS } }
+			OR = { original_tag = DKK  NOT = { country_exists = DKK } }
+		}
+
+		cost = 100
+		fire_only_once = yes
+
+		complete_effect = {
+    			every_owned_state = {
+					if = {
+						limit = {
+            				NOT = { is_core_of = ROOT }
+        				}
+        				add_core_of = ROOT
+					}
+    			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+    }
+}
+
+
+
+
+
+
+
+
+
+EEC_warlords_war_FRA = {
+    french_state_declare_war = {
+		icon = generic_prepare_civil_war
+
+		allowed = {
+			OR = {
+				original_tag = BRG
+			    original_tag = HOL
+                original_tag = EUC
+                original_tag = BEL
+			}
+		}
+
+		targets = { BRG HOL EUC BEL }
+
+		
+		target_trigger = {
+			FROM = {
+				NOT = { tag = ROOT }              
+				NOT = { has_war_with = ROOT }     
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+				NOT = { is_subject_of = FROM }
+			}
+		}
+
+		available = {
+			has_political_power > 100
+			NOT = { has_country_flag = blx_infighting_cooldown }
+		}
+
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 90
+
+		complete_effect = {
+			set_country_flag = {
+				flag = blx_infighting_cooldown
+				days = 90
+			}
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+	}
+    EEC_unification_fra_states = {
+        icon = decision_category_generic
+
+		allowed = {
+			OR = {
+				original_tag = BEL
+			    original_tag = HOL
+                original_tag = EUC
+			    original_tag = BRG
+			}
+		}
+
+		available = {
+			OR = { original_tag = BEL  NOT = { country_exists = BEL } }
+			OR = { original_tag = HOL  NOT = { country_exists = HOL } }
+            OR = { original_tag = BRG  NOT = { country_exists = BRG } }
+			OR = { original_tag = EUC  NOT = { country_exists = EUC } }
+		}
+
+		cost = 100
+		fire_only_once = yes
+
+		complete_effect = {
+    			every_owned_state = {
+					if = {
+						limit = {
+            				NOT = { is_core_of = ROOT }
+        				}
+        				add_core_of = ROOT
+					}
+    			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+    }
+}
+
+
+
+
+
+
+
+
+
+EEC_warlords_war_ENG = {
+    english_state_declare_war = {
+		icon = generic_prepare_civil_war
+
+		allowed = {
+			OR = {
+				original_tag = ONA
+			    original_tag = ING
+                original_tag = ENG
+			}
+		}
+
+		targets = { ONA ING ENG }
+
+		
+		target_trigger = {
+			FROM = {
+				NOT = { tag = ROOT }              
+				NOT = { has_war_with = ROOT }     
+				NOT = { is_in_faction_with = ROOT }
+				NOT = { is_subject_of = ROOT }
+				NOT = { is_subject_of = FROM }
+			}
+		}
+
+		available = {
+			has_political_power > 100
+			NOT = { has_country_flag = eng_infighting_cooldown }
+		}
+
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 90
+
+		complete_effect = {
+			set_country_flag = {
+				flag = eng_infighting_cooldown
+				days = 90
+			}
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+	}
+    EEC_unification_eng_states = {
+        icon = decision_category_generic
+
+		allowed = {
+			OR = {
+				original_tag = ONA
+			    original_tag = ING
+                original_tag = ENG
+			}
+		}
+
+		available = {
+			OR = { original_tag = ONA  NOT = { country_exists = ONA } }
+			OR = { original_tag = ENG  NOT = { country_exists = ENG } }
+            OR = { original_tag = ING  NOT = { country_exists = ING } }
+		}
+
+		cost = 100
+		fire_only_once = yes
+
+		complete_effect = {
+    			every_owned_state = {
+					if = {
+						limit = {
+            				NOT = { is_core_of = ROOT }
+        				}
+        				add_core_of = ROOT
+					}
+    			}
+		}
+
+		ai_will_do = {
+			factor = 1 
+		}
+    }
+}

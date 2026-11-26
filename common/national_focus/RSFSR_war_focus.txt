@@ -1,0 +1,214 @@
+focus_tree = {
+	id = RSFSR_war_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = MSK
+		}
+	}
+
+	continuous_focus_position = { x = 9999 y = 9999 }
+
+	default = no
+
+	focus = {
+		id = RSFSR_thunder_from_the_east
+		icon = RSFSR_thunder_from_the_east
+		x = 15
+		y = 0
+		cost = 3
+		completion_reward = {
+			add_timed_idea = {
+                idea = RSFSR_influx_volunteers 
+                days = 120
+            }
+			add_war_support = 0.10
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = RSFSR_not_one_step_back
+		icon = RSFSR_not_one_step_back
+		prerequisite = { focus = RSFSR_thunder_from_the_east }
+		x = 15
+		y = 1
+		cost = 6
+		completion_reward = {
+			add_ideas = RSFSR_emergency_measures
+			add_ideas = extensive_conscription
+		}
+	}
+
+	focus = {
+		id = RSFSR_factories_barbed_wire
+		icon = RSFSR_factories_barbed_wire
+		prerequisite = { focus = RSFSR_not_one_step_back }
+		x = 13
+		y = 2
+		cost = 6
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RSFSR_emergency_measures
+				add_idea = RSFSR1_emergency_measures
+			}
+			add_idea = war_economy
+			add_manpower = -20000
+		}
+	}
+
+	focus = {
+		id = RSFSR_grain_requisition
+		icon = RSFSR_grain_requisition
+		prerequisite = { focus = RSFSR_not_one_step_back }
+		x = 17
+		y = 2
+		cost = 6
+		available = {
+			has_completed_focus = RSFSR_factories_barbed_wire
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RSFSR1_emergency_measures
+				add_idea = RSFSR2_emergency_measures
+			}
+		}
+	}
+
+	focus = {
+		id = RSFSR_scorched_earth
+		icon = RSFSR_scorched_earth
+		prerequisite = { focus = RSFSR_factories_barbed_wire }
+		prerequisite = { focus = RSFSR_grain_requisition }
+		x = 15
+		y = 3
+		cost = 6
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RSFSR2_emergency_measures
+				add_idea = RSFSR3_emergency_measures
+			}
+			add_stability = -0.05
+			add_war_support = 0.10
+		}
+	}
+
+	focus = {
+		id = RSFSR_humane_approach
+		icon = RSFSR_humane_approach
+		prerequisite = { focus = RSFSR_scorched_earth }
+		mutually_exclusive = { focus = RSFSR_no_mercy }
+		x = 13
+		y = 4
+		cost = 6
+		completion_reward = {
+			add_stability = 0.08
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = RSFSR_no_mercy
+		icon = RSFSR_no_mercy
+		prerequisite = { focus = RSFSR_scorched_earth }
+		mutually_exclusive = { focus = RSFSR_humane_approach }
+		x = 17
+		y = 4
+		cost = 3
+		completion_reward = {
+			add_war_support = 0.10
+			add_stability = -0.05
+		}
+	}
+
+	focus = {
+	id = RSFSR_lure_them_over
+	icon = RSFSR_lure_them_over
+	prerequisite = { focus = RSFSR_humane_approach focus = RSFSR_no_mercy } 
+	x = 15
+	y = 5
+	cost = 6
+	
+	completion_reward = {
+		add_political_power = 75
+		add_army_experience = 25
+		add_manpower = 5000
+		custom_effect_tooltip = lure_them_over_tt
+   		hidden_effect = {
+            	          country_event = { id = ural_uprising_events.1 }
+			  country_event = { id = MSK_flavor.2 days = 28 }
+		}
+	}
+}
+
+	focus = {
+		id = RSFSR_confiscation_motor_pool
+		icon = RSFSR_confiscation_motor_pool
+		prerequisite = { focus = RSFSR_lure_them_over }
+		x = 15
+		y = 6
+		cost = 6
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = 1500
+				producer = MSK
+			}
+			add_war_support = 0.05
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = RSFSR_fpv_drones
+		icon = RSFSR_fpv_drones
+		prerequisite = { focus = RSFSR_confiscation_motor_pool }
+		x = 15
+		y = 7
+		cost = 6
+		completion_reward = {
+			air_experience = 50
+		}
+	}
+
+	focus = {
+		id = RSFSR_last_stand
+		icon = RSFSR_last_stand
+		prerequisite = { focus = RSFSR_fpv_drones }
+		x = 15
+		y = 8
+		cost = 6
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RSFSR_treacherous_attack
+				add_idea = RSFSR1_treacherous_attack
+			}
+			add_war_support = 0.10
+			army_experience = 30
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+		}
+	}
+
+	focus = {
+		id = RSFSR_begin_counteroffensive
+		icon = RSFSR_begin_counteroffensive
+		prerequisite = { focus = RSFSR_last_stand }
+		x = 15
+		y = 9
+		cost = 6
+		completion_reward = {
+			add_ideas = RSFSR_long_awaited_counterattack
+                        remove_ideas = RSFSR1_treacherous_attack
+			add_war_support = 0.15
+			army_experience = 50
+			URA = {
+				remove_ideas = URA_combat_initiative
+			}
+		}
+	}
+}

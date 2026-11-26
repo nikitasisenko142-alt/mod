@@ -1,0 +1,671 @@
+guiTypes = {
+	containerWindowType = {
+		name = "flask_window"
+		position = { x = 0 y = 0 }
+		size = { width = 490 height = 380 }
+
+		# ===== power_influence =====
+		instantTextBoxType = {
+			name = "pw_label"
+			position = { x = 10 y = 10 }
+			font = "hoi_18mbs"
+			text = "flask_power_label"
+			format = left
+			maxWidth = 420
+			maxHeight = 22
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_outline"
+			spriteType = "GFX_flask_outline"
+			position = { x = 10 y = 54 }
+			pdx_tooltip = "flask_power_tt"
+		}
+		iconType = {
+			name = "pw_cell_1"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 16 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_2"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 56 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_3"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 96 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_4"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 136 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_5"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 176 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_6"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 216 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_7"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 256 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_8"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 296 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_9"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 336 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_cell_10"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 376 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_1_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 85 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_1_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 85 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_2_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 165 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_2_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 165 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_3_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 245 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_3_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 245 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_4_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 325 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_4_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 325 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_5_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 405 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "pw_lvl_5_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 405 y = 34 }
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "pw_btn"
+			quadTextureSprite = "GFX_flask_btn"
+			position = { x = 450 y = 72 }
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "flask_debug_tt"
+		}
+
+		# ===== bureaucrat_loyalty =====
+		instantTextBoxType = {
+			name = "bu_label"
+			position = { x = 10 y = 130 }
+			font = "hoi_18mbs"
+			text = "flask_bureau_label"
+			format = left
+			maxWidth = 420
+			maxHeight = 22
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_outline"
+			spriteType = "GFX_flask_outline"
+			position = { x = 10 y = 174 }
+			pdx_tooltip = "flask_bureau_tt"
+		}
+		iconType = {
+			name = "bu_cell_1"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 16 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_2"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 56 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_3"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 96 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_4"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 136 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_5"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 176 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_6"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 216 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_7"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 256 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_8"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 296 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_9"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 336 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_cell_10"
+			spriteType = "GFX_flask_cell_bureau"
+			position = { x = 376 y = 188 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_1_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 85 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_1_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 85 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_2_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 165 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_2_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 165 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_3_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 245 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_3_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 245 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_4_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 325 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_4_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 325 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_5_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 405 y = 154 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "bu_lvl_5_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 405 y = 154 }
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "bu_btn"
+			quadTextureSprite = "GFX_flask_btn"
+			position = { x = 450 y = 192 }
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "flask_debug_tt"
+		}
+
+		# ===== oligarch_support =====
+		instantTextBoxType = {
+			name = "ol_label"
+			position = { x = 10 y = 250 }
+			font = "hoi_18mbs"
+			text = "flask_oligarch_label"
+			format = left
+			maxWidth = 420
+			maxHeight = 22
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_outline"
+			spriteType = "GFX_flask_outline"
+			position = { x = 10 y = 294 }
+			pdx_tooltip = "flask_oligarch_tt"
+		}
+		iconType = {
+			name = "ol_cell_1"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 16 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_2"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 56 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_3"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 96 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_4"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 136 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_5"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 176 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_6"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 216 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_7"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 256 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_8"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 296 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_9"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 336 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_cell_10"
+			spriteType = "GFX_flask_cell_oligarch"
+			position = { x = 376 y = 308 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_1_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 85 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_1_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 85 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_2_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 165 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_2_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 165 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_3_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 245 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_3_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 245 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_4_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 325 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_4_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 325 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_5_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 405 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ol_lvl_5_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 405 y = 274 }
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "ol_btn"
+			quadTextureSprite = "GFX_flask_btn"
+			position = { x = 450 y = 312 }
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "flask_debug_tt"
+		}
+
+	}
+}
+
+
+
+guiTypes = {
+	containerWindowType = {
+		name = "isolation_ura_g_window"
+		position = { x = 0 y = 0 }
+		size = { width = 490 height = 380 }
+
+		# ===== power_influence =====
+		instantTextBoxType = {
+			name = "isolation_ura_g_label"
+			position = { x = 10 y = 10 }
+			font = "hoi_18mbs"
+			text = "flask_power_label"
+			format = left
+			maxWidth = 420
+			maxHeight = 22
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_outline"
+			spriteType = "GFX_flask_outline"
+			position = { x = 10 y = 54 }
+			pdx_tooltip = "flask_power_tt"
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_1"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 16 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_2"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 56 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_3"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 96 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_4"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 136 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_5"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 176 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_6"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 216 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_7"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 256 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_8"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 296 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_9"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 336 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_cell_10"
+			spriteType = "GFX_flask_cell_power"
+			position = { x = 376 y = 68 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_1_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 85 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_1_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 85 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_2_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 165 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_2_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 165 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_3_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 245 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_3_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 245 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_4_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 325 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_4_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 325 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_5_off"
+			spriteType = "GFX_flask_level_off"
+			position = { x = 405 y = 34 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "isolation_ura_g_lvl_5_on"
+			spriteType = "GFX_flask_level_on"
+			position = { x = 405 y = 34 }
+			alwaystransparent = yes
+		}
+
+	}
+}
+
+
+guiTypes = {
+    containerWindowType = {
+        name = "ural_map_root"
+        position = { x = 500 y = 110 }
+        size = { width = 575 height = 745 }
+        background = { name = "ural_bg" quadTextureSprite = "GFX_tiled_window" }
+
+        instantTextBoxType = { name = "ural_title" position = { x = 0 y = 8 } font = "hoi4_20b" text = "URAL_TITLE" maxWidth = 575 maxHeight = 26 format = center }
+        buttonType = { name = "ural_close_button" spriteType = "GFX_closebutton" position = { x = 540 y = 6 } }
+
+        iconType = { name = "ural_map_bg" spriteType = "GFX_ural_map" position = { x = 10 y = 40 } }
+
+        iconType = { name = "ural_reg1_icon" spriteType = "GFX_ural_status_strip" position = { x = 235 y = 201 } }
+        instantTextBoxType = { name = "ural_reg1_name" position = { x = 230 y = 181 } font = "hoi4_20b" text = "URAL_REG_1" maxWidth = 61 maxHeight = 20 format = center }
+        instantTextBoxType = { name = "ural_reg1_text" position = { x = 230 y = 251 } font = "hoi4_20b" text = "[?ural_reg1_unrest|0]%" maxWidth = 61 maxHeight = 20 format = center }
+
+        iconType = { name = "ural_reg2_icon" spriteType = "GFX_ural_status_strip" position = { x = 393 y = 172 } }
+        instantTextBoxType = { name = "ural_reg2_name" position = { x = 388 y = 152 } font = "hoi4_20b" text = "URAL_REG_2" maxWidth = 61 maxHeight = 20 format = center }
+        instantTextBoxType = { name = "ural_reg2_text" position = { x = 388 y = 222 } font = "hoi4_20b" text = "[?ural_reg2_unrest|0]%" maxWidth = 61 maxHeight = 20 format = center }
+
+        iconType = { name = "ural_reg3_icon" spriteType = "GFX_ural_status_strip" position = { x = 94 y = 216 } }
+        instantTextBoxType = { name = "ural_reg3_name" position = { x = 89 y = 196 } font = "hoi4_20b" text = "URAL_REG_3" maxWidth = 61 maxHeight = 20 format = center }
+        instantTextBoxType = { name = "ural_reg3_text" position = { x = 89 y = 266 } font = "hoi4_20b" text = "[?ural_reg3_unrest|0]%" maxWidth = 61 maxHeight = 20 format = center }
+
+        iconType = { name = "ural_reg4_icon" spriteType = "GFX_ural_status_strip" position = { x = 225 y = 361 } }
+        instantTextBoxType = { name = "ural_reg4_name" position = { x = 220 y = 341 } font = "hoi4_20b" text = "URAL_REG_4" maxWidth = 61 maxHeight = 20 format = center }
+        instantTextBoxType = { name = "ural_reg4_text" position = { x = 220 y = 411 } font = "hoi4_20b" text = "[?ural_reg4_unrest|0]%" maxWidth = 61 maxHeight = 20 format = center }
+
+        iconType = { name = "ural_reg5_icon" spriteType = "GFX_ural_status_strip" position = { x = 202 y = 456 } }
+instantTextBoxType = { name = "ural_reg5_name" position = { x = 197 y = 436 } font = "hoi4_20b" text = "URAL_REG_5" maxWidth = 61 maxHeight = 20 format = center }
+        instantTextBoxType = { name = "ural_reg5_text" position = { x = 197 y = 506 } font = "hoi4_20b" text = "[?ural_reg5_unrest|0]%" maxWidth = 61 maxHeight = 20 format = center }
+
+        iconType = { name = "ural_reg6_icon" spriteType = "GFX_ural_status_strip" position = { x = 335 y = 471 } }
+        instantTextBoxType = { name = "ural_reg6_name" position = { x = 330 y = 451 } font = "hoi4_20b" text = "URAL_REG_6" maxWidth = 61 maxHeight = 20 format = center }
+        instantTextBoxType = { name = "ural_reg6_text" position = { x = 330 y = 521 } font = "hoi4_20b" text = "[?ural_reg6_unrest|0]%" maxWidth = 61 maxHeight = 20 format = center }
+
+        containerWindowType = {
+            name = "ural_sub_frame"
+            position = { x = 10 y = 568 }
+            size = { width = 555 height = 168 }
+            background = { name = "ural_sub_bg" quadTextureSprite = "GFX_tiled_window" }
+
+            instantTextBoxType = { name = "ural_col1_num" position = { x = 0 y = 6 } font = "hoi4_20b" text = "URAL_REG_1" maxWidth = 92 maxHeight = 20 format = center }
+            buttonType = { name = "ural_r1_good_button" spriteType = "GFX_ural_btn_good" position = { x = 25 y = 30 } tooltip = "URAL_TT_GOOD" }
+            buttonType = { name = "ural_r1_neutral_button" spriteType = "GFX_ural_btn_neutral" position = { x = 25 y = 76 } tooltip = "URAL_TT_NEUTRAL" }
+            buttonType = { name = "ural_r1_bad_button" spriteType = "GFX_ural_btn_bad" position = { x = 25 y = 122 } tooltip = "URAL_TT_BAD" }
+
+            instantTextBoxType = { name = "ural_col2_num" position = { x = 92 y = 6 } font = "hoi4_20b" text = "URAL_REG_2" maxWidth = 92 maxHeight = 20 format = center }
+            buttonType = { name = "ural_r2_good_button" spriteType = "GFX_ural_btn_good" position = { x = 117 y = 30 } tooltip = "URAL_TT_GOOD" }
+            buttonType = { name = "ural_r2_neutral_button" spriteType = "GFX_ural_btn_neutral" position = { x = 117 y = 76 } tooltip = "URAL_TT_NEUTRAL" }
+            buttonType = { name = "ural_r2_bad_button" spriteType = "GFX_ural_btn_bad" position = { x = 117 y = 122 } tooltip = "URAL_TT_BAD" }
+
+            instantTextBoxType = { name = "ural_col3_num" position = { x = 184 y = 6 } font = "hoi4_20b" text = "URAL_REG_3" maxWidth = 92 maxHeight = 20 format = center }
+            buttonType = { name = "ural_r3_good_button" spriteType = "GFX_ural_btn_good" position = { x = 209 y = 30 } tooltip = "URAL_TT_GOOD" }
+            buttonType = { name = "ural_r3_neutral_button" spriteType = "GFX_ural_btn_neutral" position = { x = 209 y = 76 } tooltip = "URAL_TT_NEUTRAL" }
+            buttonType = { name = "ural_r3_bad_button" spriteType = "GFX_ural_btn_bad" position = { x = 209 y = 122 } tooltip = "URAL_TT_BAD" }
+
+            instantTextBoxType = { name = "ural_col4_num" position = { x = 276 y = 6 } font = "hoi4_20b" text = "URAL_REG_4" maxWidth = 92 maxHeight = 20 format = center }
+            buttonType = { name = "ural_r4_good_button" spriteType = "GFX_ural_btn_good" position = { x = 301 y = 30 } tooltip = "URAL_TT_GOOD" }
+            buttonType = { name = "ural_r4_neutral_button" spriteType = "GFX_ural_btn_neutral" position = { x = 301 y = 76 } tooltip = "URAL_TT_NEUTRAL" }
+            buttonType = { name = "ural_r4_bad_button" spriteType = "GFX_ural_btn_bad" position = { x = 301 y = 122 } tooltip = "URAL_TT_BAD" }
+
+            instantTextBoxType = { name = "ural_col5_num" position = { x = 368 y = 6 } font = "hoi4_20b" text = "URAL_REG_5" maxWidth = 92 maxHeight = 20 format = center }
+            buttonType = { name = "ural_r5_good_button" spriteType = "GFX_ural_btn_good" position = { x = 393 y = 30 } tooltip = "URAL_TT_GOOD" }
+buttonType = { name = "ural_r5_neutral_button" spriteType = "GFX_ural_btn_neutral" position = { x = 393 y = 76 } tooltip = "URAL_TT_NEUTRAL" }
+            buttonType = { name = "ural_r5_bad_button" spriteType = "GFX_ural_btn_bad" position = { x = 393 y = 122 } tooltip = "URAL_TT_BAD" }
+
+            instantTextBoxType = { name = "ural_col6_num" position = { x = 460 y = 6 } font = "hoi4_20b" text = "URAL_REG_6" maxWidth = 92 maxHeight = 20 format = center }
+            buttonType = { name = "ural_r6_good_button" spriteType = "GFX_ural_btn_good" position = { x = 485 y = 30 } tooltip = "URAL_TT_GOOD" }
+            buttonType = { name = "ural_r6_neutral_button" spriteType = "GFX_ural_btn_neutral" position = { x = 485 y = 76 } tooltip = "URAL_TT_NEUTRAL" }
+            buttonType = { name = "ural_r6_bad_button" spriteType = "GFX_ural_btn_bad" position = { x = 485 y = 122 } tooltip = "URAL_TT_BAD" }
+        }
+    }
+}

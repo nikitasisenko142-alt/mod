@@ -1,0 +1,23 @@
+CAL_combat_aggressive = {
+    allowed = { original_tag = CAL}
+    enable = { always = yes }
+
+    ai_strategy = {
+        type = front_control
+        country_trigger = { original_tag = WMC }
+        ratio = 0.1
+        ordertype = front
+        execution_type = rush
+    }
+
+    ai_strategy = {
+        type = front_armor_score
+        id = FRA
+        value = 200
+    }
+
+    ai_strategy = {
+        type = force_concentration_factor
+        value = 40
+    }
+}

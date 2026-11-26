@@ -1,0 +1,56 @@
+KOR_send_volunteers_to_PLG = {
+    allowed = {
+        original_tag = KOR
+    }
+    enable = {
+        country_exists = PLG
+        NOT = { has_war_with = PLG }
+    }
+    abort = {
+        has_war_with = PLG
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = PLG
+        value = 200
+    }
+}
+
+KOR_send_volunteers_to_RGS = {
+    allowed = {
+        original_tag = KOR
+    }
+    enable = {
+        country_exists = RGS
+        NOT = { has_war_with = RGS }
+    }
+    abort = {
+        has_war_with = RGS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = RGS
+        value = 200
+    }
+}
+
+KOR_send_volunteers_to_IPF = {
+    allowed = {
+        original_tag = KOR
+    }
+    enable = {
+        country_exists = IPF
+        NOT = { has_war_with = IPF }
+    }
+    abort = {
+        has_war_with = IPF
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = IPF
+        value = 200
+    }
+}

@@ -1,0 +1,128 @@
+division_template = {
+	name = "Gardijska Oklopno-Mehanizirana Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 } 
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Gardijska Mehanizirana Brigada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Pješačka Pukovnija" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Specijalne Postrojbe"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "Gardijska oklopno-mehanizirana brigada 'Kune'"
+		location = 11581
+		division_template = "Gardijska Oklopno-Mehanizirana Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "Gardijska mehanizirana brigada 'Tigrovi'" 
+		location = 11581
+		division_template = "Gardijska Mehanizirana Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "Gardijska mehanizirana brigada 'Gromovi'" 
+		location = 11581
+		division_template = "Gardijska Mehanizirana Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "Gardijska oklopno-mehanizirana brigada 'Pume'" 
+		location = 11581
+		division_template = "Gardijska Oklopno-Mehanizirana Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+
+
+	division = {
+		name = "Zapovjedništvo specijalnih snaga (ZSS)" 
+		location = 11581
+		division_template = "Specijalne Postrojbe"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.8 
+	}
+
+
+	division = {
+		name = "1. Pješačka pukovnija 'Zagreb'" 
+		location = 11581
+		division_template = "Pješačka Pukovnija"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "2. Pješačka pukovnija 'Split'" 
+		location = 11581
+		division_template = "Pješačka Pukovnija"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "3. Pješačka pukovnija 'Osijek'" 
+		location = 11581
+		division_template = "Pješačka Pukovnija"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+}

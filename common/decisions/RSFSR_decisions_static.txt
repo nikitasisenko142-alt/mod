@@ -1,0 +1,510 @@
+RSFSR_static_category = {
+
+    RSFSR_collectivize_agriculture = {
+        icon = GFX_RSFSR_collectivize_agriculture_icon
+
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        cost = 75
+        days_re_enable = 180
+
+        fire_only_once = no
+
+        complete_effect = {
+            add_stability = 0.04
+            add_manpower = 3000
+            add_political_power = 20
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_five_year_plan = {
+        icon = GFX_RSFSR_five_year_plan_icon
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        cost = 300
+        days_re_enable = 1825
+
+        fire_only_once = no
+
+        complete_effect = {
+            add_tech_bonus = {
+                name = RSFSR_five_year_plan_tech
+                bonus = 0.35
+                uses = 2
+                category = industry
+            }
+            add_stability = 0.04
+            add_political_power = 40
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_purge_reactionaries = {
+icon = GFX_RSFSR_purge_reactionaries_icon
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        cost = 80
+        days_re_enable = 180
+
+        fire_only_once = no
+
+        complete_effect = {
+            add_stability = 0.06
+            add_popularity = {
+                ideology = fascism
+                popularity = -0.05
+            }
+            add_popularity = {
+                ideology = liberalism
+                popularity = -0.03
+            }
+            add_war_support = 0.03
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_political_commissars = {
+icon = GFX_RSFSR_political_commissars_icon
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        cost = 100
+        days_re_enable = 270
+
+        fire_only_once = no
+
+        complete_effect = {
+            army_experience = 15
+            add_war_support = 0.05
+            add_popularity = {
+                ideology = communism
+                popularity = 0.03
+            }
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_workers_militia = {
+icon = GFX_RSFSR_workers_militia_icon
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        cost = 60
+        days_re_enable = 120
+
+        fire_only_once = no
+
+        complete_effect = {
+            add_manpower = 5000
+            add_war_support = 0.02
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_comintern_propaganda = {
+icon = GFX_RSFSR_comintern_propaganda_icon
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        cost = 90
+        days_re_enable = 180
+
+        fire_only_once = no
+
+        complete_effect = {
+            add_stability = 0.03
+            add_war_support = 0.04
+            add_popularity = {
+                ideology = communism
+                popularity = 0.04
+            }
+            add_political_power = 30
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_mobilize_heavy_industry = {
+icon = GFX_RSFSR_mobilize_heavy_industry
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+        }
+
+        cost = 175
+        days_re_enable = 365
+
+        fire_only_once = no
+
+        complete_effect = {
+            add_tech_bonus = {
+                name = RSFSR_heavy_industry_tech
+                bonus = 0.30
+                uses = 1
+                category = armor
+            }
+            add_equipment_to_stockpile = {
+                type = artillery_equipment
+                amount = 200
+                producer = MSK
+            }
+            add_political_power = 35
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+}
+
+
+RSFSR_sponsorship_category = {
+    
+    RSFSR_sponsor_USR = {
+        icon = GFX_support_usr_icon_decision
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            USR = {
+                exists = yes
+                NOT = { has_war_with = MSK }
+            }
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            USR = { exists = yes }
+        }
+
+        cost = 60
+        days_re_enable = 180
+
+        fire_only_once = no
+
+        complete_effect = {
+            USR = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment
+                    amount = 700
+                    producer = MSK
+                }
+                add_equipment_to_stockpile = {
+                    type = artillery_equipment
+                    amount = 65
+                    producer = MSK
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_sponsor_PLG = {
+        icon = GFX_support_com_india_icon_decision
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            PLG = {
+                exists = yes
+                NOT = { has_war_with = MSK }
+            }
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            PLG = { exists = yes }
+        }
+
+        cost = 60
+        days_re_enable = 180
+
+        fire_only_once = no
+
+        complete_effect = {
+            PLG = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment
+                    amount = 700
+                    producer = MSK
+                }
+                add_equipment_to_stockpile = {
+                    type = artillery_equipment
+                    amount = 65
+                    producer = MSK
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_sponsor_RGS = {
+        icon = GFX_support_com_usa_icon_decision
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            RGS = {
+                exists = yes
+                NOT = { has_war_with = MSK }
+            }
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            RGS = { exists = yes }
+        }
+
+        cost = 60
+        days_re_enable = 180
+
+        fire_only_once = no
+
+        complete_effect = {
+            RGS = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment
+                    amount = 700
+                    producer = MSK
+                }
+                add_equipment_to_stockpile = {
+                    type = artillery_equipment
+                    amount = 65
+                    producer = MSK
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    RSFSR_sponsor_BLR = {
+        icon = GFX_support_com_blr_icon_decision
+        allowed = {
+            tag = MSK
+        }
+
+        available = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            GOM = {
+                exists = yes
+                NOT = { has_war_with = MSK }
+            }
+        }
+
+        visible = {
+            OR = {
+            has_government = communism
+            has_government = socialism
+            }
+            has_country_flag = rsfsr_coup_complete
+            GOM = { exists = yes }
+        }
+
+        cost = 60
+        days_re_enable = 180
+
+        fire_only_once = no
+
+        complete_effect = {
+            GOM = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment
+                    amount = 500
+                    producer = MSK
+                }
+                add_equipment_to_stockpile = {
+                    type = artillery_equipment
+                    amount = 50
+                    producer = MSK
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+}

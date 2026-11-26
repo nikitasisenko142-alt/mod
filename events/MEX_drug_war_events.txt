@@ -1,0 +1,496 @@
+add_namespace = mex_drug_war
+
+country_event = {
+    id = mex_drug_war.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = MEX
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDJ }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+        MEX = {
+	    remove_ideas = mexico_drug_war
+        }
+
+    }
+
+    option = { name = mex_drug_war.1.a }
+}
+
+country_event = {
+    id = mex_drug_war.2
+    title = mex_drug_war.2.t
+    desc = mex_drug_war.2.d
+    is_triggered_only = yes
+
+    option = { name = mex_drug_war.2.a }
+}
+
+country_event = {
+    id = mex_drug_war.3
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = ZPS
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDJ }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        ZPS = {
+            add_state_core = 475
+            add_state_core = 474
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 479
+            add_state_core = 481
+            add_state_core = 480
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            set_cosmetic_tag = ZPS_MEX
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.4 }
+        }
+    }
+
+    option = { name = mex_drug_war.3.a }
+}
+
+country_event = {
+    id = mex_drug_war.4
+    title = mex_drug_war.4.t
+    desc = mex_drug_war.4.d
+    is_triggered_only = yes
+
+    option = { name = mex_drug_war.4.a }
+}
+
+country_event = {
+    id = mex_drug_war.5
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = CNG
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDJ }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        CNG = {
+            add_state_core = 475
+            add_state_core = 474
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 479
+            add_state_core = 481
+            add_state_core = 480
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            set_cosmetic_tag = MEX_CARTEL
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.11 }
+        }
+    }
+
+    option = { name = mex_drug_war.5.a }
+}
+
+country_event = {
+    id = mex_drug_war.6
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = CDJ
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        CDJ = {
+            add_state_core = 475
+            add_state_core = 474
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 479
+            add_state_core = 481
+            add_state_core = 480
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            set_cosmetic_tag = MEX_CARTEL
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.11 }
+        }
+    }
+
+    option = { name = mex_drug_war.6.a }
+}
+
+country_event = {
+    id = mex_drug_war.7
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = CDN
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDJ }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        CDN = {
+            add_state_core = 475
+            add_state_core = 474
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 479
+            add_state_core = 481
+            add_state_core = 480
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            set_cosmetic_tag = MEX_CARTEL
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.11 }
+        }
+    }
+
+    option = { name = mex_drug_war.7.a }
+}
+
+country_event = {
+    id = mex_drug_war.8
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = CDG
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDJ }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        CDG = {
+            add_state_core = 475
+            add_state_core = 474
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 479
+            add_state_core = 481
+            add_state_core = 480
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            set_cosmetic_tag = MEX_CARTEL
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.11 }
+        }
+    }
+
+    option = { name = mex_drug_war.8.a }
+}
+
+country_event = {
+    id = mex_drug_war.9
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = CDS
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDJ }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        CDS = {
+            add_state_core = 475
+            add_state_core = 474
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 479
+            add_state_core = 481
+            add_state_core = 480
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            set_cosmetic_tag = MEX_CARTEL
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.11 }
+        }
+    }
+
+    option = { name = mex_drug_war.9.a }
+}
+
+country_event = {
+    id = mex_drug_war.10
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = LFM
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = YUC }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDJ }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        LFM = {
+            add_state_core = 475
+            add_state_core = 474
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 479
+            add_state_core = 481
+            add_state_core = 480
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            set_cosmetic_tag = MEX_CARTEL
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.11 }
+        }
+    }
+
+    option = { name = mex_drug_war.10.a }
+}
+
+country_event = {
+    id = mex_drug_war.11
+    title = mex_drug_war.11.t
+    desc = mex_drug_war.11.d
+    is_triggered_only = yes
+
+    option = { name = mex_drug_war.11.a }
+}
+
+country_event = {
+    id = mex_drug_war.12
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = YUC
+        NOT = { has_global_flag = mex_dw_ended }
+        NOT = { country_exists = MEX }
+        NOT = { country_exists = ZPS }
+        NOT = { country_exists = LFM }
+        NOT = { country_exists = CNG }
+        NOT = { country_exists = CDG }
+        NOT = { country_exists = CDN }
+        NOT = { country_exists = CDJ }
+        NOT = { country_exists = CDS }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = mex_dw_ended
+
+        YUC = {
+            add_state_core = 475
+            add_state_core = 474
+            set_cosmetic_tag = YUC_SUDESTE
+	    remove_ideas = mexico_drug_war
+        }
+
+        MEX = {
+            add_state_core = 476
+            add_state_core = 477
+            add_state_core = 277
+            add_state_core = 485
+            add_state_core = 478
+            add_state_core = 481
+            add_state_core = 1083
+            add_state_core = 482
+            add_state_core = 483
+            add_state_core = 484
+            transfer_state = 476
+            transfer_state = 477
+            transfer_state = 277
+            transfer_state = 485
+            transfer_state = 478
+            transfer_state = 481
+            transfer_state = 1083
+            transfer_state = 482
+            transfer_state = 483
+            transfer_state = 484
+            set_cosmetic_tag = MEX_FED
+            set_capital = { state = 277 }
+	    remove_ideas = mexico_drug_war
+        }
+
+        RIG = {
+            add_state_core = 479
+            add_state_core = 480
+            transfer_state = 479
+            transfer_state = 480
+        }
+
+        every_country = {
+            country_event = { id = mex_drug_war.13 }
+        }
+    }
+
+    option = { name = mex_drug_war.12.a }
+}
+
+country_event = {
+    id = mex_drug_war.13
+    title = mex_drug_war.13.t
+    desc = mex_drug_war.13.d
+    is_triggered_only = yes
+
+    option = { name = mex_drug_war.13.a }
+}

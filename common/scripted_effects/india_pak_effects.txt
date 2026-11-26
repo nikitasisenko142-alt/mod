@@ -1,0 +1,15 @@
+india_pak_war_remove_spirit = {
+	if = {
+		limit = { has_idea = tryst_with_destiny }
+		remove_ideas = tryst_with_destiny
+	}
+	if = {
+		limit = { country_exists = PAK }
+		PAK = {
+			if = {
+				limit = { has_idea = tryst_with_destiny }
+				remove_ideas = tryst_with_destiny
+			}
+		}
+	}
+}

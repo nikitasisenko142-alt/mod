@@ -1,0 +1,38 @@
+state = {
+	id = 196
+	name = "STATE_196"
+	manpower = 837617
+	state_category = rural
+	resources = {
+		chromium = 15
+	}
+	history = {
+		owner = KHP
+		add_core_of = KHP
+		victory_points = { 11715 15 }
+		victory_points = { 6771 1 }
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+			arms_factory = 1
+			industrial_complex = 3
+		}
+	}
+	provinces = {
+		568
+		721
+		737
+		767
+		3573
+		6771
+		9712
+		11715
+		13430
+		13431
+		13432
+		13433
+		13434
+		13436
+	}
+	local_supplies = 0.0
+}

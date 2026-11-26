@@ -1,0 +1,26 @@
+state = {
+	id = 1081
+	name = "STATE_1081"
+	manpower = 763484
+	state_category = town
+	history = {
+		owner = PPG
+		add_core_of = PPG
+		victory_points = {
+			11452 1
+		}
+		buildings = {
+			infrastructure = 3
+			arms_factory = 3
+			industrial_complex = 5
+		}
+	}
+	provinces = {
+		453
+		472
+		486
+		9463
+		9479
+		11452
+	}
+}

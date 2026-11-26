@@ -1,0 +1,144 @@
+add_namespace = msk_coup
+ 
+country_event = {
+	id = msk_coup.1
+	title = msk_coup.1.t
+	desc = msk_coup.1.d
+ 
+	is_triggered_only = yes
+ 
+	option = {
+		name = msk_coup.1.a
+		add_political_power = -30
+		add_stability = -0.05
+		country_event = { id = msk_coup.2 days = 3 }
+	}
+ 
+	option = {
+		name = msk_coup.1.b
+		add_stability = -0.10
+		add_war_support = -0.05
+		country_event = { id = msk_coup.2 days = 3 }
+	}
+}
+ 
+ 
+country_event = {
+	id = msk_coup.2
+	title = msk_coup.2.t
+	desc = msk_coup.2.d
+ 
+	is_triggered_only = yes
+ 
+	option = {
+		name = msk_coup.2.a
+		add_war_support = 0.05
+		add_manpower = -2000
+		country_event = { id = msk_coup.3 days = 5 }
+	}
+}
+ 
+ 
+country_event = {
+	id = msk_coup.3
+	title = msk_coup.3.t
+	desc = msk_coup.3.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = msk_coup.3.a
+
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
+
+		add_popularity = {
+			ideology = communism
+			popularity = 0.35
+		}
+		add_popularity = {
+			ideology = socialism
+			popularity = 0.10
+		}
+
+		set_cosmetic_tag = MSK_COMM
+
+		hidden_effect = {
+			load_focus_tree = {
+				tree = RSFSR_prewar_focus
+				keep_completed = no
+			}
+		}
+
+		add_political_power = 50
+		add_stability = 0.05
+		add_war_support = 0.10
+		add_manpower = 5000
+
+		remove_ideas = MSK_market_economy
+		remove_ideas = MSK1_market_economy
+		add_ideas = RSFSR_planned_economy
+	        set_country_flag = rsfsr_coup_complete
+                URA = { country_event = { id = ura_shock.1 days = 7 } }
+
+		if = {
+			limit = { has_idea = MSK_strong_army }
+			remove_ideas = MSK_strong_army
+			add_ideas = RSFSR_soviet_army
+		}
+		if = {
+			limit = { has_idea = MSK_russian_pmc }
+			remove_ideas = MSK_russian_pmc
+			add_ideas = RSFSR_international_brigades
+		}
+
+
+	}
+}
+
+country_event = {
+	id = msk_coup.4
+	title = msk_coup.4.t
+	desc = msk_coup.4.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = msk_coup.4.a
+
+        	every_country = {
+            	   country_event = { id = ctw_news.1 }
+        	}
+		set_politics = {
+			ruling_party = authoritarianism
+			elections_allowed = no
+		}
+
+		add_popularity = {
+			ideology = authoritarianism
+			popularity = 0.60
+		}
+
+		set_cosmetic_tag = MSK_PROV
+
+		add_political_power = -100
+		add_stability = -1.0
+		add_war_support = -1.0
+
+		create_country_leader = {
+			name = "MSK_leader_vremennoye_pravitelstvo"
+			picture = "gfx/leaders/MSK/portrait_provisional_government.png"
+			ideology = idg_technocracy
+			traits = { }
+		}
+
+		set_party_name = {
+			ideology = neutrality
+			long_name = MSK_provisional_government_party_long
+			name = MSK_provisional_government_party
+		}
+
+	}
+}

@@ -1,0 +1,119 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "RSFSR_pw_victory_ural"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_victory_ural.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_integrate_factories"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_integrate_factories.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_clear_rubble"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_clear_rubble.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_put_on_trial"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_put_on_trial.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_pacify_region"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_pacify_region.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_new_horizons"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_new_horizons.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_pw_magnitka_rebirth"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_magnitka_rebirth.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_forge_republic"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_forge_republic.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_transsib_restore"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_transsib_restore.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_siberian_audit"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_siberian_audit.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_unified_gosplan"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_unified_gosplan.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_economic_autarky"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_economic_autarky.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_pw_reclaim_chernozem"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_reclaim_chernozem.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_bryansk_conference"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_bryansk_conference.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_look_south"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_look_south.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_subdue_kalmyk"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_subdue_kalmyk.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_march_on_don"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_march_on_don.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_return_breadbasket"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_return_breadbasket.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_end_ichkeria"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_end_ichkeria.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_pw_question_of_power"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_question_of_power.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_eradicate_defeatism"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_eradicate_defeatism.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_power_to_soviets"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_power_to_soviets.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_end_desertion"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_end_desertion.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_rally_around_party"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_rally_around_party.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_infiltrate_universities"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_infiltrate_universities.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_monolithic_state"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_monolithic_state.dds"
+	}
+
+	spriteType = {
+		name = "RSFSR_pw_from_baltic_to_pacific"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_from_baltic_to_pacific.dds"
+	}
+	spriteType = {
+		name = "RSFSR_pw_russia_lives"
+		texturefile = "gfx/interface/goals/RSFSR_postwar/RSFSR_pw_russia_lives.dds"
+	}
+}

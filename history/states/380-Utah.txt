@@ -1,0 +1,38 @@
+state = {
+	id = 380
+	name = "STATE_380"
+	manpower = 3378803
+	state_category = rural
+	resources = {
+		tungsten = 71
+		coal = 4
+	}
+	history = {
+		owner = WMC
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 5
+		}
+		add_core_of = WMC
+		victory_points = { 4865 1 }
+		add_claim_by = USA
+	}
+	provinces = {
+		1663
+		1740
+		1756
+		4668
+		4742
+		4865
+		7764
+		7818
+		10582
+		10662
+		12573
+		12699
+		13153
+		13527
+	}
+	local_supplies = 0.0
+}

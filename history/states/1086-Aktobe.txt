@@ -1,0 +1,17 @@
+state = {
+	id = 1086
+	name = "STATE_1086"
+	manpower = 733897
+	state_category = rural
+	history = {
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { 7341 1 }
+		owner = KAZ
+	}
+	provinces = { 4294 7313 7341 7370 }
+	resources = {
+		chromium = 1
+	}
+}

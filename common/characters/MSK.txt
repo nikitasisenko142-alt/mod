@@ -1,0 +1,64 @@
+characters = {
+
+	MSK_alexandr_kovalev = {
+		name = MSK_alexandr_kovalev_loc
+		portraits = { army = { large = "GFX_portrait_alexandr_kovalev" } }
+		field_marshal = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+	}
+	MSK_dmitry_voronov = {
+		name = MSK_dmitry_voronov_loc
+		portraits = { army = { large = "GFX_portrait_dmitry_voronov" } }
+		field_marshal = { skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 2 }
+	}
+	MSK_vladimir_savitsky = {
+		name = MSK_vladimir_savitsky_loc
+		portraits = { army = { large = "GFX_portrait_vladimir_savitsky" } }
+		field_marshal = { skill = 4 attack_skill = 3 defense_skill = 3 planning_skill = 5 logistics_skill = 3 }
+	}
+
+	MSK_ilya_temit = {
+		name = MSK_ilya_temit_loc
+		portraits = { army = { large = "GFX_portrait_ilya_temit" } }
+		corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+	}
+	MSK_mikhail_enotov = {
+		name = MSK_mikhail_enotov_loc
+		portraits = { army = { large = "GFX_portrait_mikhail_enotov" } }
+		corps_commander = { skill = 4 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+	}
+	MSK_fedor_bredyuk = {
+		name = MSK_fedor_bredyuk_loc
+		portraits = { army = { large = "GFX_portrait_fedor_bredyuk" } }
+		corps_commander = { skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 2 logistics_skill = 2 }
+	}
+	MSK_sergey_baranov = {
+		name = MSK_sergey_baranov_loc
+		portraits = { army = { large = "GFX_portrait_sergey_baranov" } }
+		corps_commander = { skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 2 logistics_skill = 2 }
+	}
+	MSK_artem_rumyantsev = {
+		name = MSK_artem_rumyantsev_loc
+		portraits = { army = { large = "GFX_portrait_artem_rumyantsev" } }
+		corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 4 logistics_skill = 1 }
+	}
+	MSK_nikolay_borisov = {
+		name = MSK_nikolay_borisov_loc
+		portraits = { army = { large = "GFX_portrait_nikolay_borisov" } }
+		corps_commander = { skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
+	}
+	MSK_konstantin_zubov = {
+		name = MSK_konstantin_zubov_loc
+		portraits = { army = { large = "GFX_portrait_konstantin_zubov" } }
+		corps_commander = { skill = 2 attack_skill = 1 defense_skill = 3 planning_skill = 2 logistics_skill = 2 }
+	}
+	MSK_aleksey_tarasov = {
+		name = MSK_aleksey_tarasov_loc
+		portraits = { army = { large = "GFX_portrait_aleksey_tarasov" } }
+		corps_commander = { skill = 5 attack_skill = 5 defense_skill = 4 planning_skill = 3 logistics_skill = 4 }
+	}
+	MSK_pavel_melnikov = {
+		name = MSK_pavel_melnikov_loc
+		portraits = { army = { large = "GFX_portrait_pavel_melnikov" } }
+		corps_commander = { skill = 1 attack_skill = 1 defense_skill = 1 planning_skill = 2 logistics_skill = 2 }
+	}
+}

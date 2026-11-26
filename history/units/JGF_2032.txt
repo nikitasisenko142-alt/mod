@@ -1,0 +1,114 @@
+
+division_template = {
+	name = "Gvardeyskaya Motostrelkovaya Brigada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		motorized = { x = 2 y = 0 }
+		motorized = { x = 2 y = 1 }
+		artillery = { x = 3 y = 0 } 
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 } 
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 } 
+	}
+}
+
+division_template = {
+	name = "Gvardeyskaya Tankovaya Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "3-ya Gvardeyskaya Motostrelkovaya Brigada \"Valuyskaya\"" 
+		location = 9355
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.75 # Ветераны мирового конфликта
+	}
+	division = {
+		name = "237-ya Gvardeyskaya Tankovaya Brigada" 
+		location = 9355
+		division_template = "Gvardeyskaya Tankovaya Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.7
+	}
+
+
+	division = {
+		name = "9-ya Gvardeyskaya Motostrelkovaya Brigada \"Berlinskaya\"" 
+		location = 9355
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.75
+	}
+	division = {
+		name = "106-ya Gvardeyskaya Vozdushno-Desantnaya Brigada" 
+		location = 9355
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.8
+	}
+
+
+	division = {
+		name = "144-ya Gvardeyskaya Motostrelkovaya Brigada \"Yelninskaya\"" 
+		location = 9355
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.7
+	}
+	division = {
+		name = "488-ya Gvardeyskaya Motostrelkovaya Brigada" 
+		location = 9355
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+	}
+
+
+	division = {
+		name = "4-ya Gvardeyskaya Tankovaya Brigada \"Kantemirovskaya\"" 
+		location = 9355
+		division_template = "Gvardeyskaya Tankovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.75
+	}
+	division = {
+		name = "6-ya Gvardeyskaya Motostrelkovaya Brigada"
+		location = 9355
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "254-ya Gvardeyskaya Motostrelkovaya Brigada" 
+		location = 9355
+		division_template = "Gvardeyskaya Motostrelkovaya Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.7
+	}
+}

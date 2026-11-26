@@ -1,0 +1,3348 @@
+EEC_static_decisions = {
+    eec_destroy_mitings = {
+        icon = GFX_eec_static_resh_icon_0
+
+        allowed = {
+            tag = EEC
+        }
+
+        visible = {
+            tag = EEC
+           EEC = { controls_state = 1061 }
+    }
+    available = {
+        always = yes
+    }
+    fire_only_once = no
+    cost = 80
+    days_remove = 60
+
+    complete_effect = {
+        add_popularity = {
+            ideology = liberalism
+            popularity = 0.02
+        }
+        add_stability = -0.02
+        add_war_support = -0.02
+    }
+}
+eec_see_communes = {
+        icon = GFX_eec_static_resh_icon_0
+
+        allowed = {
+            tag = EEC
+        }
+
+        visible = {
+            tag = EEC
+           EEC = { controls_state = 1061 }
+    }
+    available = {
+        always = yes
+    }
+    fire_only_once = no
+    cost = 80
+    days_remove = 90
+
+    complete_effect = {
+        add_popularity = {
+            ideology = fascism
+            popularity = 0.01
+        }
+        add_stability = -0.03
+        add_war_support = 0.02
+        add_command_power = 30
+    }
+}
+eec_use_ai = {
+    icon = GFX_eec_ai_use_army_icon
+    fire_only_once = yes
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_use_ai
+        }
+
+        visible = {
+           tag = EEC
+           EEC = { controls_state = 1061 }
+           has_completed_focus = EEC_use_ai
+    }
+    available = {
+}
+days_remove = 30
+remove_effect = {
+    custom_effect_tooltip = use_ai_resh_tip
+    swap_ideas = {
+        remove_idea = euroarmy_25
+        add_idea = euroarmy_26
+            }
+        }
+    }
+}
+EEC_eec_supply = {
+
+    eec_support_civilian = {
+        icon = generic_research
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_rate_situation
+        }
+
+        visible = {
+                tag = EEC
+                has_completed_focus = EEC_rate_situation
+                has_government = liberalism
+        }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_support_civilian_cd }
+            NOT = { has_country_flag = eec_support_budget_cd }
+            NOT = { has_country_flag = eec_support_army_cd }
+            }
+        }
+
+        cost = 100
+        fire_only_once = no
+
+        complete_effect = {
+
+            set_country_flag = eec_support_civilian_cd
+            
+            add_ideas = supply_eec_popul
+            
+        }
+        days_remove = 180
+        remove_effect = {
+	clr_country_flag = eec_support_civilian_cd
+remove_ideas = supply_eec_popul
+	
+}
+
+    }
+
+    eec_support_army = {
+        icon = generic_research
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_army_situation
+        }
+
+        visible = {
+            tag = EEC
+                has_completed_focus = EEC_army_situation
+                has_government = liberalism
+        }
+
+        available = {
+
+           hidden_trigger = {
+
+            NOT = { has_country_flag = eec_support_civilian_cd }
+            NOT = { has_country_flag = eec_support_budget_cd }
+            NOT = { has_country_flag = eec_support_army_cd }
+            }
+        }
+        cost = 150
+        fire_only_once = no
+
+        complete_effect = {
+
+            set_country_flag = eec_support_army_cd
+            add_ideas = supply_eec_army
+        }
+        days_remove = 180
+        remove_effect = {
+	clr_country_flag = eec_support_army_cd
+remove_ideas = supply_eec_army
+}
+
+    }
+    eec_support_budget = {
+        icon = generic_research
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_eco_situation
+        }
+
+        visible = {
+            tag = EEC
+                has_completed_focus = EEC_eco_situation
+                has_government = liberalism
+        }
+
+        available = {
+
+         hidden_trigger = {
+            NOT = { has_country_flag = eec_support_civilian_cd }
+            NOT = { has_country_flag = eec_support_budget_cd }
+            NOT = { has_country_flag = eec_support_army_cd }
+            }
+        }
+        cost = 150
+        fire_only_once = no
+
+        complete_effect = {
+
+            set_country_flag = eec_support_budget_cd
+            add_ideas = supply_eec_eco
+
+
+        }
+        days_remove = 180
+        remove_effect = {
+	clr_country_flag = eec_support_budget_cd
+remove_ideas = supply_eec_eco
+	
+}
+
+    }
+}
+EEC_eec_sfera = {
+
+    eec_create_euronation_resh = {
+        icon = GFX_eec_static_resh_icon
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_europolitic
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_europolitic
+            has_government = liberalism
+            NOT = { has_idea = eec_euronation_4 }
+        }
+
+        available = {
+            NOT = { is_decision_active = eec_create_euronation_resh }
+        }
+        cost = 200
+        fire_only_once = no
+        days_remove = 365
+
+        complete_effect = {
+            custom_effect_tooltip = eec_create_euronation_resh_t
+        }
+        remove_effect = {
+            if = {
+                limit = {
+                    NOT = { has_idea = eec_euronation }
+                    NOT = { has_idea = eec_euronation_2 }
+                    NOT = { has_idea = eec_euronation_3 }
+                }
+                add_ideas = eec_euronation
+            }
+            else_if = {
+                limit = { has_idea = eec_euronation }
+                swap_ideas = { remove_idea = eec_euronation add_idea = eec_euronation_2 }
+            }
+            else_if = {
+                limit = { has_idea = eec_euronation_2 }
+                swap_ideas = { remove_idea = eec_euronation_2 add_idea = eec_euronation_3 }
+            }
+            else_if = {
+                limit = { has_idea = eec_euronation_3 }
+                swap_ideas = { remove_idea = eec_euronation_3 add_idea = eec_euronation_4 }
+            }
+        }
+    }
+
+     eec_investes_resh = {
+        icon = GFX_eec_static_resh_icon_3 
+
+        allowed = {
+          tag = EEC
+            has_completed_focus = EEC_immunitet_corporations
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_immunitet_corporations
+            has_government = liberalism
+            NOT = { has_idea = eec_investes_4 }
+        }
+
+        available = {
+            NOT = { is_decision_active = eec_investes_resh }
+        }
+        cost = 200
+        fire_only_once = no
+        days_remove = 365
+
+        complete_effect = {
+            custom_effect_tooltip = eec_investes_resh_t
+        }
+        remove_effect = {
+            if = {
+                limit = {
+                    NOT = { has_idea = eec_investes }
+                    NOT = { has_idea = eec_investes_2 }
+                    NOT = { has_idea = eec_investes_3 }
+                }
+                add_ideas = eec_investes
+            }
+            else_if = {
+                limit = { has_idea = eec_investes }
+                swap_ideas = { remove_idea = eec_investes add_idea = eec_investes_2 }
+            }
+            else_if = {
+                limit = { has_idea = eec_investes_2 }
+                swap_ideas = { remove_idea = eec_investes_2 add_idea = eec_investes_3 }
+            }
+            else_if = {
+                limit = { has_idea = eec_investes_3 }
+                swap_ideas = { remove_idea = eec_investes_3 add_idea = eec_investes_4 }
+            }
+        }
+    }
+     eec_mig_pol_resh = {
+        icon = GFX_eec_static_resh_icon_2
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_good_filter
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_good_filter
+            has_government = liberalism
+            NOT = { has_idea = eec_mig_pol_4 }
+        }
+
+        available = {
+            NOT = { is_decision_active = eec_mig_pol }
+        }
+        cost = 200
+        fire_only_once = no
+        days_remove = 365
+
+        complete_effect = {
+            custom_effect_tooltip = eec_mig_pol_resh_t
+        }
+        remove_effect = {
+            if = {
+                limit = {
+                    NOT = { has_idea = eec_mig_pol }
+                    NOT = { has_idea = eec_mig_pol_2 }
+                    NOT = { has_idea = eec_mig_pol_3 }
+                }
+                add_ideas = eec_mig_pol
+            }
+            else_if = {
+                limit = { has_idea = eec_mig_pol }
+                swap_ideas = { remove_idea = eec_mig_pol add_idea = eec_mig_pol_2 }
+            }
+            else_if = {
+                limit = { has_idea = eec_mig_pol_2 }
+                swap_ideas = { remove_idea = eec_mig_pol_2 add_idea = eec_mig_pol_3 }
+            }
+            else_if = {
+                limit = { has_idea = eec_mig_pol_3 }
+                swap_ideas = { remove_idea = eec_mig_pol_3 add_idea = eec_mig_pol_4 }
+            }
+        }
+    }
+}
+EEC_comback_to_europa_resh = {
+
+    eec_razvedka_baltic = {
+        icon = GFX_eec_razvedka
+
+        ai_will_do = {
+            base = 70
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_europa
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_europa
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = create_eurobaltic_flag }
+			NOT = { has_country_flag = create_eurobalkan_flag}
+            NOT = { has_country_flag = eec_razvedka_countries_cd }
+        }
+		}
+        
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = create_eurobaltic_flag }
+			NOT = { has_country_flag = create_eurobalkan_flag}
+            NOT = { has_country_flag = eec_razvedka_countries_cd }
+        }
+        }
+        complete_effect = {
+    set_country_flag = eec_razvedka_countries_cd
+}
+cost = 100
+days_remove = 21
+remove_effect = {
+    if = {
+        limit = { LAT = { exists = yes } }
+        LAT = {
+            add_war_support = -0.03
+            add_stability = -0.03
+        }
+    }
+    if = {
+        limit = { EST = { exists = yes } }
+        EST = {
+            add_war_support = -0.03
+            add_stability = -0.03
+        }
+    }
+    clr_country_flag = eec_razvedka_countries_cd
+}
+    }
+
+    eec_razvedka_balkan = {
+        icon = GFX_eec_razvedka
+
+        ai_will_do = {
+            base = 70
+        }
+
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_europa
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_europa
+            has_government = liberalism
+           hidden_trigger = {
+            NOT = { has_country_flag = create_eurobaltic_flag }
+			NOT = { has_country_flag = create_eurobalkan_flag}
+            NOT = { has_country_flag = eec_razvedka_countries_cd }
+        }
+        }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = create_eurobaltic_flag }
+			NOT = { has_country_flag = create_eurobalkan_flag}
+            NOT = { has_country_flag = eec_razvedka_countries_cd }
+        }
+    }
+        complete_effect = {
+    set_country_flag = eec_razvedka_countries_cd
+}
+cost = 100
+days_remove = 21
+remove_effect = {
+    if = {
+        limit = { HUN = { exists = yes } }
+        HUN = {
+            add_war_support = -0.03
+            add_stability = -0.03
+        }
+    }
+    if = {
+        limit = { YUG = { exists = yes } }
+        YUG = {
+            add_war_support = -0.03
+            add_stability = -0.03
+        }
+    }
+    if = {
+        limit = { MAC = { exists = yes } }
+        MAC = {
+            add_war_support = -0.03
+            add_stability = -0.03
+        }
+    }
+    if = {
+        limit = { CRO = { exists = yes } }
+        CRO = {
+            add_war_support = -0.03
+            add_stability = -0.03
+        }
+    }
+    if = {
+        limit = { ALB = { exists = yes } }
+        ALB = {
+            add_war_support = -0.03
+            add_stability = -0.03
+        }
+    }
+    clr_country_flag = eec_razvedka_countries_cd
+}
+    }
+     eec_logistic_poland = {
+        icon = GFX_eec_logistic_np_icon
+        
+fire_only_once = yes
+
+        ai_will_do = {
+            base = 90
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_logistic_in_north_poland
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_logistic_in_north_poland
+            has_government = liberalism
+           NOT = { has_completed_focus = EEC_comback_to_east }
+           hidden_trigger = {
+           NOT = { has_country_flag = eec_logistic_poland_cd }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_logistic_poland_cd }
+        }
+    }
+        cost = 100
+days_remove = 50
+remove_effect = {
+    set_country_flag = eec_logistic_poland_cd
+    763 = {
+        add_building_construction = {
+            type = supply_node
+            level = 1
+            province = 6332
+            instant_build = yes
+        }
+    }
+}
+}
+    eec_prepair_airbase = {
+        icon = GFX_eec_air_base_icon
+
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 90
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_prepair_airbase
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_logistic_in_north_poland
+            has_government = liberalism
+            NOT = { has_completed_focus = EEC_comback_to_east }
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_prepair_airbase_cd }
+        }
+        }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_prepair_airbase_cd }
+        }
+    }
+        cost = 100
+days_remove = 50
+remove_effect = {
+    set_country_flag = eec_prepair_airbase_cd
+    160 = {
+        add_building_construction = {
+            type = air_base
+            level = 2
+        }
+    }
+    4 = {
+        add_building_construction = {
+            type = air_base
+            level = 2
+        }
+    }
+    70 = {
+        add_building_construction = {
+            type = air_base
+            level = 2
+        }
+    }
+}
+    }
+    
+    eec_mobilization1 = {
+        icon = GFX_eec_mobilization_icon
+
+        ai_will_do = {
+            base = 95
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_first_mobilization
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_first_mobilization
+            has_government = liberalism
+            NOT = { has_completed_focus = EEC_final_attack }
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_mobilization1_cd }
+        }
+        }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_mobilization1_cd }
+        }
+    }
+        cost = 50
+days_remove = 14
+remove_effect = {
+    add_manpower = 40000
+    set_country_flag = eec_mobilization1_cd
+}
+    }
+    eec_mobilization2 = {
+        icon = GFX_eec_mobilization_icon
+
+        ai_will_do = {
+            base = 95
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_first_mobilization
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_first_mobilization
+            has_government = liberalism
+            NOT = { has_completed_focus = EEC_final_attack }
+            hidden_trigger = {
+            has_country_flag = eec_mobilization1_cd
+            NOT = { has_country_flag = eec_mobilization2_cd }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_mobilization2_cd }
+        }
+        }
+        cost = 50
+days_remove = 14
+remove_effect = {
+    add_manpower = 40000
+    set_country_flag = eec_mobilization2_cd
+}
+    }
+
+    eec_mobilization3 = {
+        icon = GFX_eec_mobilization_icon
+
+        ai_will_do = {
+            base = 95
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_first_mobilization
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_first_mobilization
+            has_government = liberalism
+            NOT = { has_completed_focus = EEC_final_attack }
+            hidden_trigger = {
+            has_country_flag = eec_mobilization2_cd
+             NOT = { has_country_flag = eec_mobilization3_cd }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_mobilization3_cd }
+        }
+    }
+    cost = 50
+days_remove = 14
+remove_effect = {
+    add_manpower = 40000
+    set_country_flag = eec_mobilization3_cd
+}
+    }
+    eec_baltic_attack = {
+        icon = GFX_eec_baltic_attack_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 40
+            modifier = {
+                add = 25
+                has_country_flag = eec_razvedka_countries_cd
+            }
+            modifier = {
+                add = 20
+                has_country_flag = eec_logistic_poland_cd
+            }
+            modifier = {
+                add = 20
+                has_country_flag = eec_prepair_airbase_cd
+            }
+            modifier = {
+                add = 15
+                has_country_flag = eec_mobilization3_cd
+            }
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_east
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_east
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_baltic_attack_cd }
+        }
+        }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_baltic_attack_cd }
+        }
+    }
+        cost = 100
+days_remove = 10
+remove_effect = {
+    hidden_effect = {
+        EEC = {
+            declare_war_on = {
+                target = LAT
+                type = annex_everything
+            }
+            declare_war_on = {
+                target = EST
+                type = annex_everything
+            }
+        }
+    set_country_flag = eec_baltic_attack_cd
+    }
+}
+    }
+    eec_balkan_attack = {
+        icon = GFX_eec_balkan_attack_icon
+
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 40
+            modifier = {
+                add = 25
+                has_country_flag = eec_razvedka_countries_cd
+            }
+            modifier = {
+                add = 20
+                has_country_flag = eec_logistic_poland_cd
+            }
+            modifier = {
+                add = 20
+                has_country_flag = eec_prepair_airbase_cd
+            }
+            modifier = {
+                add = 15
+                has_country_flag = eec_mobilization3_cd
+            }
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_east
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_comback_to_east
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_balkan_attack_cd }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_balkan_attack_cd }
+        }
+    }
+        cost = 100
+days_remove = 10
+remove_effect = {
+hidden_effect = {
+    if = {
+        limit = { KOS = { exists = yes has_overlord = yes } }
+        KOS = { overlord = { diplomatic_relation = { country = KOS relation = puppet active = no } } }
+    }
+    if = {
+        limit = { VOJ = { exists = yes has_overlord = yes } }
+        VOJ = { overlord = { diplomatic_relation = { country = VOJ relation = puppet active = no } } }
+    }
+    if = {
+        limit = { MNT = { exists = yes has_overlord = yes } }
+        MNT = { overlord = { diplomatic_relation = { country = MNT relation = puppet active = no } } }
+    }
+    if = {
+        limit = { MAC = { exists = yes has_overlord = yes } }
+        MAC = { overlord = { diplomatic_relation = { country = MAC relation = puppet active = no } } }
+    }
+    if = {
+        limit = { ALB = { exists = yes has_overlord = yes } }
+        ALB = { overlord = { diplomatic_relation = { country = ALB relation = puppet active = no } } }
+    }
+
+    if = { limit = { HUN = { exists = yes } } HUN = { leave_faction = HUN } }
+    if = { limit = { YUG = { exists = yes } } YUG = { leave_faction = YUG } }
+    if = { limit = { CRO = { exists = yes } } CRO = { leave_faction = CRO } }
+    if = { limit = { BOS = { exists = yes } } BOS = { leave_faction = BOS } }
+    if = { limit = { SLV = { exists = yes } } SLV = { leave_faction = SLV } }
+
+    country_event = { id = eec_balkan.1 days = 1 }
+}
+
+}
+    }
+}
+    
+EEC_eco_zones = {
+     create_eurobaltic = {
+        icon = GFX_eec_eco_zones_baltic_icon
+        
+        cost = 0 
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 100
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_comback_to_east
+            NOT = { has_country_flag = create_eurobaltic_flag }
+        }
+        
+        available = {
+            hidden_trigger = {
+                NOT = { has_country_flag = create_eurobaltic_flag }
+                188 = { is_controlled_by = EEC }
+                189 = { is_controlled_by = EEC }
+                11 = { is_controlled_by = EEC }
+                815 = { is_controlled_by = EEC }
+                784 = { is_controlled_by = EEC }
+                814 = { is_controlled_by = EEC }
+                190 = { is_controlled_by = EEC }
+                809 = { is_controlled_by = EEC }
+                808 = { is_controlled_by = EEC }
+                810 = { is_controlled_by = EEC }
+                12 = { is_controlled_by = EEC }
+                13 = { is_controlled_by = EEC }
+                813 = { is_controlled_by = EEC }
+                191 = { is_controlled_by = EEC }
+                812 = { is_controlled_by = EEC }
+                811 = { is_controlled_by = EEC }
+            }
+            custom_trigger_tooltip = {
+                tooltip = control_baltic_eec
+            }
+        }
+        
+        days_remove = 7
+
+        complete_effect = {
+            custom_effect_tooltip = create_eurobaltic_tip
+        }
+        
+        remove_effect = {
+            hidden_effect = {
+                set_country_flag = create_eurobaltic_flag
+            
+            188 = { add_core_of = BCZ transfer_state_to = BCZ }
+            189 = { add_core_of = BCZ transfer_state_to = BCZ }
+            11 = { add_core_of = BCZ transfer_state_to = BCZ }
+            815 = { add_core_of = BCZ transfer_state_to = BCZ }
+            784 = { add_core_of = BCZ transfer_state_to = BCZ }
+            814 = { add_core_of = BCZ transfer_state_to = BCZ }
+            190 = { add_core_of = BCZ transfer_state_to = BCZ }
+            809 = { add_core_of = BCZ transfer_state_to = BCZ }
+            808 = { add_core_of = BCZ transfer_state_to = BCZ }
+            810 = { add_core_of = BCZ transfer_state_to = BCZ }
+            12 = { add_core_of = BCZ transfer_state_to = BCZ }
+            13 = { add_core_of = BCZ transfer_state_to = BCZ }
+            813 = { add_core_of = BCZ transfer_state_to = BCZ }
+            191 = { add_core_of = BCZ transfer_state_to = BCZ }
+            812 = { add_core_of = BCZ transfer_state_to = BCZ }
+            811 = { add_core_of = BCZ transfer_state_to = BCZ }
+            
+           EEC = {
+            release_puppet = BCZ
+           }
+        }
+    }
+    }
+    
+    
+    create_eurobez = {
+        icon = GFX_eec_eco_zones_balkan_icon
+        
+        cost = 0 
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 100
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_comback_to_east
+            NOT = { has_country_flag = create_eurobalkan_flag }
+
+        }
+        
+        available = {
+            hidden_trigger = {
+                NOT = { has_country_flag = create_eurobalkan_flag }
+                736 = { is_controlled_by = EEC }
+                852 = { is_controlled_by = EEC }
+                853 = { is_controlled_by = EEC }
+                102 = { is_controlled_by = EEC }
+                103 = { is_controlled_by = EEC }
+                109 = { is_controlled_by = EEC }
+                104 = { is_controlled_by = EEC }
+                804 = { is_controlled_by = EEC }
+                45 = { is_controlled_by = EEC }
+                107 = { is_controlled_by = EEC }
+                108 = { is_controlled_by = EEC }
+                802 = { is_controlled_by = EEC }
+                105 = { is_controlled_by = EEC }
+                934 = { is_controlled_by = EEC }
+                44 = { is_controlled_by = EEC }
+                805 = { is_controlled_by = EEC }
+                106 = { is_controlled_by = EEC }
+            }
+             custom_trigger_tooltip = {
+                tooltip = control_balkan_eec
+            }
+        }
+        
+        
+        days_remove = 7
+
+        complete_effect = {
+            custom_effect_tooltip = create_eurobalkan_tip
+        }
+        
+        remove_effect = {
+            hidden_effect = {
+                set_country_flag = create_eurobalkan_flag
+            
+            736 = { add_core_of = BEZ transfer_state_to = BEZ }
+            852 = { add_core_of = BEZ transfer_state_to = BEZ }
+            853 = { add_core_of = BEZ transfer_state_to = BEZ }
+            102 = { add_core_of = BEZ transfer_state_to = BEZ }
+            103 = { add_core_of = BEZ transfer_state_to = BEZ }
+            109 = { add_core_of = BEZ transfer_state_to = BEZ }
+            104 = { add_core_of = BEZ transfer_state_to = BEZ }
+            804 = { add_core_of = BEZ transfer_state_to = BEZ }
+            45 = { add_core_of = BEZ transfer_state_to = BEZ }
+            107 = { add_core_of = BEZ transfer_state_to = BEZ }
+            108 = { add_core_of = BEZ transfer_state_to = BEZ }
+            802 = { add_core_of = BEZ transfer_state_to = BEZ }
+            105 = { add_core_of = BEZ transfer_state_to = BEZ }
+            934 = { add_core_of = BEZ transfer_state_to = BEZ }
+            44 = { add_core_of = BEZ transfer_state_to = BEZ }
+            805 = { add_core_of = BEZ transfer_state_to = BEZ }
+            106 = { add_core_of = BEZ transfer_state_to = BEZ }
+            
+            EEC = {
+                release_puppet = BEZ
+            }
+        }
+    }
+    
+    }
+}
+
+
+EEC_africa_enemy_resh = {
+    cph_razvedka = {
+        icon = GFX_eec_razvedka
+
+        ai_will_do = {
+            base = 80
+            modifier = {
+                add = 40
+                NOT = { has_country_flag = euro_marines }
+            }
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_africa_enemy
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_africa_enemy
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = euro_marines }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = euro_marines }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        cost = 50
+        days_remove = 35
+        remove_effect = {
+            CPH = {
+                add_war_support = -0.03
+                add_stability = -0.03
+            }
+        }
+        
+    }
+    prepair_naval_attack_resh = {
+        icon = GFX_eec_prepair_na_icon
+fire_only_once = yes
+
+        ai_will_do = {
+            base = 90
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_prepair_naval_attack
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_prepair_naval_attack
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = euro_marines }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = euro_marines }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = prepair_naval_attack_resh_tip
+        }
+        cost = 100
+        days_remove = 50
+        remove_effect = {
+            set_country_flag = euro_marines
+        }
+    }
+    prepair_air_attack_resh = {
+        icon = GFX_eec_prepair_aa_icon
+fire_only_once = yes
+
+        ai_will_do = {
+            base = 90
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_prepair_air_attack
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_prepair_air_attack
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = air_rockets_attack }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = air_rockets_attack }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = prepair_air_attack_resh_tip
+        }
+cost = 100
+        days_remove = 50
+        remove_effect = {
+            set_country_flag = air_rockets_attack
+        }
+    }
+    rocket_shock_resh = {
+        icon = GFX_eec_r_a_icon
+fire_only_once = yes
+
+        ai_will_do = {
+            base = 85
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_rocket_shock
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_rocket_shock
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = rocket_attack }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = rocket_attack }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = rocket_shock_resh_tip
+        }
+        cost = 100
+        days_remove = 50
+        remove_effect = {
+            set_country_flag = rocket_attack
+        }
+    }
+    support_separ_resh = {
+        icon = GFX_eec_support_separ_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 75
+        }
+
+         allowed = {
+            tag = EEC
+            has_completed_focus = EEC_support_separ
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_support_separ
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = support_separatist }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+
+            NOT = { has_country_flag = support_separatist }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = support_separ_resh_tip
+        }
+        cost = 100
+        days_remove = 35
+        remove_effect = {
+            set_country_flag = support_separatist
+        }
+    }
+    desert_corpus_resh = {
+        icon = GFX_eec_desert_corpus_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 85
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_desert_corpus
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_desert_corpus
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = occupation_gibraltar }
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = occupation_gibraltar }
+        
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = desert_corpus_resh_tip
+        }
+        cost = 100
+        days_remove = 35
+        remove_effect = {
+            hidden_effect = {
+                load_oob = EEC_2035
+            }
+        }
+    }
+    occupation_gibraltar_resh = {
+        icon = GFX_eec_prepair_na_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 70
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_desert_corpus
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_desert_corpus
+            has_government = liberalism
+            hidden_trigger = {
+
+           NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        available = {
+            hidden_trigger = {
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = occupation_gibraltar_tip
+        }
+        cost = 80
+        days_remove = 14
+        remove_effect = {
+            set_country_flag = occupation_gibraltar
+            start_border_war = {
+                change_state_after_war = yes
+                attacker = {
+                    state = 173
+                    num_provinces = 1
+                    on_win = eec_events.23
+                    on_lose = eec_events.24
+                    on_cancel = eec_events.25
+                 }
+                defender = {
+                    state = 118
+                    num_provinces = 1
+                 }
+            }
+        }
+    }
+    seek_port_resh = {
+        icon = GFX_eec_prepair_na_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 70
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_seek_port
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_seek_port
+            has_government = liberalism
+            hidden_trigger = {
+           NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        available = {
+            hidden_trigger = {
+            NOT = { has_completed_focus = EEC_final_attack }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = seek_port_resh_tip
+        }
+        cost = 50
+        days_remove = 14
+        remove_effect = {
+            290 = { transfer_state_to = EEC }
+            country_event = eec_t_event.37
+        }
+    }
+    armored_shock_resh = {
+        icon = GFX_eec_eurotank_use_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 80
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_armored_shock
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_armored_shock
+            has_government = liberalism
+        }
+        complete_effect = {
+            custom_effect_tooltip = armored_shock_resh_tip
+        }
+        cost = 50
+        days_remove = 14
+        remove_effect = {
+            hidden_effect = {
+                load_oob = EEC_2036
+            }
+        }
+    }
+   bunkers_african = {
+        icon = GFX_eec_bunkers_africa_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 60
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_armored_shock
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_armored_shock
+            has_government = liberalism
+        }
+        available = {
+            290 = { is_controlled_by = EEC }
+        }
+        complete_effect = {
+            custom_effect_tooltip = bunkers_african_tip
+        }
+        cost = 50
+        days_remove = 14
+        remove_effect = {
+            290 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 4
+                }
+            }
+        }
+    }
+    holy_war = {
+        icon = GFX_eec_holy_war_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 50
+            modifier = {
+                add = 40
+                has_country_flag = euro_marines
+            }
+            modifier = {
+                add = 40
+                has_country_flag = air_rockets_attack
+            }
+            modifier = {
+                add = 40
+                has_country_flag = rocket_attack
+            }
+            modifier = {
+                add = 30
+                has_country_flag = support_separatist
+            }
+            modifier = {
+                add = 20
+                has_country_flag = occupation_gibraltar
+            }
+        }
+
+        allowed = {
+            tag = EEC
+            has_completed_focus = EEC_final_attack
+        }
+
+        visible = {
+            tag = EEC
+            has_completed_focus = EEC_final_attack
+            has_government = liberalism
+            hidden_trigger = {
+            NOT = { has_country_flag = holy_war_cf }
+        }
+    }
+
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = holy_war_cf }
+        }
+    }
+        complete_effect = {
+            custom_effect_tooltip = holy_war_tip
+        }
+        cost = 200
+        days_remove = 30
+        remove_effect = {
+            custom_effect_tooltip = start_holy_war
+            hidden_effect = {
+            EEC = {
+                declare_war_on = {
+                    target = CPH
+                    type = liberate_wargoal
+                }
+            }
+            if = {
+                limit = {
+                    has_country_flag = euro_marines
+                }
+                load_oob = EEC_2037
+            }
+            if = {
+                limit = {
+                    has_country_flag = air_rockets_attack
+                }
+                461 = {
+                    damage_building = {
+                        type = infrastructure
+                        damage = 2
+                    }
+                }
+                459 = {
+                    damage_building = {
+                        type = infrastructure
+                        damage = 2
+                    }
+                }
+                448 = {
+                    damage_building = {
+                        type = infrastructure
+                        damage = 2
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    has_country_flag = rocket_attack
+                }
+                CPH = {
+                    add_manpower = -50000
+                    add_command_power = -50
+                }
+            }
+            if = {
+                limit = {
+                    has_country_flag = support_separatist
+                }
+                country_event = {
+                    id = eec_events.26
+                    days = 5
+                    }
+                }
+                CPH = {
+                    swap_ideas = {
+                        remove_idea = caliphate_mutiny
+                        add_idea = caliphate_holy_war
+                    }
+                    add_equipment_to_stockpile = {
+                        type = infantry_equipment
+                        amount = 15000
+                    }
+                    add_equipment_to_stockpile = {
+                        type = motorized_equipment
+                        amount = 500
+                    }
+                damage_units = {
+                    damage = 0.25
+                }
+                }
+            }
+            
+        }
+    }
+    more_naval_attacks_resh_lybia_and_south_tunis = {
+        icon = GFX_eec_prepair_na_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 70
+        }
+
+        cost = 25
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_more_naval_attacks
+        }
+        available = { 
+            NOT = { has_country_flag = eec_lybia_visadka }
+            NOT = { has_country_flag = eec_algier_visadka }
+            NOT = { has_country_flag = eec_mor_visadka }
+        }
+        complete_effect = {
+            set_country_flag = eec_lybia_visadka
+        }
+        days_remove = 7
+        remove_effect = {
+            hidden_effect = {
+            EEC = {
+                load_oob = EEC_2038
+            }
+        }
+            clr_country_flag = eec_lybia_visadka
+        }
+    }
+    more_naval_attacks_resh_algier_and_northen_tunis = {
+        icon = GFX_eec_prepair_na_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 65
+        }
+
+        cost = 25
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_more_naval_attacks
+        }
+        available = { 
+            NOT = { has_country_flag = eec_algier_visadka }
+            NOT = { has_country_flag = eec_lybia_visadka }
+            NOT = { has_country_flag = eec_mor_visadka }
+        }
+        complete_effect = {
+            set_country_flag = eec_algier_visadka
+        }
+        days_remove = 7
+        remove_effect = {
+             hidden_effect = {
+            EEC = {
+                load_oob = EEC_2039
+            }
+        }
+            clr_country_flag = eec_algier_visadka
+        }
+    }
+    more_naval_attacks_resh_morocco = {
+        icon = GFX_eec_prepair_na_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 60
+        }
+
+        cost = 25
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_more_naval_attacks
+        }
+        available = { 
+            NOT = { has_country_flag = eec_algier_visadka }
+            NOT = { has_country_flag = eec_lybia_visadka }
+            NOT = { has_country_flag = eec_mor_visadka }
+        }
+        complete_effect = {
+            set_country_flag = eec_mor_visadka
+        }
+        days_remove = 7
+        remove_effect = {
+             hidden_effect = {
+            EEC = {
+                load_oob = EEC_2040
+            }
+        }
+            clr_country_flag = eec_mor_visadka
+        }
+    }
+     more_air_attacks_resh = {
+        icon = GFX_eec_prepair_aa_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 80
+        }
+
+        cost = 25
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_more_air_attacks
+        }
+        available = { 
+            NOT = { has_country_flag = eec_air_attacks_to_cph }
+        }
+        complete_effect = {
+            set_country_flag = eec_air_attacks_to_cph
+        }
+        days_remove = 7
+        remove_effect = {
+             hidden_effect = {
+            CPH = {
+                damage_units = {
+                    damage = 0.25
+                }
+            }
+        }
+            clr_country_flag = eec_air_attacks_to_cph
+        }
+    }
+    total_war_on_islamism_resh = {
+        icon = GFX_eec_holy_war_icon
+        fire_only_once = yes
+
+        ai_will_do = {
+            base = 75
+        }
+
+        cost = 25
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_total_war_on_islamism
+        }
+        available = { 
+            NOT = { has_country_flag = eec_total_war_on_islamism_flag }
+        }
+        complete_effect = {
+            set_country_flag = eec_total_war_on_islamism_flag
+        }
+        days_remove = 21
+        remove_effect = {
+        swap_ideas = {
+            remove_idea = vs_islam
+            add_idea = vs_islam_2
+        }
+            clr_country_flag = eec_total_war_on_islamism_flag
+        }
+    }
+}
+EEC_global_support_cate = {
+    support_gana = {
+        icon = GFX_support_gana_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+            GHA = { exists = yes }
+        }
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+        }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+           
+            GHA = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment_1
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+            EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment_1
+                    amount = -150
+                }
+                add_manpower = 7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+    
+
+    support_arg = {
+        icon = GFX_support_arg_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+           hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+            ARG = { exists = yes }
+        }
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+        }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+            ARG = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment_1
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+             EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment_1
+                    amount = -150
+                }
+                add_manpower = -7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+
+
+    support_ural = {
+        icon = GFX_support_ural_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+            URA = { exists = yes }
+        }
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+        }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+            if = {
+                limit = {
+                    URA = { exists = yes }
+                }
+            
+            URA = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment_1
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+        }
+            EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment_1
+                    amount = -150
+                }
+                add_manpower = 7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+
+
+    support_somaliland = {
+        icon = GFX_support_somaliland_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+           hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+            SML = { exists = yes }
+        }
+
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+    }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+            SML = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment_1
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+            EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment_1
+                    amount = -150
+                }
+                add_manpower = 7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+    support_usa = {
+        icon = GFX_support_usa_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+            USA = { exists = yes }
+        }
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+        }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+            USA = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment_1
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+            EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment_1
+                    amount = -150
+                }
+                add_manpower = 7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+    support_phi = {
+        icon = GFX_support_phi_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+           hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+        PHI = { exists = yes }
+        }
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+        }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+            PHI = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment_1
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+            EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment_1
+                    amount = -150
+                }
+                add_manpower = 7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+    support_india = {
+        icon = GFX_support_india_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+           hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+        INF = { exists = yes }
+        }
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+        }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+            INF = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment_1
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+            EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment
+                    amount = -150
+                }
+                add_manpower = 7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+    support_isr = {
+        icon = GFX_support_isr_icon_decision
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_global_support
+        }
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = support_cd }
+            }
+        ISR = { exists = yes }
+        }
+        fire_only_once = no
+        complete_effect = {
+            custom_effect_tooltip = send_support_eec_cd
+            hidden_effect = {
+                set_country_flag = support_cd
+        }
+        }
+        cost = 80
+        days_remove = 90
+        remove_effect = {
+            ISR = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = 2500
+                    type = support_equipment_1
+                    amount = 500
+                    type = artillery_equipment_1
+                    amount = 250
+                    type = mechanized_equipment_1
+                    amount = 75
+                    type = motorized_equipment
+                    amount = 150
+                }
+                add_manpower = 7500
+            }
+            EEC = {
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment_0
+                    amount = -2500
+                    type = support_equipment_1
+                    amount = -500
+                    type = artillery_equipment_1
+                    amount = -250
+                    type = mechanized_equipment_1
+                    amount = -75
+                    type = motorized_equipment
+                    amount = -150
+                }
+                add_manpower = 7500
+            }
+            clr_country_flag = support_cd
+        }
+    }
+}
+EEC_seek_scrap_cate = {
+    resourse_found = {
+         icon = GFX_eec_seek_resources_icon
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_seek_scrap
+            hidden_trigger = {
+             NOT = { has_country_flag = resourse_found_cd }
+        }
+    }
+        available = {
+           hidden_trigger = {
+             NOT = { has_country_flag = resourse_found_cd }
+        }
+        }
+        complete_effect = {
+            custom_effect_tooltip = resource_found_tip
+    }
+        fire_only_once = yes
+        cost = 150
+        days_remove = 270
+        remove_effect = {
+            
+            hidden_effect = {
+                set_country_flag = resourse_found_cd
+            }
+            add_resource = {
+                type = coal
+                amount = 3
+                state = 25
+          }
+          add_resource = {
+                type = coal
+                amount = 3
+                state = 26
+          }
+          add_resource = {
+                type = coal
+                amount = 6
+                state = 31
+          }
+        }
+    }
+    resourse_found1 = {
+         icon = GFX_eec_seek_resources_icon
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_seek_scrap
+             hidden_trigger = {
+             NOT = { has_country_flag = resourse_found_cd1 }
+             has_country_flag = resourse_found_cd
+             }
+        }
+        available = {
+            hidden_trigger = {
+             NOT = { has_country_flag = resourse_found_cd1 }
+        }
+        }
+        complete_effect = {
+            custom_effect_tooltip = resource_found_tip
+        }
+        fire_only_once = yes
+        cost = 150
+        days_remove = 210
+        remove_effect = {
+            hidden_effect = {
+                set_country_flag = resourse_found_cd1
+            }
+            add_resource = {
+                type = steel
+                amount = 12
+                state = 791
+          }
+          add_resource = {
+                type = aluminium
+                amount = 6
+                state = 789
+          }
+          add_resource = {
+                type = chromium
+                amount = 9
+                state = 179
+          }
+        }
+    }
+    resourse_found2 = {
+         icon = GFX_eec_seek_resources_icon
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_seek_scrap
+           hidden_trigger = {
+             NOT = { has_country_flag = resourse_found_cd2 }
+        
+            has_country_flag = resourse_found_cd1
+           }
+        }
+        available = {
+            hidden_trigger = {
+             NOT = { has_country_flag = resourse_found_cd2 }
+        }
+        }
+        complete_effect = {
+            custom_effect_tooltip = resource_found_tip
+        }
+        fire_only_once = yes
+        cost = 150
+        days_remove = 210
+        remove_effect = {
+            hidden_effect = {
+                set_country_flag = resourse_found_cd2
+            }
+            add_resource = {
+                type = tungsten
+                amount = 9
+                state = 159
+          }
+          add_resource = {
+                type = rubber
+                amount = 6
+                state = 2
+          }
+          add_resource = {
+                type = oil
+                amount = 12
+                state = 36
+          }
+        }
+    }
+}
+EEC_exped_corpus_resh = {
+    eec_exped_corpus_volont = {
+        icon = GFX_eec_send_volonts_icon
+        fire_only_once = yes
+        cost = 100
+
+        ai_will_do = {
+            base = 90
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_expedition_corpus
+            hidden_trigger = {
+             NOT = { has_country_flag = eec_send_volont_flag }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = { has_country_flag = eec_send_volont_flag }
+        }
+    }
+complete_effect = {
+    custom_effect_tooltip = send_volonts_eec_tip
+    hidden_effect = {
+    set_country_flag = eec_send_volont_flag
+    }
+    EEC = {
+        add_ideas = eec_send_volont
+    }
+}
+    }
+    ukr_exped_corpus_1 = {
+        icon = GFX_eec_razvedka_ukr_icon
+        fire_only_once = yes
+        cost = 150
+
+        ai_will_do = {
+            base = 85
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_expedition_corpus
+            hidden_trigger = {
+                NOT = { has_global_flag = ukr_war_ended }
+            NOT = { has_country_flag = ukr_exped_corpus_1_flag }
+        }
+    }
+        available = {
+        hidden_trigger = {
+            NOT = { has_global_flag = ukr_war_ended }
+            NOT = { has_country_flag = ukr_exped_corpus_1_flag }
+        }
+    }
+        days_remove = 60
+        remove_effect = {
+            custom_effect_tooltip = ukr_propaganda_tip
+            hidden_effect = {
+        if = {
+	        limit = {
+	    any_country = {
+		    original_tag = UKR
+		    exists = yes
+		            }
+	            }
+                UKR = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = KDZ
+		    exists = yes
+		            }
+	            }
+                KDZ = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = AFU
+		    exists = yes
+		            }
+	            }
+                AFU = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = USR
+		    exists = yes
+		            }
+	            }
+                USR = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = BSR
+		    exists = yes
+		            }
+	            }
+                BSR = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = VNT
+		    exists = yes
+		            }
+	            }
+                VNT = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = VNT
+		    exists = yes
+		            }
+	            }
+                VNT = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = NVR
+		    exists = yes
+		            }
+	            }
+                NVR = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+             if = {
+	        limit = {
+	    any_country = {
+		    original_tag = CRI
+		    exists = yes
+		            }
+	            }
+                CRI = {
+                    add_stability = -0.08
+                    add_war_support = -0.08
+                    add_manpower = -10000
+                }
+	
+            }
+            hidden_effect = {
+            set_country_flag = ukr_exped_corpus_1_flag
+        }
+    }
+    }
+    }
+
+    ukr_exped_corpus_2 = {
+          icon = GFX_eec_bunkers_africa_icon
+        fire_only_once = yes
+        cost = 150
+
+        ai_will_do = {
+            base = 85
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_expedition_corpus
+            hidden_trigger = {
+                NOT = { has_global_flag = ukr_war_ended }
+            has_country_flag = ukr_exped_corpus_1_flag
+        }
+        }
+        available = {
+           hidden_trigger = {
+            NOT = { has_global_flag = ukr_war_ended }
+            has_country_flag = ukr_exped_corpus_1_flag
+        }
+        }
+        days_remove = 60
+        remove_effect = {
+            hidden_effect = {
+            set_country_flag = bunkers_ukr_eec
+        }
+    }
+    }
+    ukr_exped_corpus_3 = {
+          icon = GFX_eec_exped_corpus_3_icon
+        fire_only_once = yes
+        cost = 150
+
+        ai_will_do = {
+            base = 85
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_expedition_corpus
+           hidden_trigger = {
+            NOT = { has_global_flag = ukr_war_ended }
+            has_country_flag = ukr_exped_corpus_1_flag
+        }
+        }
+        available = {
+            hidden_trigger = {
+                NOT = { has_global_flag = ukr_war_ended }
+            has_country_flag = ukr_exped_corpus_1_flag
+        }
+    }
+        days_remove = 60
+        remove_effect = {
+            hidden_effect = {
+            set_country_flag = contracts_ukr_eec
+        }
+    }
+    }
+    ukr_exped_corpus_4 = {
+          icon = GFX_eec_exped_corpus_4_icon
+        fire_only_once = yes
+        cost = 150
+
+        ai_will_do = {
+            base = 85
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_expedition_corpus
+            hidden_trigger = {
+                NOT = { has_global_flag = ukr_war_ended }
+            has_country_flag = ukr_exped_corpus_1_flag
+        }
+        }
+        available = {
+            hidden_trigger = {
+                NOT = { has_global_flag = ukr_war_ended }
+            has_country_flag = ukr_exped_corpus_1_flag
+        }
+        }
+        days_remove = 60
+        remove_effect = {
+            73 = { set_demilitarized_zone = yes }
+            hidden_effect = {
+
+            set_country_flag = supply_ukr_eec
+        }
+    }
+    }
+    ukr_exped_corpus_5 = {
+          icon = GFX_eec_ukr_comback_europa_icon
+        fire_only_once = yes
+        cost = 200
+
+        ai_will_do = {
+            base = 95
+        }
+
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_expedition_corpus
+    }
+        available = {
+            custom_trigger_tooltip = {
+                tooltip = ukr_exped_corpus_5_need
+            }
+            hidden_trigger = {
+            has_global_flag = ukr_civil_war_started 
+            NOT = { has_global_flag = ukr_war_ended }
+            has_country_flag = supply_ukr_eec
+            has_country_flag = bunkers_ukr_eec
+            has_country_flag = contracts_ukr_eec
+        }
+        }
+        days_remove = 60
+        remove_effect = {
+            custom_effect_tooltip = ukr_start_eec_attack
+            hidden_effect = {
+            73 = {
+                set_demilitarized_zone = no
+
+                transfer_state_to = UEC add_core_of = UEC
+
+                add_building_construction = {
+                    type = bunker
+                    level = 3
+                    province = 6571
+                }
+
+                add_building_construction = {
+                    type = bunker
+                    level = 3
+                    province = 9563
+                }
+
+                add_building_construction = {
+                    type = bunker
+                    level = 3
+                    province = 11563
+                }
+                add_building_construction = {
+                    type = stronghold_network
+                    level = 1
+                }
+            }
+            UEC = { 
+                load_oob = UEC_2035
+                add_equipment_to_stockpile = {
+                    type = infantry_equipment
+                    amount = 15000
+                }
+                add_equipment_to_stockpile = {
+                    type = artillery_equipment_1
+                    amount = 600
+                }
+                add_equipment_to_stockpile = {
+                    type = anti_air_equipment_1
+                    amount = 600
+                }
+                add_equipment_to_stockpile = {
+                    type = anti_tank_equipment_1
+                    amount = 600
+                }
+                add_equipment_to_stockpile = {
+                    type = mechanized_equipment_1
+                    amount = 500
+                }
+                add_equipment_to_stockpile = {
+                    type = motorized_equipment_1
+                    amount = 750
+                }
+                add_equipment_to_stockpile = {
+                    type = medium_tank_aa_equipment_1
+                    amount = 300
+                }
+               if = {
+	        limit = {
+	    any_country = {
+		    original_tag = UKR
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = UKR
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = USR
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = USR
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = BSR
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = BSR
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = AFU
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = AFU
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = PPG
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = PPG
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = PLT
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = PLT
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = RIP
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = RIP
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = KHP
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = KHP
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = VNT
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = VNT
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = KDZ
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = KDZ
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = NVR
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = NVR
+                    type = annex_everything
+                }
+	
+            }
+            if = {
+	        limit = {
+	    any_country = {
+		    original_tag = CRI
+		    exists = yes
+		            }
+	            }
+                declare_war_on = {
+                    target = CRI
+                        type = annex_everything
+                    }
+	
+                }
+                add_manpower = 100000
+                add_war_support = 0.15
+                add_stability =  0.15
+            }
+        }
+        }
+    }
+}
+EEC_cities_cropor = {
+    build_in_berlin_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            64 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_brusseles_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            1063 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_paris_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            1061 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_london_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            126 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_frankfurt_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            55 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_amsterdam_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            7 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_brest_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            14 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_lion_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            20 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_madrid_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            41 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_lisabon_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            112 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+    build_in_roma_cc = {
+        icon = GFX_eec_build_cc_icon
+        fire_only_once = yes
+        cost = 150
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_corporate_cities
+        }
+        available = {
+            NOT = { has_country_flag = start_build_cc_cd }
+        }
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = start_build_cc_cd
+            }
+            custom_effect_tooltip = start_build_cc
+        }
+        days_remove = 100
+        remove_effect = {
+            2 = {
+                add_dynamic_modifier = {
+                    modifier = corporate_cities_dm
+                }
+                add_extra_state_shared_building_slots = 2
+            }
+            clr_country_flag = start_build_cc_cd
+        }
+    }
+}
+EEC_great_missions_cate = {
+    eec_propaganda = {
+        icon = GFX_eec_static_cate_icon
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_mission_kill_zones
+        }
+        available = {
+            NOT = { has_country_flag = flag_propaganda_eec }
+        }
+        complete_effect = {
+            set_country_flag = flag_propaganda_eec
+            EEC = {
+                random_state = {
+            	    limit = {
+                	is_owned_by = ROOT 
+            	    }		
+                    remove_building = {
+                        type = industrial_complex
+                        level = 3
+                    }
+                }
+            }
+        }
+        days_remove =60
+        cost = 50
+        remove_effect = {
+            clr_country_flag = flag_propaganda_eec
+            add_manpower = 50000
+            add_war_support = 0.05
+        }
+    }
+    eec_propaganda_1 = {
+        icon = GFX_eec_static_cate_icon
+        allowed = {
+            tag = EEC
+            has_government = liberalism
+        }
+        visible = {
+            tag = EEC
+            has_government = liberalism
+            has_completed_focus = EEC_mission_kill_zones
+        }
+        available = {
+            NOT = { has_country_flag = flag_propaganda_eec }
+        }
+        complete_effect = {
+            set_country_flag = flag_propaganda_eec
+            EEC = {
+                random_state = {
+            	    limit = {
+                	is_owned_by = ROOT 
+            	    }
+                    remove_building = {
+                        type = industrial_complex
+                        level = 3
+                    }
+                }
+            }
+        }
+        days_remove = 60
+        cost = 50
+        remove_effect = {
+            clr_country_flag = flag_propaganda_eec
+            add_command_power = 40
+            add_stability = 0.05
+        }
+    }
+}

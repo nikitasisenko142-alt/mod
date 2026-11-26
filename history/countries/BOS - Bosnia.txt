@@ -1,0 +1,154 @@
+capital = 104
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2032.10.02"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 1
+	socialism = 3
+	progressivism = 1
+	social_liberalism = 1
+	liberalism = 5
+	liberal_conservatism = 12
+	conservatism = 9
+	authoritarianism = 32
+	despotism = 5
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 29
+	national_socialism = 2
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "BOS_leader_predrag_simic"
+	picture = "gfx/leaders/BOS/portrait_predrag_simic.png"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "BOS_leader_haris_hodzic"
+	picture = "gfx/leaders/BOS/portrait_haris_hodzic.dds"
+	ideology = idg_ultranationalism
+}
+
+create_country_leader = {
+	name = "BOS_leader_damir_arnautovic"
+	picture = "gfx/leaders/BOS/portrait_damir_arnautovic.dds"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "BOS_leader_goran_markovic"
+	picture = "gfx/leaders/BOS/portrait_goran_markovic.dds"
+	ideology = idg_neosocialism
+}
+
+create_country_leader = {
+	name = "BOS_leader_anarchism"
+	picture = "gfx/leaders/BOS/portrait_dragan_ilic.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "BOS_leader_communism"
+	picture = "gfx/leaders/BOS/portrait_darko_bozic.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "BOS_leader_progressivism"
+	picture = "gfx/leaders/BOS/portrait_goran_markovic.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "BOS_leader_social_liberalism"
+	picture = "gfx/leaders/BOS/portrait_vladimir_jovanovic.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "BOS_leader_liberalism"
+	picture = "gfx/leaders/BOS/portrait_ivan_pavlovic.png"
+	ideology = idg_classical_liberalism
+}
+
+create_country_leader = {
+	name = "BOS_leader_conservatism"
+	picture = "gfx/leaders/BOS/portrait_tomislav_simic.png"
+	ideology = idg_neoconservatism
+}
+
+create_country_leader = {
+	name = "BOS_leader_despotism"
+	picture = "gfx/leaders/BOS/portrait_zoran_kovacevic.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "BOS_leader_fundamentalism"
+	picture = "gfx/leaders/BOS/portrait_luka_radic.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "BOS_leader_fascism"
+	picture = "gfx/leaders/BOS/portrait_branko_matic.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "BOS_leader_national_socialism"
+	picture = "gfx/leaders/BOS/portrait_petar_nikolic.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50
+
+add_ideas = {
+    prion
+}
+
+set_autonomy = {
+    target = SRP
+    autonomy_state = autonomy_integrated_puppet
+}

@@ -1,0 +1,291 @@
+on_actions = {
+
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					tag = SIB
+					FROM = {
+						tag = URA
+						has_government = fascism
+					}
+				}
+				FROM = {
+					white_peace = SIB
+					set_autonomy = {
+						target = SIB
+						autonomous_state = autonomy_puppet
+					}
+				}
+				set_politics = {
+					ruling_party = national_socialism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = national_socialism
+					popularity = 0.8
+				}
+				FROM = {
+					set_country_flag = URA_capture_siberia_cf
+				}
+				set_cosmetic_tag = SIB_URA
+				565 = {
+					transfer_state_to = FER
+					add_core_of = FER
+				}
+				564 = {
+					transfer_state_to = FER
+					add_core_of = FER
+				}
+				566 = {
+					transfer_state_to = FER
+					add_core_of = FER
+				}
+			}
+
+			if = {
+				limit = {
+					tag = FER
+					FROM = {
+						tag = URA
+						has_government = fascism
+					}
+				}
+				FROM = {
+					white_peace = FER
+					set_autonomy = {
+						target = FER
+						autonomous_state = autonomy_puppet
+					}
+				}
+                FER = {
+				set_politics = {
+					ruling_party = fascism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = fascism
+					popularity = 0.8
+				}
+				FROM = {
+					set_country_flag = URA_capture_fer_cf
+				}
+				set_cosmetic_tag = FER_URA
+				876 = {
+					transfer_state_to = SIB
+					add_core_of = SIB
+				}
+				}
+			}
+
+			if = {
+				limit = {
+					tag = KAZ
+					FROM = {
+						tag = URA
+						has_government = fascism
+					}
+				}
+				FROM = {
+					white_peace = KAZ
+				}
+				set_politics = {
+					ruling_party = despotism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = despotism
+					popularity = 0.8
+				}
+        			create_country_leader = {
+            			     name = "Alikhan Askarov"
+            			     picture = "gfx/leaders/KAZ/portrait_alikhan_askarov.png"
+            			     ideology = idg_military_junta
+            			     traits = {}
+            			}
+        			set_party_name = {
+				       ideology = despotism
+				       long_name = KAZ_armed_forces_party_long
+				       name = KAZ_armed_forces_party
+				}
+				FROM = {
+					set_country_flag = URA_capture_kazakh_cf
+				}
+				set_cosmetic_tag = KAZ_PROV
+				1088 = { transfer_state_to = URA }
+				1087 = { transfer_state_to = URA }
+				1086 = { transfer_state_to = URA }
+				407 = { transfer_state_to = URA }
+			}
+
+			if = {
+				limit = {
+					tag = SIB
+					FROM = { tag = URA }
+					NOT = {
+						FROM = { has_government = fascism }
+					}
+				}
+				FROM = {
+					white_peace = SIB
+					set_autonomy = {
+						target = SIB
+						autonomous_state = autonomy_puppet
+					}
+				}
+                SIB = {
+				set_politics = {
+					ruling_party = progressivism
+					elections_allowed = yes
+				}
+				add_popularity = {
+					ideology = progressivism
+					popularity = 0.8
+				}
+				}
+			}
+
+			else_if = {
+				limit = {
+					tag = FER
+					FROM = { tag = URA }
+					NOT = {
+						FROM = { has_government = fascism }
+					}
+				}
+				FROM = {
+					white_peace = FER
+					set_autonomy = {
+						target = FER
+						autonomous_state = autonomy_puppet
+					}
+				}
+                FER = {
+				set_politics = {
+					ruling_party = authoritarianism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = authoritarianism
+					popularity = 0.8
+				}
+				}
+			}
+
+			else_if = {
+				limit = {
+					tag = DON
+					FROM = { tag = URA }
+				}
+				FROM = {
+					white_peace = DON
+					set_autonomy = {
+						target = DON
+						autonomous_state = autonomy_puppet
+					}
+				}
+                DON = {
+				set_politics = {
+					ruling_party = liberalism
+					elections_allowed = yes
+				}
+				add_popularity = {
+					ideology = liberalism
+					popularity = 0.8
+				}
+				drop_cosmetic_tag = yes
+				}
+			}
+
+			else_if = {
+				limit = {
+					tag = KUB
+					FROM = { tag = URA }
+				}
+				FROM = {
+					white_peace = KUB
+					set_autonomy = {
+						target = KUB
+						autonomous_state = autonomy_puppet
+					}
+				}
+                KUB = {
+				set_politics = {
+					ruling_party = despotism
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = despotism
+					popularity = 0.8
+				}
+				drop_cosmetic_tag = yes
+				}
+			}
+
+			else_if = {
+				limit = {
+					tag = KAL
+					FROM = { tag = URA }
+				}
+				FROM = {
+					white_peace = KAL
+					set_autonomy = {
+						target = KAL
+						autonomous_state = autonomy_puppet
+					}
+				}
+                KAL = {
+				set_politics = {
+					ruling_party = liberalism
+					elections_allowed = yes
+				}
+				add_popularity = {
+					ideology = liberalism
+					popularity = 0.8
+				}
+				}
+			}
+
+			else_if = {
+				limit = {
+					tag = CIN
+					FROM = { tag = URA }
+				}
+				FROM = {
+					white_peace = CIN
+					set_autonomy = {
+						target = CIN
+						autonomous_state = autonomy_puppet
+					}
+				}
+                CIN = {
+				set_politics = {
+					ruling_party = social_liberalism
+					elections_allowed = yes
+				}
+				add_popularity = {
+					ideology = social_liberalism
+					popularity = 0.8
+				}
+				drop_cosmetic_tag = yes
+				}
+			}
+
+			else_if = {
+				limit = {
+					tag = JGF
+					FROM = { tag = URA }
+				}
+				FROM = {
+					white_peace = JGF
+				}
+				MSK = {
+					annex_country = {
+						target = JGF
+						transfer_troops = no
+					}
+				}
+			}
+		}
+	}
+}

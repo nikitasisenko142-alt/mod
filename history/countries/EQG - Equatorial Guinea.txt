@@ -1,0 +1,145 @@
+capital = 297
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2035.11.20"
+	election_frequency = 84
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 5
+	progressivism = 1
+	social_liberalism = 2
+	liberalism = 11
+	liberal_conservatism = 2
+	conservatism = 7
+	authoritarianism = 49
+	despotism = 7
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 15
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "EQG_leader_teodoro_nguema_mangue"
+	picture = "gfx/leaders/EQG/portrait_teodoro_nguema.png"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "EQG_leader_bonifacio_moto_nsue"
+	picture = "gfx/leaders/EQG/portrait_bonifacio_moto.dds"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "EQG_leader_severo_ndong_ondo"
+	picture = "gfx/leaders/EQG/portrait_severo_ndong.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "EQG_leader_crispin_mba_oyono"
+	picture = "gfx/leaders/EQG/portrait_crispin_mba.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "EQG_leader_anarchism"
+	picture = "gfx/leaders/EQG/portrait_santiago_aguilar.png"
+	ideology = idg_anarchy
+}
+
+create_country_leader = {
+	name = "EQG_leader_socialism"
+	picture = "gfx/leaders/EQG/portrait_hector_villanueva.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "EQG_leader_progressivism"
+	picture = "gfx/leaders/EQG/portrait_ignacio_valdez.png"
+	ideology = idg_progressivism_sub
+}
+
+create_country_leader = {
+	name = "EQG_leader_social_liberalism"
+	picture = "gfx/leaders/EQG/portrait_carlos_mendoza.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "EQG_leader_liberal_conservatism"
+	picture = "gfx/leaders/EQG/portrait_andres_cordero.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "EQG_leader_conservatism"
+	picture = "gfx/leaders/EQG/portrait_fernando_herrera.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "EQG_leader_despotism"
+	picture = "gfx/leaders/EQG/portrait_rafael_ortega.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "EQG_leader_fundamentalism"
+	picture = "gfx/leaders/EQG/portrait_joaquin_montoya.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "EQG_leader_fascism"
+	picture = "gfx/leaders/EQG/portrait_eduardo_castillo.png"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "EQG_leader_national_socialism"
+	picture = "gfx/leaders/EQG/portrait_luis_navarro.png"
+	ideology = gen_nazism
+}
+set_convoys = 50

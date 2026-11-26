@@ -1,0 +1,20 @@
+add_namespace = ura_bop
+
+country_event = {
+	id = ura_bop.1
+	title = ura_bop.1.t
+	desc = ura_bop.1.d
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			load_oob = URA_greenists
+		}
+	}
+
+	option = {
+		name = ura_bop.1.a
+		trigger = { always = yes }
+	}
+}

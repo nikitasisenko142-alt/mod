@@ -1,0 +1,136 @@
+division_template = {
+	name = "Fuerzas Especiales del Golfo"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		mechanized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Grupo Blindado Escorpiones"
+	regiments = {
+		armored_car = { x = 0 y = 0 }
+		armored_car = { x = 0 y = 1 }
+		armored_car = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Columna Motorizada de la Frontera"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		armored_car = { x = 2 y = 0 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Guardia de Plaza y Frontera"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Grupo Élite 'Los Escorpiones'"
+		location = 4956
+		division_template = "Fuerzas Especiales del Golfo"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "Fuerzas Especiales 'Los Metros'"
+		location = 4956
+		division_template = "Fuerzas Especiales del Golfo"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "1er Batallón Blindado 'Los Ciclones'"
+		location = 4956
+		division_template = "Grupo Blindado Escorpiones"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1a Columna Motorizada 'Matamoros'"
+		location = 4956
+		division_template = "Columna Motorizada de la Frontera"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2a Columna Motorizada 'Reynosa'"
+		location = 4956
+		division_template = "Columna Motorizada de la Frontera"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3a Columna Motorizada 'Río Bravo'"
+		location = 4956
+		division_template = "Columna Motorizada de la Frontera"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Guardia de Plaza 'Tampico'"
+		location = 4956
+		division_template = "Guardia de Plaza y Frontera"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Guardia de Plaza 'Valle Hermoso'"
+		location = 4956
+		division_template = "Guardia de Plaza y Frontera"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "Milicia Territorial 'Frontera Chica'"
+		location = 4956
+		division_template = "Guardia de Plaza y Frontera"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.25
+	}
+}

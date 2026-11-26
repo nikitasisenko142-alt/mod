@@ -1,0 +1,21 @@
+﻿l_english:
+
+ SE_RSFSR_QUOTE:0 "“I praise the fatherland that is, but thrice—that which will be.”"
+ SE_RSFSR_AUTHOR:0 "- V. V. Mayakovsky"
+ SE_RSFSR_BUTTON:0 "Forward, toward a bright future!"
+ SE_RSFSR_TITLE:0 "REUNIFICATION OF RUSSIA"
+
+ SE_URAL_EEC_QUOTE:0 "“A day will come when the only battlefields will be markets open to trade and minds open to ideas.”"
+ SE_URAL_EEC_AUTHOR:0 "- Victor Hugo"
+ SE_URAL_EEC_BUTTON:0 "Freedom!"
+ SE_URAL_EEC_TITLE:0 "THE URAL JOINS THE ADC"
+ 
+ SE_EEC_CALIPHATE_TITLE:0 "JIHAD IN EUROPE"
+ SE_EEC_CALIPHATE_QUOTE:0 "“Darkness upon darkness.”"
+ SE_EEC_CALIPHATE_AUTHOR:0 "— Quran (24:40)"
+ SE_EEC_CALIPHATE_BUTTON:0 "Europe falls to its knees."
+ 
+ SE_THE_END_TITLE:0 "THE END"
+ SE_THE_END_QUOTE:0 "“The world began without man, and it will end without him.”"
+ SE_THE_END_AUTHOR:0 "— Claude Levi-Strauss"
+ SE_THE_END_BUTTON:0 "..."

@@ -1,0 +1,106 @@
+division_template = {
+	name = "Fuerzas Insurgentes Zapatistas"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Milicia Guerrillera de los Caracoles"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Columna de Choc de la Selva"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1a Columna Insurgente 'Emiliano Zapata'"
+		location = 1900
+		division_template = "Columna de Choc de la Selva"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.65
+	}
+
+	division = {
+		name = "2a Columna Insurgente 'Subcomandante Marcos'"
+		location = 1900
+		division_template = "Columna de Choc de la Selva"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "1er Batallón de la Selva Lacandona"
+		location = 1900
+		division_template = "Fuerzas Insurgentes Zapatistas"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "2o Batallón 'Comandante Ramona'"
+		location = 1900
+		division_template = "Fuerzas Insurgentes Zapatistas"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "3er Batallón de Altos de Chiapas"
+		location = 1900
+		division_template = "Fuerzas Insurgentes Zapatistas"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Milicia Popular del Caracol de Oventic"
+		location = 1900
+		division_template = "Milicia Guerrillera de los Caracoles"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Milicia Popular del Caracol de La Realidad"
+		location = 1900
+		division_template = "Milicia Guerrillera de los Caracoles"
+		start_equipment_factor = 0.50
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "Milicia Popular del Caracol de Morelia"
+		location = 1900
+		division_template = "Milicia Guerrillera de los Caracoles"
+		start_equipment_factor = 0.50
+		start_experience_factor = 0.30
+	}
+}

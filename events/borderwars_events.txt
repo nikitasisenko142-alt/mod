@@ -1,0 +1,312 @@
+add_namespace = borderwars
+
+country_event = {
+    id = borderwars.1
+    title = borderwars.1.t
+    desc = borderwars.1.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = KHP
+        date > 2032.3.14
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.1.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 196
+                num_provinces = 2
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 200
+                num_provinces = 3
+            }
+        }
+    }
+}
+
+country_event = {
+    id = borderwars.2
+    title = borderwars.2.t
+    desc = borderwars.2.d
+
+    hidden = yes
+    is_triggered_only = yes
+
+    option = {
+        name = borderwars.2.a
+
+        add_manpower = 1000
+    }
+}
+
+country_event = {
+    id = borderwars.3
+    title = borderwars.3.t
+    desc = borderwars.3.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = NVR
+        date > 2032.9.19
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.3.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 227
+                num_provinces = 2
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 221
+                num_provinces = 3
+            }
+        }
+    }
+}
+
+country_event = {
+    id = borderwars.4
+    title = borderwars.4.t
+    desc = borderwars.4.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BSR
+        date > 2032.6.2
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.4.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 197
+                num_provinces = 2
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 203
+                num_provinces = 3
+            }
+        }
+    }
+}
+
+country_event = {
+    id = borderwars.5
+    title = borderwars.5.t
+    desc = borderwars.5.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = PLT
+        date > 2033.1.11
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.5.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 1081
+                num_provinces = 2
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 203
+                num_provinces = 2
+            }
+        }
+    }
+}
+
+country_event = {
+    id = borderwars.10
+    title = borderwars.10.t
+    desc = borderwars.10.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BPR
+        date > 2032.4.9
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.10.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 95
+                num_provinces = 3
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 1047
+                num_provinces = 2
+            }
+        }
+    }
+}
+
+country_event = {
+    id = borderwars.11
+    title = borderwars.11.t
+    desc = borderwars.11.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BPR
+        date > 2032.11.16
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.11.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 94
+                num_provinces = 3
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 1068
+                num_provinces = 2
+            }
+        }
+    }
+}
+
+country_event = {
+    id = borderwars.12
+    title = borderwars.12.t
+    desc = borderwars.12.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = GOM
+        date > 2032.8.1
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.12.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 204
+                num_provinces = 3
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 206
+                num_provinces = 2
+            }
+        }
+    }
+}
+
+country_event = {
+    id = borderwars.13
+    title = borderwars.13.t
+    desc = borderwars.13.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = BLR
+        date > 2033.1.25
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = borderwars.13.a
+
+        start_border_war = {
+            change_state_after_war = no
+            attacker = {
+                state = 207
+                num_provinces = 3
+                on_win = borderwars.2
+                on_lose = borderwars.2
+                on_cancel = borderwars.2
+            }
+            defender = {
+                state = 1082
+                num_provinces = 2
+            }
+        }
+    }
+}

@@ -1,0 +1,484 @@
+division_template = {
+	name = "Krasnaya Mekhanizirovannaya Brigada" 
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		mechanized = { x = 0 y = 2 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		mechanized = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		maintenance_company = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Revolyutsionnaya Tankovaya Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		armored_car = { x = 1 y = 0 }
+		armored_car = { x = 1 y = 1 }
+		armored_car = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		maintenance_company = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Tyazhelaya Armeyskaya Tankovaya Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		medium_armor = { x = 1 y = 0 }
+		medium_armor = { x = 1 y = 1 }
+		medium_armor = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		maintenance_company = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Krasnoarmeyskaya Gorno-Strelkovaya Brigada" 
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Narodnaya Strelkovaya Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Raboche-Krestyanskoye Opolcheniye" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Uralskaya Krasnoarmeyskaya Tankovaya Brigada"
+		location = 9292
+		division_template = "Revolyutsionnaya Tankovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "2-ya Nizhnetagilskaya Krasnogvardeyskaya Tankovaya Brigada"
+		location = 9292
+		division_template = "Tyazhelaya Armeyskaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "4-ya Chelyabinskaya Raboche-Krestyanskaya Tankovaya Brigada"
+		location = 9292
+		division_template = "Revolyutsionnaya Tankovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "1-ya Uralgradskaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 9292
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "1-ya Gorno-Strelkovaya Brigada imeni Lenina"
+		location = 9292
+		division_template = "Krasnoarmeyskaya Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "21-ya Uralgradskaya Narodnaya Strelkovaya Brigada"
+		location = 9292
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "28-ya Otdelnaya Revolyutsionnaya Shturmovaya Brigada"
+		location = 9292
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "21-ya Otdelnaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 9292
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "10-ya Uralskaya Dobrovolcheskaya Krasnaya Tankovaya Brigada"
+		location = 6278
+		division_template = "Revolyutsionnaya Tankovaya Brigada"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "3-ya Permskaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 6278
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "2-ya Gorno-Strelkovaya Brigada imeni Stalina"
+		location = 6278
+		division_template = "Krasnoarmeyskaya Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "22-ya Nizhnetagilskaya Narodnaya Strelkovaya Brigada"
+		location = 6278
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "11-ya Otdelnaya Tyazhelaya Tankovaya Brigada 'Krasny Bogatyr'"
+		location = 6278
+		division_template = "Tyazhelaya Armeyskaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "27-ya Otdelnaya Revolyutsionnaya Shturmovaya Brigada"
+		location = 6278
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "32-ya Otdelnaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 6278
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "31-ya Krasnogvardeyskaya Tankovaya Brigada"
+		location = 6278
+		division_template = "Revolyutsionnaya Tankovaya Brigada"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "5-ya Magnitogorskaya Proletarskaya Tankovaya Brigada"
+		location = 13510
+		division_template = "Revolyutsionnaya Tankovaya Brigada"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "7-ya Kurganskaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 13510
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "3-ya Gorno-Strelkovaya Brigada 'Krasny Taganay'"
+		location = 13510
+		division_template = "Krasnoarmeyskaya Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "23-ya Permskaya Narodnaya Strelkovaya Brigada"
+		location = 13510
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "21-ya Otdelnaya Tyazhelaya Tankovaya Brigada 'Molot'"
+		location = 13510
+		division_template = "Tyazhelaya Armeyskaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "26-ya Otdelnaya Revolyutsionnaya Shturmovaya Brigada"
+		location = 13510
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "44-ya Otdelnaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 13510
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "33-ya Krasnoarmeyskaya Mekhanizirovannaya Brigada"
+		location = 13510
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "9-ya Tyumenskaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 7774
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "14-ya Ufimskaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 7774
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "4-ya Krasnoarmeyskaya Gorno-Strelkovaya Brigada"
+		location = 7774
+		division_template = "Krasnoarmeyskaya Gorno-Strelkovaya Brigada"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "24-ya Kurganskaya Narodnaya Strelkovaya Brigada"
+		location = 7774
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "25-ya Izhevskaya Proletarskaya Strelkovaya Brigada"
+		location = 7774
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "36-ya Otdelnaya Tyazhelaya Tankovaya Brigada 'Serp'"
+		location = 7774
+		division_template = "Tyazhelaya Armeyskaya Tankovaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "29-ya Otdelnaya Revolyutsionnaya Shturmovaya Brigada"
+		location = 7774
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.20
+	}
+
+	division = {
+		name = "62-ya Otdelnaya Krasnaya Mekhanizirovannaya Brigada"
+		location = 7774
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "35-ya Proletarskaya Strelkovaya Brigada"
+		location = 7774
+		division_template = "Narodnaya Strelkovaya Brigada"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.15
+	}
+
+	division = {
+		name = "1-ya Otdelnaya Krasnogvardeyskaya Rabochaya Brigada"
+		location = 13416
+		division_template = "Revolyutsionnaya Tankovaya Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.60
+	}
+
+	division = {
+		name = "2-ya Otdelnaya Krasnoarmeyskaya Rabochaya Brigada"
+		location = 13415
+		division_template = "Krasnaya Mekhanizirovannaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "3-ya Otdelnaya Proletarskaya Rabochaya Brigada"
+		location = 13409
+		division_template = "Tyazhelaya Armeyskaya Tankovaya Brigada"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "1-ya Brigada Rabochego Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "2-ya Brigada Rabochego Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.60
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "3-ya Brigada Krestyanskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "4-ya Brigada Krestyanskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "5-ya Brigada Zavodskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.55
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "6-ya Brigada Zavodskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.50
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "7-ya Brigada Shakhterskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.50
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "8-ya Brigada Shakhterskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.50
+		start_experience_factor = 0.10
+	}
+
+	division = {
+		name = "9-ya Brigada Proletarskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.05
+	}
+
+	division = {
+		name = "10-ya Brigada Proletarskogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.45
+		start_experience_factor = 0.05
+	}
+
+	division = {
+		name = "11-ya Brigada Narodnogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.40
+		start_experience_factor = 0.05
+	}
+
+	division = {
+		name = "12-ya Brigada Narodnogo Opolcheniya"
+		location = 1292
+		division_template = "Raboche-Krestyanskoye Opolcheniye"
+		start_equipment_factor = 0.40
+		start_experience_factor = 0.05
+	}
+}

@@ -1,0 +1,145 @@
+capital = 989
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2035.04.24"
+	election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 15
+	despotism = 70
+	fundamentalism = 4
+	ultra_statism = 0
+	fascism = 11
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "WPZ_leader_indian_army"
+	picture = "gfx/leaders/WPZ/portrait_indian_army.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_indian_army"
+	picture = "gfx/leaders/WPZ/portrait_indian_army.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "WPZ_leader_indian_army"
+	picture = "gfx/leaders/WPZ/portrait_indian_army.png"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_indian_army"
+	picture = "gfx/leaders/WPZ/portrait_indian_army.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_anarchism"
+	picture = "gfx/leaders/WPZ/portrait_naveed_abbasi.png"
+	ideology = idg_anarchy
+}
+
+create_country_leader = {
+	name = "WPZ_leader_socialism"
+	picture = "gfx/leaders/WPZ/portrait_salman_mirza.png"
+	ideology = socialism_ideology
+}
+
+create_country_leader = {
+	name = "WPZ_leader_progressivism"
+	picture = "gfx/leaders/WPZ/portrait_farooq_malik.png"
+	ideology = populism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_social_liberalism"
+	picture = "gfx/leaders/WPZ/portrait_nadeem_siddiqui.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_liberal_conservatism"
+	picture = "gfx/leaders/WPZ/portrait_bilal_ansari.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_conservatism"
+	picture = "gfx/leaders/WPZ/portrait_zahid_baig.png"
+	ideology = idg_ultraconservatism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_authoritarianism"
+	picture = "gfx/leaders/WPZ/portrait_shahid_javed.png"
+	ideology = oligarchism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_fundamentalism"
+	picture = "gfx/leaders/WPZ/portrait_imran_bhatti.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "WPZ_leader_fascism"
+	picture = "gfx/leaders/WPZ/portrait_rizwan_khattak.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "WPZ_leader_national_socialism"
+	picture = "gfx/leaders/WPZ/portrait_junaid_gillani.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

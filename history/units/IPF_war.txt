@@ -1,0 +1,227 @@
+division_template = {
+	name = "Brigade Pembebasan Rakyat"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Garda Merah Revolusioner"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Brigade Gerilya Rakyat"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "People's Militia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Kolom Motoris PKI"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1st Red Guards Brigade 'Jakarta Soviet'"
+		location = 7308
+		division_template = "Garda Merah Revolusioner"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2nd Red Guards Brigade 'Surabaya Vanguard'"
+		location = 12268
+		division_template = "Garda Merah Revolusioner"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "1st People's Liberation Brigade 'Surabaya Workers'"
+		location = 10322
+		division_template = "Brigade Pembebasan Rakyat"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd People's Liberation Brigade 'Central Java'"
+		location = 1274
+		division_template = "Brigade Pembebasan Rakyat"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "3rd People's Liberation Brigade 'Banten & West Java'"
+		location = 7424
+		division_template = "Brigade Pembebasan Rakyat"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "4th People's Liberation Brigade 'East Java Proletariat'"
+		location = 7424
+		division_template = "Brigade Pembebasan Rakyat"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "5th Revolutionary Brigade 'Sumatra Red Front'"
+		location = 4652
+		division_template = "Brigade Pembebasan Rakyat"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "6th Revolutionary Brigade 'North Sumatra Miners'"
+		location = 4652
+		division_template = "Brigade Pembebasan Rakyat"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "1st PKI Motorized Column 'Vanguard'"
+		location = 4652
+		division_template = "Kolom Motoris PKI"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "2nd PKI Motorized Column 'Red Express'"
+		location = 4652
+		division_template = "Kolom Motoris PKI"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "1st Guerrilla Brigade 'Kalimantan Partisans'"
+		location = 4652
+		division_template = "Brigade Gerilya Rakyat"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "2nd Guerrilla Brigade 'Sulawesi Red Star'"
+		location = 4652
+		division_template = "Brigade Gerilya Rakyat"
+		start_equipment_factor = 0.65
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "3rd Guerrilla Brigade 'Maluku Insurgents'"
+		location = 7557
+		division_template = "Brigade Gerilya Rakyat"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.3
+	}
+
+	division = {
+		name = "4th Guerrilla Brigade 'Papua Anti-Imperialist Front'"
+		location = 4652
+		division_template = "Brigade Gerilya Rakyat"
+		start_equipment_factor = 0.6
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "1. People's Militia"
+		location = 4273
+		division_template = "People's Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "2. People's Militia"
+		location = 7654
+		division_template = "People's Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "3. People's Militia"
+		location = 12472
+		division_template = "People's Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "4. People's Militia"
+		location = 10479
+		division_template = "People's Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "5. People's Militia"
+		location = 10135
+		division_template = "People's Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "6. People's Militia"
+		location = 7642
+		division_template = "People's Militia"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.55
+	}
+}

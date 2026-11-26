@@ -1,0 +1,28 @@
+
+state = {
+	id = 1053
+	name = "STATE_1053"
+	manpower = 6534
+	state_category = rural
+	resources = {
+		steel = 2
+	}
+
+	history = {
+		owner = MSK
+		buildings = {
+			infrastructure = 3
+
+		}
+		victory_points = {
+			4326 1 
+		}
+		add_core_of = MSK
+	}
+
+	provinces = {
+		123 189 3127 4314 4326 6025 9283 11111 11195 12175 12587
+	}
+
+	local_supplies = 0.0 
+}

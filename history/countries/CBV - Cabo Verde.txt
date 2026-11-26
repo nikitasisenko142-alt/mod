@@ -1,0 +1,151 @@
+capital = 702
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2035.04.18"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 12
+	progressivism = 60
+	social_liberalism = 5
+	liberalism = 0
+	liberal_conservatism = 3
+	conservatism = 0
+	authoritarianism = 14
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 1
+	fascism = 2
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "CBV_leader_manuel_rodrigues"
+	picture = "gfx/leaders/CBV/portrait_manuel_rodrigues.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "CBV_leader_antonio_pires"
+	picture = "gfx/leaders/CBV/portrait_antonio_pires.dds"
+	ideology = idg_pragmatism
+}
+
+create_country_leader = {
+	name = "CBV_leader_carlos_fonseca_silva"
+	picture = "gfx/leaders/CBV/portrait_carlos_fonseca_silva.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "CBV_leader_amilcar_almada"
+	picture = "gfx/leaders/CBV/portrait_amilcar_almada.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "CBV_leader_anarchism"
+	picture = "gfx/leaders/CBV/portrait_rafael_carvalho.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "CBV_leader_progressivism"
+	picture = "gfx/leaders/CBV/portrait_tiago_almeida.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "CBV_leader_social_liberalism"
+	picture = "gfx/leaders/CBV/portrait_duarte_ferraz.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "CBV_leader_authoritarianism"
+	picture = "gfx/leaders/CBV/portrait_antonio_valente.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "CBV_leader_liberal_conservatism"
+	picture = "gfx/leaders/CBV/portrait_fernando_teixeira.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "CBV_leader_antonio_pires"
+	picture = "gfx/leaders/CBV/portrait_antonio_pires.dds"
+	ideology = idg_traditionalism
+}
+
+create_country_leader = {
+	name = "CBV_leader_despotism"
+	picture = "gfx/leaders/CBV/portrait_rui_matos.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "CBV_leader_fundamentalism"
+	picture = "gfx/leaders/CBV/portrait_paulo_pacheco.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "CBV_leader_ultranationalism"
+	picture = "gfx/leaders/CBV/portrait_vasco_cardoso.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "CBV_leader_fascism"
+	picture = "gfx/leaders/CBV/portrait_pedro_tavares.png"
+	ideology = idg_fascism_sub
+}
+
+create_country_leader = {
+	name = "CBV_leader_national_socialism"
+	picture = "gfx/leaders/CBV/portrait_afonso_barbosa.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

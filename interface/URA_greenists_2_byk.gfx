@@ -1,0 +1,94 @@
+spriteTypes = {
+	spriteType = {
+		name = "URA_greenist_streltsov_autocracy"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_streltsov_autocracy.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_urals_outside_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_urals_outside_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_urals_inside_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_urals_inside_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_right_solidarity_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_right_solidarity_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_indigenous_peoples_question_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_indigenous_peoples_question_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_lessons_of_duce"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_lessons_of_duce.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_state_above_all"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_state_above_all.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_siberian_gaze_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_siberian_gaze_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_far_eastern_gaze_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_far_eastern_gaze_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_southern_gaze_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_southern_gaze_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_integrate_kazakh"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_integrate_kazakh.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_kazakhs_to_the_north"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_kazakhs_to_the_north.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_divide_and_rule_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_divide_and_rule_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_consolidate_the_bureaucracy"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_consolidate_the_bureaucracy.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_tighten_the_screws"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_tighten_the_screws.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_isolate_the_nation"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_isolate_the_nation.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_white_uncompromisingness"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_white_uncompromisingness.dds"
+	}
+	spriteType = {
+		name = "URA_byk_is_always_right"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_byk_is_always_right.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_pax_uralica"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_pax_uralica.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_corporatised_politics"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_corporatised_politics.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_guardians_of_the_all_sovereign"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_guardians_of_the_all_sovereign.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_industrial_dirigisme_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_industrial_dirigisme_byk.dds"
+	}
+	spriteType = {
+		name = "URA_greenist_futurism_in_logistics_byk"
+		texturefile = "gfx/interface/goals/URA_greenist_2_byk/URA_greenist_futurism_in_logistics_byk.dds"
+	}
+}

@@ -1,0 +1,221 @@
+add_namespace = ura_greenists_uprising
+
+country_event = {
+	id = ura_greenists_uprising.1
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_greenists_uprising.1.a
+		every_country = {
+			country_event = { id = ctw_news.9 }
+		}
+        	set_autonomy = {
+            		target = KOM
+            		autonomy_state = autonomy_free
+        	}
+        	set_autonomy = {
+            		target = IDL
+            		autonomy_state = autonomy_free
+        	}
+        	set_autonomy = {
+            		target = UGR
+            		autonomy_state = autonomy_free
+        	}
+        	set_autonomy = {
+            		target = SIB
+            		autonomy_state = autonomy_free
+        	}
+        	set_autonomy = {
+            		target = FER
+            		autonomy_state = autonomy_free
+        	}
+		country_event = { id = ura_greenists_uprising.2 days = 1 }
+		722 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = URA }
+		213 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = URA }
+		147 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = URA }
+		215 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = URA }
+		216 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = URA }
+		146 = { transfer_state_to = KAR add_core_of = KAR remove_core_of = URA }
+
+		208 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = URA }
+		195 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = URA }
+		244 = { transfer_state_to = IGR add_core_of = IGR remove_core_of = URA }
+
+		214 = { transfer_state_to = POM add_core_of = POM remove_core_of = URA }
+		879 = { transfer_state_to = POM add_core_of = POM remove_core_of = URA }
+		880 = { transfer_state_to = POM add_core_of = POM remove_core_of = URA }
+
+		825 = { transfer_state_to = KOM add_core_of = KOM remove_core_of = URA }
+		262 = { transfer_state_to = KOM add_core_of = KOM remove_core_of = URA }
+		397 = { transfer_state_to = KOM add_core_of = KOM remove_core_of = URA }
+
+		407 = { transfer_state_to = KAZ add_core_of = KAZ remove_core_of = URA }
+		1086 = { transfer_state_to = KAZ add_core_of = KAZ remove_core_of = URA }
+		1087 = { transfer_state_to = KAZ add_core_of = KAZ remove_core_of = URA }
+		1088 = { transfer_state_to = KAZ add_core_of = KAZ remove_core_of = URA }
+
+		400 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = URA }
+		252 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = URA }
+		351 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = URA }
+		248 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = URA }
+		253 = { transfer_state_to = UGR add_core_of = UGR remove_core_of = URA }
+
+
+		1084 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = URA }
+		256 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = URA }
+		833 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = URA }
+		249 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = URA }
+		1085 = { transfer_state_to = IDL add_core_of = IDL remove_core_of = URA }
+
+		251 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		250 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		255 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		239 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		401 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		829 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		265 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		217 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+		1089 = { transfer_state_to = PVL add_core_of = PVL remove_core_of = URA }
+
+		260 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = URA }
+		257 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = URA }
+		258 = { transfer_state_to = JGF add_core_of = JGF remove_core_of = URA }
+
+		264 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		263 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		209 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		210 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		246 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		247 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		242 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		1080 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		219 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		243 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		205 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		223 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+		254 = { transfer_state_to = ZLS add_core_of = ZLS remove_core_of = URA }
+
+		399 = { set_demilitarized_zone = yes }
+		582 = { set_demilitarized_zone = yes }
+		572 = { set_demilitarized_zone = yes }
+		1079 = { set_demilitarized_zone = yes }
+		1048 = { set_demilitarized_zone = yes }
+		403 = { set_demilitarized_zone = yes }
+		1077 = { set_demilitarized_zone = yes }
+		581 = { set_demilitarized_zone = yes }
+		579 = { set_demilitarized_zone = yes }
+		824 = { set_demilitarized_zone = yes }
+	}
+}
+
+country_event = {
+	id = ura_greenists_uprising.2
+
+	hidden = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = ura_greenists_uprising.2.a
+		399 = { set_demilitarized_zone = no }
+		582 = { set_demilitarized_zone = no }
+		572 = { set_demilitarized_zone = no }
+		1079 = { set_demilitarized_zone = no }
+		1048 = { set_demilitarized_zone = no }
+		403 = { set_demilitarized_zone = no }
+		1077 = { set_demilitarized_zone = no }
+		581 = { set_demilitarized_zone = no }
+		579 = { set_demilitarized_zone = no }
+		824 = { set_demilitarized_zone = no }
+		399 = { transfer_state_to = UIA add_core_of = UIA }
+		582 = { transfer_state_to = UIA add_core_of = UIA }
+		572 = { transfer_state_to = UIA add_core_of = UIA }
+		1079 = { transfer_state_to = UIA add_core_of = UIA }
+		1048 = { transfer_state_to = UIA add_core_of = UIA }
+		403 = { transfer_state_to = UIA add_core_of = UIA }
+		1077 = { transfer_state_to = UIA add_core_of = UIA }
+		581 = { transfer_state_to = UIA add_core_of = UIA }
+		579 = { transfer_state_to = UIA add_core_of = UIA }
+		824 = { transfer_state_to = UIA add_core_of = UIA }
+		UIA = {
+			load_oob = UIA_uprising
+			declare_war_on = { target = URA type = annex_everything }
+			add_ideas = noble_wrath
+	    		set_province_controller = 13416
+	   		set_province_controller = 13415
+	   		set_province_controller = 13409
+			set_country_flag = ura_greenists_civil_war
+		}
+		URA = {
+			set_country_flag = ura_greenists_civil_war
+            add_ideas = URA_total_paralysis
+		}
+	}
+}
+
+country_event = {
+	id = ura_greenists_uprising.3
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = URA
+		has_country_flag = ura_greenists_civil_war
+		NOT = { country_exists = UIA }
+	}
+
+	option = {
+		name = ""
+		clr_country_flag = ura_greenists_civil_war
+		country_event = { id = URA_greenist_flavor.12 }
+        remove_ideas = URA_total_paralysis
+                399 = { remove_core_of = UIA }
+		582 = { remove_core_of = UIA }
+		572 = { remove_core_of = UIA }
+		1079 = { remove_core_of = UIA }
+		1048 = { remove_core_of = UIA }
+		403 = { remove_core_of = UIA }
+		1077 = { remove_core_of = UIA }
+		581 = { remove_core_of = UIA }
+		579 = { remove_core_of = UIA }
+		824 = { remove_core_of = UIA }
+	}
+}
+
+country_event = {
+	id = ura_greenists_uprising.4
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = UIA
+		has_country_flag = ura_greenists_civil_war
+		NOT = { country_exists = URA }
+	}
+
+	option = {
+		name = ""
+		clr_country_flag = ura_greenists_civil_war
+		country_event = { id = ura_collapse.1 }
+		set_cosmetic_tag = UIA_URA
+		remove_ideas = noble_wrath
+        	delete_unit_template_and_units = {
+           	 	division_template = "Krasnaya Mekhanizirovannaya Brigada"
+        	}
+        	delete_unit_template_and_units = {
+           	 	division_template = "Revolyutsionnaya Tankovaya Brigada"
+        	}
+        	delete_unit_template_and_units = {
+           	 	division_template = "Tyazhelaya Armeyskaya Tankovaya Brigada"
+        	}
+        	delete_unit_template_and_units = {
+           	 	division_template = "Krasnoarmeyskaya Gorno-Strelkovaya Brigada"
+        	}
+        	delete_unit_template_and_units = {
+           	 	division_template = "Narodnaya Strelkovaya Brigada"
+        	}
+	}
+}

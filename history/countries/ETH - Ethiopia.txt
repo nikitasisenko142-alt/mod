@@ -1,0 +1,145 @@
+capital = 271
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2029.05.24"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 3
+	communism = 0
+	socialism = 11
+	progressivism = 45
+	social_liberalism = 4
+	liberalism = 1
+	liberal_conservatism = 4
+	conservatism = 0
+	authoritarianism = 18
+	despotism = 0
+	fundamentalism = 1
+	ultra_statism = 5
+	fascism = 7
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "ETH_leader_tesfaye_selassie"
+	picture = "gfx/leaders/ETH/portrait_tesfaye_selassie.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "ETH_leader_bekele_mengesha"
+	picture = "gfx/leaders/ETH/portrait_bekele_mengesha.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "ETH_leader_asrat_zenawi"
+	picture = "gfx/leaders/ETH/portrait_asrat_zenawi.dds"
+	ideology = idg_fascism_sub
+}
+
+create_country_leader = {
+	name = "ETH_leader_haile_mariam"
+	picture = "gfx/leaders/ETH/portrait_haile_mariam.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "ETH_leader_anarchism"
+	picture = "gfx/leaders/ETH/portrait_fikru_worku.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "ETH_leader_progressivism"
+	picture = "gfx/leaders/ETH/portrait_berhane_wolde.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "ETH_leader_social_liberalism"
+	picture = "gfx/leaders/ETH/portrait_samuel_gebre.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "ETH_leader_liberalism"
+	picture = "gfx/leaders/ETH/portrait_abebe_desta.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "ETH_leader_liberal_conservatism"
+	picture = "gfx/leaders/ETH/portrait_kidane_yohannes.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "ETH_leader_authoritarianism"
+	picture = "gfx/leaders/ETH/portrait_tadesse_tessema.png"
+	ideology = idg_traditionalism
+}
+
+create_country_leader = {
+	name = "ETH_leader_despotism"
+	picture = "gfx/leaders/ETH/portrait_girma_teklu.png"
+	ideology = despotism_ideology
+}
+
+create_country_leader = {
+	name = "ETH_leader_fundamentalism"
+	picture = "gfx/leaders/ETH/portrait_yonas_zewdu.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "ETH_leader_ultranationalism"
+	picture = "gfx/leaders/ETH/portrait_mulugeta_assefa.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "ETH_leader_national_socialism"
+	picture = "gfx/leaders/ETH/portrait_tesfaye_bekele.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50

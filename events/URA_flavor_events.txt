@@ -1,0 +1,196 @@
+add_namespace = URA_flavor
+
+country_event = {
+	id = URA_flavor.1
+	title = URA_flavor.1.t
+	desc = URA_flavor.1.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.1.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.2
+	title = URA_flavor.2.t
+	desc = URA_flavor.2.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.2.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.3
+	title = URA_flavor.3.t
+	desc = URA_flavor.3.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.3.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.4
+	title = URA_flavor.4.t
+	desc = URA_flavor.4.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.4.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.5
+	title = URA_flavor.5.t
+	desc = URA_flavor.5.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.5.a
+	}
+}
+country_event = {
+	id = URA_flavor.6
+	title = URA_flavor.6.t
+	desc = URA_flavor.6.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.6.a
+	}
+}		
+country_event = {
+	id = URA_flavor.7
+	title = URA_flavor.7.t
+	desc = URA_flavor.7.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.7.a
+	}
+}
+country_event = {
+	id = URA_flavor.8
+	title = URA_flavor.8.t
+	desc = URA_flavor.8.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.8.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.9
+	title = URA_flavor.9.t
+	desc = URA_flavor.9.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.9.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.10
+	title = URA_flavor.10.t
+	desc = URA_flavor.10.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.10.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.11
+	title = URA_flavor.11.t
+	desc = URA_flavor.11.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.11.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.12
+	title = URA_flavor.12.t
+	desc = URA_flavor.12.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.12.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.13
+	title = URA_flavor.13.t
+	desc = URA_flavor.13.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.13.a
+		hidden_effect = {
+			country_event = { id = URA_flavor.14 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_flavor.14
+	title = URA_flavor.14.t
+	desc = URA_flavor.14.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.14.a
+	}
+}
+
+country_event = {
+	id = URA_flavor.15
+	title = URA_flavor.15.t
+	desc = URA_flavor.15.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.15.a
+		hidden_effect = {
+			country_event = { id = URA_flavor.16 }
+		}
+	}
+}
+
+country_event = {
+	id = URA_flavor.16
+	title = URA_flavor.16.t
+	desc = URA_flavor.16.d
+
+	is_triggered_only = yes
+
+	option = {
+		name = URA_flavor.16.a
+	}
+}

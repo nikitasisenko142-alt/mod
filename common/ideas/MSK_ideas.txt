@@ -1,0 +1,230 @@
+ideas = {
+	country = {
+		MSK_new_90s = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_new_90s
+			modifier = {
+				production_speed_buildings_factor = -0.20
+				industrial_capacity_factory = -0.20
+				industrial_capacity_dockyard = -0.15
+				consumer_goods_factor = 0.45
+				research_speed_factor = -0.10
+			}
+		}
+		MSK_support_people = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_new_90s
+			modifier = {
+				political_power_gain = -0.2
+				stability_weekly = 0.01
+				consumer_goods_factor = 0.05
+			}
+		}
+		MSK1_new_90s = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_new_90s
+			modifier = {
+				production_speed_buildings_factor = -0.20
+				industrial_capacity_factory = -0.20
+				industrial_capacity_dockyard = -0.15
+				consumer_goods_factor = 0.45
+			}
+		}
+		MSK2_new_90s = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_new_90s
+			modifier = {
+				production_speed_buildings_factor = -0.15
+				industrial_capacity_factory = -0.20
+				industrial_capacity_dockyard = -0.15
+				consumer_goods_factor = 0.35
+			}
+		}
+		MSK3_new_90s = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_new_90s
+			modifier = {
+				production_speed_buildings_factor = -0.10
+				industrial_capacity_factory = -0.10
+				industrial_capacity_dockyard = -0.05
+				consumer_goods_factor = 0.20
+			}
+		}
+		MSK1_market_economy = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_market_economy
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				consumer_goods_factor = -0.15
+				research_speed_factor = 0.08
+			}
+		}
+		MSK_chaotic_army = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_chaotic_army
+			modifier = {
+				army_attack_factor = -0.15
+				army_defence_factor = -0.15
+				experience_gain_army_factor = -0.20
+				land_reinforce_rate = -0.10
+				army_morale_factor = -0.15
+				army_speed_factor = -0.10
+				training_time_factor = 1.0
+			}
+		}
+		MSK1_chaotic_army = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_chaotic_army
+			modifier = {
+				army_attack_factor = -0.15
+				army_defence_factor = -0.15
+				experience_gain_army_factor = -0.20
+				land_reinforce_rate = -0.10
+				army_morale_factor = -0.05
+				army_speed_factor = -0.05
+				training_time_factor = 1.0
+			}
+		}
+		MSK2_chaotic_army = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_chaotic_army
+			modifier = {
+				army_attack_factor = -0.10
+				army_defence_factor = -0.10
+				experience_gain_army_factor = -0.10
+				land_reinforce_rate = -0.05
+				army_morale_factor = -0.05
+				training_time_factor = 1.0
+			}
+		}
+		MSK3_chaotic_army = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_chaotic_army
+			modifier = {
+				army_attack_factor = -0.05
+				army_defence_factor = -0.05
+				training_time_factor = 1.0
+			}
+		}
+		MSK_incompetent_government = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_incompetent_government
+			modifier = {
+				stability_factor = -0.25
+				war_support_factor = -0.20
+				political_power_factor = -0.35
+				surrender_limit = -0.10
+				disabled_ideas = 1
+			}
+		}
+		MSK1_incompetent_government = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_incompetent_government
+			modifier = {
+				stability_factor = -0.20
+				war_support_factor = -0.20
+				political_power_factor = -0.25
+				surrender_limit = -0.10
+				disabled_ideas = 1
+			}
+		}
+		MSK2_incompetent_government = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_incompetent_government
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.10
+				political_power_factor = -0.15
+				surrender_limit = -0.05
+				disabled_ideas = 1
+			}
+		}
+		MSK3_incompetent_government = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_incompetent_government
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.05
+				political_power_factor = -0.10
+				disabled_ideas = 1
+			}
+		}
+		MSK_market_economy = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_market_economy
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.10
+				industrial_capacity_dockyard = 0.10
+				consumer_goods_factor = -0.05
+				research_speed_factor = 0.04
+			}
+		}
+		MSK_russian_pmc = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = GFX_MSK_russian_pmc
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.10
+				land_reinforce_rate = 0.05
+				planning_speed = 0.05
+				max_planning = 0.10
+				supply_consumption_factor = -0.10
+				send_volunteer_size = 3
+			}
+		}
+		MSK_strong_army = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_strong_army
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.15
+				land_reinforce_rate = 0.08
+				planning_speed = 0.05
+				max_planning = 0.15
+				supply_consumption_factor = -0.12
+			}
+		}
+		MSK_transparent_government = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_transparent_government
+			modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.10
+				political_power_factor = 0.15
+				surrender_limit = 0.05
+			}
+		}
+		MSK_old_kremlin_band = {
+			allowed = { original_tag = MSK }
+			removal_cost = -1
+			picture = MSK_old_kremlin_band
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = 0.10
+				consumer_goods_factor = -0.05
+				political_power_factor = -0.15
+			}
+		}
+	}
+}

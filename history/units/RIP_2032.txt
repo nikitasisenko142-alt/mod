@@ -1,0 +1,129 @@
+division_template = {
+	name = "Okhrannaya Brigada NII"
+	regiments = {
+		mechanized = { x = 0 y = 0 }
+		mechanized = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Eksperimental'no-Ispytatel'naya Gruppa"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		mechanized = { x = 1 y = 0 }
+		mechanized = { x = 1 y = 1 }
+		motorized = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Rabochaya Druzhina Atomshchikov"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Inzhenerno-Tekhnicheskij Otryad"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		motorized = { x = 1 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+		anti_air = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "1-ya Okhrannaya Brigada NII 'Progress'"
+		location = 11405
+		division_template = "Okhrannaya Brigada NII"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+	division = {
+		name = "2-ya Svodnaya Brigada 'Energodar'"
+		location = 11405
+		division_template = "Okhrannaya Brigada NII"
+		start_equipment_factor = 0.90
+		start_experience_factor = 0.50
+	}
+
+	division = {
+		name = "Eksperimental'naya Udarne Gruppa 'Vektor-Z'"
+		location = 11405
+		division_template = "Eksperimental'no-Ispytatel'naya Gruppa"
+		start_equipment_factor = 1.00
+		start_experience_factor = 0.70
+	}
+
+	division = {
+		name = "1-ya Zaporozhskaya Rabochaya Druzhina"
+		location = 11405
+		division_template = "Rabochaya Druzhina Atomshchikov"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.30
+	}
+
+	division = {
+		name = "2-ya Melitopol'skaya Druzhina Samooborony"
+		location = 11405
+		division_template = "Rabochaya Druzhina Atomshchikov"
+		start_equipment_factor = 0.70
+		start_experience_factor = 0.25
+	}
+
+	division = {
+		name = "3-ya Druzhina Atomshchikov 'DneproGES'"
+		location = 11405
+		division_template = "Rabochaya Druzhina Atomshchikov"
+		start_equipment_factor = 0.80
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Inzhenerno-Minnyj Otryad 'Bar'er'"
+		location = 11405
+		division_template = "Inzhenerno-Tekhnicheskij Otryad"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+
+	division = {
+		name = "Otryad Tekhnicheskogo Obespecheniya 'Titan'"
+		location = 11405
+		division_template = "Inzhenerno-Tekhnicheskij Otryad"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.40
+	}
+}

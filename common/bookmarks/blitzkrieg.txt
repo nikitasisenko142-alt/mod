@@ -1,0 +1,62 @@
+bookmarks = {
+	bookmark = {
+		name = "BLITZKRIEG_NAME"
+		desc = "BLITZKRIEG_DESC"
+		date = 2032.1.1.12
+		picture = "GFX_select_date_1939"
+		default_country = "MSK"
+		default = yes
+
+		MSK = {
+			name = "MSK_BLITZKRIEG_NAME"
+			history = MSK_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas={
+				MSK_new_90s
+				MSK_chaotic_army
+				MSK_incompetent_government
+			}
+			focuses = {
+				MSK_freedom_chaos
+				MSK_edge_of_change
+				MSK_rewrite_heroism
+			}
+		}
+		URA = {
+			name = "URA_BLITZKRIEG_NAME"
+			history = URA_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas = {
+				URA_guardians_of_independence
+				URA_active_authoritarianism
+				URA_mass_poverty
+			}
+			focuses = {
+				URA_election_era
+				URA_army_reform_start
+				URA_social_problems
+			}
+		}
+		EEC = {
+			name = "EEC_BLITZKRIEG_NAME"
+			history = EEC_BLITZKRIEG_DESC
+			ideology = democratic
+			version = base_game
+			ideas = {
+				eurobank
+				euroarmy
+			}
+			focuses = {
+				  EEC_new_year
+				  EEC_diktat
+				  EEC_global_congress
+			}
+		}
+		effect = {
+			randomize_weather = 12345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

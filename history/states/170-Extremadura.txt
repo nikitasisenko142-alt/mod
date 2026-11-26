@@ -1,0 +1,27 @@
+state={
+	id=170
+	name="STATE_170"
+	resources={
+		tungsten=4.000
+	}
+
+	history={
+		owner = EEC
+		buildings = {
+			infrastructure = 3 #was: 5
+			industrial_complex = 1
+
+		}
+		add_core_of = EEC
+
+	}
+
+	provinces={
+		809 931 3930 6954 11798 11851 
+	}
+	manpower=1772065
+	buildings_max_level_factor=1.000
+	state_category=town
+
+	local_supplies=0.0 
+}

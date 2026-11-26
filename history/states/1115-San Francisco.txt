@@ -1,0 +1,20 @@
+state = {
+	id = 1115
+	name = "STATE_1115"
+	manpower = 2045018
+	state_category = city
+	history = {
+		owner = SVD
+		add_core_of = SVD
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = { 13532 20 }
+		add_claim_by = CAL
+		add_claim_by = USA
+	}
+	provinces = { 13532 13533 }
+	resources = {
+		oil = 5
+	}
+}

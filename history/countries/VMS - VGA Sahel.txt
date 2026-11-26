@@ -1,0 +1,145 @@
+capital = 778
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2035.10.26"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 15
+	despotism = 70
+	fundamentalism = 4
+	ultra_statism = 7
+	fascism = 4
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "VMS_leader_voenno_grazhdanskaya_administratsiya"
+	picture = "gfx/leaders/AFK/portrait_voenno-grazhdanskaya_administratsiya.png"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "VMS_leader_voenno_grazhdanskaya_administratsiya"
+	picture = "gfx/leaders/AFK/portrait_voenno-grazhdanskaya_administratsiya.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "VMS_leader_voenno_grazhdanskaya_administratsiya"
+	picture = "gfx/leaders/AFK/portrait_voenno-grazhdanskaya_administratsiya.png"
+	ideology = idg_fascism_sub
+}
+
+create_country_leader = {
+	name = "VMS_leader_voenno_grazhdanskaya_administratsiya"
+	picture = "gfx/leaders/AFK/portrait_voenno-grazhdanskaya_administratsiya.png"
+	ideology = idg_neosocialism
+}
+
+create_country_leader = {
+	name = "VMS_leader_anarchism"
+	picture = "gfx/leaders/VMS/portrait_alassane_zongo.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "VMS_leader_communism"
+	picture = "gfx/leaders/VMS/portrait_issouf_keita.png"
+	ideology = idg_marxism_leninism
+}
+
+create_country_leader = {
+	name = "VMS_leader_progressivism"
+	picture = "gfx/leaders/VMS/portrait_oumar_diallo.png"
+	ideology = idg_reformism
+}
+
+create_country_leader = {
+	name = "VMS_leader_social_liberalism"
+	picture = "gfx/leaders/VMS/portrait_ibrahim_bamba.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "VMS_leader_liberal_conservatism"
+	picture = "gfx/leaders/VMS/portrait_jean_coulibaly.png"
+	ideology = idg_christian_democracy
+}
+
+create_country_leader = {
+	name = "VMS_leader_conservatism"
+	picture = "gfx/leaders/VMS/portrait_emmanuel_sanogo.png"
+	ideology = idg_ultraconservatism
+}
+
+create_country_leader = {
+	name = "VMS_leader_authoritarianism"
+	picture = "gfx/leaders/VMS/portrait_moussa_traore.png"
+	ideology = idg_anocracy
+}
+
+create_country_leader = {
+	name = "VMS_leader_fundamentalism"
+	picture = "gfx/leaders/VMS/portrait_mamadou_sow.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "VMS_leader_ultranationalism"
+	picture = "gfx/leaders/VMS/portrait_boubacar_toure.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "VMS_leader_national_socialism"
+	picture = "gfx/leaders/VMS/portrait_amadou_kouassi.png"
+	ideology = gen_nazism
+}
+set_convoys = 50

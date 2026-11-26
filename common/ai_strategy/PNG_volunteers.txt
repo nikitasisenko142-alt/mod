@@ -1,0 +1,18 @@
+PNG_send_volunteers_to_INS = {
+    allowed = {
+        original_tag = AST
+    }
+    enable = {
+        country_exists = INS
+        NOT = { has_war_with = INS }
+    }
+    abort = {
+        has_war_with = INS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = send_volunteers_desire
+        id = INS
+        value = 200
+    }
+}

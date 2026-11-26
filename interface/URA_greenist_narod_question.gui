@@ -1,0 +1,208 @@
+guiTypes = {
+    containerWindowType = {
+        name = "ura_indigenous_question_window"
+        position = { x = 0 y = 0 }
+        size = { width = 400 height = 5 }
+
+        instantTextBoxType = {
+            name = "progress_text"
+            position = { x = 180 y = -14 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_indigenous_progress_label"
+            format = left
+        }
+    }
+    
+    containerWindowType = {
+        name = "ura_kazakh_regions_integrate_window"
+        position = { x = 0 y = 0 }
+        size = { width = 400 height = 5 }
+
+        instantTextBoxType = {
+            name = "progress_text"
+            position = { x = 180 y = -14 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_kaz_reg_intg_label"
+            format = left
+        }
+    }
+    containerWindowType = {
+        name = "ural_regions_window"
+        position = { x = 0 y = 0 }
+        size = { width = 476 height = 490 }
+
+        iconType = {
+            name = "ural_regions_map_icon"
+            spriteType = "GFX_ural_regions_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+
+        iconType = {
+            name = "overlay_kurgan"
+            spriteType = "GFX_overlay_kurgan_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_yamal"
+            spriteType = "GFX_overlay_yamal_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_salehard"
+            spriteType = "GFX_overlay_salehard_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_surgut"
+            spriteType = "GFX_overlay_surgut_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_tobolsk"
+            spriteType = "GFX_overlay_tobolsk_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_tumen"
+            spriteType = "GFX_overlay_tumen_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_nizhni_tagil"
+            spriteType = "GFX_overlay_nizhni_tagil_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_zlatoust"
+            spriteType = "GFX_overlay_zlatoust_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_uralgrad_oblast"
+            spriteType = "GFX_overlay_uralgrad_oblast_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_uralgrad"
+            spriteType = "GFX_overlay_uralgrad_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_chelyabinsk_oblast"
+            spriteType = "GFX_overlay_chelyabinskaya_oblast_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_chelyabinsk"
+            spriteType = "GFX_overlay_chelyabinsk_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "overlay_shadrinsk"
+            spriteType = "GFX_overlay_shadrinsk_on_map"
+            position = { x = 0 y = 0 }
+            alwaystransparent = yes
+        }
+    }
+    containerWindowType = {
+        name = "ura_isolation_window"
+        position = { x = 0 y = 0 }
+        size = { width = 400 height = 325 }
+
+        instantTextBoxType = {
+            name = "progress_text_2"
+            position = { x = 10 y = -14 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_china_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_3"
+            position = { x = 10 y = 24 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_eec_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_4"
+            position = { x = 10 y = 56 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_usa_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_5"
+            position = { x = 10 y = 88 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_jap_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_6"
+            position = { x = 10 y = 120 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_isr_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_7"
+            position = { x = 10 y = 152 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_centr_asia_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_8"
+            position = { x = 10 y = 184 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_caucas_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_9"
+            position = { x = 10 y = 216 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_scand_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_10"
+            position = { x = 10 y = 248 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_east_eu_isolation_procent"
+            format = left
+        }
+        instantTextBoxType = {
+            name = "progress_text_11"
+            position = { x = 10 y = 280 }
+            size = { width = 380 height = 30 }
+            font = "hoi_18mbs"
+            text = "ura_g_n_a_isolation_procent"
+            format = left
+        }
+    }
+}

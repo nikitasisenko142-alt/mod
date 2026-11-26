@@ -1,0 +1,949 @@
+technologies = {
+
+	@2026 = 0
+	@2030 = 2
+	@2031 = 3
+	@2032 = 4
+	@2033 = 5
+	@2034 = 5
+	@2035 = 7
+	@2036 = 7
+	@2037 = 8
+	@2038 = 9
+	@2039 = 10
+	@2040 = 11
+	@2041 = 12
+	@2042 = 20
+
+	### GERMAN TANK NAMES IN COMMENTS SO YOU CAN FIND STUFF MORE EASILY
+	gwtank_chassis = { #Leichttraktor
+
+		show_equipment_icon = yes
+
+		enable_equipments = {
+			medium_tank_chassis_0
+			medium_tank_destroyer_chassis_0
+			medium_tank_artillery_chassis_0
+			medium_tank_aa_chassis_0
+		}
+		enable_equipment_modules = {
+			tank_torsion_bar_suspension
+			tank_riveted_armor
+			tank_gasoline_engine
+			tank_diesel_engine
+			tank_petrol_electric_engine
+			tank_cast_armor
+			tank_christie_suspension
+			tank_bogie_suspension
+			tank_interleaved_suspension
+			tank_medium_one_man_tank_turret
+			tank_medium_two_man_tank_turret
+			tank_medium_three_man_tank_turret
+			tank_medium_fixed_superstructure_turret
+			tank_modern_tank_turret
+			sloped_armor
+			extra_ammo_storage
+			wet_ammo_storage
+			smoke_launchers
+			expanded_fuel_tank
+		}
+		enable_subunits = {
+			medium_armor
+		}
+		on_research_complete_limit = {
+			NOT = {	has_template_containing_unit = medium_armor }
+		}
+		on_research_complete = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_tech = motorised_infantry
+					}
+
+					load_oob = "unlock_tanks_mot"
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = motorised_infantry }
+					}
+
+					load_oob = "unlock_tanks"
+				}
+			}
+
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+
+		path = {
+			leads_to_tech = basic_medium_tank_chassis
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2026
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = 0 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+
+			modifier = {
+				factor = 1.2
+				date > 2033.1.1
+			}
+
+			modifier = {
+				factor = 1.2
+				date > 2034.1.1
+			}
+
+			modifier = {
+				factor = 1.2
+				date > 2035.1.1
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	basic_medium_tank_chassis = { #Panzer III
+
+		enable_equipments = {
+			medium_tank_chassis_1
+			medium_tank_destroyer_chassis_1
+			medium_tank_artillery_chassis_1
+			medium_tank_aa_chassis_1
+		}
+
+		enable_subunits = {
+			medium_armor
+		}
+
+		on_research_complete_limit = {
+			NOT = {	has_template_containing_unit = medium_armor }
+		}
+		on_research_complete = {
+			hidden_effect = {
+				if = {
+					limit = {
+						has_tech = motorised_infantry
+					}
+
+					load_oob = "unlock_tanks_mot"
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = motorised_infantry }
+					}
+
+					load_oob = "unlock_tanks"
+				}
+			}
+
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+
+		path = {
+			leads_to_tech = improved_medium_tank_chassis
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2034
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = @2033 }
+		}
+
+		ai_will_do = {
+			base = 2
+
+			modifier = {
+				factor = 1.1
+				date > 2035.1.1
+			}
+
+			modifier = {
+				factor = 1.1
+				date > 2036.1.1
+			}
+
+			modifier = {
+				factor = 1.1
+				date > 2037.1.1
+			}
+
+			modifier = {
+				factor = 1.1
+				date > 2038.1.1
+			}
+
+			modifier = {
+				factor = 3
+				is_major = yes
+				NOT = {
+					AND = {
+						tag = JAP
+						num_of_military_factories < 50
+					}
+				}
+				date > 2034.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				tag = SOV
+			}
+
+			modifier = {
+				factor = 4
+				tag = USA
+				date > 2036.3.1
+			}
+
+			modifier = {
+				factor = 15.0
+				tag = GER
+				has_completed_focus = GER_advanced_panzer_research
+				has_tech_bonus = {
+				    category = cat_medium_armor
+				}
+			}
+
+			modifier = {
+				factor = 0.5
+				tag = GER
+				NOT = {
+					has_completed_focus = GER_advanced_panzer_research
+				}
+			}
+
+			modifier = {
+				factor = 6
+				tag = ENG
+				date > 2034.11.1
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_medium_armor
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+
+	improved_medium_tank_chassis = { #Panzer IV
+
+		enable_equipments = {
+			medium_tank_chassis_2
+			medium_tank_destroyer_chassis_2
+			medium_tank_artillery_chassis_2
+			medium_tank_aa_chassis_2
+		}
+
+		path = {
+			leads_to_tech = advanced_medium_tank_chassis
+			research_cost_coeff = 1
+		}
+
+		research_cost = 2
+		start_year = 2036
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = @2036 }
+		}
+
+		on_research_complete = {
+			if = { #Italian templates
+				limit = {
+					original_tag = ITA
+					OR = {
+						has_completed_focus = ITA_end_fiat_ansaldo_duopoly
+						has_completed_focus = ITA_modernize_ansaldo_facilities
+					}
+				}
+				ITA_add_improved_medium_tank_templates = yes
+			}
+			IF = { #Hungarian templates
+				limit = {
+					original_tag = HUN
+					has_completed_focus = wuw_HUN_the_turan
+				}
+				create_equipment_variant = {
+					name = "40M Turán"
+					type = medium_tank_chassis_2
+					parent_version = 0
+					modules = {
+						main_armament_slot = tank_medium_cannon_2
+						turret_type_slot = tank_medium_two_man_tank_turret
+						suspension_type_slot = tank_bogie_suspension
+						armor_type_slot = tank_welded_armor
+						engine_type_slot = tank_gasoline_engine
+						special_type_slot_1 = additional_machine_guns
+						special_type_slot_2 = additional_machine_guns
+					}
+					upgrades = {
+						tank_nsb_engine_upgrade = 3
+						tank_nsb_armor_upgrade = 3
+					}
+				}
+			}
+			IF = { #Hungarian templates
+				limit = {
+					original_tag = HUN
+					has_completed_focus = wuw_HUN_assault_gun_focus
+				}
+				create_equipment_variant = {
+					name = "40M Nimród"
+					type = medium_tank_aa_chassis_2
+					parent_version = 0
+					modules = {
+						main_armament_slot = tank_anti_air_cannon_2
+						turret_type_slot = tank_medium_two_man_tank_turret
+						suspension_type_slot = tank_torsion_bar_suspension
+						armor_type_slot = tank_riveted_armor
+						engine_type_slot = tank_gasoline_engine
+						special_type_slot_1 = auto_loader
+						special_type_slot_2 = secondary_turret_small_cannon
+					}
+					upgrades = {
+						tank_nsb_engine_upgrade = 6
+						tank_nsb_armor_upgrade = 2
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+
+			modifier = {
+				factor = 2
+				is_major = yes
+				NOT = {
+					AND = {
+						tag = JAP
+						num_of_military_factories < 50
+					}
+				}
+			}
+
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+
+			modifier = {
+				factor = 3
+				tag = SOV
+				date > 2036.3.1
+			}
+
+			modifier = {
+				factor = 6
+				tag = USA
+				date > 2037.6.1
+			}
+
+			modifier = {
+				factor = 6
+				tag = ENG
+				date > 2038.9.1
+			}
+
+			modifier = {
+				factor = 1.1
+				date > 2037.1.1
+			}
+
+			modifier = {
+				factor = 1.1
+				date > 2038.1.1
+			}
+
+			modifier = {
+				factor = 1.1
+				date > 2039.1.1
+			}
+
+			modifier = {
+				factor = 1.1
+				date > 2040.1.1
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_medium_armor
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	advanced_medium_tank_chassis = { #Panther
+
+		enable_equipments = {
+			medium_tank_chassis_3
+			medium_tank_destroyer_chassis_3
+			medium_tank_artillery_chassis_3
+			medium_tank_aa_chassis_3
+		}
+
+
+
+		research_cost = 2
+		start_year = 2039
+
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = @2039 }
+		}
+
+		on_research_complete = {
+			if = { #Italian templates
+				limit = {
+					original_tag = ITA
+					has_completed_focus = ITA_ferrea_mole_ferreo_cuore
+				}
+				ITA_add_advanced_medium_tank_templates = yes
+			}
+			IF = { #Hungarian templates
+				limit = {
+					original_tag = HUN
+					has_completed_focus = wuw_HUN_the_turan
+				}
+				create_equipment_variant = {
+					name = "43M Turán III"
+					type = medium_tank_chassis_3
+					parent_version = 0
+					modules = {
+						main_armament_slot = tank_medium_cannon_2
+						turret_type_slot = tank_medium_three_man_tank_turret
+						suspension_type_slot = tank_bogie_suspension
+						armor_type_slot = tank_welded_armor
+						engine_type_slot = tank_gasoline_engine
+						special_type_slot_1 = secondary_turret_hmg
+						special_type_slot_2 = additional_machine_guns
+					}
+					upgrades = {
+						tank_nsb_engine_upgrade = 3
+						tank_nsb_armor_upgrade = 7
+					}
+				}
+			}
+			IF = { #Hungarian templates
+				limit = {
+					original_tag = HUN
+					has_completed_focus = wuw_HUN_assault_gun_focus
+				}
+				create_equipment_variant = {
+					name = "43M Zrínyi"
+					type = medium_tank_artillery_chassis_3
+					parent_version = 0
+					modules = {
+						main_armament_slot = tank_medium_howitzer_2
+						turret_type_slot = tank_medium_one_man_tank_turret
+						suspension_type_slot = tank_torsion_bar_suspension
+						armor_type_slot = tank_riveted_armor
+						engine_type_slot = tank_gasoline_engine
+					}
+					upgrades = {
+						tank_nsb_engine_upgrade = 3
+						tank_nsb_armor_upgrade = 3
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 1.2
+				date > "2040.1.1"
+			}
+
+			modifier = {
+				factor = 1.2
+				date > "2041.1.1"
+			}
+
+			modifier = {
+				factor = 1.2
+				date > "2042.1.1"
+			}
+			modifier = {
+				factor = 5.0
+				tag = GER
+				date > "2038.6.1"
+				has_completed_focus = GER_expand_kummersdorfs_capacity
+				has_tech_bonus = {
+				    category = cat_medium_armor
+				}
+			}
+
+			modifier = {
+				factor = 6
+				tag = ENG
+				date > 2039.6.1
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_medium_armor
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+
+
+	armor_tech_1 = {
+		enable_equipment_modules = {
+			tank_welded_armor
+		}
+
+		path = {
+			leads_to_tech = armor_tech_2
+			research_cost_coeff = 1
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = armor_tech_1_tt
+		}
+		show_effect_as_desc = yes
+
+		research_cost = 1
+		start_year = 2032
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 3 y = @2031 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 10
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 10
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2033.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2034.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2035.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	armor_tech_2 = {
+
+		enable_equipment_modules = {
+			armor_skirts
+		}
+		path = {
+			leads_to_tech = armor_tech_3
+			research_cost_coeff = 1
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = armor_tech_2_tt
+		}
+		show_effect_as_desc = yes
+
+		research_cost = 1
+		start_year = 2034
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 3 y = @2034 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 4
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2034.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2035.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2036.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	armor_tech_3 = {
+
+		path = {
+			leads_to_tech = armor_tech_4
+			research_cost_coeff = 1
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = armor_tech_3_tt
+		}
+		show_effect_as_desc = yes
+
+		research_cost = 1
+		start_year = 2037
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 3 y = @2037 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2037.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2038.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2039.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	armor_tech_4 = {
+
+		research_cost = 1
+		start_year = 2040
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 3 y = @2040 }
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = armor_tech_4_tt
+		}
+		show_effect_as_desc = yes
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2040.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2041.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2042.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	engine_tech_1 = {
+
+		path = {
+			leads_to_tech = engine_tech_2
+			research_cost_coeff = 1
+		}
+		on_research_complete = {
+			custom_effect_tooltip = engine_tech_1_tt
+		}
+		show_effect_as_desc = yes
+		research_cost = 1
+		start_year = 2030
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = @2031 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2033.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2034.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2035.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	engine_tech_2 = {
+
+		path = {
+			leads_to_tech = engine_tech_3
+			research_cost_coeff = 1
+		}
+
+		on_research_complete = {
+			custom_effect_tooltip = engine_tech_2_tt
+		}
+		show_effect_as_desc = yes
+
+		research_cost = 1
+		start_year = 2034
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = @2034 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2034.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2035.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2036.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	engine_tech_3 = {
+
+		path = {
+			leads_to_tech = engine_tech_4
+			research_cost_coeff = 1
+		}
+		on_research_complete = {
+			custom_effect_tooltip = engine_tech_3_tt
+		}
+		show_effect_as_desc = yes
+		research_cost = 1
+		start_year = 2037
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = @2037 }
+		}
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2037.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2038.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2039.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+
+	engine_tech_4 = {
+
+		research_cost = 1
+		start_year = 2040
+		folder = {
+			name = nsb_armour_folder
+			position = { x = 2 y = @2040 }
+		}
+		on_research_complete = {
+			custom_effect_tooltip = engine_tech_4_tt
+		}
+		show_effect_as_desc = yes
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+
+			modifier = {
+				factor = 1.1
+				date > "2040.1.1"
+			}
+
+			modifier = {
+				factor = 1.5
+				date > "2041.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "2042.1.1"
+			}
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			mio_cat_tech_medium_armor_and_modules
+		}
+		special_project_specialization = { specialization_land }
+	}
+}

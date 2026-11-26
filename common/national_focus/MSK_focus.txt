@@ -1,0 +1,403 @@
+focus_tree = {
+	id = MSK_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = MSK
+		}
+	}
+
+	continuous_focus_position = { x = 9999 y = 9999 }
+
+	default = no
+	center = yes
+
+	focus = {
+		id = MSK_freedom_chaos
+		icon = MSK_freedom_chaos
+		x = 15
+		y = 0
+		cost = 4
+
+		completion_reward = {
+			country_event = msk.1
+			add_political_power = -25
+			add_stability = -0.05
+		}
+	}
+
+	focus = {
+		id = MSK_edge_of_change
+		icon = MSK_edge_of_change
+		x = 15
+		y = 1
+		cost = 4
+
+		prerequisite = { focus = MSK_freedom_chaos }
+
+		completion_reward = {
+			country_event = MSK_flavor.1
+			add_political_power = 15
+			add_stability = -0.03
+
+			#protest in msk
+
+			set_country_flag = msk_start_protests
+			custom_effect_tooltip = msk_start_protests_tip
+		}
+	}
+
+	###Ветка Экономики###
+	focus = {
+		id = MSK_anti_crisis_therapy
+		icon = MSK_anti_crisis_therapy
+		x = 11
+		y = 3
+		cost = 5
+
+		prerequisite = { focus = MSK_edge_of_change }
+
+		completion_reward = {
+			add_political_power = -20
+			add_stability = -0.05
+			add_war_support = -0.05
+			add_timed_idea = {
+                idea = MSK_support_people 
+                days = 120
+            }
+		}
+	}
+
+	focus = {
+		id = MSK_restore_it
+		icon = MSK_restore_it
+		x = 11
+		y = 4
+		cost = 5
+
+		prerequisite = { focus = MSK_anti_crisis_therapy }
+
+		completion_reward = {
+			add_research_slot = 1
+			research_speed_factor = 0.05
+				swap_ideas = {
+               	 remove_idea = MSK_new_90s
+                	add_idea = MSK1_new_90s
+            	}
+		}
+	}
+
+	focus = {
+		id = MSK_euro_banks
+		icon = MSK_euro_banks
+		x = 11
+		y = 5
+		cost = 5
+
+		prerequisite = { focus = MSK_restore_it }
+
+		completion_reward = {
+			add_political_power = 20
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+				swap_ideas = {
+               	 remove_idea = MSK1_new_90s
+                	add_idea = MSK2_new_90s
+            	}
+		}
+	}
+
+	focus = {
+		id = MSK_economic_reforms
+		icon = MSK_economic_reforms
+		x = 11
+		y = 6
+		cost = 5
+
+		prerequisite = { focus = MSK_euro_banks }
+
+		completion_reward = {
+				swap_ideas = {
+               	 remove_idea = MSK2_new_90s
+                	add_idea = MSK3_new_90s
+            	}
+			add_ideas = MSK_market_economy
+			country_event = msk.3
+		}
+	}
+
+	focus = {
+		id = MSK_economic_consolidation
+		icon = MSK_economic_consolidation
+		x = 11
+		y = 7
+		cost = 5
+
+		prerequisite = { focus = MSK_economic_reforms }
+
+		completion_reward = {
+			remove_ideas = MSK3_new_90s
+			swap_ideas = {
+               	 remove_idea = MSK_market_economy
+                	add_idea = MSK1_market_economy
+            	}
+			add_political_power = 25
+			add_stability = 0.05
+			add_war_support = 0.03
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+		}
+	}
+
+	###Ветка Армии###
+	focus = {
+		id = MSK_rewrite_heroism
+		icon = MSK_rewrite_heroism
+		x = 15
+		y = 3
+		cost = 5
+
+		prerequisite = { focus = MSK_edge_of_change }
+
+		completion_reward = {
+			swap_ideas = {
+               	 remove_idea = MSK_chaotic_army
+                	add_idea = MSK1_chaotic_army
+            	}
+			army_experience = 10
+			add_war_support = 0.05
+			country_event = MSK_flavor.9
+		}
+	}
+
+	focus = {
+		id = MSK_euro_standards
+		icon = MSK_euro_standards
+		x = 15
+		y = 4
+		cost = 5
+
+		prerequisite = { focus = MSK_rewrite_heroism }
+
+		completion_reward = {
+			swap_ideas = {
+               	 remove_idea = MSK1_chaotic_army
+                	add_idea = MSK2_chaotic_army
+            	}
+			army_experience = 15
+			add_political_power = -15
+		}
+	}
+
+	focus = {
+		id = MSK_buy_weapons
+		icon = MSK_buy_weapons
+		x = 15
+		y = 5
+		cost = 5
+
+		prerequisite = { focus = MSK_euro_standards }
+
+		completion_reward = {
+			swap_ideas = {
+               	 remove_idea = MSK2_chaotic_army
+                	add_idea = MSK3_chaotic_army
+            	}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = MSK
+			}
+			add_political_power = -20
+		}
+	}
+
+	focus = {
+		id = MSK_create_pmc
+		icon = MSK_create_pmc
+		x = 14
+		y = 6
+		cost = 5
+
+		prerequisite = { focus = MSK_buy_weapons }
+		mutually_exclusive = { focus = MSK_strong_army_focus }
+
+		completion_reward = {
+			remove_ideas = MSK3_chaotic_army
+			add_ideas = MSK_russian_pmc
+
+			#sfera pmc
+
+			custom_effect_tooltip = msk_create_pmc_tip
+		}
+	}
+
+	focus = {
+		id = MSK_strong_army_focus
+		icon = MSK_strong_army
+		x = 16
+		y = 6
+		cost = 5
+
+		prerequisite = { focus = MSK_buy_weapons }
+		mutually_exclusive = { focus = MSK_create_pmc }
+
+		completion_reward = {
+			remove_ideas = MSK3_chaotic_army
+			add_ideas = MSK_strong_army
+		}
+	}
+
+	focus = {
+		id = MSK_army_readiness
+		icon = MSK_army_readiness
+		x = 15
+		y = 7
+		cost = 5
+
+		prerequisite = { focus = MSK_create_pmc focus = MSK_strong_army_focus }
+
+		completion_reward = {
+			army_experience = 25
+			add_war_support = 0.05
+			add_manpower = 5000
+			country_event = MSK_flavor.16
+		}
+	}
+
+	###Ветка Внутренней Политики###
+	focus = {
+		id = MSK_destroy_corruption
+		icon = MSK_destroy_corruption
+		x = 19
+		y = 3
+		cost = 5
+
+		prerequisite = { focus = MSK_edge_of_change }
+
+		completion_reward = {
+		country_event = { id = MSK_flavor.18 days = 7 }
+			swap_ideas = {
+               	 remove_idea = MSK_incompetent_government
+                	add_idea = MSK1_incompetent_government
+            	}
+			add_political_power = 20
+			add_stability = 0.03
+		}
+	}
+
+	focus = {
+		id = MSK_invest_security
+		icon = MSK_invest_security
+		x = 19
+		y = 4
+		cost = 5
+
+		prerequisite = { focus = MSK_destroy_corruption }
+
+		completion_reward = {
+			swap_ideas = {
+               	 remove_idea = MSK1_incompetent_government
+                	add_idea = MSK2_incompetent_government
+            	}
+			add_political_power = -20
+			add_stability = 0.05
+			add_war_support = 0.03
+		}
+	}
+
+	focus = {
+		id = MSK_reduce_duma
+		icon = MSK_reduce_duma
+		x = 19
+		y = 5
+		cost = 5
+
+		prerequisite = { focus = MSK_invest_security }
+
+		completion_reward = {
+			swap_ideas = {
+               	 remove_idea = MSK2_incompetent_government
+                	add_idea = MSK3_incompetent_government
+            	}
+			add_political_power = 30
+			add_stability = -0.05
+			country_event = MSK_flavor.10
+		}
+	}
+
+	focus = {
+		id = MSK_stop_bandits
+		icon = MSK_stop_bandits
+		x = 18
+		y = 6
+		cost = 5
+
+		prerequisite = { focus = MSK_reduce_duma }
+		mutually_exclusive = { focus = MSK_bandits_state }
+
+		completion_reward = {
+			remove_ideas = MSK3_incompetent_government
+			add_ideas = MSK_transparent_government
+		}
+	}
+
+	focus = {
+		id = MSK_bandits_state
+		icon = MSK_bandits_state
+		x = 20
+		y = 6
+		cost = 5
+
+		prerequisite = { focus = MSK_reduce_duma }
+		mutually_exclusive = { focus = MSK_stop_bandits }
+
+		completion_reward = {
+			remove_ideas = MSK3_incompetent_government
+			add_ideas = MSK_old_kremlin_band
+		}
+	}
+
+	focus = {
+		id = MSK_political_order
+		icon = MSK_political_order
+		x = 19
+		y = 7
+		cost = 5
+
+		prerequisite = { focus = MSK_stop_bandits focus = MSK_bandits_state }
+
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+			add_war_support = 0.05
+			country_event = MSK_flavor.13
+		}
+	}
+
+	focus = {
+		id = MSK_what_we_have
+		icon = MSK_what_we_have
+		x = 15
+		y = 9
+		cost = 6
+
+		prerequisite = { focus = MSK_economic_consolidation }
+		prerequisite = { focus = MSK_army_readiness }
+		prerequisite = { focus = MSK_political_order }
+
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.10
+			add_war_support = 0.10
+			add_manpower = 10000
+			country_event = msk_coup.1
+		}
+	}
+}

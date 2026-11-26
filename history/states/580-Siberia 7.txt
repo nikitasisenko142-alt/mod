@@ -1,0 +1,47 @@
+state = {
+	id = 580
+	name = "STATE_580"
+	manpower = 127782
+	state_category = pastoral
+	history = {
+		victory_points = { 1659 1 }
+		owner = URA
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+		}
+		add_core_of = URA
+	}
+	provinces = {
+		1659
+		1744
+		1812
+		4710
+		4715
+		4746
+		4774
+		4846
+		7733
+		7768
+		7796
+		7867
+		7895
+		10592
+		10604
+		10620
+		12602
+		12630
+		12700
+		13485
+		13488
+		13504
+		13505
+		13506
+		13507
+		13508
+		13509
+		13511
+	}
+	local_supplies = 3.0
+}

@@ -1,0 +1,81 @@
+add_namespace = geo_invasion
+
+country_event = {
+    id = geo_invasion.1
+    title = geo_invasion.1.t
+    desc = geo_invasion.1.d
+
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = GEO
+        date > 2032.3.16
+        country_exists = OSE
+        country_exists = ABK
+        NOT = { has_global_flag = geo_invasion_resolved }
+    }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = {
+        name = geo_invasion.1.a
+
+        ai_chance = {
+            factor = 50
+        }
+
+        set_global_flag = geo_invasion_resolved
+        set_country_flag = geo_chose_war
+
+        GEO = {
+            declare_war_on = { target = OSE type = annex_everything }
+            declare_war_on = { target = ABK type = annex_everything }
+        }
+
+        every_country = {
+            country_event = { id = geo_invasion.2 }
+        }
+    }
+
+    option = {
+        name = geo_invasion.1.b
+
+        ai_chance = {
+            factor = 50
+        }
+
+        set_global_flag = geo_invasion_resolved
+        set_country_flag = geo_chose_peace
+
+        every_country = {
+            country_event = { id = geo_invasion.3 }
+        }
+    }
+}
+
+country_event = {
+    id = geo_invasion.2
+    title = geo_invasion.2.t
+    desc = geo_invasion.2.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = geo_invasion.2.a
+    }
+}
+
+country_event = {
+    id = geo_invasion.3
+    title = geo_invasion.3.t
+    desc = geo_invasion.3.d
+
+    is_triggered_only = yes
+
+    option = {
+        name = geo_invasion.3.a
+    }
+}

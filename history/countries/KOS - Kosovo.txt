@@ -1,0 +1,149 @@
+capital = 802
+
+set_politics = {
+	ruling_party = progressivism
+	last_election = "2031.11.11"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 0
+	socialism = 7
+	progressivism = 65
+	social_liberalism = 5
+	liberalism = 1
+	liberal_conservatism = 3
+	conservatism = 0
+	authoritarianism = 14
+	despotism = 0
+	fundamentalism = 2
+	ultra_statism = 0
+	fascism = 1
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "KOS_leader_artan_hoxha"
+	picture = "gfx/leaders/KOS/portrait_artan_hoxha.png"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "KOS_leader_fadil_berisha"
+	picture = "gfx/leaders/KOS/portrait_fadil_berisha.dds"
+	ideology = idg_ethnonationalism
+}
+
+create_country_leader = {
+	name = "KOS_leader_bekim_gashi"
+	picture = "gfx/leaders/KOS/portrait_bekim_gashi.dds"
+	ideology = idg_right_populism
+}
+
+create_country_leader = {
+	name = "KOS_leader_agim_krasniq"
+	picture = "gfx/leaders/KOS/portrait_agim_krasniq.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "KOS_leader_anarchism"
+	picture = "gfx/leaders/KOS/portrait_genc_mema.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "KOS_leader_progressivism"
+	picture = "gfx/leaders/KOS/portrait_fatos_hysaj.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "KOS_leader_social_liberalism"
+	picture = "gfx/leaders/KOS/portrait_ermal_leka.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "KOS_leader_liberalism"
+	picture = "gfx/leaders/KOS/portrait_altin_zogaj.png"
+	ideology = liberalism_ideology
+}
+
+create_country_leader = {
+	name = "KOS_leader_liberal_conservatism"
+	picture = "gfx/leaders/KOS/portrait_dritan_gashi.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "KOS_leader_authoritarianism"
+	picture = "gfx/leaders/KOS/portrait_besnik_dervishi.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "KOS_leader_despotism"
+	picture = "gfx/leaders/KOS/portrait_kujtim_kola.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "KOS_leader_fundamentalism"
+	picture = "gfx/leaders/KOS/portrait_agim_marku.png"
+	ideology = idg_wahhabism
+}
+
+create_country_leader = {
+	name = "KOS_leader_fascism"
+	picture = "gfx/leaders/KOS/portrait_luan_bejko.png"
+	ideology = idg_expansionism
+}
+
+create_country_leader = {
+	name = "KOS_leader_national_socialism"
+	picture = "gfx/leaders/KOS/portrait_gentian_prifti.png"
+	ideology = idg_neonazism
+}
+set_convoys = 50
+
+add_ideas = {
+    prion
+}

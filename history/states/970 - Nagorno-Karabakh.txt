@@ -1,0 +1,26 @@
+state={
+	id=970
+	name="STATE_970"
+
+	history={
+		owner = AZR
+		add_core_of = AZR
+		add_claim_by = ARM
+		buildings = {
+			infrastructure = 1
+		}
+
+		victory_points = {
+			1467 1 
+		}
+	}
+
+	provinces={
+		1467 9715 
+	}
+	manpower = 148000
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+
+	local_supplies=0.0 
+}

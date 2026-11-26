@@ -1,0 +1,124 @@
+add_namespace = taj_civil_war
+
+country_event = {
+    id = taj_civil_war.1
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = TAJ
+        date > 2037.4.11
+        NOT = { has_global_flag = taj_civil_war_started }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = taj_civil_war_started
+
+        TCH = {
+            add_state_core = 1056
+            transfer_state = 1056
+            load_oob = "TCH_war"
+            declare_war_on = { target = TAJ type = annex_everything }
+        }
+
+        TAJ = {
+            load_oob = "TAJ_war"
+        }
+
+        every_country = {
+            country_event = { id = taj_civil_war.2 }
+        }
+    }
+
+    option = { name = taj_civil_war.1.a }
+}
+
+country_event = {
+    id = taj_civil_war.2
+    title = taj_civil_war.2.t
+    desc = taj_civil_war.2.d
+    is_triggered_only = yes
+
+    option = {
+        name = taj_civil_war.2.a
+    }
+}
+
+country_event = {
+    id = taj_civil_war.3
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = TAJ
+        has_global_flag = taj_civil_war_started
+        NOT = { has_global_flag = taj_war_ended }
+        NOT = { country_exists = TCH }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = taj_war_ended
+
+        every_country = {
+            country_event = { id = taj_civil_war.4 }
+        }
+    }
+
+    option = { name = taj_civil_war.3.a }
+}
+
+country_event = {
+    id = taj_civil_war.4
+    title = taj_civil_war.4.t
+    desc = taj_civil_war.4.d
+    is_triggered_only = yes
+
+    option = {
+        name = taj_civil_war.4.a
+    }
+}
+
+country_event = {
+    id = taj_civil_war.5
+    hidden = yes
+    fire_only_once = yes
+
+    trigger = {
+        tag = TCH
+        has_global_flag = taj_civil_war_started
+        NOT = { has_global_flag = taj_war_ended }
+        NOT = { country_exists = TAJ }
+    }
+
+    mean_time_to_happen = { days = 1 }
+
+    immediate = {
+        set_global_flag = taj_war_ended
+
+        TCH = {
+            add_state_core = 742
+            set_capital = 742
+        }
+
+        every_country = {
+            country_event = { id = taj_civil_war.6 }
+        }
+    }
+
+    option = { name = taj_civil_war.5.a }
+}
+
+country_event = {
+    id = taj_civil_war.6
+    title = taj_civil_war.6.t
+    desc = taj_civil_war.6.d
+    is_triggered_only = yes
+
+    option = {
+        name = taj_civil_war.6.a
+    }
+}

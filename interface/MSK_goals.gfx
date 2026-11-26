@@ -1,0 +1,103 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "MSK_freedom_chaos"
+		texturefile = "gfx/interface/goals/MSK/MSK_freedom_chaos.dds"
+	}
+
+	spriteType = {
+		name = "MSK_edge_of_change"
+		texturefile = "gfx/interface/goals/MSK/MSK_edge_of_change.dds"
+	}
+
+	spriteType = {
+		name = "MSK_anti_crisis_therapy"
+		texturefile = "gfx/interface/goals/MSK/MSK_anti_crisis_therapy.dds"
+	}
+
+	spriteType = {
+		name = "MSK_restore_it"
+		texturefile = "gfx/interface/goals/MSK/MSK_restore_it.dds"
+	}
+
+	spriteType = {
+		name = "MSK_euro_banks"
+		texturefile = "gfx/interface/goals/MSK/MSK_euro_banks.dds"
+	}
+
+	spriteType = {
+		name = "MSK_economic_reforms"
+		texturefile = "gfx/interface/goals/MSK/MSK_economic_reforms.dds"
+	}
+
+	spriteType = {
+		name = "MSK_economic_consolidation"
+		texturefile = "gfx/interface/goals/MSK/MSK_economic_consolidation.dds"
+	}
+
+	spriteType = {
+		name = "MSK_rewrite_heroism"
+		texturefile = "gfx/interface/goals/MSK/MSK_rewrite_heroism.dds"
+	}
+
+	spriteType = {
+		name = "MSK_euro_standards"
+		texturefile = "gfx/interface/goals/MSK/MSK_euro_standards.dds"
+	}
+
+	spriteType = {
+		name = "MSK_buy_weapons"
+		texturefile = "gfx/interface/goals/MSK/MSK_buy_weapons.dds"
+	}
+
+	spriteType = {
+		name = "MSK_create_pmc"
+		texturefile = "gfx/interface/goals/MSK/MSK_create_pmc.dds"
+	}
+
+	spriteType = {
+		name = "MSK_strong_army"
+		texturefile = "gfx/interface/goals/MSK/MSK_strong_army.dds"
+	}
+
+	spriteType = {
+		name = "MSK_army_readiness"
+		texturefile = "gfx/interface/goals/MSK/MSK_army_readiness.dds"
+	}
+
+	spriteType = {
+		name = "MSK_destroy_corruption"
+		texturefile = "gfx/interface/goals/MSK/MSK_destroy_corruption.dds"
+	}
+
+	spriteType = {
+		name = "MSK_invest_security"
+		texturefile = "gfx/interface/goals/MSK/MSK_invest_security.dds"
+	}
+
+	spriteType = {
+		name = "MSK_reduce_duma"
+		texturefile = "gfx/interface/goals/MSK/MSK_reduce_duma.dds"
+	}
+
+	spriteType = {
+		name = "MSK_stop_bandits"
+		texturefile = "gfx/interface/goals/MSK/MSK_stop_bandits.dds"
+	}
+
+	spriteType = {
+		name = "MSK_bandits_state"
+		texturefile = "gfx/interface/goals/MSK/MSK_bandits_state.dds"
+	}
+
+	spriteType = {
+		name = "MSK_political_order"
+		texturefile = "gfx/interface/goals/MSK/MSK_political_order.dds"
+	}
+
+	spriteType = {
+		name = "MSK_what_we_have"
+		texturefile = "gfx/interface/goals/MSK/MSK_what_we_have.dds"
+	}
+
+}

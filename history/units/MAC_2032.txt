@@ -1,0 +1,50 @@
+division_template = {
+	name = "Motorizirana Pešadiska Brigada" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Brigada za Specijalni Operacii" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1. Pešadiska Brigada"
+		location = 3882
+		division_template = "Motorizirana Pešadiska Brigada"
+		start_equipment_factor = 0.85 
+		start_experience_factor = 0.40
+	}
+
+	division = {
+		name = "Brigada za Specijalni Operacii \"Volci\""
+		location = 3882
+		division_template = "Brigada za Specijalni Operacii"
+		start_equipment_factor = 1.0 
+		start_experience_factor = 0.60 
+	}
+}

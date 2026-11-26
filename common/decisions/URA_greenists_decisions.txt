@@ -1,0 +1,4446 @@
+URA_greenist_decisions_againts_rus_countries = {
+    URA_and_siberia_war_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 400
+        fire_only_once = yes
+         activation = {
+            has_country_flag = URA_attack_siberia_cf
+            NOT = { has_country_flag = URA_capture_siberia_cf }
+        }
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_siberian_gaze_byk
+                has_completed_focus = URA_greenist_siberian_gaze_feniks
+            }
+            NOT = { has_country_flag = URA_capture_siberia_cf }
+        }
+        available = {
+            has_country_flag = URA_capture_siberia_cf
+        }
+        complete_effect = {
+        }
+        timeout_effect = {
+            add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.25 }
+            custom_effect_tooltip = URA_and_siberia_war_timer_effect_tip
+        }
+    }
+    URA_siberia_propaganda = {
+        
+        icon = GFX_fascism_people_support_icon
+        cost = 30
+        fire_only_once = no
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_siberian_gaze_byk
+                has_completed_focus = URA_greenist_siberian_gaze_feniks
+            }
+            NOT = { has_country_flag = URA_capture_siberia_cf }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_far_eastern_gaze_byk
+                has_completed_focus = URA_greenist_far_eastern_gaze_feniks
+            }
+            NOT = { has_country_flag = URA_capture_siberia_cf }
+        }
+        complete_effect = {
+            set_country_flag = cd_ura_g_propaganda
+        }
+        days_remove = 21
+        remove_effect = {
+            SIB = {
+                add_popularity = {
+                    ideology = fascism
+                    popularity = 0.05
+                }
+                add_stability = -0.05
+                add_war_support = -0.05
+                add_command_power = -35
+            }
+            clr_country_flag = cd_ura_g_propaganda
+        }
+    }
+    URA_and_fer_war_timer = {
+        
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 400
+        fire_only_once = yes
+         activation = {
+            has_country_flag = URA_attack_fer_cf
+            NOT = { has_country_flag = URA_capture_fer_cf }
+        }
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_far_eastern_gaze_byk
+                has_completed_focus = URA_greenist_far_eastern_gaze_feniks
+            }
+            NOT = { has_country_flag = URA_capture_fer_cf }
+        }
+        available = {
+            has_country_flag = URA_capture_fer_cf
+        }
+        complete_effect = {
+        }
+        timeout_effect = {
+            add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.25 }
+            custom_effect_tooltip = URA_and_fer_war_timer_effect_tip
+        }
+    }
+    URA_fer_propaganda = {
+        icon = GFX_fascism_people_support_icon
+        cost = 30
+        fire_only_once = no
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_far_eastern_gaze_byk
+                has_completed_focus = URA_greenist_far_eastern_gaze_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_far_eastern_gaze_byk
+                has_completed_focus = URA_greenist_far_eastern_gaze_feniks
+            }
+            NOT = { has_country_flag = URA_capture_fer_cf }
+        }
+        complete_effect = {
+            set_country_flag = cd_ura_g_propaganda
+        }
+        days_remove = 21
+        remove_effect = {
+            FER = {
+                add_popularity = {
+                    ideology = fascism
+                    popularity = 0.05
+                }
+                add_stability = -0.05
+                add_war_support = -0.05
+                add_command_power = -35
+            }
+            clr_country_flag = cd_ura_g_propaganda
+        }
+    }
+    URA_and_kazakh_war_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 90
+        fire_only_once = yes
+         activation = {
+            has_country_flag = URA_attack_kazakh_cf
+            NOT = { has_country_flag = URA_capture_kazakh_cf }
+        }
+        visible = {
+            has_completed_focus = URA_greenist_southern_gaze_byk
+            NOT = { has_country_flag = URA_capture_kazakh_cf }
+        }
+        available = {
+            has_country_flag = URA_capture_kazakh_cf
+        }
+        complete_effect = {
+        }
+        timeout_effect = {
+            add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.30 }
+            custom_effect_tooltip = URA_and_kazakh_war_timer_effect_tip
+        }
+    }
+    URA_kazakh_propaganda = {
+        
+        icon = GFX_fascism_people_support_icon
+        cost = 30
+        fire_only_once = no
+        visible = {
+            has_completed_focus = URA_greenist_southern_gaze_byk
+            NOT = { has_country_flag = URA_capture_kazakh_cf }
+        }
+        available = {
+            has_completed_focus = URA_greenist_southern_gaze_byk
+            NOT = { has_country_flag = URA_capture_kazakh_cf }
+        }
+        complete_effect = {
+            set_country_flag = cd_ura_g_propaganda
+        }
+        days_remove = 21
+        remove_effect = {
+            KAZ = {
+                add_popularity = {
+                    ideology = fascism
+                    popularity = 0.05
+                }
+                add_stability = -0.05
+                add_war_support = -0.05
+                add_command_power = -35
+            }
+            clr_country_flag = cd_ura_g_propaganda
+        }
+    }
+}
+
+
+
+
+
+URA_greenist_decisions_question_on_narod = {
+    ura_g_uprazdnenie_national_borders = {
+        icon = GFX_ura_g_plus_tt_icon
+        cost = 30
+        visible = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        available = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        complete_effect = {
+            add_stability = -0.02
+
+        }
+        days_remove = 45
+        remove_effect = {
+            add_stability = -0.01
+            custom_effect_tooltip = ura_g_plus_5_tt
+            add_to_variable = { indigenous_question_progress = 5 }
+            clamp_variable = { indigenous_question_progress min = 0 max = 100 }
+        }
+    }
+    ura_g_block_national_indentichnost = {
+        icon = GFX_ura_g_plus_tt_icon
+        cost = 80
+        visible = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        available = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        complete_effect = {
+        }
+        days_remove = 21
+        remove_effect = {
+            add_stability = -0.01
+            custom_effect_tooltip = ura_g_plus_8_tt
+            add_to_variable = { indigenous_question_progress = 8 }
+            clamp_variable = { indigenous_question_progress min = 0 max = 100 }
+        }
+    }
+    ura_g_swap_history_on_good = {
+        
+        icon = GFX_ura_g_plus_tt_icon
+        cost = 60
+        visible = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        available = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        complete_effect = {
+        }
+        days_remove = 21
+        remove_effect = {
+            add_stability = -0.01
+            custom_effect_tooltip = ura_g_plus_6_tt
+            add_to_variable = { indigenous_question_progress = 6 }
+            clamp_variable = { indigenous_question_progress min = 0 max = 100 }
+        }
+    }
+    ura_g_likvidasia_TTP = {
+        icon = GFX_ura_g_plus_tt_icon
+        cost = 40
+        visible = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        available = {
+            check_variable = {
+                indigenous_question_progress < 100
+            }
+            NOT = {
+                has_country_flag = ip_solved_ura_g
+            }
+        }
+        complete_effect = {
+        }
+        days_remove = 21
+        remove_effect = {
+            add_stability = -0.01
+            custom_effect_tooltip = ura_g_plus_4_tt
+            add_to_variable = { indigenous_question_progress = 4 }
+            clamp_variable = { indigenous_question_progress min = 0 max = 100 }
+        }
+    }
+    ura_g_final_decisions_in_ip = {
+        icon = GFX_question_finalise_icon
+        cost = 100
+        fire_only_once = yes
+        visible = {
+            check_variable = {
+                indigenous_question_progress = 100
+            }
+        }
+        available = {
+            check_variable = {
+                indigenous_question_progress = 100
+            }
+        }
+        days_remove = 35
+        remove_effect = {
+            set_country_flag = ip_solved_ura_g
+            URA = {
+                all_owned_state = {
+                    if = {
+                        limit = {
+                            has_dynamic_modifier = {
+                                modifier = URA_greenists_korennie_narodi
+                            }
+                        }
+                        remove_dynamic_modifier = {
+                            modifier = URA_greenists_korennie_narodi
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+URA_greenist_decisions_upgrade_g_power_dm = {
+    URA_greenist_decisions_upgrade_stability = {
+        
+        icon = GFX_stability_ctw_icon
+        fire_only_once = no
+    visible = {
+        OR = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_stability_factor = 0.1 }
+        custom_effect_tooltip = ura_g_d_stability_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_stability_factor = -0.1 }
+        custom_effect_tooltip = ura_g_d_stability_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_polit_power = {
+        icon = GFX_polit_power_ctw_icon
+        fire_only_once = no
+    visible = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_political_power_factor = 0.08 }
+        custom_effect_tooltip = ura_g_d_polit_power_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_political_power_factor = -0.08 }
+        custom_effect_tooltip = ura_g_d_polit_power_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_csf = {
+        icon = GFX_consumer_goods_factor_ctw_icon
+        fire_only_once = no
+    visible = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_consumer_goods_factor = -0.15 }
+        custom_effect_tooltip = ura_g_d_csf_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_consumer_goods_factor = 0.15 }
+        custom_effect_tooltip = ura_g_d_csf_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_eco_laws = {
+        
+        icon = GFX_eco_laws_ctw_icon
+        fire_only_once = no
+    visible = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_economy_cost_factor = -0.4 }
+        custom_effect_tooltip = ura_g_d_eco_laws_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_economy_cost_factor = 0.4 }
+        custom_effect_tooltip = ura_g_d_eco_laws_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_mobil_laws = {
+        icon = GFX_mobil_laws_ctw_icon
+        fire_only_once = no
+    visible = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_mobilization_laws_cost_factor = -0.4 }
+        custom_effect_tooltip = ura_g_d_mobil_laws_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_mobilization_laws_cost_factor = 0.4 }
+        custom_effect_tooltip = ura_g_d_mobil_laws_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_trade_laws = {
+        icon = GFX_trade_laws_ctw_icon
+        fire_only_once = no
+    visible = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_trade_laws_cost_factor = -0.4 }
+        custom_effect_tooltip = ura_g_d_trade_laws_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_trade_laws_cost_factor = 0.4 }
+        custom_effect_tooltip = ura_g_d_trade_laws_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_conscription = {
+        icon = GFX_conscription_ctw_icon
+        fire_only_once = no
+    visible = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_conscription_factor = 0.1 }
+        custom_effect_tooltip = ura_g_d_conscription_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_conscription_factor = -0.1 }
+        custom_effect_tooltip = ura_g_d_conscription_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_fascism_drift = {
+        icon = GFX_fascism_people_support_icon
+        fire_only_once = no
+    visible = {
+      OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+    }
+    available = {
+        OR = {
+      has_completed_focus = URA_greenist_lessons_of_duce
+      has_completed_focus = URA_greenist_peron_lessons
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_fascism_drift = 0.03 }
+        custom_effect_tooltip = ura_g_d_fascism_drift_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g
+        add_to_variable = { URA_greenist_power_fascism_drift = -0.03 }
+        custom_effect_tooltip = ura_g_d_fascism_drift_clr
+    }
+    }
+}
+URA_greenist_integrate_new_kaz_regions_to_ural = {
+    URA_greenist_integrate_kazakh_1088 = {
+        icon = GFX_kazakh_1088_integrate_icon
+        cost = 100
+    fire_only_once = yes
+    visible = {
+      has_completed_focus = URA_greenist_integrate_kazakh
+      1088 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_integrate_kazakh
+        1088 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    days_remove = 60
+    remove_effect = {
+        add_to_variable = { ura_g_integrate_kaz_reg_var = -1 }
+        1088 = {
+            add_core_of = URA
+            add_claim_by = URA
+        }
+        URA = {
+            add_manpower = 3821
+        }
+    }
+    }
+
+    URA_greenist_integrate_kazakh_1087 = {
+        icon = GFX_kazakh_1087_integrate_icon
+        cost = 100
+        
+    fire_only_once = yes
+    visible = {
+      has_completed_focus = URA_greenist_integrate_kazakh
+      1087 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_integrate_kazakh
+        1087 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    days_remove = 60
+    remove_effect = {
+        1087 = {
+            add_core_of = URA
+            add_claim_by = URA
+        }
+        URA = {
+            add_manpower = 2341
+        }
+    }
+    }
+
+    URA_greenist_integrate_kazakh_1086 = {
+        icon = GFX_kazakh_1086_integrate_icon
+        cost = 100
+    fire_only_once = yes
+    visible = {
+      has_completed_focus = URA_greenist_integrate_kazakh
+      1086 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_integrate_kazakh
+        1086 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    days_remove = 60
+    remove_effect = {
+        1086 = {
+            add_core_of = URA
+            add_claim_by = URA
+        }
+        URA = {
+            add_manpower = 4282
+        }
+    }
+    }
+
+    URA_greenist_integrate_kazakh_407 = {
+        icon = GFX_kazakh_407_integrate_icon
+        cost = 100
+    fire_only_once = yes
+    visible = {
+      has_completed_focus = URA_greenist_integrate_kazakh
+      407 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_integrate_kazakh
+        407 = {
+            NOT = {
+                is_core_of = URA
+            }
+        }
+    }
+    days_remove = 60
+    remove_effect = {
+        407 = {
+            add_core_of = URA
+            add_claim_by = URA
+        }
+        URA = {
+            add_manpower = 1231
+        }
+    }
+    }
+
+
+
+    URA_greenist_integrate_kazakh_final_decision = {
+        icon = GFX_question_finalise_icon
+    fire_only_once = yes
+    visible = {
+      has_completed_focus = URA_greenist_integrate_kazakh
+    }
+    available = {
+        has_completed_focus = URA_greenist_integrate_kazakh
+        1088 = { is_core_of = URA }
+        1087 = { is_core_of = URA }
+        1086 = { is_core_of = URA }
+        407 = { is_core_of = URA }
+    }
+    complete_effect = {
+        1088 = {
+            add_manpower = 15000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        1087 = {
+            add_manpower = 15000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        1086 = {
+            add_manpower = 15000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        407 = {
+            add_manpower = 15000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        set_country_flag = URA_greenist_integrate_kazakh_final_decision_flag
+    }
+    }
+}
+URA_greenist_integrate_new_kaz_narod_to_ural = {
+    URA_greenist_peresel_kaz_narod_from_1088 = {
+        icon = GFX_kazakh_1088_integrate_icon
+        
+    cost = 120
+        fire_only_once = yes
+        visible = {
+      has_completed_focus = URA_greenist_kazakhs_to_the_north
+      1088 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_kazakhs_to_the_north
+        1088 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    days_remove = 90
+    remove_effect = {
+        1088 = {
+           add_manpower = -32891
+           add_claim_by = URA
+        }
+        URA = {
+            random_core_state = {
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                }
+                add_manpower = 24000
+            }
+            add_manpower = 8891
+        }
+    }
+    
+    }
+
+    URA_greenist_peresel_kaz_narod_from_1087 = {
+        icon = GFX_kazakh_1087_integrate_icon
+        
+    cost = 120
+        fire_only_once = yes
+        visible = {
+      has_completed_focus = URA_greenist_kazakhs_to_the_north
+      1087 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_kazakhs_to_the_north
+        1087 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    days_remove = 90
+    remove_effect = {
+        1087 = {
+           add_manpower = -32891
+           add_claim_by = URA
+        }
+        URA = {
+            random_core_state = {
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                }
+                add_manpower = 24000
+            }
+            add_manpower = 8891
+        }
+    }
+    
+    }
+
+    URA_greenist_peresel_kaz_narod_from_1086 = {
+        icon = GFX_kazakh_1086_integrate_icon
+    cost = 120
+        fire_only_once = yes
+        visible = {
+      has_completed_focus = URA_greenist_kazakhs_to_the_north
+      1086 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_kazakhs_to_the_north
+        1086 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    days_remove = 90
+    remove_effect = {
+        1086 = {
+           add_manpower = -32891
+           add_claim_by = URA
+        }
+        URA = {
+            random_core_state = {
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                }
+                add_manpower = 24000
+            }
+            add_manpower = 8891
+        }
+    }
+    
+    }
+
+    URA_greenist_peresel_kaz_narod_from_407 = {
+        icon = GFX_kazakh_407_integrate_icon
+    cost = 120
+        fire_only_once = yes
+        visible = {
+      has_completed_focus = URA_greenist_kazakhs_to_the_north
+      407 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    available = {
+        has_completed_focus = URA_greenist_kazakhs_to_the_north
+        407 = {
+            NOT = {
+                is_claimed_by = URA
+            }
+        }
+    }
+    days_remove = 90
+    remove_effect = {
+        407 = {
+           add_manpower = -32891
+           add_claim_by = URA
+        }
+        URA = {
+            random_core_state = {
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 1
+                }
+                add_manpower = 24000
+            }
+            add_manpower = 8891
+        }
+    }
+    
+    }
+
+
+
+    URA_greenist_kazakh_to_the_north_final_decision = {
+        icon = GFX_question_finalise_icon
+    fire_only_once = yes
+    visible = {
+      has_completed_focus = URA_greenist_kazakhs_to_the_north
+    }
+    available = {
+        has_completed_focus = URA_greenist_kazakhs_to_the_north
+        1088 = { is_claimed_by = URA }
+        1087 = { is_claimed_by = URA }
+        1086 = { is_claimed_by = URA }
+        407 = { is_claimed_by = URA }
+    }
+    complete_effect = {
+        1088 = {
+            add_manpower = -5000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        1087 = {
+            add_manpower = -5000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        1086 = {
+            add_manpower = -5000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        407 = {
+            add_manpower = -5000
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = infrastructure
+                level = 1
+            }
+        }
+        set_country_flag = URA_greenist_kazakh_to_the_north_final_decision_flag
+    }
+    }
+}
+
+
+URA_greenist_bureacracy_reform_decisions = {
+    URA_greenist_mer_in_kurgan = {
+
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+            OR = {
+                OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = kurgan_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = kurgan_is_greenist_yes
+            }
+
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        1048 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = kurgan_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_shadrinsk = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = shadrinsk_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = shadrinsk_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        1077 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = shadrinsk_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_chelyabinsk = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = chelyabinsk_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = chelyabinsk_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        1079 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = chelyabinsk_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_chelyabinsk_oblast = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = chelyabinsk_oblast_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = chelyabinsk_oblast_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        572 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = chelyabinsk_oblast_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_uralgrad = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = uralgrad_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = uralgrad_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        1078 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = uralgrad_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_uralgrad_oblast = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = uralgrad_oblast_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = uralgrad_oblast_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        653 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = uralgrad_oblast_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_zlatoust = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = zlatoust_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = zlatoust_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        573 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = zlatoust_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_nizhni_tagil = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = nizhni_tagil_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = nizhni_tagil_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        1049 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = nizhni_tagil_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_tumen = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = tumen_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = tumen_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        403 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = tumen_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_tobolsk = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = tobolsk_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = tobolsk_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+       580 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = tobolsk_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_surgut = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = surgut_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = surgut_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        577 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = surgut_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_yamal = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = yamal_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = yamal_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        824 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = yamal_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_salehard = {
+        icon = GFX_URA_greenist_mer_in_ura_states_icon
+        cost = 30
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = salehard_is_greenist_yes
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+            NOT = {
+               has_country_flag = salehard_is_greenist_yes
+            }
+            NOT = {
+               has_country_flag = cd_of_stavka_mer_in_ural_regions
+            }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    days_remove = 51
+    remove_effect = {
+        579 = {
+        remove_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_bad
+        }
+        add_manpower = 7500
+        add_dynamic_modifier = {
+            modifier = URA_greenists_mer_zelenistov_neutral
+        }
+    }
+        set_country_flag = salehard_is_greenist_yes
+        clr_country_flag = cd_of_stavka_mer_in_ural_regions
+    }
+    
+    }
+    URA_greenist_mer_in_all_regions_flag = {
+
+        icon = GFX_question_finalise_icon
+        fire_only_once = yes
+        visible = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+        
+    }
+    available = {
+        OR = {
+                has_completed_focus = URA_greenist_consolidate_the_bureaucracy
+                has_completed_focus = URA_greenist_taxes_to_the_capital
+                has_completed_focus = URA_greenist_oblastnik_economy
+            }
+        has_country_flag = salehard_is_greenist_yes
+        has_country_flag =  kurgan_is_greenist_yes
+        has_country_flag = shadrinsk_is_greenist_yes
+        has_country_flag = chelyabinsk_is_greenist_yes
+        has_country_flag = chelyabinsk_oblast_is_greenist_yes
+        has_country_flag = uralgrad_is_greenist_yes
+        has_country_flag = uralgrad_oblast_is_greenist_yes
+        has_country_flag = zlatoust_is_greenist_yes
+        has_country_flag = nizhni_tagil_is_greenist_yes
+        has_country_flag = tumen_is_greenist_yes
+        has_country_flag = tobolsk_is_greenist_yes
+        has_country_flag = surgut_is_greenist_yes
+        has_country_flag = yamal_is_greenist_yes
+    }
+    complete_effect = {
+        if = {
+            limit = {
+        has_country_flag = salehard_is_greenist_yes
+        has_country_flag = kurgan_is_greenist_yes
+        has_country_flag = shadrinsk_is_greenist_yes
+        has_country_flag = chelyabinsk_is_greenist_yes
+        has_country_flag = chelyabinsk_oblast_is_greenist_yes
+        has_country_flag = uralgrad_is_greenist_yes
+        has_country_flag = uralgrad_oblast_is_greenist_yes
+        has_country_flag = zlatoust_is_greenist_yes
+        has_country_flag = nizhni_tagil_is_greenist_yes
+        has_country_flag = tumen_is_greenist_yes
+        has_country_flag = tobolsk_is_greenist_yes
+        has_country_flag = surgut_is_greenist_yes
+        has_country_flag = yamal_is_greenist_yes
+            }
+            403 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	572 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	573 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	577 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	579 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	580 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	653 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	824 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	1048 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	1049 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	1077 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	1078 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+	1079 = {
+		remove_dynamic_modifier = {
+			modifier = URA_greenists_mer_zelenistov_neutral
+		}
+	}
+            403 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			572 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			573 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			577 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			579 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			580 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			653 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			824 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			1048 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			1049 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			1077 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			1078 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+			1079 = {
+				add_dynamic_modifier = {
+					modifier = URA_greenists_mer_zelenistov_good
+				}
+			}
+        }
+        set_country_flag = ura_all_regions_the_greenists
+    }
+    
+    }
+}
+URA_greenist_decisions_upgrade_g_factories_dm = {
+    URA_greenist_decisions_upgrade_production_speed_buildings_factor = {
+        
+        icon = GFX_factories_ctw_icon
+    fire_only_once = no
+    visible = {
+      OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+    available = {
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g_f }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_production_speed_buildings_factor = 0.1 }
+        custom_effect_tooltip = ura_g_d_production_speed_buildings_factor_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_production_speed_buildings_factor = -0.1 }
+        custom_effect_tooltip = ura_g_d_production_speed_buildings_factor_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_production_speed_arms_factory_factor = { 
+        icon = GFX_factories_ctw_icon
+    fire_only_once = no
+    visible = {
+      OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+    available = {
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g_f }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_production_speed_arms_factory_factor = 0.1 }
+        custom_effect_tooltip = ura_g_d_production_speed_arms_factory_factor_factor_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_production_speed_arms_factory_factor = -0.1 }
+        custom_effect_tooltip = ura_g_d_production_speed_arms_factory_factor_factor_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_local_resources_factor = { 
+        icon = GFX_factories_ctw_icon
+    fire_only_once = no
+    visible = {
+      OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+    available = {
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g_f }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_local_resources_factor = 0.1 }
+        custom_effect_tooltip = ura_g_d_local_resources_factor_factor_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_local_resources_factor = -0.1 }
+        custom_effect_tooltip = ura_g_d_local_resources_factor_factor_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_production_factory_start_efficiency_factor = { 
+        icon = GFX_factories_ctw_icon
+    fire_only_once = no
+    visible = {
+      OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+    available = {
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g_f }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_production_factory_start_efficiency_factor = 0.1 }
+        custom_effect_tooltip = ura_g_d_production_factory_start_efficiency_factor_factor_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_production_factory_start_efficiency_factor = -0.1 }
+        custom_effect_tooltip = ura_g_d_production_factory_start_efficiency_factor_factor_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_research_time_factor = { 
+        icon = GFX_factories_ctw_icon
+    fire_only_once = no
+    visible = {
+      OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+    available = {
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g_f }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_factories_research_time_factor = 0.1 }
+        custom_effect_tooltip = ura_g_d_research_time_factor_factor_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_factories_research_time_factor = -0.1 }
+        custom_effect_tooltip = ura_g_d_research_time_factor_factor_clr
+    }
+    }
+
+    URA_greenist_decisions_upgrade_industrial_capacity_factory = { 
+        icon = GFX_factories_ctw_icon
+    fire_only_once = no
+    visible = {
+      OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+    }
+    available = {
+        OR = {
+            has_completed_focus = URA_greenist_state_above_all
+            has_completed_focus = URA_greenist_industrial_dirigisme_feniks
+        }
+        NOT = { has_country_flag = cd_of_upgrade_dm_ura_g_f }
+    }
+    complete_effect = {
+        set_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_industrial_capacity_factory = 0.1 }
+        custom_effect_tooltip = ura_g_d_industrial_capacity_factory_factor_up
+    }
+    days_remove = 90
+    remove_effect = {
+        clr_country_flag = cd_of_upgrade_dm_ura_g_f
+        add_to_variable = { URA_greenists_power_factories_industrial_capacity_factory = -0.1 }
+        custom_effect_tooltip = ura_g_d_industrial_capacity_factory_factor_clr
+    }
+    }
+}
+URA_greenist_create_a_super_project_for_000 = {
+    URA_super_project_timer = {
+
+        icon = GFX_super_project_ctw_icon
+        is_good = no
+        days_mission_timeout = 2000
+        fire_only_once = yes
+         activation = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            always = no
+        }
+        complete_effect = {
+        }
+        timeout_effect = {
+            custom_effect_tooltip = URA_have_a_000
+            custom_effect_tooltip = URA_event_about_have_a_000
+        }
+    }
+    URA_super_project_1 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_1_flag
+        }
+    }
+    URA_super_project_2 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_2_flag
+        }
+    }
+    URA_super_project_3 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_3_flag
+        }
+    }
+    URA_super_project_4 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_4_flag
+        }
+    }
+    URA_super_project_5 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_5_flag
+        }
+    }
+    URA_super_project_6 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_6_flag
+        }
+    }
+    URA_super_project_7 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_7_flag
+        }
+    }
+    URA_super_project_8 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_8_flag
+        }
+    }
+    URA_super_project_9 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_9_flag
+        }
+    }
+    URA_super_project_10 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_10_flag
+        }
+    }
+    URA_super_project_11 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_11_flag
+        }
+    }
+    URA_super_project_12 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_12_flag
+        }
+    }
+    URA_super_project_13 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_13_flag
+        }
+    }
+    URA_super_project_14 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -34
+            }
+            set_country_flag = URA_super_project_14_flag
+        }
+    }
+    URA_super_project_15 = {
+        icon = GFX_projects_anomaly_ctw_icon
+        fire_only_once = yes
+        visible = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+        }
+        available = {
+            OR = {
+                has_completed_focus = URA_greenist_futurism_in_logistics_byk
+                has_completed_focus = URA_greenist_futurism_in_logistics_feniks
+            }
+            hidden_trigger = {
+            has_country_flag = URA_super_project_14_flag
+            has_country_flag = URA_super_project_13_flag
+            has_country_flag = URA_super_project_12_flag
+            has_country_flag = URA_super_project_11_flag
+            has_country_flag = URA_super_project_10_flag
+            has_country_flag = URA_super_project_9_flag
+            has_country_flag = URA_super_project_8_flag
+            has_country_flag = URA_super_project_7_flag
+            has_country_flag = URA_super_project_6_flag
+            has_country_flag = URA_super_project_5_flag
+            has_country_flag = URA_super_project_4_flag
+            has_country_flag = URA_super_project_3_flag
+            has_country_flag = URA_super_project_2_flag
+            has_country_flag = URA_super_project_1_flag
+            }
+        }
+        cost = 300
+        complete_effect = {
+            add_days_mission_timeout = {
+                mission = URA_super_project_timer
+                days = -50
+            }
+        }
+    }
+}
+URA_greenist_final_isolation_decisions = {
+
+    ura_china_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_china_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_china_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_china_isol_complete_flag
+                check_variable = { var = ura_china_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_usa_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_usa_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_usa_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_usa_isol_complete_flag
+                check_variable = { var = ura_usa_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_eec_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_eec_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_eec_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_eec_isol_complete_flag
+                check_variable = { var = ura_eec_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_isr_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_isr_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_isr_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_isr_isol_complete_flag
+                check_variable = { var = ura_isr_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_jap_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_jap_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_jap_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_jap_isol_complete_flag
+                check_variable = { var = ura_jap_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_africa_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_africa_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_africa_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_africa_isol_complete_flag
+                check_variable = { var = ura_n_a_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_centr_asia_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_centr_asia_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_centr_asia_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_centr_asia_isol_complete_flag
+                check_variable = { var = ura_center_asia_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_scand_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_scand_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_scand_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_scand_isol_complete_flag
+                check_variable = { var = ura_scand_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_caucas_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_caucas_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_caucas_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_caucas_isol_complete_flag
+                check_variable = { var = ura_caucas_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    ura_east_eu_isol_timer = {
+        icon = GFX_timer_decision_icon
+        is_good = no
+        days_mission_timeout = 250
+        fire_only_once = yes
+        activation = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_east_eu_isol_complete_flag }
+        }
+        visible = {
+            ura_isolation_active = yes
+            NOT = { has_country_flag = ura_east_eu_isol_complete_flag }
+        }
+        available = {
+            always = no
+        }
+        cancel_trigger = {
+            OR = {
+                has_country_flag = ura_east_eu_isol_complete_flag
+                check_variable = { var = ura_east_eu_isolation_var value = 100 compare = greater_than_or_equals }
+            }
+        }
+        timeout_effect = {
+            ura_isolation_timeout_penalty = yes
+        }
+    }
+
+    # ===== ISOLATION DECISIONS (5 x 20 percent) =====
+
+    ura_g_china_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = china_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = china_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_china_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_china_isol_decisions_1_icon
+        visible = {
+            has_country_flag = china_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = china_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_china_isolation_var = 20 }
+            clamp_variable = { var = ura_china_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_china_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_china_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_china_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_china_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_china_isol_decisions_2_icon
+        visible = {
+            has_country_flag = china_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = china_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_china_isolation_var = 20 }
+            clamp_variable = { var = ura_china_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_china_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_china_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_china_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_china_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_china_isol_decisions_3_icon
+        visible = {
+            has_country_flag = china_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = china_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_china_isolation_var = 20 }
+            clamp_variable = { var = ura_china_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_china_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_china_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_china_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_china_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_china_isol_decisions_4_icon
+        visible = {
+            has_country_flag = china_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = china_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_china_isolation_var = 20 }
+            clamp_variable = { var = ura_china_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_china_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_china_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_china_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_china_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_china_isol_decisions_5_icon
+        visible = {
+            has_country_flag = china_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = china_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_china_isolation_var = 20 }
+            clamp_variable = { var = ura_china_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_china_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_china_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_china_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_china_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = china_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = china_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_eec_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = eec_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = eec_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_eec_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_eec_isol_decisions_1_icon
+        visible = {
+            has_country_flag = eec_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = eec_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_eec_isolation_var = 20 }
+            clamp_variable = { var = ura_eec_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_eec_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_eec_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_eec_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_eec_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_eec_isol_decisions_2_icon
+        visible = {
+            has_country_flag = eec_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = eec_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_eec_isolation_var = 20 }
+            clamp_variable = { var = ura_eec_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_eec_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_eec_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_eec_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_eec_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_eec_isol_decisions_3_icon
+        visible = {
+            has_country_flag = eec_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = eec_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_eec_isolation_var = 20 }
+            clamp_variable = { var = ura_eec_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_eec_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_eec_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_eec_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_eec_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_eec_isol_decisions_4_icon
+        visible = {
+            has_country_flag = eec_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = eec_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_eec_isolation_var = 20 }
+            clamp_variable = { var = ura_eec_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_eec_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_eec_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_eec_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_eec_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_eec_isol_decisions_5_icon
+        visible = {
+            has_country_flag = eec_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = eec_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_eec_isolation_var = 20 }
+            clamp_variable = { var = ura_eec_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_eec_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_eec_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_eec_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_eec_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = eec_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = eec_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_usa_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = usa_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = usa_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_usa_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_usa_isol_decisions_1_icon
+        visible = {
+            has_country_flag = usa_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = usa_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_usa_isolation_var = 20 }
+            clamp_variable = { var = ura_usa_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_usa_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_usa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_usa_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_usa_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_usa_isol_decisions_2_icon
+        visible = {
+            has_country_flag = usa_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = usa_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_usa_isolation_var = 20 }
+            clamp_variable = { var = ura_usa_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_usa_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_usa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_usa_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_usa_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_usa_isol_decisions_3_icon
+        visible = {
+            has_country_flag = usa_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = usa_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_usa_isolation_var = 20 }
+            clamp_variable = { var = ura_usa_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_usa_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_usa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_usa_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_usa_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_usa_isol_decisions_4_icon
+        visible = {
+            has_country_flag = usa_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = usa_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_usa_isolation_var = 20 }
+            clamp_variable = { var = ura_usa_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_usa_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_usa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_usa_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_usa_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_usa_isol_decisions_5_icon
+        visible = {
+            has_country_flag = usa_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = usa_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_usa_isolation_var = 20 }
+            clamp_variable = { var = ura_usa_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_usa_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_usa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_usa_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_usa_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = usa_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = usa_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_jap_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = jap_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = jap_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_jap_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_jap_isol_decisions_1_icon
+        visible = {
+            has_country_flag = jap_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = jap_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_jap_isolation_var = 20 }
+            clamp_variable = { var = ura_jap_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_jap_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_jap_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_jap_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_jap_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_jap_isol_decisions_2_icon
+        visible = {
+            has_country_flag = jap_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = jap_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_jap_isolation_var = 20 }
+            clamp_variable = { var = ura_jap_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_jap_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_jap_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_jap_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_jap_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_jap_isol_decisions_3_icon
+        visible = {
+            has_country_flag = jap_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = jap_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_jap_isolation_var = 20 }
+            clamp_variable = { var = ura_jap_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_jap_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_jap_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_jap_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_jap_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_jap_isol_decisions_4_icon
+        visible = {
+            has_country_flag = jap_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = jap_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_jap_isolation_var = 20 }
+            clamp_variable = { var = ura_jap_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_jap_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_jap_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_jap_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_jap_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_jap_isol_decisions_5_icon
+        visible = {
+            has_country_flag = jap_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = jap_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_jap_isolation_var = 20 }
+            clamp_variable = { var = ura_jap_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_jap_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_jap_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_jap_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_jap_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = jap_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = jap_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_isr_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = isr_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = isr_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_isr_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_isr_isol_decisions_1_icon
+        visible = {
+            has_country_flag = isr_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = isr_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_isr_isolation_var = 20 }
+            clamp_variable = { var = ura_isr_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_isr_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_isr_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_isr_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_isr_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_isr_isol_decisions_2_icon
+        visible = {
+            has_country_flag = isr_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = isr_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_isr_isolation_var = 20 }
+            clamp_variable = { var = ura_isr_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_isr_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_isr_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_isr_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_isr_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_isr_isol_decisions_3_icon
+        visible = {
+            has_country_flag = isr_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = isr_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_isr_isolation_var = 20 }
+            clamp_variable = { var = ura_isr_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_isr_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_isr_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_isr_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_isr_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_isr_isol_decisions_4_icon
+        visible = {
+            has_country_flag = isr_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = isr_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_isr_isolation_var = 20 }
+            clamp_variable = { var = ura_isr_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_isr_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_isr_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_isr_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_isr_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_isr_isol_decisions_5_icon
+        visible = {
+            has_country_flag = isr_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = isr_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_isr_isolation_var = 20 }
+            clamp_variable = { var = ura_isr_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_isr_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_isr_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_isr_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_isr_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = isr_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = isr_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_n_a_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = n_a_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = n_a_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_n_a_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_africa_isol_decisions_1_icon
+        visible = {
+            has_country_flag = n_a_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = n_a_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_n_a_isolation_var = 20 }
+            clamp_variable = { var = ura_n_a_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_n_a_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_africa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_n_a_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_n_a_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_africa_isol_decisions_2_icon
+        visible = {
+            has_country_flag = n_a_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = n_a_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_n_a_isolation_var = 20 }
+            clamp_variable = { var = ura_n_a_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_n_a_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_africa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_n_a_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_n_a_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_africa_isol_decisions_3_icon
+        visible = {
+            has_country_flag = n_a_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = n_a_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_n_a_isolation_var = 20 }
+            clamp_variable = { var = ura_n_a_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_n_a_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_africa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_n_a_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_n_a_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_africa_isol_decisions_4_icon
+        visible = {
+            has_country_flag = n_a_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = n_a_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_n_a_isolation_var = 20 }
+            clamp_variable = { var = ura_n_a_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_n_a_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_africa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_n_a_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_n_a_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_africa_isol_decisions_5_icon
+        visible = {
+            has_country_flag = n_a_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = n_a_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_n_a_isolation_var = 20 }
+            clamp_variable = { var = ura_n_a_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_n_a_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_africa_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_n_a_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_n_a_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = n_a_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = n_a_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_scand_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = scand_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = scand_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_scand_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_scand_isol_decisions_1_icon
+        visible = {
+            has_country_flag = scand_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = scand_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_scand_isolation_var = 20 }
+            clamp_variable = { var = ura_scand_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_scand_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_scand_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_scand_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_scand_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_scand_isol_decisions_2_icon
+        visible = {
+            has_country_flag = scand_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = scand_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_scand_isolation_var = 20 }
+            clamp_variable = { var = ura_scand_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_scand_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_scand_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_scand_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_scand_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_scand_isol_decisions_3_icon
+        visible = {
+            has_country_flag = scand_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = scand_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_scand_isolation_var = 20 }
+            clamp_variable = { var = ura_scand_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_scand_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_scand_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_scand_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_scand_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_scand_isol_decisions_4_icon
+        visible = {
+            has_country_flag = scand_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = scand_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_scand_isolation_var = 20 }
+            clamp_variable = { var = ura_scand_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_scand_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_scand_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_scand_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_scand_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_scand_isol_decisions_5_icon
+        visible = {
+            has_country_flag = scand_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = scand_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_scand_isolation_var = 20 }
+            clamp_variable = { var = ura_scand_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_scand_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_scand_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_scand_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_scand_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = scand_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = scand_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_east_eu_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = east_eu_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = east_eu_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_east_eu_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_east_eu_isol_decisions_1_icon
+        visible = {
+            has_country_flag = east_eu_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = east_eu_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_east_eu_isolation_var = 20 }
+            clamp_variable = { var = ura_east_eu_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_east_eu_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_east_eu_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_east_eu_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_east_eu_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_east_eu_isol_decisions_2_icon
+        visible = {
+            has_country_flag = east_eu_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = east_eu_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_east_eu_isolation_var = 20 }
+            clamp_variable = { var = ura_east_eu_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_east_eu_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_east_eu_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_east_eu_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_east_eu_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_east_eu_isol_decisions_3_icon
+        visible = {
+            has_country_flag = east_eu_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = east_eu_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_east_eu_isolation_var = 20 }
+            clamp_variable = { var = ura_east_eu_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_east_eu_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_east_eu_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_east_eu_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_east_eu_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_east_eu_isol_decisions_4_icon
+        visible = {
+            has_country_flag = east_eu_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = east_eu_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_east_eu_isolation_var = 20 }
+            clamp_variable = { var = ura_east_eu_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_east_eu_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_east_eu_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_east_eu_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_east_eu_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_east_eu_isol_decisions_5_icon
+        visible = {
+            has_country_flag = east_eu_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = east_eu_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_east_eu_isolation_var = 20 }
+            clamp_variable = { var = ura_east_eu_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_east_eu_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_east_eu_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_east_eu_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_east_eu_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = east_eu_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = east_eu_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_caucas_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = caucas_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = caucas_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_caucas_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_caucas_isol_decisions_1_icon
+        visible = {
+            has_country_flag = caucas_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = caucas_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_caucas_isolation_var = 20 }
+            clamp_variable = { var = ura_caucas_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_caucas_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_caucas_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_caucas_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_caucas_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_caucas_isol_decisions_2_icon
+        visible = {
+            has_country_flag = caucas_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = caucas_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_caucas_isolation_var = 20 }
+            clamp_variable = { var = ura_caucas_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_caucas_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_caucas_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_caucas_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_caucas_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_caucas_isol_decisions_3_icon
+        visible = {
+            has_country_flag = caucas_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = caucas_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_caucas_isolation_var = 20 }
+            clamp_variable = { var = ura_caucas_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_caucas_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_caucas_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_caucas_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_caucas_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_caucas_isol_decisions_4_icon
+        visible = {
+            has_country_flag = caucas_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = caucas_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_caucas_isolation_var = 20 }
+            clamp_variable = { var = ura_caucas_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_caucas_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_caucas_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_caucas_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_caucas_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_caucas_isol_decisions_5_icon
+        visible = {
+            has_country_flag = caucas_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = caucas_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_caucas_isolation_var = 20 }
+            clamp_variable = { var = ura_caucas_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_caucas_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_caucas_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_caucas_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_caucas_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = caucas_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = caucas_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    ura_g_centr_asia_isol_open_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            NOT = { has_country_flag = centr_asia_sub_category_open }
+        }
+        complete_effect = {
+            set_country_flag = centr_asia_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+    ura_g_centr_asia_isol_decision_1 = {
+        fire_only_once = yes
+        icon = GFX_center_asia_isol_decisions_1_icon
+        visible = {
+            has_country_flag = centr_asia_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = centr_asia_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_center_asia_isolation_var = 20 }
+            clamp_variable = { var = ura_center_asia_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_center_asia_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_centr_asia_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_centr_asia_isol_decision_1_effect_tip
+        }
+    }
+    ura_g_centr_asia_isol_decision_2 = {
+        fire_only_once = yes
+        icon = GFX_center_asia_isol_decisions_1_icon
+        visible = {
+            has_country_flag = centr_asia_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = centr_asia_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_center_asia_isolation_var = 20 }
+            clamp_variable = { var = ura_center_asia_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_center_asia_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_centr_asia_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_centr_asia_isol_decision_2_effect_tip
+        }
+    }
+    ura_g_centr_asia_isol_decision_3 = {
+        fire_only_once = yes
+        icon = GFX_center_asia_isol_decisions_2_icon
+        visible = {
+            has_country_flag = centr_asia_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = centr_asia_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_center_asia_isolation_var = 20 }
+            clamp_variable = { var = ura_center_asia_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_center_asia_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_centr_asia_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_centr_asia_isol_decision_3_effect_tip
+        }
+    }
+    ura_g_centr_asia_isol_decision_4 = {
+        fire_only_once = yes
+        icon = GFX_center_asia_isol_decisions_3_icon
+        visible = {
+            has_country_flag = centr_asia_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = centr_asia_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_center_asia_isolation_var = 20 }
+            clamp_variable = { var = ura_center_asia_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_center_asia_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_centr_asia_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_centr_asia_isol_decision_4_effect_tip
+        }
+    }
+    ura_g_centr_asia_isol_decision_5 = {
+        fire_only_once = yes
+        icon = GFX_center_asia_isol_decisions_5_icon
+        visible = {
+            has_country_flag = centr_asia_sub_category_open
+        }
+        complete_effect = {
+            set_country_flag = centr_asia_sub_category_open
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { ura_center_asia_isolation_var = 20 }
+            clamp_variable = { var = ura_center_asia_isolation_var min = 0 max = 100 }
+            if = {
+                limit = { check_variable = { var = ura_center_asia_isolation_var value = 100 compare = greater_than_or_equals } }
+                set_country_flag = ura_centr_asia_isol_complete_flag
+            }
+            custom_effect_tooltip = ura_g_centr_asia_isol_decision_5_effect_tip
+        }
+    }
+    ura_g_centr_asia_isol_close_sub_category = {
+        icon = GFX_open_ura_isol_cate_icon
+        visible = {
+            has_country_flag = centr_asia_sub_category_open
+        }
+        complete_effect = {
+            clr_country_flag = centr_asia_sub_category_open
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
+    #URA_greenist_create_a_super_project_for_000_2 = {
+    #    ural_open_map = {
+    #    visible = { always = yes }
+    #    available = { always = yes }
+    #    complete_effect = {
+    #        if = {
+   #             limit = { NOT = { has_country_flag = ural_map_inited } }
+    #            ural_map_init = yes
+    #            set_country_flag = ural_map_inited
+    #        }
+    #        if = {
+    #            limit = { has_variable = ural_map_open }
+    #            clear_variable = ural_map_open
+    #        }
+    #        else = {
+    #            set_variable = { ural_map_open = 1 }
+    #        }
+    #    }
+    #}
+    #}
+URA_greenist_repair_dockyards_rusia = {
+     URA_g_repair_buildigs = {
+        icon = GFX_repair_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_general_infrastructure_development
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_repair_cd
+            }
+            }
+        }
+        cost = 25
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = ura_g_repair_cd
+            }
+        }
+        days_remove = 14
+        remove_effect = {
+            add_manpower = -1823
+            URA = {
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                hidden_effect = {
+                    clr_country_flag = ura_g_repair_cd
+                }
+            }
+        }
+    }
+
+
+    SIB_g_repair_buildigs = {
+        icon = GFX_repair_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_general_infrastructure_development
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_repair_cd
+            }
+            }
+        }
+        cost = 25
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = ura_g_repair_cd
+            }
+        }
+        days_remove = 14
+        remove_effect = {
+            add_manpower = -1823
+            SIB = {
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                hidden_effect = {
+                    clr_country_flag = ura_g_repair_cd
+                }
+            }
+        }
+    }
+
+
+
+    FER_g_repair_buildigs = {
+        icon = GFX_repair_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_general_infrastructure_development
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_repair_cd
+            }
+            }
+        }
+        cost = 25
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = ura_g_repair_cd
+            }
+        }
+        days_remove = 14
+        remove_effect = {
+            add_manpower = -1823
+            FER = {
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                hidden_effect = {
+                    clr_country_flag = ura_g_repair_cd
+                }
+            }
+        }
+    }
+
+    ZLS_g_repair_buildigs = {
+        icon = GFX_repair_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_general_infrastructure_development
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_repair_cd
+            }
+            }
+        }
+        cost = 25
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = ura_g_repair_cd
+            }
+        }
+        days_remove = 14
+        remove_effect = {
+            add_manpower = -1823
+            ZLS = {
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                hidden_effect = {
+                    clr_country_flag = ura_g_repair_cd
+                }
+            }
+        }
+    }
+    
+
+
+    PVL_g_repair_buildigs = {
+        icon = GFX_repair_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_general_infrastructure_development
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_repair_cd
+            }
+            }
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_repair_cd
+            }
+            }
+        }
+        cost = 25
+        complete_effect = {
+                hidden_effect = {
+                set_country_flag = ura_g_repair_cd
+            }
+        }
+        days_remove = 14
+        remove_effect = {
+            add_manpower = -1823
+            PVL = {
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            add_building_construction = {
+                                type = industrial_complex
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = arms_factory
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = air_base
+                                level = 1
+                            }
+                        }
+                        1 = {
+                            add_building_construction = {
+                                type = infrastructure
+                                level = 1
+                            }
+                        }
+                    }
+                }
+                hidden_effect = {
+                    clr_country_flag = ura_g_repair_cd
+                }
+            }
+        }
+    }
+}
+URA_greenist_attack_crisis = {
+    ura_g_at_cr_csf = {
+        icon = GFX_consumer_goods_factor_ctw_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_raise_ural_nation
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_crisis_cd
+            }
+            }
+        }
+        cost = 30
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = ura_g_crisis_cd
+            
+            }
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { URA_greenists_crisis_consumer_goods_factor = -0.05 }
+            custom_effect_tooltip = ura_g_at_cr_ef_tip
+            hidden_effect = {
+                clr_country_flag = ura_g_crisis_cd
+            }
+        }
+    }
+    ura_g_at_cr_st = {
+        icon = GFX_stability_ctw_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_raise_ural_nation
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_crisis_cd
+            }
+            }
+        }
+        cost = 30
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = ura_g_crisis_cd
+            }
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { URA_greenists_crisis_stability_factor = 0.05 }
+            custom_effect_tooltip = ura_g_at_st_ef_tip
+            hidden_effect = {
+                clr_country_flag = ura_g_crisis_cd
+            }
+        }
+    }
+    ura_g_at_cr_ws = {
+        icon = GFX_fascism_people_support_icon
+
+        visible = {
+            has_completed_focus = URA_greenist_raise_ural_nation
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+            }
+            }
+        }
+        available = {
+            hidden_trigger = {
+            NOT = {
+                has_country_flag = ura_g_start_revolution
+                has_country_flag = ura_g_crisis_cd
+            }
+            }
+        }
+        cost = 30
+        complete_effect = {
+            hidden_effect = {
+                set_country_flag = ura_g_crisis_cd
+            }
+        }
+        days_remove = 21
+        remove_effect = {
+            add_to_variable = { URA_greenists_crisis_war_support_factor = 0.05 }
+            custom_effect_tooltip = ura_g_at_ws_ef_tip
+            hidden_effect = {
+                clr_country_flag = ura_g_crisis_cd
+            }
+        }
+    }
+}

@@ -1,0 +1,113 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "URA_election_era"
+		texturefile = "gfx/interface/goals/URA/URA_election_era.dds"
+	}
+
+	SpriteType = {
+		name = "URA_social_problems"
+		texturefile = "gfx/interface/goals/URA/URA_social_problems.dds"
+	}
+
+	SpriteType = {
+		name = "URA_youth_work"
+		texturefile = "gfx/interface/goals/URA/URA_youth_work.dds"
+	}
+
+	SpriteType = {
+		name = "URA_politicize_society"
+		texturefile = "gfx/interface/goals/URA/URA_politicize_society.dds"
+	}
+
+	SpriteType = {
+		name = "URA_agitation_campaign"
+		texturefile = "gfx/interface/goals/URA/URA_agitation_campaign.dds"
+	}
+
+	SpriteType = {
+		name = "URA_counter_abuse"
+		texturefile = "gfx/interface/goals/URA/URA_counter_abuse.dds"
+	}
+
+	SpriteType = {
+		name = "URA_cooperate_banks"
+		texturefile = "gfx/interface/goals/URA/URA_cooperate_banks.dds"
+	}
+
+	SpriteType = {
+		name = "URA_identify_criminals"
+		texturefile = "gfx/interface/goals/URA/URA_identify_criminals.dds"
+	}
+
+	SpriteType = {
+		name = "URA_use_criminal"
+		texturefile = "gfx/interface/goals/URA/URA_use_criminal.dds"
+	}
+
+	SpriteType = {
+		name = "URA_cooperate_eec"
+		texturefile = "gfx/interface/goals/URA/URA_cooperate_eec.dds"
+	}
+
+	SpriteType = {
+		name = "URA_workers_voice"
+		texturefile = "gfx/interface/goals/URA/URA_workers_voice.dds"
+	}
+
+	SpriteType = {
+		name = "URA_revive_uralmash"
+		texturefile = "gfx/interface/goals/URA/URA_revive_uralmash.dds"
+	}
+
+	SpriteType = {
+		name = "URA_revive_uralvagon"
+		texturefile = "gfx/interface/goals/URA/URA_revive_uralvagon.dds"
+	}
+
+	SpriteType = {
+		name = "URA_oil_gas_development"
+		texturefile = "gfx/interface/goals/URA/URA_oil_gas_development.dds"
+	}
+
+	SpriteType = {
+		name = "URA_workers_rights"
+		texturefile = "gfx/interface/goals/URA/URA_workers_rights.dds"
+	}
+
+	SpriteType = {
+		name = "URA_army_reform_start"
+		texturefile = "gfx/interface/goals/URA/URA_army_reform_start.dds"
+	}
+
+	SpriteType = {
+		name = "URA_borrow_eec_tech"
+		texturefile = "gfx/interface/goals/URA/URA_borrow_eec_tech.dds"
+	}
+
+	SpriteType = {
+		name = "URA_own_arms_industry"
+		texturefile = "gfx/interface/goals/URA/URA_own_arms_industry.dds"
+	}
+
+	SpriteType = {
+		name = "URA_armor_reform"
+		texturefile = "gfx/interface/goals/URA/URA_armor_reform.dds"
+	}
+
+	SpriteType = {
+		name = "URA_command_review"
+		texturefile = "gfx/interface/goals/URA/URA_command_review.dds"
+	}
+
+	SpriteType = {
+		name = "URA_we_are_ready"
+		texturefile = "gfx/interface/goals/URA/URA_we_are_ready.dds"
+	}
+
+	SpriteType = {
+		name = "URA_begin_selection"
+		texturefile = "gfx/interface/goals/URA/URA_begin_selection.dds"
+	}
+
+}

@@ -1,0 +1,108 @@
+division_template = {
+	name = "Bryhada Morskoi Pikhoty"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Mekhanizovana Bryhada"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Bryhada TrO"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "35-a Okrema Bryhada Morskoi Pikhoty" 
+		location = 11670
+		division_template = "Bryhada Morskoi Pikhoty"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "36-a Okrema Bryhada Morskoi Pikhoty" 
+		location = 11670
+		division_template = "Bryhada Morskoi Pikhoty"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65
+	}
+
+
+	division = {
+		name = "28-a Okrema Mekhanizovana Bryhada" 
+		location = 11670
+		division_template = "Mekhanizovana Bryhada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "59-a Okrema Yakiv Handziuk Bryhada" 
+		location = 11670
+		division_template = "Mekhanizovana Bryhada"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.55
+	}
+
+
+	division = {
+		name = "122-a Odeska Bryhada TrO" 
+		location = 11670
+		division_template = "Bryhada TrO"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "123-ia Mykolaivska Bryhada TrO" 
+		location = 11670
+		division_template = "Bryhada TrO"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "124-a Budzhatska Bryhada TrO" 
+		location = 11670
+		division_template = "Bryhada TrO"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.35
+	}
+}

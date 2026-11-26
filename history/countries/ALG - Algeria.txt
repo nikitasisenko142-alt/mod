@@ -1,0 +1,146 @@
+capital = 459
+oob = ALG_2032
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2032.12.10"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 2
+	communism = 0
+	socialism = 9
+	progressivism = 31
+	social_liberalism = 3
+	liberalism = 0
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 7
+	despotism = 36
+	fundamentalism = 6
+	ultra_statism = 4
+	fascism = 2
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "ALG_leader_idris_al_mismari"
+	picture = "gfx/leaders/ALG/portrait_idris_al_mismari.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "ALG_leader_khalifa_al_zuwai"
+	picture = "gfx/leaders/ALG/portrait_khalifa_al_zuwai.dds"
+	ideology = idg_revanchism
+}
+
+create_country_leader = {
+	name = "ALG_leader_fadel_el_barasi"
+	picture = "gfx/leaders/ALG/portrait_fadel_el_barasi.dds"
+	ideology = idg_social_democracy
+}
+
+create_country_leader = {
+	name = "ALG_leader_mustafa_al_magharba"
+	picture = "gfx/leaders/ALG/portrait_mustafa_al_magharba.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "ALG_leader_anarchism"
+	picture = "gfx/leaders/ALG/portrait_hassan_haddad.png"
+	ideology = anarchism_ideology
+}
+
+create_country_leader = {
+	name = "ALG_leader_progressivism"
+	picture = "gfx/leaders/ALG/portrait_jamal_nasser.png"
+	ideology = leninism
+}
+
+create_country_leader = {
+	name = "ALG_leader_social_liberalism"
+	picture = "gfx/leaders/ALG/portrait_karim_al_zahrani.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "ALG_leader_liberalism"
+	picture = "gfx/leaders/ALG/portrait_khalid_al_hashimi.png"
+	ideology = idg_classical_liberalism
+}
+
+create_country_leader = {
+	name = "ALG_leader_liberal_conservatism"
+	picture = "gfx/leaders/ALG/portrait_faisal_qasim.png"
+	ideology = idg_liberal_conservatism
+}
+
+create_country_leader = {
+	name = "ALG_leader_conservatism"
+	picture = "gfx/leaders/ALG/portrait_mansour_mahdi.png"
+	ideology = idg_social_conservatism
+}
+
+create_country_leader = {
+	name = "ALG_leader_authoritarianism"
+	picture = "gfx/leaders/ALG/portrait_rashid_barakat.png"
+	ideology = idg_guided_democracy
+}
+
+create_country_leader = {
+	name = "ALG_leader_fundamentalism"
+	picture = "gfx/leaders/ALG/portrait_ahmad_darwish.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "ALG_leader_fascism"
+	picture = "gfx/leaders/ALG/portrait_nabil_al_najjar.png"
+	ideology = idg_reformist_fascism
+}
+
+create_country_leader = {
+	name = "ALG_leader_national_socialism"
+	picture = "gfx/leaders/ALG/portrait_tariq_al_farouq.png"
+	ideology = idg_national_socialism
+}
+set_convoys = 50

@@ -1,0 +1,158 @@
+capital = 214
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 9
+	socialism = 5
+	progressivism = 4
+	social_liberalism = 12
+	liberalism = 3
+	liberal_conservatism = 1
+	conservatism = 0
+	authoritarianism = 10
+	despotism = 44
+	fundamentalism = 3
+	ultra_statism = 0
+	fascism = 8
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "POM_leader_vasily_lebedev"
+	picture = "gfx/leaders/POM/portrait_vasily_lebedev.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_ivan_morozov"
+	picture = "gfx/leaders/POM/portrait_ivan_morozov.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_stepan_belov"
+	picture = "gfx/leaders/POM/portrait_stepan_belov.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_yegor_zima"
+	picture = "gfx/leaders/POM/portrait_yegor_zima.png"
+	ideology = idg_ethnonationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_anarchism"
+	picture = "gfx/leaders/POM/portrait_yuri_zhukovsky.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_socialism"
+	picture = "gfx/leaders/POM/portrait_vladimir_yermolov.png"
+	ideology = idg_democratic_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_progressivism"
+	picture = "gfx/leaders/POM/portrait_boris_sokolov.png"
+	ideology = populism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_liberalism"
+	picture = "gfx/leaders/POM/portrait_andrey_maslov.png"
+	ideology = liberalism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_liberal_conservatism"
+	picture = "gfx/leaders/POM/portrait_oleg_lukin.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_conservatism"
+	picture = "gfx/leaders/POM/portrait_konstantin_safonov.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_authoritarianism"
+	picture = "gfx/leaders/POM/portrait_sergey_rybakov.png"
+	ideology = idg_putinism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_fundamentalism"
+	picture = "gfx/leaders/POM/portrait_viktor_kirillov.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_fascism"
+	picture = "gfx/leaders/POM/portrait_mikhail_voronov.png"
+	ideology = idg_revanchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "POM_leader_national_socialism"
+	picture = "gfx/leaders/POM/portrait_pavel_tikhonov.png"
+	ideology = idg_neonazism
+	traits = { }
+}
+set_convoys = 50

@@ -1,0 +1,18 @@
+state={
+	id=1070
+	name="STATE_1070"
+	state_category = town
+	history={
+		owner = LBA
+		victory_points = {
+			12082 1
+		}
+		add_core_of = LBA
+	}
+	provinces={
+		4962 5004 10884 12022 12082 
+	}
+	manpower=450443
+	buildings_max_level_factor=1
+	local_supplies=0
+}

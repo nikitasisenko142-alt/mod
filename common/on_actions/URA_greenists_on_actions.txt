@@ -1,0 +1,317 @@
+on_actions = {
+    on_weekly = {
+        effect = {
+            if = {
+                limit = {
+                    tag = URA
+                    has_completed_focus = URA_full_sovereignty
+                }
+                add_to_variable = { URA_greenists_crisis_consumer_goods_factor = 0.03 }
+                add_to_variable = { URA_greenists_crisis_stability_factor = -0.02 }
+                add_to_variable = { URA_greenists_crisis_war_support_factor = -0.02 }
+            }
+        }
+    }
+}
+on_actions = {
+    on_weekly = {
+        effect = {
+            if = {
+                limit = {
+                    has_completed_focus = URA_full_sovereignty
+                    NOT = { has_country_flag = ura_g_start_revolution }
+                }
+                URA = {
+                    random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                }
+                SIB = {
+                    random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                }
+                FER = {
+                    random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                }
+                ZLS = {
+                    random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                }
+                PVL = {
+                    random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                random_owned_state = {
+                    random_list = {
+                        1 = {
+                            damage_building = {
+                                type = industrial_complex
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = arms_factory
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = air_base
+                                damage = 3.0
+                            }
+                        }
+                        1 = {
+                            damage_building = {
+                                type = infrastructure
+                                damage = 3.0
+                            }
+                        }
+                    }
+                }
+                }
+            }
+        }
+    }
+}

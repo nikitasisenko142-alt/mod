@@ -1,0 +1,174 @@
+capital = 1117
+oob = "PBA_2032"
+
+set_politics = {
+	ruling_party = authoritarianism
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 20
+	liberal_conservatism = 0
+	conservatism = 0
+	authoritarianism = 80
+	despotism = 0
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "PBA_leader_clayton_boone"
+	picture = "gfx/leaders/PBA/portrait_clayton_boone.png"
+	ideology = oligarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_raymond_lockhart"
+	picture = "gfx/leaders/PBA/portrait_raymond_lockhart.png"
+	ideology = idg_market_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_rosa_villanueva"
+	picture = "gfx/leaders/PBA/portrait_rosa_villanueva.png"
+	ideology = idg_authoritarian_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_dutch_hargrove"
+	picture = "gfx/leaders/PBA/portrait_dutch_hargrove.png"
+	ideology = idg_expansionism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_anarchism"
+	picture = "gfx/leaders/PBA/portrait_walter_holloway.png"
+	ideology = idg_anarcho_capitalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_socialism"
+	picture = "gfx/leaders/PBA/portrait_henry_langley.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_progressivism"
+	picture = "gfx/leaders/PBA/portrait_marcus_ashford.png"
+	ideology = idg_green_politics
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_social_liberalism"
+	picture = "gfx/leaders/PBA/portrait_victor_garrison.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_liberal_conservatism"
+	picture = "gfx/leaders/PBA/portrait_robert_sterling.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_conservatism"
+	picture = "gfx/leaders/PBA/portrait_arthur_brooks.png"
+	ideology = idg_social_conservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_despotism"
+	picture = "gfx/leaders/PBA/portrait_thomas_calloway.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_fundamentalism"
+	picture = "gfx/leaders/PBA/portrait_nathan_pearson.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_fascism"
+	picture = "gfx/leaders/PBA/portrait_james_carrington.png"
+	ideology = idg_fascism_sub
+	traits = { }
+}
+
+create_country_leader = {
+	name = "PBA_leader_national_socialism"
+	picture = "gfx/leaders/PBA/portrait_samuel_hale.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+add_manpower = 50000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+}
+
+declare_war_on = {
+    target = STX
+    type = annex_everything 
+}
+
+declare_war_on = {
+    target = TEX
+    type = annex_everything 
+}
+
+set_convoys = 50

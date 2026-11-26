@@ -1,0 +1,267 @@
+
+division_template = {
+	name = "Infantry Brigade"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery = { x = 3 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
+}
+
+division_template = {
+	name = "Armored Brigade"
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "1st Armored Brigade, 1st Infantry Division"
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "2nd Armored Brigade, 1st Infantry Division"
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "1st Armored Brigade, 3rd Infantry Division"
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "2nd Armored Brigade, 3rd Infantry Division"
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "3rd Armored Brigade, 3rd Infantry Division"
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "30th Armored Brigade" 
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "278th Armored Cavalry Regiment" 
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "3rd Cavalry Regiment" 
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "177th Armored Brigade"
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "194th Armored Brigade" 
+		location = 9450
+		division_template = "Armored Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+
+
+	division = {
+		name = "1st Infantry Brigade, 10th Mountain Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "2nd Infantry Brigade, 10th Mountain Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "3rd Infantry Brigade, 10th Mountain Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+
+
+	division = {
+		name = "55th Infantry Brigade, 28th Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "56th Infantry Brigade, 28th Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+
+
+	division = {
+		name = "116th Infantry Brigade, 29th Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "58th Infantry Brigade, 29th Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.45
+	}
+
+
+	division = {
+		name = "27th Infantry Brigade, 42nd Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "44th Infantry Brigade, 42nd Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "86th Infantry Brigade, 42nd Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "102nd Infantry Brigade, 42nd Infantry Division"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+
+
+	division = {
+		name = "26th Infantry Brigade" 
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "53rd Infantry Brigade" 
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "218th Infantry Brigade" 
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "37th Infantry Brigade" 
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+
+
+	division = {
+		name = "157th Infantry Brigade"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "174th Infantry Brigade"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "188th Infantry Brigade"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.5
+	}
+	division = {
+		name = "196th Infantry Brigade"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "197th Infantry Brigade"
+		location = 9450
+		division_template = "Infantry Brigade"
+		start_equipment_factor = 1.0
+		start_experience_factor = 0.5
+	}
+}

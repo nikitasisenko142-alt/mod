@@ -1,0 +1,23 @@
+state={
+	id=794
+	name="STATE_794"
+
+	history={
+		owner = EEC
+		buildings = {
+			infrastructure = 3 #was: 6
+
+		}
+		add_core_of = EEC
+
+	}
+
+	provinces={
+		790 899 915 9813 11793 11819 11821 13225
+	}
+	manpower=484207
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+
+	local_supplies=0.0 
+}

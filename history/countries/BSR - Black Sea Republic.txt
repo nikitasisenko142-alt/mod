@@ -1,0 +1,164 @@
+capital = 192
+oob = BSR_2032
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "2034.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 1
+	socialism = 3
+	progressivism = 5
+	social_liberalism = 5
+	liberalism = 45
+	liberal_conservatism = 7
+	conservatism = 5
+	authoritarianism = 12
+	despotism = 2
+	fundamentalism = 0
+	ultra_statism = 4
+	fascism = 10
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "BSR_leader_maksim_trudov"
+	picture = "gfx/leaders/BSR/portrait_maksim_trudov.png"
+	ideology = idg_libertarianism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_boris_kolesnikov"
+	picture = "gfx/leaders/BSR/portrait_hennadiy_balashov.png"
+	ideology = oligarchism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_oleksandr_horon"
+	picture = "gfx/leaders/BSR/portrait_oleksandr_horon.dds"
+	ideology = idg_market_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_igor_kolomoyskyi"
+	picture = "gfx/leaders/BSR/portrait_igor_kolomoyskyi.dds"
+	ideology = idg_corporativism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_anarchism"
+	picture = "gfx/leaders/BSR/portrait_taras_palamarchuk.png"
+	ideology = idg_anarcho_communism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_communism"
+	picture = "gfx/leaders/BSR/portrait_stepan_rudenko.png"
+	ideology = marxism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_progressivism"
+	picture = "gfx/leaders/BSR/portrait_oleh_marchenko.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_social_liberalism"
+	picture = "gfx/leaders/BSR/portrait_bohdan_zinchenko.png"
+	ideology = idg_social_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_liberal_conservatism"
+	picture = "gfx/leaders/BSR/portrait_mykola_savchenko.png"
+	ideology = idg_christian_democracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_conservatism"
+	picture = "gfx/leaders/BSR/portrait_yaroslav_kovalenko.png"
+	ideology = conservatism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_despotism"
+	picture = "gfx/leaders/BSR/portrait_dmytro_moroz.png"
+	ideology = idg_military_junta
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_fundamentalism"
+	picture = "gfx/leaders/BSR/portrait_roman_kravets.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_ultranationalism"
+	picture = "gfx/leaders/BSR/portrait_maksym_melnyk.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "BSR_leader_national_socialism"
+	picture = "gfx/leaders/BSR/portrait_ihor_bondarenko.png"
+	ideology = idg_national_socialism
+	traits = { }
+}
+add_ideas = {
+    ukr_cw
+}
+
+set_convoys = 50

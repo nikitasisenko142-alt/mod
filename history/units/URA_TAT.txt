@@ -1,0 +1,32 @@
+division_template = {
+	name = "Tatar irekleler opolcheniyesy brigadasy" 
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1-nche Tatar irekleler opolcheniyesy brigadasy"
+		location = 1821
+		division_template = "Tatar irekleler opolcheniyesy brigadasy"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "2-nche Tatar irekleler opolcheniyesy brigadasy"
+		location = 1821
+		division_template = "Tatar irekleler opolcheniyesy brigadasy"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "3-nche Tatar irekleler opolcheniyesy brigadasy"
+		location = 1821
+		division_template = "Tatar irekleler opolcheniyesy brigadasy"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.4
+	}
+}	

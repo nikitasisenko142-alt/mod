@@ -1,0 +1,212 @@
+
+division_template = {
+	name = "Mehanizovana Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+		artillery = { x = 2 y = 1 } 
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_tank = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Pesadijska Brigada" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Tenkovska Brigada" 
+	regiments = {
+		medium_armor = { x = 0 y = 0 }
+		medium_armor = { x = 0 y = 1 }
+		medium_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		mot_recon = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+		anti_air = { x = 0 y = 3 }
+	}
+}
+
+division_template = {
+	name = "Brigada Teritorijalne Odbrane"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "Garda Vojske Srbije" 
+		location = 11586
+		division_template = "Mehanizovana Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.65
+	}
+	division = {
+		name = "Oklopna Brigada Milos Obilic" 
+		location = 11586
+		division_template = "Tenkovska Brigada"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.6
+	}
+
+
+	division = {
+		name = "1. Brigada Kopnene Vojske" 
+		location = 11586
+		division_template = "Mehanizovana Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "2. Brigada Kopnene Vojske" 
+		location = 11586
+		division_template = "Mehanizovana Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "3. Brigada Kopnene Vojske" 
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "4. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "5. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "6. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "7. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "8. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "9. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "10. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "11. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "12. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "13. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+	division = {
+		name = "14. Brigada Kopnene Vojske"
+		location = 11586
+		division_template = "Pesadijska Brigada"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.65 
+	}
+
+
+	division = {
+		name = "1. Brigada TO Beograd" 
+		location = 11586
+		division_template = "Brigada Teritorijalne Odbrane"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "2. Brigada TO Vojvodina" 
+		location = 11586
+		division_template = "Brigada Teritorijalne Odbrane"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+	division = {
+		name = "3. Brigada TO Sumadija" 
+		location = 11586
+		division_template = "Brigada Teritorijalne Odbrane"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+}

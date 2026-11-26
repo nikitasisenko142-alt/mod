@@ -1,0 +1,217 @@
+division_template = {
+	name = "Panzerbrigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Motorisierte Schutzenbrigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Luftsturmbrigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Kampfgruppenbrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "Panzerbrigade 9"
+		division_template = "Panzerbrigade"
+		location = 6377
+	}
+	division = {
+		name = "Motorisierte Schutzenbrigade 1"
+		division_template = "Motorisierte Schutzenbrigade"
+		location = 6298
+	}
+	division = {
+		name = "Motorisierte Schutzenbrigade 4"
+		division_template = "Motorisierte Schutzenbrigade"
+		location = 9509
+	}
+	division = {
+		name = "Luftsturmbrigade 40"
+		division_template = "Luftsturmbrigade"
+		location = 374
+	}
+	division = {
+		name = "Kampfgruppenbrigade Berlin"
+		division_template = "Kampfgruppenbrigade"
+		location = 6513
+	}
+	division = {
+		name = "Kampfgruppenbrigade Leipzig"
+		division_template = "Kampfgruppenbrigade"
+		location = 11402
+	}
+	division = {
+		name = "Kampfgruppenbrigade Dresden"
+		division_template = "Kampfgruppenbrigade"
+		location = 11468
+	}
+	division = {
+		name = "Kampfgruppenbrigade Magdeburg"
+		division_template = "Kampfgruppenbrigade"
+		location = 11233
+	}
+	division = {
+		name = "Kampfgruppenbrigade Rostock"
+		division_template = "Kampfgruppenbrigade"
+		location = 11360
+	}
+	division = {
+		name = "Aufklarungsbrigade 5"
+		division_template = "Luftsturmbrigade"
+		location = 3395
+	}
+	division = {
+		name = "Kampfgruppenbrigade Erfurt"
+		division_template = "Kampfgruppenbrigade"
+		location = 526
+	}
+	division = {
+		name = "Motorisierte Schutzenbrigade 8"
+		division_template = "Motorisierte Schutzenbrigade"
+	}
+}

@@ -1,0 +1,8 @@
+﻿l_russian:
+ flask_power_label:0 "Влияние правящей власти: §Y[?power_influence|0]§!/100"
+ flask_bureau_label:0 "Лояльность бюрократов: §Y[?bureaucrat_loyalty|0]§!/100"
+ flask_oligarch_label:0 "Поддержка олигархов: §Y[?oligarch_support|0]§!/100"
+ flask_power_tt:0 "Влияние правящей власти\nУровни: §Y20 / 40 / 60 / 80 / 100§!"
+ flask_bureau_tt:0 "Лояльность бюрократов\nУровни: §Y20 / 40 / 60 / 80 / 100§!"
+ flask_oligarch_tt:0 "Поддержка олигархов\nУровни: §Y20 / 40 / 60 / 80 / 100§!"
+ flask_debug_tt:0 "ЛКМ: §G+10§!, ПКМ: §R-10§!\nЦена каждого действия: §Y500§! политвласти"

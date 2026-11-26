@@ -1,0 +1,35 @@
+
+division_template = {
+	name = "Militia" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+
+	}
+}
+
+division_template = {
+	name = "Infantry Brigade" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 } 
+	}
+}
+
+
+units = {
+
+	division = {
+		name = "Manipur Freedom Militia" 
+		location = 1553
+		division_template = "Militia"
+		start_equipment_factor = 0.4
+		start_experience_factor = 0.3
+	}

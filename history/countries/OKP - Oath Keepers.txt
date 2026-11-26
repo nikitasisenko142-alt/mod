@@ -1,0 +1,164 @@
+capital = 374
+oob = "OKP_2032"
+
+set_politics = {
+	ruling_party = conservatism
+	elections_allowed = no
+}
+
+set_popularities = {
+	anarchism = 0
+	communism = 0
+	socialism = 0
+	progressivism = 0
+	social_liberalism = 0
+	liberalism = 4
+	liberal_conservatism = 13
+	conservatism = 65
+	authoritarianism = 7
+	despotism = 0
+	fundamentalism = 4
+	ultra_statism = 7
+	fascism = 0
+	national_socialism = 0
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+create_country_leader = {
+	name = "OKP_leader_elias_mercer"
+	picture = "gfx/leaders/OKP/portrait_elias_mercer.png"
+	ideology = idg_ultraconservatism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_warren_holloway"
+	picture = "gfx/leaders/OKP/portrait_warren_holloway.png"
+	ideology = idg_constitutionalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_dana_kessler"
+	picture = "gfx/leaders/OKP/portrait_dana_kessler.png"
+	ideology = idg_authoritarian_socialism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_frank_dietz"
+	picture = "gfx/leaders/OKP/portrait_frank_dietz.png"
+	ideology = idg_nationalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_anarchism"
+	picture = "gfx/leaders/OKP/portrait_james_holloway.png"
+	ideology = idg_anarcho_capitalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_socialism"
+	picture = "gfx/leaders/OKP/portrait_edward_whitmore.png"
+	ideology = idg_marxism_leninism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_progressivism"
+	picture = "gfx/leaders/OKP/portrait_henry_maddox.png"
+	ideology = idg_reformism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_social_liberalism"
+	picture = "gfx/leaders/OKP/portrait_arthur_radcliffe.png"
+	ideology = idg_modern_american_liberalism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_liberalism"
+	picture = "gfx/leaders/OKP/portrait_samuel_pearson.png"
+	ideology = idg_libertarianism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_despotism"
+	picture = "gfx/leaders/OKP/portrait_thomas_whitfield.png"
+	ideology = despotism_ideology
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_fundamentalism"
+	picture = "gfx/leaders/OKP/portrait_victor_calloway.png"
+	ideology = idg_theocracy
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_ultranationalism"
+	picture = "gfx/leaders/OKP/portrait_gordon_langley.png"
+	ideology = idg_ultramilitarism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_fascism"
+	picture = "gfx/leaders/OKP/portrait_robert_sterling.png"
+	ideology = idg_ecofascism
+	traits = { }
+}
+
+create_country_leader = {
+	name = "OKP_leader_national_socialism"
+	picture = "gfx/leaders/OKP/portrait_walter_brooks.png"
+	ideology = idg_misanthropic_nihilism
+	traits = { }
+}
+add_manpower = 50000
+
+add_ideas = {
+    usa_cw
+    limited_conscription
+}
+
+set_convoys = 50

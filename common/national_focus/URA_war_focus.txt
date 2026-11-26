@@ -1,0 +1,448 @@
+focus_tree = {
+	id = URA_war_focus
+	default = no
+	continuous_focus_position = {
+		x = 9999
+		y = 9999
+	}
+	focus = {
+		id = URA_war_red_threat
+		icon = URA_war_red_threat
+		cost = 1
+		x = 15
+		y = 0
+		ai_will_do = {
+			factor = 20
+		}
+		completion_reward = {
+			add_political_power = 75
+			add_war_support = 0.05
+			add_manpower = 35000
+		}
+	}
+	focus = {
+		id = URA_war_to_moscow
+		icon = URA_war_to_moscow
+		cost = 3
+		x = 15
+		y = 1
+		ai_will_do = {
+			factor = 20
+		}
+		prerequisite = {
+			focus = URA_war_red_threat
+		}
+		completion_reward = {
+			add_ideas = URA_combat_initiative
+			add_ideas = URA_fratricidal_war
+			add_ideas = URA_red_storm
+			add_ideas = decommunization
+			set_country_flag = URA_protest_active
+			add_war_support = 0.10
+			add_political_power = 30
+			add_manpower = 5000
+			if = {
+				limit = {
+					country_exists = MSK
+				}
+				declare_war_on = {
+					target = MSK
+					type = take_state_focus
+					generator = { 398 }
+				}
+			}
+			set_power_balance = {
+				id = URA_greenists_bop
+			}
+			add_power_balance_modifier = {
+				id = URA_greenists_bop
+				modifier = URA_bop_greenists_growth
+			}
+			set_country_flag = URA_bop_active
+			country_event = {
+				id = ura_war.1
+				days = 5
+			}
+			country_event = {
+				id = ura_victory_check.1
+				days = 7
+			}
+			hidden_effect = {
+				MSK = {
+					scoped_play_song = "egorgez_za_dedov"
+					load_focus_tree = {
+						tree = RSFSR_war_focus
+						keep_completed = no
+					}
+					country_event = {
+						id = msk_war.1
+					}
+				}
+				URA = {
+					scoped_play_song = "egorgez_za_dedov"
+				}
+			}
+		}
+		will_lead_to_war_with = MSK
+	}
+	focus = {
+		id = URA_war_mobilize_industry
+		icon = URA_war_mobilize_industry
+		cost = 3
+		x = 11
+		y = 2
+		prerequisite = {
+			focus = URA_war_to_moscow
+		}
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 3
+			}
+			add_extra_state_shared_building_slots = 2
+			add_stability = 0.05
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = URA_war_reclaim_ural
+		icon = URA_war_reclaim_ural
+		cost = 3
+		x = 14
+		y = 2
+		prerequisite = {
+			focus = URA_war_to_moscow
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_political_power = 25
+			army_experience = 15
+			add_state_claim = 1054
+			add_state_claim = 581
+			add_state_claim = 1053
+			add_state_claim = 398
+			add_state_claim = 399
+			add_state_claim = 651
+			add_state_claim = 652
+			add_state_claim = 582
+		}
+	}
+	focus = {
+		id = URA_war_no_mercy
+		icon = URA_war_no_mercy
+		cost = 3
+		x = 16
+		y = 2
+		prerequisite = {
+			focus = URA_war_to_moscow
+		}
+		completion_reward = {
+			add_war_support = 0.10
+			country_event = URA_flavor.2
+		}
+	}
+	focus = {
+		id = URA_war_economy
+		icon = URA_war_economy
+		cost = 3
+		x = 19
+		y = 2
+		prerequisite = {
+			focus = URA_war_to_moscow
+		}
+		completion_reward = {
+			add_ideas = war_economy
+		}
+	}
+	focus = {
+		id = URA_war_requisition
+		icon = URA_war_requisition
+		cost = 3
+		x = 12
+		y = 3
+		prerequisite = {
+			focus = URA_war_mobilize_industry
+		}
+		prerequisite = {
+			focus = URA_war_reclaim_ural
+		}
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			add_stability = -0.05
+			add_political_power = 20
+		}
+	}
+	focus = {
+		id = URA_war_break_will
+		icon = URA_war_break_will
+		cost = 3
+		x = 15
+		y = 3
+		prerequisite = {
+			focus = URA_war_reclaim_ural
+		}
+		prerequisite = {
+			focus = URA_war_no_mercy
+		}
+		completion_reward = {
+			add_war_support = 0.10
+			if = {
+				limit = {
+					country_exists = MSK
+				}
+				MSK = {
+					add_stability = -0.10
+					add_war_support = -0.10
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_war_air_support
+		icon = URA_war_air_support
+		cost = 3
+		x = 18
+		y = 3
+		prerequisite = {
+			focus = URA_war_no_mercy
+		}
+		prerequisite = {
+			focus = URA_war_economy
+		}
+		completion_reward = {
+			air_experience = 50
+			add_war_support = 0.05
+			add_tech_bonus = {
+				name = URA_air_support_bonus
+				bonus = 0.5
+				uses = 1
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		}
+	}
+	focus = {
+		id = URA_war_moscow_must_fall
+		icon = URA_war_moscow_must_fall
+		cost = 3
+		x = 15
+		y = 4
+		prerequisite = {
+			focus = URA_war_requisition
+		}
+		prerequisite = {
+			focus = URA_war_break_will
+		}
+		prerequisite = {
+			focus = URA_war_air_support
+		}
+		completion_reward = {
+			add_war_support = 0.15
+			add_manpower = 35000
+			add_political_power = 400
+			army_experience = 50
+			air_experience = 25
+			if = {
+				limit = {
+					country_exists = MSK
+				}
+				MSK = {
+					add_stability = -0.15
+					add_war_support = -0.15
+				}
+			}
+		}
+	}
+	focus = {
+		id = URA_protest_what_now
+		icon = URA_protest_what_now
+		cost = 2
+		x = 25
+		y = 0
+		ai_will_do = {
+			factor = 15
+		}
+		available = {
+			has_completed_focus = URA_war_to_moscow
+		}
+		completion_reward = {
+			add_political_power = 30
+			add_stability = -0.05
+			country_event = URA_flavor.4
+		}
+	}
+	focus = {
+		id = URA_protest_prepare_specnaz
+		icon = URA_protest_prepare_specnaz
+		cost = 2
+		x = 22
+		y = 1
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_what_now
+		}
+		completion_reward = {
+			add_political_power = 20
+			add_war_support = 0.05
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = URA_protest_patrol_cities
+		icon = URA_protest_patrol_cities
+		cost = 2
+		x = 22
+		y = 2
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_prepare_specnaz
+		}
+		completion_reward = {
+			add_stability = 0.03
+			add_war_support = 0.03
+			add_manpower = -500
+		}
+	}
+	focus = {
+		id = URA_protest_counter_rallies
+		icon = URA_protest_counter_rallies
+		cost = 2
+		x = 22
+		y = 3
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_patrol_cities
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+			add_war_support = -0.03
+		}
+	}
+	focus = {
+		id = URA_protest_rearm
+		icon = URA_protest_rearm
+		cost = 2
+		x = 28
+		y = 1
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_what_now
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = URA
+			}
+			add_political_power = 15
+		}
+	}
+	focus = {
+		id = URA_protest_mobilize_army
+		icon = URA_protest_mobilize_army
+		cost = 2
+		x = 26
+		y = 2
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_rearm
+		}
+		completion_reward = {
+			add_manpower = 15000
+			add_war_support = -0.08
+			add_stability = -0.03
+			add_ideas = extensive_conscription
+		}
+	}
+	focus = {
+		id = URA_protest_unleash_greens
+		icon = URA_protest_unleash_greens
+		cost = 2
+		x = 30
+		y = 2
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_rearm
+		}
+		completion_reward = {
+			add_stability = -0.07
+			add_war_support = 0.10
+			add_manpower = 8000
+			country_event = ura_bop.1
+    			add_power_balance_value = {
+        			id = URA_greenists_bop
+        			value = -0.05
+    			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}
+		}
+	}
+	focus = {
+		id = URA_protest_redeploy
+		icon = URA_protest_redeploy
+		cost = 2
+		x = 28
+		y = 3
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_mobilize_army
+		}
+		prerequisite = {
+			focus = URA_protest_unleash_greens
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			add_manpower = 3000
+			army_experience = 20
+		}
+	}
+	focus = {
+		id = URA_take_barricades
+		icon = URA_take_barricades
+		cost = 3
+		x = 25
+		y = 4
+		ai_will_do = {
+			factor = 15
+		}
+		prerequisite = {
+			focus = URA_protest_counter_rallies
+		}
+		prerequisite = {
+			focus = URA_protest_redeploy
+		}
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.10
+			add_political_power = 75
+			add_manpower = 5000
+			set_country_flag = URA_protest_resolved
+			clr_country_flag = URA_protest_active
+			custom_effect_tooltip = URA_take_barricades_tooltip
+			country_event = URA_flavor.5
+		}
+	}
+}

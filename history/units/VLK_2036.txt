@@ -1,0 +1,203 @@
+division_template = {
+	name = "Panzerbrigade"
+	regiments = {
+		medium_armor = {
+			x = 0
+			y = 0
+		}
+		medium_armor = {
+			x = 0
+			y = 1
+		}
+		medium_armor = {
+			x = 0
+			y = 2
+		}
+		medium_armor = {
+			x = 0
+			y = 3
+		}
+		mechanized = {
+			x = 1
+			y = 0
+		}
+		mechanized = {
+			x = 1
+			y = 1
+		}
+		mechanized = {
+			x = 2
+			y = 0
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+		artillery = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Panzergrenadierbrigade"
+	regiments = {
+		mechanized = {
+			x = 0
+			y = 0
+		}
+		mechanized = {
+			x = 0
+			y = 1
+		}
+		mechanized = {
+			x = 0
+			y = 2
+		}
+		armored_car = {
+			x = 1
+			y = 0
+		}
+		armored_car = {
+			x = 1
+			y = 1
+		}
+		armored_car = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		anti_tank = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+	}
+}
+division_template = {
+	name = "Jagerbrigade"
+	regiments = {
+		infantry = {
+			x = 0
+			y = 0
+		}
+		infantry = {
+			x = 0
+			y = 1
+		}
+		infantry = {
+			x = 0
+			y = 2
+		}
+		infantry = {
+			x = 0
+			y = 3
+		}
+	}
+	support = {
+		artillery = {
+			x = 0
+			y = 0
+		}
+		engineer = {
+			x = 0
+			y = 1
+		}
+		anti_air = {
+			x = 0
+			y = 2
+		}
+		anti_tank = {
+			x = 0
+			y = 3
+		}
+	}
+}
+division_template = {
+	name = "Volksschutzbrigade"
+	regiments = {
+		militia = {
+			x = 0
+			y = 0
+		}
+		militia = {
+			x = 0
+			y = 1
+		}
+		militia = {
+			x = 0
+			y = 2
+		}
+		militia = {
+			x = 1
+			y = 0
+		}
+		militia = {
+			x = 1
+			y = 1
+		}
+		militia = {
+			x = 1
+			y = 2
+		}
+	}
+	support = {
+		engineer = {
+			x = 0
+			y = 0
+		}
+	}
+}
+units = {
+	division = {
+		name = "Panzerbrigade Koln"
+		division_template = "Panzerbrigade"
+		location = 587
+	}
+	division = {
+		name = "Panzerbrigade Dusseldorf"
+		division_template = "Panzerbrigade"
+		location = 11560
+	}
+	division = {
+		name = "Panzerbrigade Koblenz"
+		division_template = "Panzerbrigade"
+		location = 6583
+	}
+	division = {
+		name = "Panzergrenadierbrigade Bonn"
+		division_template = "Panzergrenadierbrigade"
+		location = 3423
+	}
+	division = {
+		name = "Panzergrenadierbrigade Mainz"
+		division_template = "Panzergrenadierbrigade"
+		location = 11494
+	}
+	division = {
+		name = "Jagerbrigade Trier"
+		division_template = "Jagerbrigade"
+		location = 9522
+	}
+	division = {
+		name = "Jagerbrigade Aachen"
+		division_template = "Jagerbrigade"
+		location = 11547
+	}
+	division = {
+		name = "Jagerbrigade Saarbrucken"
+		division_template = "Jagerbrigade"
+		location = 563
+	}
+	division = {
+		name = "Volksschutzbrigade Rhein"
+		division_template = "Volksschutzbrigade"
+		location = 11531
+	}
+}

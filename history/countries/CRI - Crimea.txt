@@ -1,0 +1,145 @@
+capital = 1066
+
+set_politics = {
+	ruling_party = authoritarianism
+	last_election = "2034.05.18"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	anarchism = 1
+	communism = 0
+	socialism = 9
+	progressivism = 2
+	social_liberalism = 3
+	liberalism = 21
+	liberal_conservatism = 3
+	conservatism = 7
+	authoritarianism = 31
+	despotism = 5
+	fundamentalism = 0
+	ultra_statism = 0
+	fascism = 17
+	national_socialism = 1
+}
+
+set_technology = {
+	infantry_weapons = 1
+	support_weapons = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	mechanised_infantry = 1
+	armored_car1 = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_military_police = 1
+	tech_maintenance_company = 1
+	tech_logistics_company = 1
+	tech_signal_company = 1
+	tech_field_hospital = 1
+	basic_train = 1
+	gwtank_chassis = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	interwar_antitank = 1
+	interwar_artillery = 1
+	iw_small_airframe = 1
+	iw_medium_airframe = 1
+	iw_large_airframe = 1
+	early_bombs = 1
+	aa_lmg = 1
+	photo_reconnaisance = 1
+	air_torpedoe_1 = 1
+	aircraft_construction = 1
+	engines_1 = 1
+	basic_fortification_tech = 1
+	tech_mountaineers = 1
+}
+
+
+create_country_leader = {
+	name = "CRI_leader_arslan_seitmemetov"
+	picture = "gfx/leaders/CRI/portrait_arslan_seitmemetov.png"
+	ideology = idg_technocracy
+}
+
+create_country_leader = {
+	name = "CRI_leader_maxim_kovalenko"
+	picture = "gfx/leaders/CRI/portrait_maxim_kovalenko.dds"
+	ideology = idg_neoliberalism
+}
+
+create_country_leader = {
+	name = "CRI_leader_rustem_abdullaev"
+	picture = "gfx/leaders/CRI/portrait_rustem_abdullaev.dds"
+	ideology = idg_national_populism
+}
+
+create_country_leader = {
+	name = "CRI_leader_ilya_morozov"
+	picture = "gfx/leaders/CRI/portrait_ilya_morozov.dds"
+	ideology = idg_authoritarian_socialism
+}
+
+create_country_leader = {
+	name = "CRI_leader_anarchism"
+	picture = "gfx/leaders/CRI/portrait_vladimir_voronov.png"
+	ideology = idg_anarcho_communism
+}
+
+create_country_leader = {
+	name = "CRI_leader_socialism"
+	picture = "gfx/leaders/CRI/portrait_igor_gromov.png"
+	ideology = idg_stalinism
+}
+
+create_country_leader = {
+	name = "CRI_leader_progressivism"
+	picture = "gfx/leaders/CRI/portrait_mikhail_rybakov.png"
+	ideology = idg_progressivism_sub
+}
+
+create_country_leader = {
+	name = "CRI_leader_social_liberalism"
+	picture = "gfx/leaders/CRI/portrait_oleg_lukin.png"
+	ideology = idg_social_liberalism
+}
+
+create_country_leader = {
+	name = "CRI_leader_liberal_conservatism"
+	picture = "gfx/leaders/CRI/portrait_pavel_maslov.png"
+	ideology = idg_constitutionalism
+}
+
+create_country_leader = {
+	name = "CRI_leader_conservatism"
+	picture = "gfx/leaders/CRI/portrait_sergey_belyaev.png"
+	ideology = idg_ultraconservatism
+}
+
+create_country_leader = {
+	name = "CRI_leader_despotism"
+	picture = "gfx/leaders/CRI/portrait_aleksandr_safonov.png"
+	ideology = idg_military_junta
+}
+
+create_country_leader = {
+	name = "CRI_leader_fundamentalism"
+	picture = "gfx/leaders/CRI/portrait_yuri_zhukovsky.png"
+	ideology = idg_theocracy
+}
+
+create_country_leader = {
+	name = "CRI_leader_fascism"
+	picture = "gfx/leaders/CRI/portrait_boris_orlov.png"
+	ideology = idg_ultramilitarism
+}
+
+create_country_leader = {
+	name = "CRI_leader_national_socialism"
+	picture = "gfx/leaders/CRI/portrait_dmitry_larin.png"
+	ideology = idg_misanthropic_nihilism
+}
+set_convoys = 50

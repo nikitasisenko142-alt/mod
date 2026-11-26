@@ -1,0 +1,156 @@
+division_template = {
+	name = "Liwa'a al-Mushat" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Fawj al-Maghawir" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Wahat al-Muqawama" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		anti_tank = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Quwat al-Radwan" 
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+		engineer = { x = 0 y = 1 }
+		anti_tank = { x = 0 y = 2 }
+		artillery = { x = 0 y = 3 }
+	}
+}
+
+units = {
+
+	division = {
+		name = "Liwa'a al-Mushat 5"
+		location = 792
+		division_template = "Liwa'a al-Mushat"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.25
+	}
+	division = {
+		name = "Liwa'a al-Mushat 7"
+		location = 792
+		division_template = "Liwa'a al-Mushat"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.2
+	}
+	division = {
+		name = "Liwa'a al-Mushat 8"
+		location = 792
+		division_template = "Liwa'a al-Mushat"
+		start_equipment_factor = 0.75
+		start_experience_factor = 0.3
+	}
+	division = {
+		name = "Liwa'a al-Mushat 11"
+		location = 792
+		division_template = "Liwa'a al-Mushat"
+		start_equipment_factor = 0.7
+		start_experience_factor = 0.2
+	}
+
+	division = {
+		name = "Fawj al-Maghawir"
+		location = 792
+		division_template = "Fawj al-Maghawir"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "Fawj al-Mozoqal"
+		location = 792
+		division_template = "Fawj al-Maghawir"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+
+	division = {
+		name = "Sariyyat Nasr"
+		location = 792
+		division_template = "Wahat al-Muqawama"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Sariyyat Bader"
+		location = 792
+		division_template = "Wahat al-Muqawama"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "Sariyyat Aziz"
+		location = 792
+		division_template = "Wahat al-Muqawama"
+		start_equipment_factor = 0.85
+		start_experience_factor = 0.45
+	}
+	division = {
+		name = "Sariyyat al-Beqaa"
+		location = 792
+		division_template = "Wahat al-Muqawama"
+		start_equipment_factor = 0.8
+		start_experience_factor = 0.35
+	}
+
+	division = {
+		name = "Kataib al-Radwan 1"
+		location = 792
+		division_template = "Quwat al-Radwan"
+		start_equipment_factor = 0.95
+		start_experience_factor = 0.55
+	}
+	division = {
+		name = "Kataib al-Radwan 2"
+		location = 792
+		division_template = "Quwat al-Radwan"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.5
+	}
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 581
+	name = "STATE_581"
+	manpower = 70804
+	state_category = pastoral
+	resources = {
+		chromium = 40
+		aluminium = 27
+	}
+	history = {
+		owner = MSK
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = MSK
+	}
+	provinces = {
+		10551
+		10677
+		11098
+		12393
+		12502
+		10723
+		7712
+		7898
+		12558
+		13487
+		13490
+		13497
+		13498
+	}
+	local_supplies = 0.0
+}
